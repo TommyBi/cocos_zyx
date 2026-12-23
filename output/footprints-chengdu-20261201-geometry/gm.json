@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "cancelledCount": 43,
+    "refunded": 230,
+    "balance": 330,
+    "afterReset": 0,
+    "replayCount": 1,
+    "requests": 1,
+    "errors": []
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "cancelledCount": 43,
+    "refunded": 230,
+    "balance": 330,
+    "afterReset": 0,
+    "replayCount": 1,
+    "requests": 1,
+    "errors": []
+  }
+]

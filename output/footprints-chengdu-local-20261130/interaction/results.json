@@ -1,0 +1,17 @@
+{
+  "firstVisit": {
+    "entryPaid": 100,
+    "firstItem": "jinli-plaque",
+    "itemPaid": 2,
+    "reloaded": 1
+  },
+  "completion": {
+    "unlocked": 32,
+    "caption": "先摆一哈龙门阵嘛",
+    "share": {
+      "width": 500,
+      "height": 400
+    }
+  },
+  "continueFromChongqing": true
+}

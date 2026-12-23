@@ -1,0 +1,18 @@
+{
+  "alphaThreshold": 64,
+  "mahjongHorizontalClearancePixels": 55,
+  "verifiedIndependentPeopleLayers": 24,
+  "placedMidgroundPeople": 42,
+  "jinliOpaqueShopOverlapPixels": [
+    0,
+    0
+  ],
+  "wuhouOpaqueWallPixelsInOpening": 0,
+  "wuhouRightJoinSampleRows": 7,
+  "chunxiSignFoot": [
+    650,
+    439
+  ],
+  "farPlazaLayerHeight": 20,
+  "steamerLayerHeight": 118
+}

@@ -1,0 +1,333 @@
+{
+  "origin": "http://127.0.0.1:7496",
+  "checks": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "home": {
+        "card": {
+          "left": 74.88,
+          "top": 463.08879999999994,
+          "right": 315.12,
+          "bottom": 611.8088,
+          "width": 240.24,
+          "height": 148.72000000000008
+        },
+        "mask": {
+          "left": 81.12,
+          "top": 469.32879999999994,
+          "right": 308.88,
+          "bottom": 605.5688,
+          "width": 227.76,
+          "height": 136.24000000000007
+        },
+        "photo": {
+          "left": 80.07999999999998,
+          "top": 454.8231636363636,
+          "right": 326.56,
+          "bottom": 612.7944363636362,
+          "width": 246.48000000000002,
+          "height": 157.97127272727266
+        },
+        "rail": {
+          "left": 320.84,
+          "top": 342.44000000000005,
+          "right": 382.2,
+          "bottom": 501.55999999999995,
+          "width": 61.360000000000014,
+          "height": 159.1199999999999
+        },
+        "designSize": {
+          "width": 462,
+          "height": 286,
+          "startWidth": 462,
+          "insetX": 12,
+          "insetY": 12
+        },
+        "fallback": [
+          107,
+          40,
+          51
+        ],
+        "title": {
+          "string": "足迹",
+          "fontSize": 73
+        },
+        "caption": {
+          "string": "世界这么大，从这里出发",
+          "wrap": false
+        },
+        "veils": [
+          222,
+          208
+        ],
+        "badge": false,
+        "titlePoint": [
+          138.84,
+          554.0888
+        ],
+        "photoPoint": [
+          281.4864,
+          510.67920000000004
+        ]
+      },
+      "titleAndPhotoOpen": true,
+      "burst": {
+        "responseLag": 210,
+        "tapGap": 45,
+        "taps": [
+          {
+            "id": "jinli-plaque",
+            "at": 1796094634077
+          },
+          {
+            "id": "left-tree",
+            "at": 1796094634127
+          },
+          {
+            "id": "dufu-cottage",
+            "at": 1796094634174
+          },
+          {
+            "id": "opera-stage",
+            "at": 1796094634435
+          }
+        ],
+        "requests": [
+          {
+            "id": "jinli-plaque",
+            "price": 3,
+            "at": 1796094634081
+          },
+          {
+            "id": "left-tree",
+            "price": 4,
+            "at": 1796094634313
+          },
+          {
+            "id": "dufu-cottage",
+            "price": 4,
+            "at": 1796094634538
+          },
+          {
+            "id": "opera-stage",
+            "price": 4,
+            "at": 1796094634763
+          }
+        ],
+        "replies": [
+          {
+            "id": "jinli-plaque",
+            "at": 1796094634309,
+            "status": 200,
+            "code": 0,
+            "count": 1,
+            "balance": 127
+          },
+          {
+            "id": "left-tree",
+            "at": 1796094634535,
+            "status": 200,
+            "code": 0,
+            "count": 2,
+            "balance": 123
+          },
+          {
+            "id": "dufu-cottage",
+            "at": 1796094634760,
+            "status": 200,
+            "code": 0,
+            "count": 3,
+            "balance": 119
+          },
+          {
+            "id": "opera-stage",
+            "at": 1796094634984,
+            "status": 200,
+            "code": 0,
+            "count": 4,
+            "balance": 115
+          }
+        ],
+        "fourthReadyWhileAnimating": {
+          "point": [
+            254.76822529224228,
+            510.28920297555794
+          ],
+          "opacity": 169.467526860039,
+          "paintedPartial": false,
+          "opening": true,
+          "controllerEffect": true
+        },
+        "remaining": 115
+      }
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "errors": [],
+      "home": {
+        "card": {
+          "left": 61.643178410794604,
+          "top": 306.5667166416792,
+          "right": 258.35682158920537,
+          "bottom": 428.3418290854573,
+          "width": 196.71364317841076,
+          "height": 121.77511244377808
+        },
+        "mask": {
+          "left": 66.75262368815592,
+          "top": 311.6761619190405,
+          "right": 253.24737631184408,
+          "bottom": 423.23238380809596,
+          "width": 186.49475262368816,
+          "height": 111.55622188905545
+        },
+        "photo": {
+          "left": 65.90104947526235,
+          "top": 299.7986370451138,
+          "right": 267.72413793103453,
+          "bottom": 429.14888919176775,
+          "width": 201.82308845577217,
+          "height": 129.35025214665393
+        },
+        "rail": {
+          "left": 263.0404797601199,
+          "top": 218.8545727136432,
+          "right": 313.28335832083957,
+          "bottom": 349.14542728635683,
+          "width": 50.242878560719646,
+          "height": 130.29085457271364
+        },
+        "designSize": {
+          "width": 462,
+          "height": 286,
+          "startWidth": 462,
+          "insetX": 12,
+          "insetY": 12
+        },
+        "fallback": [
+          107,
+          40,
+          51
+        ],
+        "title": {
+          "string": "足迹",
+          "fontSize": 73
+        },
+        "caption": {
+          "string": "世界这么大，从这里出发",
+          "wrap": false
+        },
+        "veils": [
+          222,
+          208
+        ],
+        "badge": false,
+        "titlePoint": [
+          114.01499250374812,
+          381.079460269865
+        ],
+        "photoPoint": [
+          230.81691154422788,
+          345.5347526236882
+        ]
+      },
+      "titleAndPhotoOpen": true,
+      "burst": {
+        "responseLag": 210,
+        "tapGap": 45,
+        "taps": [
+          {
+            "id": "jinli-plaque",
+            "at": 1796094641643
+          },
+          {
+            "id": "left-tree",
+            "at": 1796094641692
+          },
+          {
+            "id": "dufu-cottage",
+            "at": 1796094641739
+          },
+          {
+            "id": "opera-stage",
+            "at": 1796094641938
+          }
+        ],
+        "requests": [
+          {
+            "id": "jinli-plaque",
+            "price": 3,
+            "at": 1796094641646
+          },
+          {
+            "id": "left-tree",
+            "price": 4,
+            "at": 1796094641871
+          },
+          {
+            "id": "dufu-cottage",
+            "price": 4,
+            "at": 1796094642096
+          },
+          {
+            "id": "opera-stage",
+            "price": 4,
+            "at": 1796094642321
+          }
+        ],
+        "replies": [
+          {
+            "id": "jinli-plaque",
+            "at": 1796094641868,
+            "status": 200,
+            "code": 0,
+            "count": 1,
+            "balance": 127
+          },
+          {
+            "id": "left-tree",
+            "at": 1796094642090,
+            "status": 200,
+            "code": 0,
+            "count": 2,
+            "balance": 123
+          },
+          {
+            "id": "dufu-cottage",
+            "at": 1796094642317,
+            "status": 200,
+            "code": 0,
+            "count": 3,
+            "balance": 119
+          },
+          {
+            "id": "opera-stage",
+            "at": 1796094642540,
+            "status": 200,
+            "code": 0,
+            "count": 4,
+            "balance": 115
+          }
+        ],
+        "fourthReadyWhileAnimating": {
+          "point": [
+            209.01931777378815,
+            356.4109922202274
+          ],
+          "opacity": 107.76765674387836,
+          "paintedPartial": false,
+          "opening": true,
+          "controllerEffect": true
+        },
+        "remaining": 115
+      }
+    }
+  ]
+}

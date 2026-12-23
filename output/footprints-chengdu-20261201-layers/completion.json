@@ -1,0 +1,34 @@
+{
+  "origin": "http://127.0.0.1:7496",
+  "copy": "人生忽如寄，莫负好茶汤，来成都吧，喝茶听戏\n巴适得很！",
+  "checks": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "centerGlyphs": 26,
+      "footerGlyphs": 26,
+      "smallestFooterGlyph": 12.416791979949886,
+      "share": [
+        500,
+        400
+      ]
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "errors": [],
+      "centerGlyphs": 26,
+      "footerGlyphs": 26,
+      "smallestFooterGlyph": 10.197720688527893,
+      "share": [
+        500,
+        400
+      ]
+    }
+  ]
+}

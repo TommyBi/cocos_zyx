@@ -1,0 +1,1748 @@
+{
+  "cityId": "chengdu",
+  "origin": "http://127.0.0.1:7488",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        72.15095541401281
+      ],
+      "bottomRight": [
+        392.34,
+        771.8490445859873
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 867840,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000005761430678466077,
+      "meanToneError": 1.7555250979453225,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.9199999999999853,
+        -3.05562632696396
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        571.055626326964
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 1,
+      "largeErrorRatio": 0.0000017104542966611933,
+      "meanToneError": 1.7421524168721945,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -5.651999999999953,
+        -10.020000000000008
+      ],
+      "bottomRight": [
+        947.652,
+        1680.02
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 942,
+      "height": 1670,
+      "viewport": {
+        "width": 942,
+        "height": 1670,
+        "dpr": 1
+      },
+      "actual": "0-942x1670@1-actual.png",
+      "expected": "0-942x1670@1-reference.png",
+      "total": 1267648,
+      "largeErrors": 1,
+      "largeErrorRatio": 7.888625233503307e-7,
+      "meanToneError": 1.7700065025955365,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 28,
+      "topLeft": [
+        -2.34,
+        72.15095541401281
+      ],
+      "bottomRight": [
+        392.34,
+        771.8490445859873
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "28-390x844@2-actual.png",
+      "expected": "28-390x844@2-reference.png",
+      "total": 867840,
+      "largeErrors": 79,
+      "largeErrorRatio": 0.00009103060471976401,
+      "meanToneError": 1.456731600296276,
+      "edgePixels": 32134,
+      "darkEdgePixels": 30,
+      "brightEdgePixels": 47,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 745,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "chunxi-sign": {
+          "samples": 1028,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "cottage-walkers": {
+          "samples": 1637,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 708,
+          "darkSamples": 5,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 907,
+          "darkSamples": 4,
+          "brightSamples": 0
+        },
+        "gateway-lanterns": {
+          "samples": 947,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "ifs-panda": {
+          "samples": 598,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 920,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "jinli-near-pair": {
+          "samples": 1232,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 681,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 1869,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 883,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-performer": {
+          "samples": 1123,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 1198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 2263,
+          "darkSamples": 10,
+          "brightSamples": 14
+        },
+        "opera-tea-right": {
+          "samples": 1586,
+          "darkSamples": 0,
+          "brightSamples": 14
+        },
+        "shop-browsers": {
+          "samples": 911,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-lanterns": {
+          "samples": 1435,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "shrine-backpacker": {
+          "samples": 1306,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-gate-visitors": {
+          "samples": 642,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 1156,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 1736,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-wall-visitors": {
+          "samples": 680,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 1658,
+          "darkSamples": 2,
+          "brightSamples": 1
+        },
+        "street-link-walkers": {
+          "samples": 956,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 2070,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 788,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 971,
+          "darkSamples": 4,
+          "brightSamples": 4
+        }
+      }
+    },
+    {
+      "count": 28,
+      "topLeft": [
+        -1.9199999999999853,
+        -3.05562632696396
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        571.055626326964
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "28-320x568@2-actual.png",
+      "expected": "28-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 26,
+      "largeErrorRatio": 0.00004447181171319102,
+      "meanToneError": 1.4309455237413977,
+      "edgePixels": 24644,
+      "darkEdgePixels": 12,
+      "brightEdgePixels": 13,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 592,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "chunxi-sign": {
+          "samples": 786,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cottage-walkers": {
+          "samples": 1276,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 520,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 689,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "gateway-lanterns": {
+          "samples": 768,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "ifs-panda": {
+          "samples": 480,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 779,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-near-pair": {
+          "samples": 919,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 427,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 1475,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 660,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "opera-performer": {
+          "samples": 826,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 924,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 1740,
+          "darkSamples": 3,
+          "brightSamples": 7
+        },
+        "opera-tea-right": {
+          "samples": 1266,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "shop-browsers": {
+          "samples": 686,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "shop-lanterns": {
+          "samples": 1120,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-backpacker": {
+          "samples": 998,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-gate-visitors": {
+          "samples": 513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 894,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 1320,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-wall-visitors": {
+          "samples": 568,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 1322,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "street-link-walkers": {
+          "samples": 797,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 1542,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 611,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 705,
+          "darkSamples": 0,
+          "brightSamples": 1
+        }
+      }
+    },
+    {
+      "count": 28,
+      "topLeft": [
+        -5.651999999999953,
+        -10.020000000000008
+      ],
+      "bottomRight": [
+        947.652,
+        1680.02
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 942,
+      "height": 1670,
+      "viewport": {
+        "width": 942,
+        "height": 1670,
+        "dpr": 1
+      },
+      "actual": "28-942x1670@1-actual.png",
+      "expected": "28-942x1670@1-reference.png",
+      "total": 1267648,
+      "largeErrors": 110,
+      "largeErrorRatio": 0.00008677487756853637,
+      "meanToneError": 1.4599129411341825,
+      "edgePixels": 40475,
+      "darkEdgePixels": 49,
+      "brightEdgePixels": 60,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 1030,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "chunxi-sign": {
+          "samples": 1276,
+          "darkSamples": 2,
+          "brightSamples": 3
+        },
+        "cottage-walkers": {
+          "samples": 2189,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 861,
+          "darkSamples": 7,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 1189,
+          "darkSamples": 5,
+          "brightSamples": 2
+        },
+        "gateway-lanterns": {
+          "samples": 1395,
+          "darkSamples": 3,
+          "brightSamples": 2
+        },
+        "ifs-panda": {
+          "samples": 782,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 1052,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "jinli-near-pair": {
+          "samples": 1306,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 825,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 2326,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 1086,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-performer": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 1555,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 3055,
+          "darkSamples": 8,
+          "brightSamples": 16
+        },
+        "opera-tea-right": {
+          "samples": 2053,
+          "darkSamples": 1,
+          "brightSamples": 12
+        },
+        "shop-browsers": {
+          "samples": 1135,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-lanterns": {
+          "samples": 1827,
+          "darkSamples": 2,
+          "brightSamples": 12
+        },
+        "shrine-backpacker": {
+          "samples": 1572,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-gate-visitors": {
+          "samples": 768,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 1427,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 2101,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-wall-visitors": {
+          "samples": 899,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 2047,
+          "darkSamples": 3,
+          "brightSamples": 8
+        },
+        "street-link-walkers": {
+          "samples": 1311,
+          "darkSamples": 9,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 2252,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 975,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 1199,
+          "darkSamples": 7,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 32,
+      "topLeft": [
+        -2.34,
+        72.15095541401281
+      ],
+      "bottomRight": [
+        392.34,
+        771.8490445859873
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "central-plaza-right",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "foreground-tea",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-middle-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "jinli-west-walkers",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "32-390x844@2-actual.png",
+      "expected": "32-390x844@2-reference.png",
+      "total": 867840,
+      "largeErrors": 89,
+      "largeErrorRatio": 0.00010255346607669616,
+      "meanToneError": 1.3707813467934642,
+      "edgePixels": 37085,
+      "darkEdgePixels": 34,
+      "brightEdgePixels": 53,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 745,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "central-plaza-right": {
+          "samples": 778,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "chunxi-sign": {
+          "samples": 1028,
+          "darkSamples": 3,
+          "brightSamples": 4
+        },
+        "cottage-walkers": {
+          "samples": 1637,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 708,
+          "darkSamples": 5,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 907,
+          "darkSamples": 4,
+          "brightSamples": 0
+        },
+        "foreground-tea": {
+          "samples": 2005,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "gateway-lanterns": {
+          "samples": 947,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "ifs-panda": {
+          "samples": 598,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 920,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "jinli-middle-walkers": {
+          "samples": 1505,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "jinli-near-pair": {
+          "samples": 1232,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 681,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-west-walkers": {
+          "samples": 1156,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 1869,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 883,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-performer": {
+          "samples": 1123,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 1198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 2263,
+          "darkSamples": 10,
+          "brightSamples": 14
+        },
+        "opera-tea-right": {
+          "samples": 1586,
+          "darkSamples": 0,
+          "brightSamples": 14
+        },
+        "shop-browsers": {
+          "samples": 911,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-lanterns": {
+          "samples": 1435,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "shrine-backpacker": {
+          "samples": 1306,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-gate-visitors": {
+          "samples": 642,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 1156,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 1736,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-wall-visitors": {
+          "samples": 680,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 1658,
+          "darkSamples": 2,
+          "brightSamples": 1
+        },
+        "street-link-walkers": {
+          "samples": 956,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 2070,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 788,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 971,
+          "darkSamples": 4,
+          "brightSamples": 4
+        }
+      }
+    },
+    {
+      "count": 32,
+      "topLeft": [
+        -1.9199999999999853,
+        -3.05562632696396
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        571.055626326964
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "central-plaza-right",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "foreground-tea",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-middle-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "jinli-west-walkers",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "32-320x568@2-actual.png",
+      "expected": "32-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 29,
+      "largeErrorRatio": 0.0000496031746031746,
+      "meanToneError": 1.3527309626439905,
+      "edgePixels": 28343,
+      "darkEdgePixels": 13,
+      "brightEdgePixels": 15,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 592,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "central-plaza-right": {
+          "samples": 643,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chunxi-sign": {
+          "samples": 786,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cottage-walkers": {
+          "samples": 1276,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 520,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 689,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "foreground-tea": {
+          "samples": 1569,
+          "darkSamples": 1,
+          "brightSamples": 3
+        },
+        "gateway-lanterns": {
+          "samples": 768,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "ifs-panda": {
+          "samples": 480,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 779,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-middle-walkers": {
+          "samples": 1145,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-near-pair": {
+          "samples": 919,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 427,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-west-walkers": {
+          "samples": 942,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 1475,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 660,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "opera-performer": {
+          "samples": 826,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 924,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 1740,
+          "darkSamples": 3,
+          "brightSamples": 7
+        },
+        "opera-tea-right": {
+          "samples": 1266,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "shop-browsers": {
+          "samples": 686,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-lanterns": {
+          "samples": 1120,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-backpacker": {
+          "samples": 998,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-gate-visitors": {
+          "samples": 513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 894,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 1320,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-wall-visitors": {
+          "samples": 568,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 1322,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "street-link-walkers": {
+          "samples": 797,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 1542,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 611,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 705,
+          "darkSamples": 0,
+          "brightSamples": 1
+        }
+      }
+    },
+    {
+      "count": 32,
+      "topLeft": [
+        -5.651999999999953,
+        -10.020000000000008
+      ],
+      "bottomRight": [
+        947.652,
+        1680.02
+      ],
+      "isWebGl": true,
+      "ids": [
+        "central-plaza-left",
+        "central-plaza-right",
+        "chunxi-sign",
+        "cottage-walkers",
+        "east-plaza-far",
+        "east-plaza-walkers",
+        "foreground-tea",
+        "gateway-lanterns",
+        "ifs-panda",
+        "jinli-distant-walkers",
+        "jinli-middle-walkers",
+        "jinli-near-pair",
+        "jinli-plaque",
+        "jinli-west-walkers",
+        "mahjong-table",
+        "opera-lanterns",
+        "opera-performer",
+        "opera-tea-back",
+        "opera-tea-left",
+        "opera-tea-right",
+        "shop-browsers",
+        "shop-lanterns",
+        "shrine-backpacker",
+        "shrine-gate-visitors",
+        "shrine-lions",
+        "shrine-near-couple",
+        "shrine-wall-visitors",
+        "steamer-stall",
+        "street-link-walkers",
+        "sugar-art-stall",
+        "west-plaza-walkers",
+        "wuhou-plaque"
+      ],
+      "width": 942,
+      "height": 1670,
+      "viewport": {
+        "width": 942,
+        "height": 1670,
+        "dpr": 1
+      },
+      "actual": "32-942x1670@1-actual.png",
+      "expected": "32-942x1670@1-reference.png",
+      "total": 1267648,
+      "largeErrors": 119,
+      "largeErrorRatio": 0.00009387464027868935,
+      "meanToneError": 1.3767915912012467,
+      "edgePixels": 46979,
+      "darkEdgePixels": 55,
+      "brightEdgePixels": 63,
+      "elements": {
+        "central-plaza-left": {
+          "samples": 1030,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "central-plaza-right": {
+          "samples": 1103,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "chunxi-sign": {
+          "samples": 1276,
+          "darkSamples": 4,
+          "brightSamples": 3
+        },
+        "cottage-walkers": {
+          "samples": 2189,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-plaza-far": {
+          "samples": 861,
+          "darkSamples": 7,
+          "brightSamples": 0
+        },
+        "east-plaza-walkers": {
+          "samples": 1189,
+          "darkSamples": 5,
+          "brightSamples": 2
+        },
+        "foreground-tea": {
+          "samples": 2519,
+          "darkSamples": 1,
+          "brightSamples": 3
+        },
+        "gateway-lanterns": {
+          "samples": 1395,
+          "darkSamples": 3,
+          "brightSamples": 2
+        },
+        "ifs-panda": {
+          "samples": 782,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-distant-walkers": {
+          "samples": 1052,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "jinli-middle-walkers": {
+          "samples": 1850,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "jinli-near-pair": {
+          "samples": 1306,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-plaque": {
+          "samples": 825,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "jinli-west-walkers": {
+          "samples": 1505,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "mahjong-table": {
+          "samples": 2326,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-lanterns": {
+          "samples": 1086,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-performer": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-back": {
+          "samples": 1555,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "opera-tea-left": {
+          "samples": 3055,
+          "darkSamples": 8,
+          "brightSamples": 16
+        },
+        "opera-tea-right": {
+          "samples": 2053,
+          "darkSamples": 1,
+          "brightSamples": 12
+        },
+        "shop-browsers": {
+          "samples": 1135,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-lanterns": {
+          "samples": 1827,
+          "darkSamples": 2,
+          "brightSamples": 12
+        },
+        "shrine-backpacker": {
+          "samples": 1572,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shrine-gate-visitors": {
+          "samples": 768,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-lions": {
+          "samples": 1427,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "shrine-near-couple": {
+          "samples": 2101,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shrine-wall-visitors": {
+          "samples": 899,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "steamer-stall": {
+          "samples": 2047,
+          "darkSamples": 3,
+          "brightSamples": 8
+        },
+        "street-link-walkers": {
+          "samples": 1311,
+          "darkSamples": 9,
+          "brightSamples": 0
+        },
+        "sugar-art-stall": {
+          "samples": 2252,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-plaza-walkers": {
+          "samples": 975,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wuhou-plaque": {
+          "samples": 1199,
+          "darkSamples": 7,
+          "brightSamples": 0
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 444,
+      "height": 210,
+      "clip": {
+        "x": 84,
+        "y": 495,
+        "width": 222,
+        "height": 105
+      },
+      "motion": {
+        "from": {
+          "x": 64,
+          "y": 4,
+          "opacity": 238
+        },
+        "to": {
+          "x": 61.83719475215677,
+          "y": 2.918597376078385,
+          "opacity": 239.83838446066676
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 64,
+            "y": 4,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.7399918477562206,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 64,
+            "y": 4,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.7890617104077059,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000010725010725010725
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 54,
+            "y": -1,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.7625122360245971,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": 44,
+            "y": -6,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.79548077966227,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 364,
+      "height": 172,
+      "clip": {
+        "x": 69,
+        "y": 333,
+        "width": 182,
+        "height": 86
+      },
+      "motion": {
+        "from": {
+          "x": 64,
+          "y": 4,
+          "opacity": 238
+        },
+        "to": {
+          "x": 61.96529918024196,
+          "y": 2.9826495901209817,
+          "opacity": 239.72949569679434
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 64,
+            "y": 4,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.7429131569123703,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000015972399693329925
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 64,
+            "y": 4,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.7899585503602504,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000015972399693329925
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 54,
+            "y": -1,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.7600944595876322,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": 44,
+            "y": -6,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.7934859270353729,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000015972399693329925
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 32,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 444,
+      "height": 210,
+      "clip": {
+        "x": 84,
+        "y": 495,
+        "width": 222,
+        "height": 105
+      },
+      "motion": {
+        "from": {
+          "x": 64,
+          "y": 4,
+          "opacity": 238
+        },
+        "to": {
+          "x": 61.83719475215677,
+          "y": 2.9185973760783854,
+          "opacity": 239.83838446066676
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 64,
+            "y": 4,
+            "opacity": 238
+          },
+          "actual": "home-32-390x844@2-start-actual.png",
+          "expected": "home-32-390x844@2-start-reference.png",
+          "meanToneError": 0.6490868175206198,
+          "darkPixels": 27,
+          "brightPixels": 71,
+          "largeErrorRatio": 0.001051051051051051
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 64,
+            "y": 4,
+            "opacity": 255
+          },
+          "actual": "home-32-390x844@2-start-opaque-actual.png",
+          "expected": "home-32-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.6934477890994586,
+          "darkPixels": 33,
+          "brightPixels": 97,
+          "largeErrorRatio": 0.0013942513942513943
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 54,
+            "y": -1,
+            "opacity": 246
+          },
+          "actual": "home-32-390x844@2-middle-actual.png",
+          "expected": "home-32-390x844@2-middle-reference.png",
+          "meanToneError": 0.7184636085375681,
+          "darkPixels": 25,
+          "brightPixels": 79,
+          "largeErrorRatio": 0.0011154011154011153
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": 44,
+            "y": -6,
+            "opacity": 255
+          },
+          "actual": "home-32-390x844@2-end-actual.png",
+          "expected": "home-32-390x844@2-end-reference.png",
+          "meanToneError": 0.7064911505036418,
+          "darkPixels": 32,
+          "brightPixels": 119,
+          "largeErrorRatio": 0.0016194766194766194
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 32,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 364,
+      "height": 172,
+      "clip": {
+        "x": 69,
+        "y": 333,
+        "width": 182,
+        "height": 86
+      },
+      "motion": {
+        "from": {
+          "x": 64,
+          "y": 4,
+          "opacity": 238
+        },
+        "to": {
+          "x": 61.92306681513507,
+          "y": 2.9615334075675346,
+          "opacity": 239.7653932071352
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 64,
+            "y": 4,
+            "opacity": 238
+          },
+          "actual": "home-32-320x568@2-start-actual.png",
+          "expected": "home-32-320x568@2-start-reference.png",
+          "meanToneError": 0.7504943122892657,
+          "darkPixels": 15,
+          "brightPixels": 39,
+          "largeErrorRatio": 0.000862509583439816
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 64,
+            "y": 4,
+            "opacity": 255
+          },
+          "actual": "home-32-320x568@2-start-opaque-actual.png",
+          "expected": "home-32-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.8016998132537362,
+          "darkPixels": 20,
+          "brightPixels": 62,
+          "largeErrorRatio": 0.0013097367748530538
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 54,
+            "y": -1,
+            "opacity": 246
+          },
+          "actual": "home-32-320x568@2-middle-actual.png",
+          "expected": "home-32-320x568@2-middle-reference.png",
+          "meanToneError": 0.7411425681096685,
+          "darkPixels": 18,
+          "brightPixels": 61,
+          "largeErrorRatio": 0.0012618195757730642
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": 44,
+            "y": -6,
+            "opacity": 255
+          },
+          "actual": "home-32-320x568@2-end-actual.png",
+          "expected": "home-32-320x568@2-end-reference.png",
+          "meanToneError": 0.7357554132684803,
+          "darkPixels": 23,
+          "brightPixels": 72,
+          "largeErrorRatio": 0.001517377970866343
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    }
+  ],
+  "failures": []
+}

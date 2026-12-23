@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "individual": 43,
+    "combinations": 8,
+    "share": [
+      500,
+      400
+    ],
+    "errors": []
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "individual": 43,
+    "combinations": 8,
+    "share": [
+      500,
+      400
+    ],
+    "errors": []
+  }
+]

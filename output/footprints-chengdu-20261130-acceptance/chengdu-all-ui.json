@@ -1,0 +1,701 @@
+{
+  "origin": "http://127.0.0.1:7493",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "startingBalance": 230,
+  "purchases": [
+    {
+      "step": 1,
+      "id": "left-tree",
+      "price": 4,
+      "balance": 126,
+      "next": [
+        "jinli-plaque",
+        "dufu-cottage",
+        "opera-stage"
+      ],
+      "nextPrices": {
+        "jinli-plaque": 3,
+        "dufu-cottage": 4,
+        "opera-stage": 4
+      }
+    },
+    {
+      "step": 2,
+      "id": "jinli-plaque",
+      "price": 3,
+      "balance": 123,
+      "next": [
+        "dufu-cottage",
+        "opera-stage",
+        "ifs-panda"
+      ],
+      "nextPrices": {
+        "dufu-cottage": 4,
+        "opera-stage": 4,
+        "ifs-panda": 4
+      }
+    },
+    {
+      "step": 3,
+      "id": "dufu-cottage",
+      "price": 4,
+      "balance": 119,
+      "next": [
+        "opera-stage",
+        "ifs-panda",
+        "wuhou-red-wall"
+      ],
+      "nextPrices": {
+        "opera-stage": 4,
+        "ifs-panda": 4,
+        "wuhou-red-wall": 3
+      }
+    },
+    {
+      "step": 4,
+      "id": "opera-stage",
+      "price": 4,
+      "balance": 115,
+      "next": [
+        "ifs-panda",
+        "wuhou-red-wall",
+        "jinli-houses-left"
+      ],
+      "nextPrices": {
+        "ifs-panda": 4,
+        "wuhou-red-wall": 3,
+        "jinli-houses-left": 4
+      }
+    },
+    {
+      "step": 5,
+      "id": "ifs-panda",
+      "price": 4,
+      "balance": 111,
+      "next": [
+        "wuhou-red-wall",
+        "jinli-houses-left",
+        "jinli-houses-right"
+      ],
+      "nextPrices": {
+        "wuhou-red-wall": 3,
+        "jinli-houses-left": 4,
+        "jinli-houses-right": 4
+      }
+    },
+    {
+      "step": 6,
+      "id": "wuhou-red-wall",
+      "price": 3,
+      "balance": 108,
+      "next": [
+        "jinli-houses-left",
+        "jinli-houses-right",
+        "wuhou-plaque"
+      ],
+      "nextPrices": {
+        "jinli-houses-left": 4,
+        "jinli-houses-right": 4,
+        "wuhou-plaque": 4
+      }
+    },
+    {
+      "step": 7,
+      "id": "jinli-houses-left",
+      "price": 4,
+      "balance": 104,
+      "next": [
+        "jinli-houses-right",
+        "wuhou-plaque",
+        "dufu-bamboo"
+      ],
+      "nextPrices": {
+        "jinli-houses-right": 4,
+        "wuhou-plaque": 4,
+        "dufu-bamboo": 3
+      }
+    },
+    {
+      "step": 8,
+      "id": "jinli-houses-right",
+      "price": 4,
+      "balance": 100,
+      "next": [
+        "wuhou-plaque",
+        "dufu-bamboo",
+        "heming-teahouse"
+      ],
+      "nextPrices": {
+        "wuhou-plaque": 4,
+        "dufu-bamboo": 3,
+        "heming-teahouse": 4
+      }
+    },
+    {
+      "step": 9,
+      "id": "wuhou-plaque",
+      "price": 4,
+      "balance": 96,
+      "next": [
+        "dufu-bamboo",
+        "heming-teahouse",
+        "anshun-bridge"
+      ],
+      "nextPrices": {
+        "dufu-bamboo": 3,
+        "heming-teahouse": 4,
+        "anshun-bridge": 4
+      }
+    },
+    {
+      "step": 10,
+      "id": "dufu-bamboo",
+      "price": 3,
+      "balance": 93,
+      "next": [
+        "heming-teahouse",
+        "anshun-bridge",
+        "opera-performer"
+      ],
+      "nextPrices": {
+        "heming-teahouse": 4,
+        "anshun-bridge": 4,
+        "opera-performer": 3
+      }
+    },
+    {
+      "step": 11,
+      "id": "heming-teahouse",
+      "price": 4,
+      "balance": 89,
+      "next": [
+        "anshun-bridge",
+        "opera-performer",
+        "opera-tea-back"
+      ],
+      "nextPrices": {
+        "anshun-bridge": 4,
+        "opera-performer": 3,
+        "opera-tea-back": 2
+      }
+    },
+    {
+      "step": 12,
+      "id": "anshun-bridge",
+      "price": 4,
+      "balance": 85,
+      "next": [
+        "opera-performer",
+        "opera-tea-back",
+        "chunxi-sign"
+      ],
+      "nextPrices": {
+        "opera-performer": 3,
+        "opera-tea-back": 2,
+        "chunxi-sign": 2
+      }
+    },
+    {
+      "step": 13,
+      "id": "opera-performer",
+      "price": 3,
+      "balance": 82,
+      "next": [
+        "opera-tea-back",
+        "chunxi-sign",
+        "shrine-near-couple"
+      ],
+      "nextPrices": {
+        "opera-tea-back": 2,
+        "chunxi-sign": 2,
+        "shrine-near-couple": 3
+      }
+    },
+    {
+      "step": 14,
+      "id": "opera-tea-back",
+      "price": 2,
+      "balance": 80,
+      "next": [
+        "chunxi-sign",
+        "shrine-near-couple",
+        "park-wayfinding"
+      ],
+      "nextPrices": {
+        "chunxi-sign": 2,
+        "shrine-near-couple": 3,
+        "park-wayfinding": 2
+      }
+    },
+    {
+      "step": 15,
+      "id": "chunxi-sign",
+      "price": 2,
+      "balance": 78,
+      "next": [
+        "shrine-near-couple",
+        "park-wayfinding",
+        "gateway-lanterns"
+      ],
+      "nextPrices": {
+        "shrine-near-couple": 3,
+        "park-wayfinding": 2,
+        "gateway-lanterns": 3
+      }
+    },
+    {
+      "step": 16,
+      "id": "shrine-near-couple",
+      "price": 3,
+      "balance": 75,
+      "next": [
+        "park-wayfinding",
+        "gateway-lanterns",
+        "cottage-walkers"
+      ],
+      "nextPrices": {
+        "park-wayfinding": 2,
+        "gateway-lanterns": 3,
+        "cottage-walkers": 2
+      }
+    },
+    {
+      "step": 17,
+      "id": "park-wayfinding",
+      "price": 2,
+      "balance": 73,
+      "next": [
+        "gateway-lanterns",
+        "cottage-walkers",
+        "opera-lanterns"
+      ],
+      "nextPrices": {
+        "gateway-lanterns": 3,
+        "cottage-walkers": 2,
+        "opera-lanterns": 2
+      }
+    },
+    {
+      "step": 18,
+      "id": "gateway-lanterns",
+      "price": 3,
+      "balance": 70,
+      "next": [
+        "cottage-walkers",
+        "opera-lanterns",
+        "mahjong-table"
+      ],
+      "nextPrices": {
+        "cottage-walkers": 2,
+        "opera-lanterns": 2,
+        "mahjong-table": 4
+      }
+    },
+    {
+      "step": 19,
+      "id": "cottage-walkers",
+      "price": 2,
+      "balance": 68,
+      "next": [
+        "opera-lanterns",
+        "mahjong-table",
+        "street-link-walkers"
+      ],
+      "nextPrices": {
+        "opera-lanterns": 2,
+        "mahjong-table": 4,
+        "street-link-walkers": 3
+      }
+    },
+    {
+      "step": 20,
+      "id": "opera-lanterns",
+      "price": 2,
+      "balance": 66,
+      "next": [
+        "mahjong-table",
+        "street-link-walkers",
+        "shrine-lions"
+      ],
+      "nextPrices": {
+        "mahjong-table": 4,
+        "street-link-walkers": 3,
+        "shrine-lions": 3
+      }
+    },
+    {
+      "step": 21,
+      "id": "mahjong-table",
+      "price": 4,
+      "balance": 62,
+      "next": [
+        "street-link-walkers",
+        "shrine-lions",
+        "sugar-art-stall"
+      ],
+      "nextPrices": {
+        "street-link-walkers": 3,
+        "shrine-lions": 3,
+        "sugar-art-stall": 4
+      }
+    },
+    {
+      "step": 22,
+      "id": "street-link-walkers",
+      "price": 3,
+      "balance": 59,
+      "next": [
+        "shrine-lions",
+        "sugar-art-stall",
+        "opera-tea-left"
+      ],
+      "nextPrices": {
+        "shrine-lions": 3,
+        "sugar-art-stall": 4,
+        "opera-tea-left": 3
+      }
+    },
+    {
+      "step": 23,
+      "id": "shrine-lions",
+      "price": 3,
+      "balance": 56,
+      "next": [
+        "sugar-art-stall",
+        "opera-tea-left",
+        "west-plaza-walkers"
+      ],
+      "nextPrices": {
+        "sugar-art-stall": 4,
+        "opera-tea-left": 3,
+        "west-plaza-walkers": 2
+      }
+    },
+    {
+      "step": 24,
+      "id": "sugar-art-stall",
+      "price": 4,
+      "balance": 52,
+      "next": [
+        "opera-tea-left",
+        "west-plaza-walkers",
+        "shop-lanterns"
+      ],
+      "nextPrices": {
+        "opera-tea-left": 3,
+        "west-plaza-walkers": 2,
+        "shop-lanterns": 3
+      }
+    },
+    {
+      "step": 25,
+      "id": "opera-tea-left",
+      "price": 3,
+      "balance": 49,
+      "next": [
+        "west-plaza-walkers",
+        "shop-lanterns",
+        "shrine-gate-visitors"
+      ],
+      "nextPrices": {
+        "west-plaza-walkers": 2,
+        "shop-lanterns": 3,
+        "shrine-gate-visitors": 2
+      }
+    },
+    {
+      "step": 26,
+      "id": "west-plaza-walkers",
+      "price": 2,
+      "balance": 47,
+      "next": [
+        "shop-lanterns",
+        "shrine-gate-visitors",
+        "steamer-stall"
+      ],
+      "nextPrices": {
+        "shop-lanterns": 3,
+        "shrine-gate-visitors": 2,
+        "steamer-stall": 4
+      }
+    },
+    {
+      "step": 27,
+      "id": "shop-lanterns",
+      "price": 3,
+      "balance": 44,
+      "next": [
+        "shrine-gate-visitors",
+        "steamer-stall",
+        "opera-tea-right"
+      ],
+      "nextPrices": {
+        "shrine-gate-visitors": 2,
+        "steamer-stall": 4,
+        "opera-tea-right": 3
+      }
+    },
+    {
+      "step": 28,
+      "id": "shrine-gate-visitors",
+      "price": 2,
+      "balance": 42,
+      "next": [
+        "steamer-stall",
+        "opera-tea-right",
+        "central-plaza-left"
+      ],
+      "nextPrices": {
+        "steamer-stall": 4,
+        "opera-tea-right": 3,
+        "central-plaza-left": 3
+      }
+    },
+    {
+      "step": 29,
+      "id": "steamer-stall",
+      "price": 4,
+      "balance": 38,
+      "next": [
+        "opera-tea-right",
+        "central-plaza-left",
+        "jinli-distant-walkers"
+      ],
+      "nextPrices": {
+        "opera-tea-right": 3,
+        "central-plaza-left": 3,
+        "jinli-distant-walkers": 2
+      }
+    },
+    {
+      "step": 30,
+      "id": "opera-tea-right",
+      "price": 3,
+      "balance": 35,
+      "next": [
+        "central-plaza-left",
+        "jinli-distant-walkers",
+        "shrine-wall-visitors"
+      ],
+      "nextPrices": {
+        "central-plaza-left": 3,
+        "jinli-distant-walkers": 2,
+        "shrine-wall-visitors": 2
+      }
+    },
+    {
+      "step": 31,
+      "id": "central-plaza-left",
+      "price": 3,
+      "balance": 32,
+      "next": [
+        "jinli-distant-walkers",
+        "shrine-wall-visitors",
+        "east-plaza-walkers"
+      ],
+      "nextPrices": {
+        "jinli-distant-walkers": 2,
+        "shrine-wall-visitors": 2,
+        "east-plaza-walkers": 3
+      }
+    },
+    {
+      "step": 32,
+      "id": "jinli-distant-walkers",
+      "price": 2,
+      "balance": 30,
+      "next": [
+        "shrine-wall-visitors",
+        "east-plaza-walkers",
+        "shop-browsers"
+      ],
+      "nextPrices": {
+        "shrine-wall-visitors": 2,
+        "east-plaza-walkers": 3,
+        "shop-browsers": 2
+      }
+    },
+    {
+      "step": 33,
+      "id": "shrine-wall-visitors",
+      "price": 2,
+      "balance": 28,
+      "next": [
+        "east-plaza-walkers",
+        "shop-browsers",
+        "jinli-near-pair"
+      ],
+      "nextPrices": {
+        "east-plaza-walkers": 3,
+        "shop-browsers": 2,
+        "jinli-near-pair": 3
+      }
+    },
+    {
+      "step": 34,
+      "id": "east-plaza-walkers",
+      "price": 3,
+      "balance": 25,
+      "next": [
+        "shop-browsers",
+        "jinli-near-pair",
+        "east-plaza-far"
+      ],
+      "nextPrices": {
+        "shop-browsers": 2,
+        "jinli-near-pair": 3,
+        "east-plaza-far": 2
+      }
+    },
+    {
+      "step": 35,
+      "id": "shop-browsers",
+      "price": 2,
+      "balance": 23,
+      "next": [
+        "jinli-near-pair",
+        "east-plaza-far",
+        "shrine-backpacker"
+      ],
+      "nextPrices": {
+        "jinli-near-pair": 3,
+        "east-plaza-far": 2,
+        "shrine-backpacker": 2
+      }
+    },
+    {
+      "step": 36,
+      "id": "jinli-near-pair",
+      "price": 3,
+      "balance": 20,
+      "next": [
+        "east-plaza-far",
+        "shrine-backpacker",
+        "central-plaza-right"
+      ],
+      "nextPrices": {
+        "east-plaza-far": 2,
+        "shrine-backpacker": 2,
+        "central-plaza-right": 3
+      }
+    },
+    {
+      "step": 37,
+      "id": "east-plaza-far",
+      "price": 2,
+      "balance": 18,
+      "next": [
+        "shrine-backpacker",
+        "central-plaza-right",
+        "jinli-middle-walkers"
+      ],
+      "nextPrices": {
+        "shrine-backpacker": 2,
+        "central-plaza-right": 3,
+        "jinli-middle-walkers": 3
+      }
+    },
+    {
+      "step": 38,
+      "id": "shrine-backpacker",
+      "price": 2,
+      "balance": 16,
+      "next": [
+        "central-plaza-right",
+        "jinli-middle-walkers",
+        "jinli-west-walkers"
+      ],
+      "nextPrices": {
+        "central-plaza-right": 3,
+        "jinli-middle-walkers": 3,
+        "jinli-west-walkers": 2
+      }
+    },
+    {
+      "step": 39,
+      "id": "central-plaza-right",
+      "price": 3,
+      "balance": 13,
+      "next": [
+        "jinli-middle-walkers",
+        "jinli-west-walkers",
+        "pink-city-tree"
+      ],
+      "nextPrices": {
+        "jinli-middle-walkers": 3,
+        "jinli-west-walkers": 2,
+        "pink-city-tree": 2
+      }
+    },
+    {
+      "step": 40,
+      "id": "jinli-middle-walkers",
+      "price": 3,
+      "balance": 10,
+      "next": [
+        "jinli-west-walkers",
+        "pink-city-tree",
+        "foreground-tea"
+      ],
+      "nextPrices": {
+        "jinli-west-walkers": 2,
+        "pink-city-tree": 2,
+        "foreground-tea": 6
+      }
+    },
+    {
+      "step": 41,
+      "id": "jinli-west-walkers",
+      "price": 2,
+      "balance": 8,
+      "next": [
+        "pink-city-tree",
+        "foreground-tea"
+      ],
+      "nextPrices": {
+        "pink-city-tree": 2,
+        "foreground-tea": 6
+      }
+    },
+    {
+      "step": 42,
+      "id": "pink-city-tree",
+      "price": 2,
+      "balance": 6,
+      "next": [
+        "foreground-tea"
+      ],
+      "nextPrices": {
+        "foreground-tea": 6
+      }
+    },
+    {
+      "step": 43,
+      "id": "foreground-tea",
+      "price": 6,
+      "balance": 0,
+      "next": [],
+      "nextPrices": {}
+    }
+  ],
+  "errors": [],
+  "pass": {
+    "paid": 100,
+    "balance": 130
+  },
+  "share": [
+    500,
+    400
+  ],
+  "reloaded": {
+    "owned": true,
+    "unlocked": 43,
+    "balance": 0
+  },
+  "initialFunding": [
+    230
+  ]
+}
