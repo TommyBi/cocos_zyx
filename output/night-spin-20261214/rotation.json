@@ -1,0 +1,143 @@
+{
+  "seeds": [
+    20261214,
+    20533042,
+    20804870
+  ],
+  "pairs": 1200,
+  "activeGames": 1067,
+  "summary": [
+    {
+      "policy": "match",
+      "tier": "easy",
+      "pairs": 72,
+      "fixed": 2,
+      "active": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "match",
+      "tier": "medium",
+      "pairs": 72,
+      "fixed": 3,
+      "active": 3,
+      "fewer": 0,
+      "same": 72,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "match",
+      "tier": "hard",
+      "pairs": 150,
+      "fixed": 4,
+      "active": 4,
+      "fewer": 0,
+      "same": 150,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "clear",
+      "tier": "easy",
+      "pairs": 72,
+      "fixed": 2,
+      "active": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "clear",
+      "tier": "medium",
+      "pairs": 72,
+      "fixed": 3,
+      "active": 3,
+      "fewer": 0,
+      "same": 72,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "clear",
+      "tier": "hard",
+      "pairs": 150,
+      "fixed": 4,
+      "active": 4,
+      "fewer": 0,
+      "same": 150,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "easy",
+      "pairs": 72,
+      "fixed": 1.7222222222222223,
+      "active": 1.5416666666666667,
+      "fewer": 13,
+      "same": 59,
+      "more": 0,
+      "zero": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "medium",
+      "pairs": 72,
+      "fixed": 3.111111111111111,
+      "active": 2.5833333333333335,
+      "fewer": 31,
+      "same": 35,
+      "more": 6,
+      "zero": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "hard",
+      "pairs": 150,
+      "fixed": 4.026666666666666,
+      "active": 3.6666666666666665,
+      "fewer": 47,
+      "same": 92,
+      "more": 11,
+      "zero": 0
+    },
+    {
+      "policy": "focus",
+      "tier": "easy",
+      "pairs": 72,
+      "fixed": 0.2777777777777778,
+      "active": 0.013888888888888888,
+      "fewer": 18,
+      "same": 53,
+      "more": 1,
+      "zero": 71
+    },
+    {
+      "policy": "focus",
+      "tier": "medium",
+      "pairs": 72,
+      "fixed": 0.4027777777777778,
+      "active": 0,
+      "fewer": 24,
+      "same": 48,
+      "more": 0,
+      "zero": 72
+    },
+    {
+      "policy": "focus",
+      "tier": "hard",
+      "pairs": 150,
+      "fixed": 1.08,
+      "active": 0.7733333333333333,
+      "fewer": 41,
+      "same": 108,
+      "more": 1,
+      "zero": 35
+    }
+  ]
+}

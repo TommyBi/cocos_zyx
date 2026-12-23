@@ -1,0 +1,146 @@
+{
+  "seeds": [
+    20261214,
+    20533042,
+    20804870
+  ],
+  "groups": 1200,
+  "total": 3600,
+  "activeGames": 29,
+  "frequentGames": 1200,
+  "turns": 47978,
+  "summary": [
+    {
+      "policy": "match",
+      "tier": "easy",
+      "groups": 72,
+      "fixed": 2,
+      "active": 2,
+      "frequent": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "match",
+      "tier": "medium",
+      "groups": 72,
+      "fixed": 3,
+      "active": 3,
+      "frequent": 3,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "match",
+      "tier": "hard",
+      "groups": 150,
+      "fixed": 4,
+      "active": 4,
+      "frequent": 4,
+      "fewer": 0,
+      "same": 150,
+      "more": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "easy",
+      "groups": 72,
+      "fixed": 2,
+      "active": 2,
+      "frequent": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "medium",
+      "groups": 72,
+      "fixed": 3.013888888888889,
+      "active": 3.013888888888889,
+      "frequent": 3,
+      "fewer": 1,
+      "same": 71,
+      "more": 0
+    },
+    {
+      "policy": "casual",
+      "tier": "hard",
+      "groups": 150,
+      "fixed": 4,
+      "active": 4,
+      "frequent": 4.033333333333333,
+      "fewer": 0,
+      "same": 145,
+      "more": 5
+    },
+    {
+      "policy": "clear",
+      "tier": "easy",
+      "groups": 72,
+      "fixed": 2,
+      "active": 2,
+      "frequent": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "clear",
+      "tier": "medium",
+      "groups": 72,
+      "fixed": 3,
+      "active": 3,
+      "frequent": 3,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "clear",
+      "tier": "hard",
+      "groups": 150,
+      "fixed": 4,
+      "active": 4,
+      "frequent": 4,
+      "fewer": 0,
+      "same": 150,
+      "more": 0
+    },
+    {
+      "policy": "focus",
+      "tier": "easy",
+      "groups": 72,
+      "fixed": 2,
+      "active": 2,
+      "frequent": 2,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "focus",
+      "tier": "medium",
+      "groups": 72,
+      "fixed": 3,
+      "active": 3,
+      "frequent": 3,
+      "fewer": 0,
+      "same": 72,
+      "more": 0
+    },
+    {
+      "policy": "focus",
+      "tier": "hard",
+      "groups": 150,
+      "fixed": 4,
+      "active": 4,
+      "frequent": 4,
+      "fewer": 0,
+      "same": 150,
+      "more": 0
+    }
+  ]
+}
