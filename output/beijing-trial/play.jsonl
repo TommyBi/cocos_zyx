@@ -1,0 +1,20 @@
+{
+  "city": "beijing",
+  "pathName": "canal-first",
+  "paid": 140,
+  "stars": 30,
+  "simulatedVideos": 10,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}
+{
+  "city": "beijing",
+  "pathName": "tourists-first",
+  "paid": 140,
+  "stars": 30,
+  "simulatedVideos": 10,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

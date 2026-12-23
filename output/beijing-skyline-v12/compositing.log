@@ -1,0 +1,18 @@
+
+> verify:footprints-compositing
+> node scripts/verify-footprints-compositing.cjs
+
+Home 0/30 at 390x844@2: start 0 dark/1 bright, start-opaque 1 dark/1 bright, middle 0 dark/1 bright, end 0 dark/0 bright; 0 opacity outliers
+0/30 at 390x844@2: mean tone error 1.68, 0 dark and 0 bright edge pixels
+Home 0/30 at 320x568@2: start 0 dark/177 bright, start-opaque 0 dark/183 bright, middle 0 dark/32 bright, end 38 dark/0 bright; 185 opacity outliers
+0/30 at 320x568@2: mean tone error 1.68, 0 dark and 0 bright edge pixels
+0/30 at 1882x3344@1: mean tone error 1.69, 0 dark and 0 bright edge pixels
+26/30 at 390x844@2: mean tone error 1.32, 3 dark and 17 bright edge pixels
+26/30 at 320x568@2: mean tone error 1.34, 0 dark and 7 bright edge pixels
+26/30 at 1882x3344@1: mean tone error 1.18, 0 dark and 23 bright edge pixels
+Home 30/30 at 390x844@2: start 39 dark/36 bright, start-opaque 43 dark/42 bright, middle 42 dark/43 bright, end 55 dark/41 bright; 0 opacity outliers
+30/30 at 390x844@2: mean tone error 0.98, 3 dark and 17 bright edge pixels
+Home 30/30 at 320x568@2: start 35 dark/73 bright, start-opaque 42 dark/92 bright, middle 23 dark/109 bright, end 41 dark/117 bright; 184 opacity outliers
+30/30 at 320x568@2: mean tone error 0.99, 0 dark and 7 bright edge pixels
+30/30 at 1882x3344@1: mean tone error 0.79, 0 dark and 24 bright edge pixels
+Compositing verified. Evidence: /Users/liuyang/Documents/private/cocos_zyx/output/beijing-skyline-v12/cocos/results.json

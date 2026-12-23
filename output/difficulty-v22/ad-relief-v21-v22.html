@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>棋盘出排规则对照</title><style>
+:root { color-scheme: light dark; --foreground: light-dark(#242322, #f1eeed); --border: light-dark(#ddd7d2, #474341);
+  --viz-series-1: light-dark(#285ca7, #87b4ff); --viz-series-2: light-dark(#9a620c, #ffc16e); --font-size-base: 16px; }
+body { max-width: 800px; margin: 24px auto; padding: 0 16px; font: 16px system-ui, sans-serif; }
+.text-small { font-size: .85em; }
+</style>
+<div id="v22-difficulty-comparison" lang="zh-CN">
+  <style>
+    #v22-difficulty-comparison { color: var(--foreground); }
+    #v22-difficulty-comparison h1, #v22-difficulty-comparison h2, #v22-difficulty-comparison p { margin: 0; }
+    #v22-difficulty-comparison .difficulty-section { margin-top: var(--font-size-base); }
+    #v22-difficulty-comparison .difficulty-plot { position: relative; margin: 3px 12px 0 46px; height: 108px; }
+    #v22-difficulty-comparison svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    #v22-difficulty-comparison .grid { stroke: var(--border); stroke-width: 1; }
+    #v22-difficulty-comparison .baseline { stroke: var(--viz-series-2); stroke-width: 2; stroke-dasharray: 2 5; }
+    #v22-difficulty-comparison .candidate { stroke: var(--viz-series-1); stroke-width: 3.5; stroke-linecap: round; }
+    #v22-difficulty-comparison .level { position: absolute; right: calc(100% + 7px); transform: translateY(-50%); white-space: nowrap; }
+    #v22-difficulty-comparison .difficulty-ticks { position: relative; margin: 0 12px 0 46px; height: calc(var(--font-size-base) * 1.4); }
+    #v22-difficulty-comparison .difficulty-ticks span { position: absolute; transform: translateX(-50%); }
+    #v22-difficulty-comparison .difficulty-ticks .first { transform: none; }
+    #v22-difficulty-comparison .difficulty-ticks .last { transform: translateX(-100%); }
+    #v22-difficulty-comparison .difficulty-legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 6px; }
+    #v22-difficulty-comparison .difficulty-legend svg { display: inline; width: 24px; height: 10px; margin-right: 5px; }
+  </style>
+  <h1>棋盘出排规则对照</h1>
+  <div class="difficulty-legend">
+    <span><svg aria-hidden="true"><line class="baseline" x2="24" y1="6" y2="6" /></svg>调整前</span>
+    <span><svg aria-hidden="true"><line class="candidate" x2="24" y1="6" y2="6" /></svg>候选配置</span>
+  </div>
+  <section class="difficulty-section">
+  <h2>基础辅助排生成概率</h2>
+  <div class="difficulty-plot">
+    <span class="level text-small" style="top:8.000%">100%</span>
+<span class="level text-small" style="top:50.000%">50%</span>
+<span class="level text-small" style="top:92.000%">0%</span>
+    <svg role="img" aria-label="基础辅助排生成概率，调整前从 100.0%到 34.8%，候选从 100.0%到 34.8%">
+      <line class="grid" x1="0%" y1="8.000%" x2="100%" y2="8.000%" />
+<line class="grid" x1="0%" y1="50.000%" x2="100%" y2="50.000%" />
+<line class="grid" x1="0%" y1="92.000%" x2="100%" y2="92.000%" />
+      <line class="candidate" x1="0.000%" y1="8.000%" x2="41.667%" y2="8.000%" />
+<line class="candidate" x1="41.667%" y1="8.000%" x2="55.556%" y2="43.700%" />
+<line class="candidate" x1="55.556%" y1="43.700%" x2="77.778%" y2="62.740%" />
+<line class="candidate" x1="77.778%" y1="62.740%" x2="100.000%" y2="62.740%" />
+      <line class="baseline" x1="0.000%" y1="8.000%" x2="41.667%" y2="8.000%" />
+<line class="baseline" x1="41.667%" y1="8.000%" x2="55.556%" y2="43.700%" />
+<line class="baseline" x1="55.556%" y1="43.700%" x2="77.778%" y2="62.740%" />
+<line class="baseline" x1="77.778%" y1="62.740%" x2="100.000%" y2="62.740%" />
+    </svg>
+  </div>
+  <div class="difficulty-ticks text-small"><span class="first" style="left:0.000%">0</span><span class="" style="left:41.667%">15</span><span class="" style="left:55.556%">20</span><span class="" style="left:77.778%">28</span><span class="last" style="left:100.000%">36</span></div>
+  <p class="text-small">有效操作次数</p>
+</section>
+  <section class="difficulty-section">
+  <h2>低盘面常规升排 · 最近 4 次平均</h2>
+  <div class="difficulty-plot">
+    <span class="level text-small" style="top:8.000%">2 排</span>
+<span class="level text-small" style="top:50.000%">1.5 排</span>
+<span class="level text-small" style="top:92.000%">1 排</span>
+    <svg role="img" aria-label="低盘面常规升排 · 最近 4 次平均，调整前从 1.0 排到 1.5 排，候选从 1.0 排到 1.5 排">
+      <line class="grid" x1="0%" y1="8.000%" x2="100%" y2="8.000%" />
+<line class="grid" x1="0%" y1="50.000%" x2="100%" y2="50.000%" />
+<line class="grid" x1="0%" y1="92.000%" x2="100%" y2="92.000%" />
+      <line class="candidate" x1="0.000%" y1="92.000%" x2="41.667%" y2="92.000%" />
+<line class="candidate" x1="41.667%" y1="92.000%" x2="44.444%" y2="71.000%" />
+<line class="candidate" x1="44.444%" y1="71.000%" x2="58.333%" y2="71.000%" />
+<line class="candidate" x1="58.333%" y1="71.000%" x2="61.111%" y2="50.000%" />
+<line class="candidate" x1="61.111%" y1="50.000%" x2="100.000%" y2="50.000%" />
+      <line class="baseline" x1="0.000%" y1="92.000%" x2="41.667%" y2="92.000%" />
+<line class="baseline" x1="41.667%" y1="92.000%" x2="44.444%" y2="71.000%" />
+<line class="baseline" x1="44.444%" y1="71.000%" x2="58.333%" y2="71.000%" />
+<line class="baseline" x1="58.333%" y1="71.000%" x2="61.111%" y2="50.000%" />
+<line class="baseline" x1="61.111%" y1="50.000%" x2="100.000%" y2="50.000%" />
+    </svg>
+  </div>
+  <div class="difficulty-ticks text-small"><span class="first" style="left:0.000%">0</span><span class="" style="left:41.667%">15</span><span class="" style="left:55.556%">20</span><span class="" style="left:77.778%">28</span><span class="last" style="left:100.000%">36</span></div>
+  <p class="text-small">有效操作次数</p>
+</section>
+  <section class="difficulty-section">
+  <h2>高难期广告救场后的基础辅助排概率</h2>
+  <div class="difficulty-plot">
+    <span class="level text-small" style="top:8.000%">100%</span>
+<span class="level text-small" style="top:50.000%">50%</span>
+<span class="level text-small" style="top:92.000%">0%</span>
+    <svg role="img" aria-label="高难期广告救场后的基础辅助排概率，调整前从 74.5%到 34.8%，候选从 54.8%到 34.8%">
+      <line class="grid" x1="0%" y1="8.000%" x2="100%" y2="8.000%" />
+<line class="grid" x1="0%" y1="50.000%" x2="100%" y2="50.000%" />
+<line class="grid" x1="0%" y1="92.000%" x2="100%" y2="92.000%" />
+      <line class="candidate" x1="0.000%" y1="45.940%" x2="25.000%" y2="45.940%" />
+<line class="candidate" x1="25.000%" y1="45.940%" x2="50.000%" y2="62.740%" />
+<line class="candidate" x1="50.000%" y1="62.740%" x2="100.000%" y2="62.740%" />
+      <line class="baseline" x1="0.000%" y1="29.420%" x2="75.000%" y2="29.420%" />
+<line class="baseline" x1="75.000%" y1="29.420%" x2="100.000%" y2="62.740%" />
+    </svg>
+  </div>
+  <div class="difficulty-ticks text-small"><span class="first" style="left:0.000%">0</span><span class="" style="left:25.000%">3</span><span class="" style="left:50.000%">6</span><span class="" style="left:75.000%">9</span><span class="last" style="left:100.000%">12</span></div>
+  <p class="text-small">救场后累计消除行数</p>
+</section>
+</div>
+</html>
