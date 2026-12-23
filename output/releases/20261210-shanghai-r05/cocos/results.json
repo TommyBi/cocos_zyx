@@ -1,0 +1,1676 @@
+{
+  "cityId": "shanghai",
+  "origin": "http://127.0.0.1:7629",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        125.99000000000002
+      ],
+      "bottomRight": [
+        392.34,
+        718.01
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 720720,
+      "largeErrors": 11,
+      "largeErrorRatio": 0.000015262515262515263,
+      "meanToneError": 1.7239991924759157,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.9200000000000095,
+        41.12
+      ],
+      "bottomRight": [
+        321.92,
+        526.88
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 485376,
+      "largeErrors": 6,
+      "largeErrorRatio": 0.000012361550632911392,
+      "meanToneError": 1.717816729711367,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -6.144000000000014,
+        -9.216000000000008
+      ],
+      "bottomRight": [
+        1030.144,
+        1545.216
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 1024,
+      "height": 1536,
+      "viewport": {
+        "width": 1024,
+        "height": 1536,
+        "dpr": 1
+      },
+      "actual": "0-1024x1536@1-actual.png",
+      "expected": "0-1024x1536@1-reference.png",
+      "total": 1244760,
+      "largeErrors": 20,
+      "largeErrorRatio": 0.000016067354349432823,
+      "meanToneError": 1.7393884853330932,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -2.34,
+        125.99000000000002
+      ],
+      "bottomRight": [
+        392.34,
+        718.01
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "26-390x844@2-actual.png",
+      "expected": "26-390x844@2-reference.png",
+      "total": 720720,
+      "largeErrors": 208,
+      "largeErrorRatio": 0.0002886002886002886,
+      "meanToneError": 1.4095899281287714,
+      "edgePixels": 290218,
+      "darkEdgePixels": 98,
+      "brightEdgePixels": 109,
+      "elements": {
+        "bund-clock": {
+          "samples": 2623,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "bund-dome": {
+          "samples": 3616,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-ferry": {
+          "samples": 7601,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 3562,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "bund-running-partners": {
+          "samples": 1176,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cafe-guests": {
+          "samples": 9098,
+          "darkSamples": 5,
+          "brightSamples": 11
+        },
+        "cream-dress": {
+          "samples": 7572,
+          "darkSamples": 6,
+          "brightSamples": 6
+        },
+        "distant-boat": {
+          "samples": 1500,
+          "darkSamples": 3,
+          "brightSamples": 1
+        },
+        "evening-cloud": {
+          "samples": 50353,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "green-runner": {
+          "samples": 4529,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 29172,
+          "darkSamples": 34,
+          "brightSamples": 22
+        },
+        "lujiazui-trio": {
+          "samples": 6323,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 14154,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 6785,
+          "darkSamples": 9,
+          "brightSamples": 8
+        },
+        "promenade-grooming-cats": {
+          "samples": 1643,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 12284,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 47058,
+          "darkSamples": 11,
+          "brightSamples": 21
+        },
+        "red-runner": {
+          "samples": 1788,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "river-glow": {
+          "samples": 6890,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shanghai-tower": {
+          "samples": 6426,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 6737,
+          "darkSamples": 6,
+          "brightSamples": 10
+        },
+        "swfc": {
+          "samples": 7379,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "terrace-hydrangeas": {
+          "samples": 29180,
+          "darkSamples": 32,
+          "brightSamples": 12
+        },
+        "terrace-snacks": {
+          "samples": 52740,
+          "darkSamples": 21,
+          "brightSamples": 29
+        },
+        "tuxedo-cat": {
+          "samples": 1522,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -1.9200000000000095,
+        41.12
+      ],
+      "bottomRight": [
+        321.92,
+        526.88
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "26-320x568@2-actual.png",
+      "expected": "26-320x568@2-reference.png",
+      "total": 485376,
+      "largeErrors": 146,
+      "largeErrorRatio": 0.00030079773206751056,
+      "meanToneError": 1.4281726249343771,
+      "edgePixels": 204109,
+      "darkEdgePixels": 62,
+      "brightEdgePixels": 83,
+      "elements": {
+        "bund-clock": {
+          "samples": 1918,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "bund-dome": {
+          "samples": 2669,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "bund-ferry": {
+          "samples": 5322,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 1008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 2529,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "bund-running-partners": {
+          "samples": 859,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cafe-guests": {
+          "samples": 6274,
+          "darkSamples": 2,
+          "brightSamples": 12
+        },
+        "cream-dress": {
+          "samples": 5295,
+          "darkSamples": 1,
+          "brightSamples": 5
+        },
+        "distant-boat": {
+          "samples": 1059,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 36780,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-runner": {
+          "samples": 3322,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 20673,
+          "darkSamples": 31,
+          "brightSamples": 12
+        },
+        "lujiazui-trio": {
+          "samples": 4471,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 10008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 4830,
+          "darkSamples": 3,
+          "brightSamples": 2
+        },
+        "promenade-grooming-cats": {
+          "samples": 1185,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 8969,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 32780,
+          "darkSamples": 7,
+          "brightSamples": 7
+        },
+        "red-runner": {
+          "samples": 1307,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-glow": {
+          "samples": 4879,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shanghai-tower": {
+          "samples": 4533,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 4717,
+          "darkSamples": 2,
+          "brightSamples": 3
+        },
+        "swfc": {
+          "samples": 5185,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "terrace-hydrangeas": {
+          "samples": 20596,
+          "darkSamples": 28,
+          "brightSamples": 6
+        },
+        "terrace-snacks": {
+          "samples": 36901,
+          "darkSamples": 11,
+          "brightSamples": 35
+        },
+        "tuxedo-cat": {
+          "samples": 1121,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -6.144000000000014,
+        -9.216000000000008
+      ],
+      "bottomRight": [
+        1030.144,
+        1545.216
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "viewport": {
+        "width": 1024,
+        "height": 1536,
+        "dpr": 1
+      },
+      "actual": "26-1024x1536@1-actual.png",
+      "expected": "26-1024x1536@1-reference.png",
+      "total": 1244760,
+      "largeErrors": 356,
+      "largeErrorRatio": 0.0002859989074199042,
+      "meanToneError": 1.410640978183519,
+      "edgePixels": 468573,
+      "darkEdgePixels": 139,
+      "brightEdgePixels": 213,
+      "elements": {
+        "bund-clock": {
+          "samples": 3948,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "bund-dome": {
+          "samples": 5647,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "bund-ferry": {
+          "samples": 12279,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 2205,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 5743,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "bund-running-partners": {
+          "samples": 1717,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cafe-guests": {
+          "samples": 15060,
+          "darkSamples": 6,
+          "brightSamples": 20
+        },
+        "cream-dress": {
+          "samples": 12352,
+          "darkSamples": 16,
+          "brightSamples": 20
+        },
+        "distant-boat": {
+          "samples": 2432,
+          "darkSamples": 9,
+          "brightSamples": 1
+        },
+        "evening-cloud": {
+          "samples": 76881,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "green-runner": {
+          "samples": 6907,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 46763,
+          "darkSamples": 47,
+          "brightSamples": 42
+        },
+        "lujiazui-trio": {
+          "samples": 10198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 22713,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 10504,
+          "darkSamples": 14,
+          "brightSamples": 7
+        },
+        "promenade-grooming-cats": {
+          "samples": 2598,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 19010,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 76489,
+          "darkSamples": 8,
+          "brightSamples": 42
+        },
+        "red-runner": {
+          "samples": 2699,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "river-glow": {
+          "samples": 10950,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shanghai-tower": {
+          "samples": 10421,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 10998,
+          "darkSamples": 4,
+          "brightSamples": 21
+        },
+        "swfc": {
+          "samples": 12015,
+          "darkSamples": 1,
+          "brightSamples": 14
+        },
+        "terrace-hydrangeas": {
+          "samples": 46575,
+          "darkSamples": 46,
+          "brightSamples": 20
+        },
+        "terrace-snacks": {
+          "samples": 85889,
+          "darkSamples": 33,
+          "brightSamples": 43
+        },
+        "tuxedo-cat": {
+          "samples": 2361,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -2.34,
+        125.99000000000002
+      ],
+      "bottomRight": [
+        392.34,
+        718.01
+      ],
+      "isWebGl": true,
+      "ids": [
+        "after-work-couple",
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "bund-selfie-couple",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-canopy",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "river-lamps",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "30-390x844@2-actual.png",
+      "expected": "30-390x844@2-reference.png",
+      "total": 720720,
+      "largeErrors": 170,
+      "largeErrorRatio": 0.00023587523587523588,
+      "meanToneError": 0.9756834179712699,
+      "edgePixels": 366801,
+      "darkEdgePixels": 62,
+      "brightEdgePixels": 107,
+      "elements": {
+        "after-work-couple": {
+          "samples": 76686,
+          "darkSamples": 4,
+          "brightSamples": 13
+        },
+        "bund-clock": {
+          "samples": 2623,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "bund-dome": {
+          "samples": 3616,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-ferry": {
+          "samples": 7601,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 3562,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "bund-running-partners": {
+          "samples": 1176,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-selfie-couple": {
+          "samples": 18799,
+          "darkSamples": 0,
+          "brightSamples": 20
+        },
+        "cafe-guests": {
+          "samples": 9098,
+          "darkSamples": 5,
+          "brightSamples": 11
+        },
+        "cream-dress": {
+          "samples": 7572,
+          "darkSamples": 6,
+          "brightSamples": 6
+        },
+        "distant-boat": {
+          "samples": 1500,
+          "darkSamples": 3,
+          "brightSamples": 1
+        },
+        "evening-canopy": {
+          "samples": 12800,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "evening-cloud": {
+          "samples": 50353,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "green-runner": {
+          "samples": 4529,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 29172,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "lujiazui-trio": {
+          "samples": 6323,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 14154,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 6785,
+          "darkSamples": 9,
+          "brightSamples": 8
+        },
+        "promenade-grooming-cats": {
+          "samples": 1643,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 12284,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 47058,
+          "darkSamples": 9,
+          "brightSamples": 23
+        },
+        "red-runner": {
+          "samples": 1788,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "river-glow": {
+          "samples": 6890,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-lamps": {
+          "samples": 749,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shanghai-tower": {
+          "samples": 6426,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 6737,
+          "darkSamples": 6,
+          "brightSamples": 10
+        },
+        "swfc": {
+          "samples": 7379,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "terrace-hydrangeas": {
+          "samples": 29180,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "terrace-snacks": {
+          "samples": 52740,
+          "darkSamples": 20,
+          "brightSamples": 27
+        },
+        "tuxedo-cat": {
+          "samples": 1522,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -1.9200000000000095,
+        41.12
+      ],
+      "bottomRight": [
+        321.92,
+        526.88
+      ],
+      "isWebGl": true,
+      "ids": [
+        "after-work-couple",
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "bund-selfie-couple",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-canopy",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "river-lamps",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "30-320x568@2-actual.png",
+      "expected": "30-320x568@2-reference.png",
+      "total": 485376,
+      "largeErrors": 123,
+      "largeErrorRatio": 0.00025341178797468354,
+      "meanToneError": 1.0053222470823369,
+      "edgePixels": 257863,
+      "darkEdgePixels": 32,
+      "brightEdgePixels": 90,
+      "elements": {
+        "after-work-couple": {
+          "samples": 54468,
+          "darkSamples": 2,
+          "brightSamples": 8
+        },
+        "bund-clock": {
+          "samples": 1918,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "bund-dome": {
+          "samples": 2669,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "bund-ferry": {
+          "samples": 5322,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 1008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 2529,
+          "darkSamples": 0,
+          "brightSamples": 5
+        },
+        "bund-running-partners": {
+          "samples": 859,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-selfie-couple": {
+          "samples": 13309,
+          "darkSamples": 1,
+          "brightSamples": 22
+        },
+        "cafe-guests": {
+          "samples": 6274,
+          "darkSamples": 2,
+          "brightSamples": 12
+        },
+        "cream-dress": {
+          "samples": 5295,
+          "darkSamples": 1,
+          "brightSamples": 5
+        },
+        "distant-boat": {
+          "samples": 1059,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "evening-canopy": {
+          "samples": 9278,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "evening-cloud": {
+          "samples": 36780,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-runner": {
+          "samples": 3322,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 20673,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "lujiazui-trio": {
+          "samples": 4471,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 10008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 4830,
+          "darkSamples": 3,
+          "brightSamples": 2
+        },
+        "promenade-grooming-cats": {
+          "samples": 1185,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 8969,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 32780,
+          "darkSamples": 6,
+          "brightSamples": 9
+        },
+        "red-runner": {
+          "samples": 1307,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-glow": {
+          "samples": 4879,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-lamps": {
+          "samples": 542,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "shanghai-tower": {
+          "samples": 4533,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 4717,
+          "darkSamples": 2,
+          "brightSamples": 3
+        },
+        "swfc": {
+          "samples": 5185,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "terrace-hydrangeas": {
+          "samples": 20596,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "terrace-snacks": {
+          "samples": 36901,
+          "darkSamples": 12,
+          "brightSamples": 29
+        },
+        "tuxedo-cat": {
+          "samples": 1121,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -6.144000000000014,
+        -9.216000000000008
+      ],
+      "bottomRight": [
+        1030.144,
+        1545.216
+      ],
+      "isWebGl": true,
+      "ids": [
+        "after-work-couple",
+        "bund-clock",
+        "bund-dome",
+        "bund-ferry",
+        "bund-joggers",
+        "bund-pedestrians",
+        "bund-running-partners",
+        "bund-selfie-couple",
+        "cafe-guests",
+        "cream-dress",
+        "distant-boat",
+        "evening-canopy",
+        "evening-cloud",
+        "green-runner",
+        "hydrangea-bed",
+        "lujiazui-trio",
+        "oriental-pearl",
+        "pavilion-lights",
+        "promenade-grooming-cats",
+        "pudong-glass",
+        "quayside-workers",
+        "red-runner",
+        "river-glow",
+        "river-lamps",
+        "shanghai-tower",
+        "skirt-walker",
+        "swfc",
+        "terrace-hydrangeas",
+        "terrace-snacks",
+        "tuxedo-cat"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "viewport": {
+        "width": 1024,
+        "height": 1536,
+        "dpr": 1
+      },
+      "actual": "30-1024x1536@1-actual.png",
+      "expected": "30-1024x1536@1-reference.png",
+      "total": 1244760,
+      "largeErrors": 312,
+      "largeErrorRatio": 0.000250650727851152,
+      "meanToneError": 0.9616977955611558,
+      "edgePixels": 592189,
+      "darkEdgePixels": 105,
+      "brightEdgePixels": 205,
+      "elements": {
+        "after-work-couple": {
+          "samples": 121685,
+          "darkSamples": 16,
+          "brightSamples": 19
+        },
+        "bund-clock": {
+          "samples": 3948,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "bund-dome": {
+          "samples": 5647,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "bund-ferry": {
+          "samples": 12279,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-joggers": {
+          "samples": 2205,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-pedestrians": {
+          "samples": 5743,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "bund-running-partners": {
+          "samples": 1717,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-selfie-couple": {
+          "samples": 30073,
+          "darkSamples": 6,
+          "brightSamples": 36
+        },
+        "cafe-guests": {
+          "samples": 15060,
+          "darkSamples": 6,
+          "brightSamples": 20
+        },
+        "cream-dress": {
+          "samples": 12352,
+          "darkSamples": 16,
+          "brightSamples": 20
+        },
+        "distant-boat": {
+          "samples": 2432,
+          "darkSamples": 9,
+          "brightSamples": 1
+        },
+        "evening-canopy": {
+          "samples": 19779,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 76881,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "green-runner": {
+          "samples": 6907,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hydrangea-bed": {
+          "samples": 46763,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "lujiazui-trio": {
+          "samples": 10198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "oriental-pearl": {
+          "samples": 22713,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pavilion-lights": {
+          "samples": 10504,
+          "darkSamples": 14,
+          "brightSamples": 7
+        },
+        "promenade-grooming-cats": {
+          "samples": 2598,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pudong-glass": {
+          "samples": 19010,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "quayside-workers": {
+          "samples": 76489,
+          "darkSamples": 8,
+          "brightSamples": 42
+        },
+        "red-runner": {
+          "samples": 2699,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "river-glow": {
+          "samples": 10950,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "river-lamps": {
+          "samples": 1136,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shanghai-tower": {
+          "samples": 10421,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "skirt-walker": {
+          "samples": 10998,
+          "darkSamples": 4,
+          "brightSamples": 21
+        },
+        "swfc": {
+          "samples": 12015,
+          "darkSamples": 1,
+          "brightSamples": 14
+        },
+        "terrace-hydrangeas": {
+          "samples": 46575,
+          "darkSamples": 2,
+          "brightSamples": 1
+        },
+        "terrace-snacks": {
+          "samples": 85889,
+          "darkSamples": 38,
+          "brightSamples": 39
+        },
+        "tuxedo-cat": {
+          "samples": 2361,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.01013234654086,
+          "y": 5.691932901611627,
+          "opacity": 239.58836719090016
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.6540006176361256,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.6892225118638029,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.669100633084974,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.6842315938910977,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000007045826052646412
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.6680775135443671,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.7024082637967939,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.6813462886416883,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.6921266462075594,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        }
+      ],
+      "opacityErrors": 142,
+      "opacityErrorRatio": 0.0014910954301075269
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94466583610023,
+          "y": 5.6632913032938506,
+          "opacity": 239.62314627457175
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-390x844@2-start-actual.png",
+          "expected": "home-30-390x844@2-start-reference.png",
+          "meanToneError": 0.685224731411751,
+          "darkPixels": 1,
+          "brightPixels": 97,
+          "largeErrorRatio": 0.0006904909531593484
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-start-opaque-actual.png",
+          "expected": "home-30-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.7315585627495975,
+          "darkPixels": 2,
+          "brightPixels": 116,
+          "largeErrorRatio": 0.0008314074742122767
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-390x844@2-middle-actual.png",
+          "expected": "home-30-390x844@2-middle-reference.png",
+          "meanToneError": 0.6906036841045433,
+          "darkPixels": 0,
+          "brightPixels": 72,
+          "largeErrorRatio": 0.0005072994757905416
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-end-actual.png",
+          "expected": "home-30-390x844@2-end-reference.png",
+          "meanToneError": 0.7022501878830631,
+          "darkPixels": 0,
+          "brightPixels": 104,
+          "largeErrorRatio": 0.0007327659094752269
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94466583610023,
+          "y": 5.6632913032938506,
+          "opacity": 239.62314627457175
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-320x568@2-start-actual.png",
+          "expected": "home-30-320x568@2-start-reference.png",
+          "meanToneError": 0.7102725217159053,
+          "darkPixels": 1,
+          "brightPixels": 59,
+          "largeErrorRatio": 0.0006300403225806451
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-start-opaque-actual.png",
+          "expected": "home-30-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.758057457231365,
+          "darkPixels": 0,
+          "brightPixels": 80,
+          "largeErrorRatio": 0.0008400537634408602
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-320x568@2-middle-actual.png",
+          "expected": "home-30-320x568@2-middle-reference.png",
+          "meanToneError": 0.7166162926122065,
+          "darkPixels": 0,
+          "brightPixels": 46,
+          "largeErrorRatio": 0.00048303091397849463
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-end-actual.png",
+          "expected": "home-30-320x568@2-end-reference.png",
+          "meanToneError": 0.7271848200052529,
+          "darkPixels": 0,
+          "brightPixels": 85,
+          "largeErrorRatio": 0.0008925571236559139
+        }
+      ],
+      "opacityErrors": 112,
+      "opacityErrorRatio": 0.0011760752688172043
+    }
+  ],
+  "failures": []
+}

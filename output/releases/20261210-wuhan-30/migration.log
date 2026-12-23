@@ -1,0 +1,12 @@
+足迹试玩入口 http://127.0.0.1:7678/footprints-v4.html
+Preview ready: http://localhost:7678/?localApi=1&home=1
+{
+  oldGroups: 12,
+  oldBalance: 0,
+  retained: 12,
+  localRefund: 74,
+  secondVisitBalance: 74,
+  completed: 30,
+  stars: 30,
+  finalBalance: 0
+}

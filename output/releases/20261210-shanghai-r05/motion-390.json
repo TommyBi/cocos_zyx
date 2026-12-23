@@ -1,0 +1,42 @@
+[
+  {
+    "target": "footprintsExploreHud",
+    "opacity": 77.05781249999983,
+    "scale": 0.738022756710947
+  },
+  {
+    "target": "footprintElement-promenade-grooming-cats",
+    "opacity": 73.063760945588,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-bund-joggers",
+    "opacity": 90.65627992649249,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-green-runner",
+    "opacity": 90.65627992649627,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-bund-running-partners",
+    "opacity": 90.6562799264887,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-red-runner",
+    "opacity": 90.6562799264887,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-quayside-workers",
+    "opacity": 73.06376094558702,
+    "scale": 0.7412109375
+  },
+  {
+    "target": "footprintElement-after-work-couple",
+    "opacity": 73.17035371894622,
+    "scale": 0.7412109375
+  }
+]

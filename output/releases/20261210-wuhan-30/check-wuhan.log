@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city wuhan --manifest-sha256 5ac2058c8f965f0bb3303331814418558ac25168eaaed59cb23173c412d1cab5
+
+足迹资源 wuhan校验通过：56 个文件，4945830 字节

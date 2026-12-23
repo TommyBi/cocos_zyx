@@ -1,0 +1,1685 @@
+{
+  "cityId": "wuhan",
+  "origin": "http://127.0.0.1:7632",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 1,
+      "largeErrorRatio": 0.0000011482216343327455,
+      "meanToneError": 1.6308125229658947,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 3,
+      "largeErrorRatio": 0.00000513136288998358,
+      "meanToneError": 1.6332524767383991,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "0-941x1672@1-actual.png",
+      "expected": "0-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000003942794779108865,
+      "meanToneError": 1.635772551999497,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yellow-crane-tower"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "26-390x844@2-actual.png",
+      "expected": "26-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 74,
+      "largeErrorRatio": 0.00008496840094062317,
+      "meanToneError": 0.6872093162109193,
+      "edgePixels": 49826,
+      "darkEdgePixels": 56,
+      "brightEdgePixels": 17,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 1044,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 2630,
+          "darkSamples": 5,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 1227,
+          "darkSamples": 17,
+          "brightSamples": 1
+        },
+        "bund-houses": {
+          "samples": 837,
+          "darkSamples": 17,
+          "brightSamples": 1
+        },
+        "evening-cloud": {
+          "samples": 1530,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-border": {
+          "samples": 3239,
+          "darkSamples": 8,
+          "brightSamples": 2
+        },
+        "gold-tree": {
+          "samples": 3774,
+          "darkSamples": 7,
+          "brightSamples": 6
+        },
+        "grass-leaves": {
+          "samples": 1828,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 2065,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "hill-pavilion": {
+          "samples": 1194,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "island-street": {
+          "samples": 2266,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "left-bush": {
+          "samples": 3262,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "mother-daughter-puddle": {
+          "samples": 14081,
+          "darkSamples": 2,
+          "brightSamples": 4
+        },
+        "plane-trail": {
+          "samples": 459,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1407,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 1162,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 1762,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 2138,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 1580,
+          "darkSamples": 11,
+          "brightSamples": 2
+        },
+        "slope-homes": {
+          "samples": 1813,
+          "darkSamples": 17,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 899,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 2382,
+          "darkSamples": 5,
+          "brightSamples": 6
+        },
+        "west-cloud": {
+          "samples": 2271,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 886,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yellow-crane-tower": {
+          "samples": 649,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yellow-crane-tower"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "26-320x568@2-actual.png",
+      "expected": "26-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 41,
+      "largeErrorRatio": 0.00007012862616310892,
+      "meanToneError": 0.7278733015186446,
+      "edgePixels": 38095,
+      "darkEdgePixels": 28,
+      "brightEdgePixels": 12,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 848,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 2084,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 935,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-houses": {
+          "samples": 681,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 1218,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-border": {
+          "samples": 2514,
+          "darkSamples": 3,
+          "brightSamples": 2
+        },
+        "gold-tree": {
+          "samples": 2996,
+          "darkSamples": 2,
+          "brightSamples": 3
+        },
+        "grass-leaves": {
+          "samples": 1407,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 1747,
+          "darkSamples": 4,
+          "brightSamples": 0
+        },
+        "hill-pavilion": {
+          "samples": 946,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "island-street": {
+          "samples": 1703,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "left-bush": {
+          "samples": 2560,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "mother-daughter-puddle": {
+          "samples": 10018,
+          "darkSamples": 1,
+          "brightSamples": 7
+        },
+        "plane-trail": {
+          "samples": 341,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1111,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 893,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 1681,
+          "darkSamples": 4,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 1256,
+          "darkSamples": 12,
+          "brightSamples": 0
+        },
+        "slope-homes": {
+          "samples": 1430,
+          "darkSamples": 16,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 713,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 1871,
+          "darkSamples": 2,
+          "brightSamples": 2
+        },
+        "west-cloud": {
+          "samples": 1791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 738,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yellow-crane-tower": {
+          "samples": 523,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yellow-crane-tower"
+      ],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "26-941x1672@1-actual.png",
+      "expected": "26-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 50,
+      "largeErrorRatio": 0.000039427947791088655,
+      "meanToneError": 0.6920353014195081,
+      "edgePixels": 64988,
+      "darkEdgePixels": 38,
+      "brightEdgePixels": 12,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 1286,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 3143,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 1500,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-houses": {
+          "samples": 1066,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 1847,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-border": {
+          "samples": 4115,
+          "darkSamples": 1,
+          "brightSamples": 3
+        },
+        "gold-tree": {
+          "samples": 4831,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "grass-leaves": {
+          "samples": 2390,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 2823,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "hill-pavilion": {
+          "samples": 1553,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "island-street": {
+          "samples": 2754,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "left-bush": {
+          "samples": 4120,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mother-daughter-puddle": {
+          "samples": 19591,
+          "darkSamples": 5,
+          "brightSamples": 7
+        },
+        "plane-trail": {
+          "samples": 506,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1746,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 1517,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 2249,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 2676,
+          "darkSamples": 21,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 2021,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "slope-homes": {
+          "samples": 2268,
+          "darkSamples": 26,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 1210,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 3017,
+          "darkSamples": 8,
+          "brightSamples": 1
+        },
+        "west-cloud": {
+          "samples": 2744,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 1103,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yellow-crane-tower": {
+          "samples": 783,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "father-son-kite",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "hillside-tea-table",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "umbrella-table",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yangtze-bridge",
+        "yellow-crane-tower"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "30-390x844@2-actual.png",
+      "expected": "30-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 92,
+      "largeErrorRatio": 0.00010563639035861258,
+      "meanToneError": 0.5077412758118587,
+      "edgePixels": 70989,
+      "darkEdgePixels": 72,
+      "brightEdgePixels": 20,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 1044,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 2630,
+          "darkSamples": 5,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 1227,
+          "darkSamples": 17,
+          "brightSamples": 1
+        },
+        "bund-houses": {
+          "samples": 837,
+          "darkSamples": 17,
+          "brightSamples": 1
+        },
+        "evening-cloud": {
+          "samples": 1530,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "father-son-kite": {
+          "samples": 13429,
+          "darkSamples": 2,
+          "brightSamples": 1
+        },
+        "flower-border": {
+          "samples": 3239,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "gold-tree": {
+          "samples": 3774,
+          "darkSamples": 7,
+          "brightSamples": 6
+        },
+        "grass-leaves": {
+          "samples": 1828,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 2065,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-pavilion": {
+          "samples": 1194,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hillside-tea-table": {
+          "samples": 2857,
+          "darkSamples": 4,
+          "brightSamples": 3
+        },
+        "island-street": {
+          "samples": 2266,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "left-bush": {
+          "samples": 3262,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "mother-daughter-puddle": {
+          "samples": 14081,
+          "darkSamples": 20,
+          "brightSamples": 9
+        },
+        "plane-trail": {
+          "samples": 459,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1407,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 1162,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 1762,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 2138,
+          "darkSamples": 3,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 1580,
+          "darkSamples": 11,
+          "brightSamples": 0
+        },
+        "slope-homes": {
+          "samples": 1813,
+          "darkSamples": 17,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 899,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 2382,
+          "darkSamples": 5,
+          "brightSamples": 6
+        },
+        "umbrella-table": {
+          "samples": 1345,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-cloud": {
+          "samples": 2271,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 886,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yangtze-bridge": {
+          "samples": 4639,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "yellow-crane-tower": {
+          "samples": 649,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "father-son-kite",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "hillside-tea-table",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "umbrella-table",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yangtze-bridge",
+        "yellow-crane-tower"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "30-320x568@2-actual.png",
+      "expected": "30-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 34,
+      "largeErrorRatio": 0.00005815544608648057,
+      "meanToneError": 0.4742167607415221,
+      "edgePixels": 54364,
+      "darkEdgePixels": 26,
+      "brightEdgePixels": 7,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 848,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 2084,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 935,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-houses": {
+          "samples": 681,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 1218,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "father-son-kite": {
+          "samples": 10434,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-border": {
+          "samples": 2514,
+          "darkSamples": 1,
+          "brightSamples": 1
+        },
+        "gold-tree": {
+          "samples": 2996,
+          "darkSamples": 2,
+          "brightSamples": 2
+        },
+        "grass-leaves": {
+          "samples": 1407,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 1747,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-pavilion": {
+          "samples": 946,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hillside-tea-table": {
+          "samples": 2176,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "island-street": {
+          "samples": 1703,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "left-bush": {
+          "samples": 2560,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mother-daughter-puddle": {
+          "samples": 10018,
+          "darkSamples": 6,
+          "brightSamples": 2
+        },
+        "plane-trail": {
+          "samples": 341,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1111,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 893,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 1396,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 1681,
+          "darkSamples": 4,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 1256,
+          "darkSamples": 11,
+          "brightSamples": 0
+        },
+        "slope-homes": {
+          "samples": 1430,
+          "darkSamples": 16,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 713,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 1871,
+          "darkSamples": 1,
+          "brightSamples": 2
+        },
+        "umbrella-table": {
+          "samples": 1012,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "west-cloud": {
+          "samples": 1791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 738,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yangtze-bridge": {
+          "samples": 3607,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yellow-crane-tower": {
+          "samples": 523,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-canopy",
+        "bank-skyline",
+        "bund-clock",
+        "bund-houses",
+        "evening-cloud",
+        "father-son-kite",
+        "flower-border",
+        "gold-tree",
+        "grass-leaves",
+        "hill-homes",
+        "hill-pavilion",
+        "hillside-tea-table",
+        "island-street",
+        "left-bush",
+        "mother-daughter-puddle",
+        "plane-trail",
+        "red-roofs",
+        "river-barge",
+        "river-ferry",
+        "river-foam",
+        "river-light",
+        "slope-homes",
+        "stair-walker",
+        "terrace-awning",
+        "umbrella-table",
+        "west-cloud",
+        "west-towers",
+        "wildflowers",
+        "yangtze-bridge",
+        "yellow-crane-tower"
+      ],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "30-941x1672@1-actual.png",
+      "expected": "30-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 77,
+      "largeErrorRatio": 0.00006071903959827653,
+      "meanToneError": 0.48410229738789035,
+      "edgePixels": 91754,
+      "darkEdgePixels": 45,
+      "brightEdgePixels": 32,
+      "elements": {
+        "autumn-canopy": {
+          "samples": 1286,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bank-skyline": {
+          "samples": 3143,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-clock": {
+          "samples": 1500,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bund-houses": {
+          "samples": 1066,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-cloud": {
+          "samples": 1847,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "father-son-kite": {
+          "samples": 17288,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-border": {
+          "samples": 4115,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "gold-tree": {
+          "samples": 4831,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "grass-leaves": {
+          "samples": 2390,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-homes": {
+          "samples": 2823,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hill-pavilion": {
+          "samples": 1553,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hillside-tea-table": {
+          "samples": 3606,
+          "darkSamples": 1,
+          "brightSamples": 3
+        },
+        "island-street": {
+          "samples": 2754,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "left-bush": {
+          "samples": 4120,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "mother-daughter-puddle": {
+          "samples": 19591,
+          "darkSamples": 16,
+          "brightSamples": 21
+        },
+        "plane-trail": {
+          "samples": 506,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-roofs": {
+          "samples": 1746,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-barge": {
+          "samples": 1517,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-ferry": {
+          "samples": 2249,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-foam": {
+          "samples": 2676,
+          "darkSamples": 21,
+          "brightSamples": 0
+        },
+        "river-light": {
+          "samples": 2021,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "slope-homes": {
+          "samples": 2268,
+          "darkSamples": 26,
+          "brightSamples": 0
+        },
+        "stair-walker": {
+          "samples": 1210,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "terrace-awning": {
+          "samples": 3017,
+          "darkSamples": 4,
+          "brightSamples": 1
+        },
+        "umbrella-table": {
+          "samples": 1716,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-cloud": {
+          "samples": 2744,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-towers": {
+          "samples": 1103,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "wildflowers": {
+          "samples": 0,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "yangtze-bridge": {
+          "samples": 5359,
+          "darkSamples": 1,
+          "brightSamples": 7
+        },
+        "yellow-crane-tower": {
+          "samples": 783,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.944665836100228,
+          "y": 5.66329130329385,
+          "opacity": 239.62314627457175
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.7856393856863216,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.8364890630400054,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.8006328048456983,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.8118262057123546,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000007045826052646412
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.53951160345083,
+          "y": 5.486036326509738,
+          "opacity": 239.83838446066676
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.7938947604232806,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.8401631365887644,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.8040473036208255,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.8259982340369979,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        }
+      ],
+      "opacityErrors": 93,
+      "opacityErrorRatio": 0.0009765625
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-390x844@2-start-actual.png",
+          "expected": "home-30-390x844@2-start-reference.png",
+          "meanToneError": 0.4829471133685295,
+          "darkPixels": 5,
+          "brightPixels": 56,
+          "largeErrorRatio": 0.00042979538921143117
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-start-opaque-actual.png",
+          "expected": "home-30-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.5164303796299161,
+          "darkPixels": 8,
+          "brightPixels": 81,
+          "largeErrorRatio": 0.0006270785186855307
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-390x844@2-middle-actual.png",
+          "expected": "home-30-390x844@2-middle-reference.png",
+          "meanToneError": 0.48383966458438094,
+          "darkPixels": 4,
+          "brightPixels": 79,
+          "largeErrorRatio": 0.0005848035623696522
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-end-actual.png",
+          "expected": "home-30-390x844@2-end-reference.png",
+          "meanToneError": 0.48019475295145087,
+          "darkPixels": 2,
+          "brightPixels": 99,
+          "largeErrorRatio": 0.0007116284313172876
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94427190999916,
+          "y": 5.663118960624632,
+          "opacity": 239.62335554781293
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-320x568@2-start-actual.png",
+          "expected": "home-30-320x568@2-start-reference.png",
+          "meanToneError": 0.5432014752123681,
+          "darkPixels": 0,
+          "brightPixels": 14,
+          "largeErrorRatio": 0.00014700940860215054
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-start-opaque-actual.png",
+          "expected": "home-30-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.5815338108685405,
+          "darkPixels": 1,
+          "brightPixels": 27,
+          "largeErrorRatio": 0.0002940188172043011
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-320x568@2-middle-actual.png",
+          "expected": "home-30-320x568@2-middle-reference.png",
+          "meanToneError": 0.5819279219637489,
+          "darkPixels": 0,
+          "brightPixels": 26,
+          "largeErrorRatio": 0.00027301747311827954
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-end-actual.png",
+          "expected": "home-30-320x568@2-end-reference.png",
+          "meanToneError": 0.5288584499544071,
+          "darkPixels": 0,
+          "brightPixels": 45,
+          "largeErrorRatio": 0.0004725302419354839
+        }
+      ],
+      "opacityErrors": 17,
+      "opacityErrorRatio": 0.0001785114247311828
+    }
+  ],
+  "failures": [
+    "26/30 at 390x844@2: edge halo on bund-clock",
+    "26/30 at 390x844@2: edge halo on bund-houses",
+    "26/30 at 320x568@2: edge halo on slope-homes",
+    "26/30 at 941x1672@1: edge halo on slope-homes",
+    "30/30 at 390x844@2: edge halo on bund-clock",
+    "30/30 at 390x844@2: edge halo on bund-houses",
+    "30/30 at 320x568@2: edge halo on slope-homes",
+    "30/30 at 941x1672@1: edge halo on slope-homes"
+  ]
+}

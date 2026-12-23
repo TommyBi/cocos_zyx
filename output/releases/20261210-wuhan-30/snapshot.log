@@ -1,0 +1,23 @@
+{
+  revision: '838ac73e153536bf936cf853afbc745d933a0e2222df93463d6a827015ef2222',
+  prior: '67bd79c9afa8c5d29652d821ffd7104ae8f0b417f27d0dd0187cf9442e36d2ac',
+  unchangedCities: [ 'chongqing', 'chengdu', 'kunming', 'guiyang', 'guangzhou' ],
+  retained: [
+    'river-ferry',
+    'autumn-canopy',
+    'mother-daughter-puddle',
+    'hill-pavilion',
+    'plane-trail',
+    'stair-walker',
+    'river-barge',
+    'umbrella-table',
+    'yellow-crane-tower',
+    'hillside-tea-table',
+    'yangtze-bridge',
+    'father-son-kite'
+  ],
+  groups: 30,
+  videoCount: 9,
+  beans: 130,
+  entry: 50
+}
