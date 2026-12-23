@@ -1,0 +1,10 @@
+/opt/tcjstory/apps/cocos-zyx/server/docker-compose.staging.yml: OK
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopping 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopped 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreate 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreated 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Starting 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Started 
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+Staging switch verified.

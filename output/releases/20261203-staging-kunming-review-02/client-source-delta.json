@@ -1,0 +1,11 @@
+[
+  "AGENTS.md",
+  "assets/bundles/home/FootprintsPanel.ts",
+  "assets/script/GameMainScene.ts",
+  "scripts/city-library.py",
+  "scripts/city_oss.py",
+  "scripts/preview/footprints-v4.html",
+  "server/src/footprints-art/v4/kunming/manifest.json",
+  "server/src/footprints-cities.js",
+  "server/src/footprints-pricing.json"
+]

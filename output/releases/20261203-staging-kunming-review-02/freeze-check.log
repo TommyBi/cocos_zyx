@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-kunming-review-02/wechatgame-v2026.12.03.02",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-kunming-review-02/wechatgame-v2026.12.03.02.zip",
+  "archiveSha256": "1ed6bfbdccba50f187ed5721b735c7f8a2528800741abb28b481cf45d482756f",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "5bb8f24c8b0638637522d9f36a7e7f54e254b1e72f3d1ba9e1aaa33cf1f34c43",
+  "mainBytes": 2883431,
+  "mainBudgetRemainingBytes": 153,
+  "files": 117,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

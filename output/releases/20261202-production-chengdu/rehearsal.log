@@ -1,0 +1,6 @@
+/opt/tcjstory/apps/cocos-zyx/production-current-release.json: OK
+/opt/tcjstory/apps/cocos-zyx/staging-current-release.json: OK
+/opt/tcjstory/backups/cocos-zyx-production-20261202-production-chengdu/running-image.tar.gz: OK
+[slow-api] POST /v1/cocos-zyx/footprints/cities/:cityId/unlocks 200 272 {}
+[slow-api] POST /v1/cocos-zyx/games/checkpoint 200 269 { validationMs: 160 }
+[slow-api] POST /v1/cocos-zyx/games/settlements 200 252 {}

@@ -1,0 +1,106 @@
+backend-candidate.tar.gz: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+{
+  "ok": false,
+  "kind": "source",
+  "treeSha256": "ce9859312a0cba4edaae3e114577dba2ddffc1b91a6764e89c769c5a5f634086",
+  "files": 91,
+  "skippedCount": 0,
+  "changed": [],
+  "missing": [],
+  "added": [
+    "scripts/fixtures/._board-v10-heart-replay.json",
+    "scripts/fixtures/._board-v2-replay.json",
+    "scripts/fixtures/._board-v3-replay.json",
+    "scripts/fixtures/._board-v4-replay.json",
+    "scripts/fixtures/._board-v5-replay.json",
+    "scripts/fixtures/._board-v6-balloon-replay.json",
+    "scripts/fixtures/._board-v7-balloon-replay.json",
+    "scripts/fixtures/._board-v8-balloon-replay.json",
+    "scripts/fixtures/._board-v8-clear-replay.json",
+    "scripts/fixtures/._board-v9-balloon-replay.json",
+    "scripts/fixtures/._board-v9-clear-replay.json",
+    "scripts/fixtures/._rescue-security-helper.cjs",
+    "scripts/fixtures/._revival-card-helper.cjs",
+    "server/src/._boardEngine.js",
+    "server/src/._databaseAudit.js",
+    "server/src/._defaultNickname.js",
+    "server/src/._difficultyConfig.js",
+    "server/src/._difficultyReport.js",
+    "server/src/._economyConfig.js",
+    "server/src/._exportRisk.js",
+    "server/src/._gameEngine.js",
+    "server/src/._index.js",
+    "server/src/._replayBoardEngine.js",
+    "server/src/._replayService.js",
+    "server/src/._replayWorker.js",
+    "server/src/._resetProgress.js",
+    "server/src/._rewardSecurity.js",
+    "server/src/._riskControl.js",
+    "server/src/._roundProgress.js",
+    "server/src/._schema.js",
+    "server/src/._wechatAuth.js",
+    "server/test/._api.test.js",
+    "server/test/._bean-leaderboard.test.js",
+    "server/test/._debug-routes-off.test.js",
+    "server/test/._debug-routes-prod.test.js",
+    "server/test/._default-nickname.test.js",
+    "server/test/._migration.test.js",
+    "server/test/._persist-fault.test.js",
+    "server/test/._reset-progress.test.js",
+    "server/test/._revive-card.test.js",
+    "server/test/._round-progress.test.js",
+    "server/test/._security-audit.test.js",
+    "server/test/._shop.test.js"
+  ]
+}

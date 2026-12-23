@@ -1,0 +1,573 @@
+{
+  "releaseId": "20261202-staging-opening-review-01",
+  "clientVersion": "2026.12.02.01",
+  "preparedAt": "2026-12-02T07:44:56Z",
+  "verifiedAt": "2026-12-02T07:47:02.937357+00:00",
+  "stagingDeployed": true,
+  "stagingContainer": "bf11b4a1cc067ecab9aeb3af66109cce74e6932f34835edf80425a6fa2b5ef56",
+  "stagingImage": "sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d",
+  "stagingImageRef": "cocos-zyx-staging:20261202-staging-opening-review-01",
+  "rollbackImage": "cocos-zyx-staging:20261201-staging-chengdu-review-01",
+  "rollbackImageId": "sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7",
+  "stagingUrl": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+  "apiVersion": 41,
+  "schemaVersion": 15,
+  "rulesVersion": 34,
+  "source": "/opt/tcjstory/apps/cocos-zyx/releases/20261202-staging-opening-review-01/source",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261202-staging-opening-review-01/staging-image.override.yml",
+  "runtimeNode": "v20.20.2",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-staging-20261202-staging-opening-review-01",
+  "backupDatabaseSha256": "5366b0d408cd75c89ba3015c1ed052727b3c5ee7d2dd18eba67ea7a0e7dcdc06",
+  "backupImageSha256": "ddb42115c048d0acf867e4e63475fef7edf3c8222f7243c09378d69d8574cd7a",
+  "serverSourceTreeSha256": "db2de26dee03681bd4311560d1c54c2c6e005a2144dbcf268661fc4c69d84fb1",
+  "clientSourceTreeSha256": "5f7d93f3584c4c995c75ccdaafc278b570a3a92f5329952cc796c76a87d67e75",
+  "serverPackageSha256": "64e8e5db1244b80414473cba20031119292d4abb5c041768689d354a9b61fa40",
+  "dependencyLockSha256": "97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868",
+  "difficultyProfileV32Sha256": "1782f1091364269d3853e9cbf07a9679d8c3c7471c04eef61019ad420df5da68",
+  "difficultyProfileV33Sha256": "15490da36f2f454e944a10f2ada1a112ff59c481722df53961e3cd54f1335b63",
+  "previousReleaseId": "20261201-staging-chengdu-review-01",
+  "productionAndGatewayContainersUnchanged": true,
+  "productionContainer": "350c15e2893dbe87cebfda6a2251d0f0266d5e3cf7c64210d9e32d61af79935d",
+  "productionImage": "sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7",
+  "gatewayContainer": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "existingStagingPlayers": 111,
+  "existingStagingRounds": 434,
+  "preservedCheckpoints": 114,
+  "preservedSettlements": 173,
+  "tablesPreserved": 16,
+  "dataAuditPassed": true,
+  "stagingSmokeSha256": "b10af676f8b649629ca5041ed80cd487c4fa63703072ebff48e9a83a2b278360",
+  "stagingSmokePassed": true,
+  "stagingSmoke": {
+    "passed": true,
+    "apiVersion": 41,
+    "schemaVersion": 15,
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      34,
+      34,
+      32,
+      33
+    ],
+    "configuration": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "assistSwitches": {
+        "heightBonus": true,
+        "missBonus": true,
+        "missRow": true,
+        "dangerRows": true
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "returningProfile": {
+      "openingActions": 10,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "assistSwitches": {
+        "heightBonus": true,
+        "missBonus": true,
+        "missRow": true,
+        "dangerRows": true
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "configurationV32": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "legacyV22Baseline": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 0.7666666666666667,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      }
+    },
+    "checkpointResumeAndSettlement": true,
+    "oldClientRejectedForV34": true,
+    "oldSessionRejected": true,
+    "startAndSettlementIdempotency": true,
+    "rankingsVerified": true,
+    "isolatedTestAccounts": 1,
+    "rankingEntered": false,
+    "clientVersion": "2026.12.02.01",
+    "perVersion": [
+      {
+        "version": 5,
+        "roundNumber": 1,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": false,
+        "staleSessionRejected": false,
+        "unsupportedReaderRejected": false,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 15,
+        "roundNumber": 2,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": false,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 22,
+        "roundNumber": 3,
+        "openingActions": 15,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": false,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 31,
+        "roundNumber": 4,
+        "openingActions": 15,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": false,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 34,
+        "roundNumber": 5,
+        "openingActions": 15,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": true,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 34,
+        "roundNumber": 6,
+        "openingActions": 10,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": true,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 32,
+        "roundNumber": 7,
+        "openingActions": 15,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": true,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      },
+      {
+        "version": 33,
+        "roundNumber": 8,
+        "openingActions": 15,
+        "started": true,
+        "duplicateStartSameSeedAndStamina": true,
+        "checkpointAndResume": true,
+        "staleSessionRejected": true,
+        "unsupportedReaderRejected": true,
+        "acceptedSettlement": true,
+        "idempotentSettlement": true
+      }
+    ],
+    "realV34Gameplay": {
+      "score": 5006,
+      "rows": 35,
+      "checkpointAndResume": true,
+      "abandonedWithoutRanking": true
+    },
+    "footprints": {
+      "playableCities": [
+        {
+          "id": "chongqing",
+          "decorations": 48
+        },
+        {
+          "id": "chengdu",
+          "decorations": 43
+        }
+      ],
+      "chongqingPricedWindow": [
+        "restaurant-sign",
+        "teal-car",
+        "bench-cat"
+      ],
+      "chengduOpenFromIncompleteChongqing": true,
+      "chengduEntryCost": 100,
+      "chengduFirstIdsInScene": [
+        "jinli-plaque",
+        "left-tree",
+        "dufu-cottage"
+      ],
+      "chengduNewAccountBalanceBeforeAndAfter": [
+        0,
+        0
+      ],
+      "chengduUnownedVisitAndPurchaseDenied": true,
+      "staleEntryQuoteRejected": true,
+      "insufficientEntryFundsRejected": true,
+      "chengduPassAcquiredInHttpsSmoke": false,
+      "deniedTransactionsPreserveProgress": true,
+      "currentGlimpse": "chongqing",
+      "coldGlimpseOverlays": 0,
+      "referencedLayersCompared": {
+        "chongqing": 48,
+        "chengdu": 43
+      },
+      "cdn": {
+        "chongqing": [
+          {
+            "file": "window.b1a8b41b1860354d.jpg",
+            "bytes": 68450,
+            "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967"
+          },
+          {
+            "file": "glass.67a1d0abb36c7d87.jpg",
+            "bytes": 4872,
+            "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b"
+          },
+          {
+            "file": "base-1.7987600abc9191ce.jpg",
+            "bytes": 547346,
+            "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba"
+          },
+          {
+            "file": "rim-top.1dfe2bb16d84f025.png",
+            "bytes": 100888,
+            "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904"
+          },
+          {
+            "file": "base-2.1cf39ef972db68cc.jpg",
+            "bytes": 475821,
+            "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b"
+          },
+          {
+            "file": "rim-bottom.adb209aacbfc7f89.png",
+            "bytes": 103384,
+            "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c"
+          }
+        ],
+        "chengdu": [
+          {
+            "file": "window.d360ab31b45f37d4.jpg",
+            "bytes": 55997,
+            "sha256": "d360ab31b45f37d4f1a9f8eb11c829b825ba2ef00a8826e2a500b8f7f7648d7d"
+          },
+          {
+            "file": "glass.f7493c6c91a6a676.jpg",
+            "bytes": 4938,
+            "sha256": "f7493c6c91a6a67684bec544ffcb45bdc5919ea9bfc936fd9736a74565f38ca2"
+          },
+          {
+            "file": "base-1.d13190281089b504.jpg",
+            "bytes": 271184,
+            "sha256": "d13190281089b504dd287f6a55d19d53cdf17df0e89907cecb1cdcb37f9d29a8"
+          },
+          {
+            "file": "rim-top.301beaa7aaa98b4a.png",
+            "bytes": 38070,
+            "sha256": "301beaa7aaa98b4a064142937dd52b341c5fe9defd88a7be86e2a09929f453e6"
+          },
+          {
+            "file": "base-2.d295282c796c7fbc.jpg",
+            "bytes": 212182,
+            "sha256": "d295282c796c7fbca95ecc61dc8688c7ccd63c097e385e3c722890a487728852"
+          },
+          {
+            "file": "rim-bottom.dc35979c37d125d3.png",
+            "bytes": 60263,
+            "sha256": "dc35979c37d125d3ccaf58317ab3452c05688b0d5aebbb26c24404ea6643208e"
+          },
+          {
+            "file": "jinli-plaque.7fd88973cb882aa6.png",
+            "bytes": 51176,
+            "sha256": "7fd88973cb882aa6620fc7d7bdbe6ce95a4da5eb994797684643a8b7f6f11ba9"
+          },
+          {
+            "file": "opera-stage.9461609b33ebea42.png",
+            "bytes": 231231,
+            "sha256": "9461609b33ebea42ca143de896e3a53d6634579f38b6adf02636f439177ea4f3"
+          },
+          {
+            "file": "window-opera-stage.5391dbff25dd2ace.png",
+            "bytes": 113288,
+            "sha256": "5391dbff25dd2acea49801e7b43349d7c7499fc51a641da5812043bbe69bf309"
+          }
+        ]
+      },
+      "chengduManifestSha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+      "directoryCache": "no-store",
+      "anonymousDenied": true,
+      "gmDisabled": true
+    }
+  },
+  "stagingGmRoutesDisabled": true,
+  "footprintsCdnEnabled": true,
+  "publishedCityManifests": {
+    "chongqing-static-v2": {
+      "manifestSha256": "37491121ee7c5e49255dd86a86b6167c561330b0923acc96b1aee8c0cd880634",
+      "assets": 51,
+      "bytes": 13838576,
+      "unreferencedFilesSkipped": 0
+    },
+    "v4/chengdu": {
+      "manifestSha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+      "assets": 77,
+      "bytes": 6084857,
+      "unreferencedFilesSkipped": 726
+    },
+    "v4/chongqing": {
+      "manifestSha256": "02c29782dd6cb281b2d3bff84aa3b854725eef8458ebab33688555d7b161b79b",
+      "assets": 67,
+      "bytes": 5735558,
+      "unreferencedFilesSkipped": 19
+    }
+  },
+  "runningFallback": {
+    "passed": true,
+    "runningLocalFallback": {
+      "chongqing-static-v2": {
+        "files": 51,
+        "bytes": 13838576
+      },
+      "v4/chongqing": {
+        "files": 67,
+        "bytes": 5735558
+      },
+      "v4/chengdu": {
+        "files": 77,
+        "bytes": 6084857
+      }
+    }
+  },
+  "runtimeFilesVerified": 223,
+  "tests": {
+    "deployedImage": 95,
+    "client": 303,
+    "server": 95
+  },
+  "tables": {
+    "footprint_city_passes": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "footprint_journeys": {
+      "rows": 4,
+      "sha256": "58e6846fe46f61d5a47fce3bfa89ffbacfcefead74a59626cd80afd7c4201808"
+    },
+    "footprint_unlocks": {
+      "rows": 48,
+      "sha256": "9ab0e9c6dec2725ff4047c70553451ca7b5a51a97b03a7453c6f9ad605b8b69c"
+    },
+    "game_rounds": {
+      "rows": 434,
+      "sha256": "7f2658a49e9eb79a3fdcb4c3ef815c6763e6dffc4ea50897465cc6113f6a1f34"
+    },
+    "players": {
+      "rows": 111,
+      "sha256": "f07c0f6113a73ea930dd97d37a63f50505a6b2a40a0f7f19025fcf9c8d6c3df3"
+    },
+    "release_resets": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "reward_intents": {
+      "rows": 83,
+      "sha256": "bd690c1d7a077b8667dde5fc621cf02f1df4ce6b4171aca6dd5d808da53384ed"
+    },
+    "risk_admin_events": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "risk_events": {
+      "rows": 53,
+      "sha256": "d633a7ab5de54f607f459ad1068ee22f973515ee125ac65148be3251b0b2f15e"
+    },
+    "risk_reviews": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "round_checkpoints": {
+      "rows": 114,
+      "sha256": "4dc1871a7adea522007f2b7503fa2c933e119f10e223f3408fc85fe9c35dbfd4"
+    },
+    "round_settlements": {
+      "rows": 173,
+      "sha256": "f41bdff789408ba470de3b762c6df2b999c66260b2b644b88b9d9b67c2ac0c36"
+    },
+    "sqlite_sequence": {
+      "rows": 2,
+      "sha256": "5085a21cf05b8465244dd646fa2212b304e67e156b8e1b111be56a9cb1edf6fb"
+    },
+    "stamina_share_claims": {
+      "rows": 14,
+      "sha256": "40e3d5fb38f904b232b7be091b121325a9fa26c36363d2ed63a532faa3158979"
+    },
+    "tool_inventory_refunds": {
+      "rows": 64,
+      "sha256": "b483a8aec248bb882ddd8b1c0e04113997e5d4553bd683568374b1a3c6454167"
+    },
+    "tool_transactions": {
+      "rows": 64,
+      "sha256": "fea2f8b3b69360cf6da984fe9def5e57f924a842120f1debf7396b962b9d4ec9"
+    }
+  },
+  "databaseSchemaSha256": "20c00da480dccd59193e358b36fa4ff52883dbf57c73ecdfb4b3bdbb98cd83b7",
+  "switchStartedAt": "2026-12-02T07:44:46Z",
+  "switchCompletedAt": "2026-12-02T07:44:56Z",
+  "gatewayImage": "sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17",
+  "stagingPointerPath": "/opt/tcjstory/apps/cocos-zyx/staging-current-release.json",
+  "remotePointerStatus": "published; verified by staging-pointer-verified.json",
+  "service": "cocos_zyx_api_staging",
+  "composeBase": "/opt/tcjstory/apps/cocos-zyx/server/docker-compose.staging.yml",
+  "volume": "tcjstory-cocos-zyx-staging_cocos_zyx_staging_data",
+  "dbPath": "/app/data/game-staging.sqlite",
+  "sourceProvenance": {
+    "previousSourceGuard": "previous-source-verified.json",
+    "previousRuntimeFingerprints": "previous-running-verified.txt",
+    "sharedCheckout": "shared-checkout-baseline.json",
+    "sourceSelection": "source-selection.json",
+    "runtime": "actual-runtime-verified.txt",
+    "sourceArchive": "backend-candidate.tar.gz",
+    "tables": "db-audit.json",
+    "startupSeconds": 10
+  },
+  "httpsChecks": {
+    "staging": true,
+    "production": true,
+    "gatewayDawn": true
+  },
+  "previousWeChatReleaseId": "20261201-staging-chengdu-review-01",
+  "previousClientVersion": "2026.12.01.01",
+  "releaseKind": "wechat-review-and-production",
+  "reviewBuild": false,
+  "sameArtifactForReviewAndRelease": true,
+  "routingStrategy": "runtime-wechat-envVersion",
+  "reviewMarkerAbsent": true,
+  "releaseGate": {
+    "script": "scripts/verify-wechat-release.js",
+    "enforcedAfterBuild": true,
+    "enforcedBeforeUpload": true,
+    "environmentsVerified": [
+      "develop",
+      "trial",
+      "release",
+      "unknown",
+      "missing",
+      "missingMethod",
+      "throws"
+    ]
+  },
+  "stagingBackendReleaseId": "20261202-staging-opening-review-01",
+  "productionUrl": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "productionBackendReleaseId": "20261202-production-chengdu",
+  "productionBackendChangedThisRelease": false,
+  "productionDeployedThisRelease": false,
+  "requiresProductionBackendUpgradeBeforePublication": true,
+  "artifact": {
+    "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/wechatgame-v2026.12.02.01",
+    "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/wechatgame-v2026.12.02.01.zip",
+    "archiveSha256": "016eb7a1c0ec95712e22e4c6ea98f09a4564ac854d41ef9e817b96646550ca80",
+    "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+    "mainModuleSha256": "d6735080c73a4de87f8d73ad3ea0c928d43a17a03ee6f83a1d41a3195a9ecac6",
+    "mainBytes": 2883165,
+    "mainBudgetRemainingBytes": 419,
+    "files": 117,
+    "cdnFilesVerified": 11,
+    "postUploadVerified": true
+  },
+  "footprintsCityCdnFilesVerified": 144,
+  "footprintsMusicCdnFilesVerified": 3,
+  "uploadedWeChat": true,
+  "uploadTaskId": "4808440800361725953",
+  "uploadReceipt": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/wechat-upload-receipt.json",
+  "readyForSubmission": true,
+  "submittedForReview": false,
+  "reviewApprovedReportedByUser": false,
+  "frontendPublished": false,
+  "phoneVerifiedThisRelease": false,
+  "requiresWeChatReviewAndPublication": true,
+  "requiresWeChatPublication": true,
+  "releaseNotes": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/提审说明.md",
+  "localWeChatProject": "/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame",
+  "stagingEvidence": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/staging/staging-release-record.json",
+  "stagingHttpsEvidence": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-staging-opening-review-01/staging-https-smoke.json",
+  "freezeVerifiedAt": "2026-12-02T07:50:04.353452+00:00"
+}

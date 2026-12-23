@@ -1,0 +1,2 @@
+FROM cocos-zyx-staging:20261201-staging-chengdu-review-01
+COPY server/src /app/src

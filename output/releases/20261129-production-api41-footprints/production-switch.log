@@ -1,0 +1,11 @@
+/opt/tcjstory/apps/cocos-zyx/server/docker-compose.yml: OK
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopping 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopped 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreate 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreated 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Starting 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Started 
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+Production API41/V34/schema15 verified. Backup: /opt/tcjstory/backups/cocos-zyx-production-20261129-production-api41-footprints
+6.39

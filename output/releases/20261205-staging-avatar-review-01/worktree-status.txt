@@ -1,0 +1,238 @@
+ M AGENTS.md
+ D assets/bundles/game/spine.meta
+ D assets/bundles/game/spine/get_1.atlas
+ D assets/bundles/game/spine/get_1.atlas.meta
+ D assets/bundles/game/spine/get_1.json
+ D assets/bundles/game/spine/get_1.json.meta
+ D assets/bundles/game/spine/get_1.png
+ D assets/bundles/game/spine/get_1.png.meta
+ D assets/bundles/home/images/leaderboard/podium_bronze_v2.png
+ D assets/bundles/home/images/leaderboard/podium_bronze_v2.png.meta
+ D assets/bundles/home/images/leaderboard/podium_gold_v2.png
+ D assets/bundles/home/images/leaderboard/podium_gold_v2.png.meta
+ D assets/bundles/home/images/leaderboard/podium_silver_v2.png
+ D assets/bundles/home/images/leaderboard/podium_silver_v2.png.meta
+ M assets/bundles/music/music_game.mp3
+ M assets/bundles/music/music_main.mp3
+ M assets/script/GameMainScene.ts
+ M assets/script/dataModule/BoardEngine.ts
+ M assets/script/dataModule/RoundReplay.ts
+ M assets/script/dataModule/ZyxGameModule.ts
+ M assets/script/gm/GmBubble.ts
+ M assets/script/gm/GmCloudApi.ts
+ M assets/script/gm/GmPanel.ts
+ M assets/script/manager/AssetLoader.ts
+ M assets/script/manager/AudioManager.ts
+ M assets/script/manager/CloudService.ts
+ M assets/script/manager/GameSettings.ts
+ M assets/script/manager/PlatformAdapter.ts
+ M assets/script/manager/SettingsPanel.ts
+ M assets/script/manager/ShareReward.ts
+ M assets/script/manager/UIManager.ts
+ M assets/script/manager/WeChatFriends.ts
+ M assets/script/zyxGame/HeartMessage.ts
+ M assets/script/zyxGame/HomeFriendRanking.ts
+ M assets/script/zyxGame/LeaderboardPanel.ts
+ M assets/script/zyxGame/MoodArt.ts
+ M assets/script/zyxGame/RankChaseView.ts
+ M assets/script/zyxGame/RescueBalloon.ts
+ M assets/script/zyxGame/ZyxGame.ts
+ M docs/CHANGELOG.md
+ M docs/agent-handoff-phase-a.md
+ M docs/art-direction.md
+ M docs/art-sources/leaderboard-v2/README.md
+ M docs/release-policy.md
+ M output/current-production-release.json
+ M output/current-wechat-release.json
+ M package-lock.json
+ M package.json
+ M scripts/build-leaderboard-art.py
+ M scripts/build-wechat.js
+ M scripts/check-wechat-gm.js
+ M scripts/prepare-wechat-build.js
+ M scripts/preview/friends-demo.js
+ M scripts/preview/server.cjs
+ M scripts/publish-remote.js
+ M scripts/simulate-game-feel.js
+ M scripts/tests/audio-manager.test.js
+ M scripts/tests/board-engine.test.js
+ M scripts/tests/cloud-service.test.js
+ M scripts/tests/gm-isolation.test.js
+ M scripts/tests/lightning-rules.test.js
+ M scripts/tests/modal-viewport.test.js
+ M scripts/tests/rank-chase.test.js
+ M scripts/tests/rescue-transition.test.js
+ M scripts/tests/reward-offer.test.js
+ M scripts/tests/wechat-friends.test.js
+ M scripts/tests/zyx-game-module.test.js
+ M scripts/upload-wechat.js
+ M scripts/validate-assets.js
+ M server/Dockerfile
+ M server/src/boardEngine.js
+ M server/src/databaseAudit.js
+ M server/src/defaultNickname.js
+ M server/src/economyConfig.js
+ M server/src/gameEngine.js
+ M server/src/index.js
+ M server/src/replayBoardEngine.js
+ M server/src/replayWorker.js
+ M server/src/rewardSecurity.js
+ M server/src/roundProgress.js
+ M server/src/schema.js
+ M server/test/api.test.js
+ M server/test/bean-leaderboard.test.js
+ M server/test/debug-routes-off.test.js
+ M server/test/debug-routes-prod.test.js
+ M server/test/migration.test.js
+ M server/test/round-progress.test.js
+ M server/test/shop.test.js
+ M wechat-open-data/index.js
+ M wechat-open-data/ranking.js
+?? .agents/
+?? .cursor/
+?? assets/bundles/effects/spine.meta
+?? assets/bundles/effects/spine/
+?? assets/bundles/game/images/formal/footprint_star.png
+?? assets/bundles/game/images/formal/footprint_star.png.meta
+?? assets/bundles/game/images/formal/travel_portrait.png
+?? assets/bundles/game/images/formal/travel_portrait.png.meta
+?? assets/bundles/home/FootprintsArtwork.ts
+?? assets/bundles/home/FootprintsArtwork.ts.meta
+?? assets/bundles/home/FootprintsCityShare.ts
+?? assets/bundles/home/FootprintsCityShare.ts.meta
+?? assets/bundles/home/FootprintsCompletion.ts
+?? assets/bundles/home/FootprintsCompletion.ts.meta
+?? assets/bundles/home/FootprintsEntry.ts
+?? assets/bundles/home/FootprintsEntry.ts.meta
+?? assets/bundles/home/FootprintsLock.ts
+?? assets/bundles/home/FootprintsLock.ts.meta
+?? assets/bundles/home/FootprintsMarkerLayout.js
+?? assets/bundles/home/FootprintsMarkerLayout.js.meta
+?? assets/bundles/home/FootprintsMusic.js
+?? assets/bundles/home/FootprintsMusic.js.meta
+?? assets/bundles/home/FootprintsPanel.ts
+?? assets/bundles/home/FootprintsPanel.ts.meta
+?? assets/bundles/home/FootprintsSceneGlass.ts
+?? assets/bundles/home/FootprintsSceneGlass.ts.meta
+?? assets/bundles/home/images/footprint_rosette.png
+?? assets/bundles/home/images/footprint_rosette.png.meta
+?? assets/bundles/home/images/leaderboard/award_bronze.png
+?? assets/bundles/home/images/leaderboard/award_bronze.png.meta
+?? assets/bundles/home/images/leaderboard/award_gold.png
+?? assets/bundles/home/images/leaderboard/award_gold.png.meta
+?? assets/bundles/home/images/leaderboard/award_silver.png
+?? assets/bundles/home/images/leaderboard/award_silver.png.meta
+?? assets/bundles/home/images/leaderboard/medal_bronze.png
+?? assets/bundles/home/images/leaderboard/medal_bronze.png.meta
+?? assets/bundles/home/images/leaderboard/medal_gold.png
+?? assets/bundles/home/images/leaderboard/medal_gold.png.meta
+?? assets/bundles/home/images/leaderboard/medal_silver.png
+?? assets/bundles/home/images/leaderboard/medal_silver.png.meta
+?? assets/bundles/home/sound.meta
+?? assets/bundles/home/sound/
+?? city/
+?? docs/art-sources/travel-portrait-20261205/
+?? docs/art-sources/utopia-chengdu-20261130/
+?? docs/art-sources/utopia-chengdu-20261201-new/
+?? docs/art-sources/utopia-chongqing-20261125/
+?? docs/art-sources/utopia-guiyang-20261204/
+?? docs/art-sources/utopia-kunming-20261203/
+?? docs/difficulty-v22.example.json
+?? docs/difficulty-v22.md
+?? docs/difficulty-v26-higher-peak.json
+?? docs/difficulty-v27-higher-peak.json
+?? docs/difficulty-v29-action-opening.json
+?? docs/difficulty-v30-score-wide.json
+?? docs/difficulty-v31-score-assistance.json
+?? docs/difficulty-v32-harder-peak.json
+?? docs/difficulty-v32-row-width.json
+?? docs/difficulty-v33-score-rise.json
+?? docs/footprints-chengdu-economy.md
+?? docs/footprints-city-playbook.md
+?? docs/footprints-kunming-economy-review.md
+?? docs/footprints-production-guide.md
+?? docs/footprints-v4-runtime.md
+?? docs/templates/
+?? docs/ui-concepts/footprints-stars-20261204/
+?? music-assets/
+?? output/avatar-frames-20261205/
+?? output/difficulty-v22/
+?? output/footprints-chengdu-20261130-acceptance/
+?? output/footprints-chengdu-20261201-depth/
+?? output/footprints-chengdu-20261201-geometry/
+?? output/footprints-chengdu-20261201-layers/
+?? output/footprints-chengdu-approved-v2-20261130/
+?? output/footprints-chengdu-compositing-20261130/
+?? output/footprints-chengdu-local-20261130/
+?? output/footprints-chengdu-rebuild-20261201/
+?? output/footprints-chengdu-rebuilt-20261130/
+?? output/footprints-chengdu-stage-person-removal-20261201/
+?? output/footprints-content-20261203/
+?? output/footprints-design-20261127/
+?? output/footprints-entry-color-20261201/
+?? output/footprints-home-layout-20261203/
+?? output/footprints-kunming-copy-20261204/
+?? output/footprints-reachability-20261203/
+?? output/footprints-stars-20261204/
+?? output/footprints-video-20261203/
+?? output/kunming-v5-compositing/
+?? output/releases/20261120-production-api26/
+?? output/releases/20261120-production-api37/
+?? output/releases/20261120-staging-v22-review-01/
+?? output/releases/20261120-staging-v32-review-12/
+?? output/releases/20261121-production-api38-v33-clear-rounds/
+?? output/releases/20261121-production-elapsed/
+?? output/releases/20261121-production-routing-hotfix/
+?? output/releases/20261121-score-tier-v33/
+?? output/releases/20261121-staging-v32-review-13/
+?? output/releases/20261121-staging-v33-review-14/
+?? output/releases/20261121-wechat-v33-routing-05/
+?? output/releases/20261121-wechat-v33-routing-06/
+?? output/releases/20261124-production-api39-v34/
+?? output/releases/20261124-staging-v34-review-01/
+?? output/releases/20261129-production-api41-footprints/
+?? output/releases/20261129-staging-footprints-review-01/
+?? output/releases/20261201-staging-chengdu-review-01/
+?? output/releases/20261202-production-chengdu/
+?? output/releases/20261202-staging-opening-review-01/
+?? output/releases/20261203-production-footprints-video/
+?? output/releases/20261203-production-kunming/
+?? output/releases/20261203-production-opening/
+?? output/releases/20261203-staging-footprints-video-review-01/
+?? output/releases/20261203-staging-kunming-review-02/
+?? output/releases/20261203-staging-locks-review-03/
+?? output/releases/20261204-production-footprints/
+?? output/releases/20261204-staging-footprints-review-01/
+?? output/releases/20261205-staging-avatar-review-01/
+?? output/score-merge-20261121/
+?? output/update-prompt-preview-20261121/
+?? outputs/
+?? scripts/city-library.py
+?? scripts/city_oss.py
+?? scripts/fortify-wechat.js
+?? scripts/prepare-footprints-art.js
+?? scripts/preview/ad-intervals.css
+?? scripts/preview/ad-intervals.js
+?? scripts/preview/footprints-v4.cjs
+?? scripts/preview/footprints-v4.html
+?? scripts/split-chongqing-static.js
+?? scripts/tests/footprints-artwork.test.js
+?? scripts/tests/footprints-marker-layout.test.js
+?? scripts/tests/publish-footprints.test.js
+?? scripts/tests/release-procedure.test.js
+?? scripts/verify-footprints-compositing.cjs
+?? scripts/verify-production-release.js
+?? scripts/verify-release-procedure.js
+?? scripts/verify-wechat-release.js
+?? server/src/difficultyConfig.js
+?? server/src/difficultyReport.js
+?? server/src/footprints-art/
+?? server/src/footprints-cities.js
+?? server/src/footprints-content/
+?? server/src/footprints-pricing.json
+?? server/src/footprints-release.js
+?? server/src/footprints.js
+?? server/test/footprints-city-reset.test.js
+?? server/test/footprints-city.test.js
+?? server/test/footprints-release.test.js
+?? settings/code.fortify.config.json

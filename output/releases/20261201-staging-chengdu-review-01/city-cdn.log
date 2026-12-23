@@ -1,0 +1,160 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city chengdu --manifest-sha256 2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81
+
+uploaded cocos-zyx/footprints/v4/chengdu/window.d360ab31b45f37d4.jpg
+uploaded cocos-zyx/footprints/v4/chengdu/glass.f7493c6c91a6a676.jpg
+uploaded cocos-zyx/footprints/v4/chengdu/base-1.d13190281089b504.jpg
+uploaded cocos-zyx/footprints/v4/chengdu/rim-top.301beaa7aaa98b4a.png
+uploaded cocos-zyx/footprints/v4/chengdu/base-2.d295282c796c7fbc.jpg
+uploaded cocos-zyx/footprints/v4/chengdu/rim-bottom.dc35979c37d125d3.png
+uploaded cocos-zyx/footprints/v4/chengdu/anshun-bridge.e930cf84ae48cf56.png
+uploaded cocos-zyx/footprints/v4/chengdu/chunxi-sign.c5469f70f21f57dd.png
+uploaded cocos-zyx/footprints/v4/chengdu/ifs-panda.0bcbd9ef0aa31171.png
+uploaded cocos-zyx/footprints/v4/chengdu/left-tree.43cde4897e0cf4fa.png
+uploaded cocos-zyx/footprints/v4/chengdu/east-plaza-far.da3092763dbb4782.png
+uploaded cocos-zyx/footprints/v4/chengdu/wuhou-red-wall.3d337ae49ef3fe60.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-wuhou-red-wall.17eb09728e74053e.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-houses-left.42f4d81c15cdc48a.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-houses-left.5d06acb5f582b812.png
+uploaded cocos-zyx/footprints/v4/chengdu/wuhou-plaque.a01390513ba7c5c5.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-wuhou-plaque.a47179efad153f1f.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-houses-right.1b88e2ca79838100.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-houses-right.4cb62b33e0ef46e0.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-plaque.7fd88973cb882aa6.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-plaque.8bc26d7cea520acd.png
+uploaded cocos-zyx/footprints/v4/chengdu/shrine-lions.17ab541748ce8fd0.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-distant-walkers.d5eaf1c527967f9d.png
+uploaded cocos-zyx/footprints/v4/chengdu/gateway-lanterns.e94dfd169770f9b8.png
+uploaded cocos-zyx/footprints/v4/chengdu/shop-lanterns.7bf76d7c7abe1bb0.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-shop-lanterns.93200da21bce57eb.png
+uploaded cocos-zyx/footprints/v4/chengdu/shrine-wall-visitors.466c5e60e9290f0e.png
+uploaded cocos-zyx/footprints/v4/chengdu/shrine-gate-visitors.dd12fdecafb4b928.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-shrine-gate-visitors.cc5858265f518c7a.png
+uploaded cocos-zyx/footprints/v4/chengdu/shop-browsers.b2106b3e987550fa.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-shop-browsers.bb7bf04baeda7938.png
+uploaded cocos-zyx/footprints/v4/chengdu/steamer-stall.666ed801df505d4a.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-steamer-stall.2ed0a20dbe754558.png
+uploaded cocos-zyx/footprints/v4/chengdu/street-link-walkers.695f5bb8f6652323.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-street-link-walkers.01e3257f09865934.png
+uploaded cocos-zyx/footprints/v4/chengdu/shrine-backpacker.7ad7354ef409e8f6.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-shrine-backpacker.4060d68769c1b180.png
+uploaded cocos-zyx/footprints/v4/chengdu/sugar-art-stall.435d2c90d860f7ab.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-sugar-art-stall.e5f11587cddb59a9.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-near-pair.ead90e535180efa7.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-near-pair.51167c77ddbfd2ba.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-middle-walkers.f0960f3b8cad7c76.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-middle-walkers.5b02b8c1dc2f385a.png
+uploaded cocos-zyx/footprints/v4/chengdu/jinli-west-walkers.e3c52489db92fb1e.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-jinli-west-walkers.b9f69e2c1769f168.png
+uploaded cocos-zyx/footprints/v4/chengdu/central-plaza-right.5c57c80dd28c31af.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-central-plaza-right.6b05bc285f980897.png
+uploaded cocos-zyx/footprints/v4/chengdu/dufu-bamboo.21c3bb9aa43f3cf3.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-dufu-bamboo.422c98e36f064e14.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-stage.9461609b33ebea42.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-stage.5391dbff25dd2ace.png
+uploaded cocos-zyx/footprints/v4/chengdu/heming-teahouse.b37cf1d36f5b29a0.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-heming-teahouse.fab77429dbd95b15.png
+uploaded cocos-zyx/footprints/v4/chengdu/dufu-cottage.122fd2339762e2bf.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-dufu-cottage.779df5692300ea25.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-lanterns.51e23a12d1d20ce4.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-lanterns.34ca6dfdcf50d7c8.png
+uploaded cocos-zyx/footprints/v4/chengdu/cottage-walkers.4ad25c11bb7412fc.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-cottage-walkers.3661683170b9354b.png
+uploaded cocos-zyx/footprints/v4/chengdu/shrine-near-couple.5ad269e31523d361.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-shrine-near-couple.6aa5114b095c36ec.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-performer.e660b2ed7ff27047.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-performer.f0050df519c518c5.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-tea-back.0cfafcdf30466e98.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-tea-back.0dcca981079fcf43.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-tea-left.1e480a13327215cf.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-tea-left.523ab9f3aaf0cd8f.png
+uploaded cocos-zyx/footprints/v4/chengdu/central-plaza-left.8af1b5a217b3e517.png
+uploaded cocos-zyx/footprints/v4/chengdu/opera-tea-right.93048339d9c769cc.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-opera-tea-right.45d9f3b5417fcfcf.png
+uploaded cocos-zyx/footprints/v4/chengdu/park-wayfinding.f99a99aceb59bb20.png
+uploaded cocos-zyx/footprints/v4/chengdu/west-plaza-walkers.82b31aadd286aae9.png
+uploaded cocos-zyx/footprints/v4/chengdu/mahjong-table.4eea0f2ddb83bda5.png
+uploaded cocos-zyx/footprints/v4/chengdu/window-mahjong-table.bb9389f84fbea28a.png
+uploaded cocos-zyx/footprints/v4/chengdu/east-plaza-walkers.35fb0ac6216ee4e5.png
+uploaded cocos-zyx/footprints/v4/chengdu/foreground-tea.ad0eef333c54cda8.png
+uploaded cocos-zyx/footprints/v4/chengdu/pink-city-tree.28eb092308b4790c.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window.d360ab31b45f37d4.jpg (55997 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/glass.f7493c6c91a6a676.jpg (4938 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/base-1.d13190281089b504.jpg (271184 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/rim-top.301beaa7aaa98b4a.png (38070 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/base-2.d295282c796c7fbc.jpg (212182 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/rim-bottom.dc35979c37d125d3.png (60263 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/anshun-bridge.e930cf84ae48cf56.png (141779 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/chunxi-sign.c5469f70f21f57dd.png (8913 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/ifs-panda.0bcbd9ef0aa31171.png (45926 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/left-tree.43cde4897e0cf4fa.png (254130 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/east-plaza-far.da3092763dbb4782.png (120762 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/wuhou-red-wall.3d337ae49ef3fe60.png (724828 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-wuhou-red-wall.17eb09728e74053e.png (75094 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-houses-left.42f4d81c15cdc48a.png (183695 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-houses-left.5d06acb5f582b812.png (21659 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/wuhou-plaque.a01390513ba7c5c5.png (193544 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-wuhou-plaque.a47179efad153f1f.png (8941 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-houses-right.1b88e2ca79838100.png (368032 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-houses-right.4cb62b33e0ef46e0.png (50070 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-plaque.7fd88973cb882aa6.png (51176 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-plaque.8bc26d7cea520acd.png (810 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shrine-lions.17ab541748ce8fd0.png (14485 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-distant-walkers.d5eaf1c527967f9d.png (8677 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/gateway-lanterns.e94dfd169770f9b8.png (15988 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shop-lanterns.7bf76d7c7abe1bb0.png (15212 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-shop-lanterns.93200da21bce57eb.png (623 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shrine-wall-visitors.466c5e60e9290f0e.png (5732 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shrine-gate-visitors.dd12fdecafb4b928.png (9411 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-shrine-gate-visitors.cc5858265f518c7a.png (1238 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shop-browsers.b2106b3e987550fa.png (11738 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-shop-browsers.bb7bf04baeda7938.png (1636 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/steamer-stall.666ed801df505d4a.png (49977 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-steamer-stall.2ed0a20dbe754558.png (15846 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/street-link-walkers.695f5bb8f6652323.png (12837 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-street-link-walkers.01e3257f09865934.png (7518 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shrine-backpacker.7ad7354ef409e8f6.png (9804 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-shrine-backpacker.4060d68769c1b180.png (6118 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/sugar-art-stall.435d2c90d860f7ab.png (34507 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-sugar-art-stall.e5f11587cddb59a9.png (17564 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-near-pair.ead90e535180efa7.png (18883 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-near-pair.51167c77ddbfd2ba.png (9145 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-middle-walkers.f0960f3b8cad7c76.png (16615 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-middle-walkers.5b02b8c1dc2f385a.png (9732 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/jinli-west-walkers.e3c52489db92fb1e.png (157379 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-jinli-west-walkers.b9f69e2c1769f168.png (13110 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/central-plaza-right.5c57c80dd28c31af.png (65569 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-central-plaza-right.6b05bc285f980897.png (37378 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/dufu-bamboo.21c3bb9aa43f3cf3.png (448702 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-dufu-bamboo.422c98e36f064e14.png (59190 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-stage.9461609b33ebea42.png (231231 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-stage.5391dbff25dd2ace.png (113288 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/heming-teahouse.b37cf1d36f5b29a0.png (32767 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-heming-teahouse.fab77429dbd95b15.png (17648 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/dufu-cottage.122fd2339762e2bf.png (256824 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-dufu-cottage.779df5692300ea25.png (14497 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-lanterns.51e23a12d1d20ce4.png (18002 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-lanterns.34ca6dfdcf50d7c8.png (12029 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/cottage-walkers.4ad25c11bb7412fc.png (29250 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-cottage-walkers.3661683170b9354b.png (17686 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/shrine-near-couple.5ad269e31523d361.png (13460 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-shrine-near-couple.6aa5114b095c36ec.png (8213 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-performer.e660b2ed7ff27047.png (39589 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-performer.f0050df519c518c5.png (21635 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-tea-back.0cfafcdf30466e98.png (106766 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-tea-back.0dcca981079fcf43.png (47004 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-tea-left.1e480a13327215cf.png (44522 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-tea-left.523ab9f3aaf0cd8f.png (23396 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/central-plaza-left.8af1b5a217b3e517.png (24853 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/opera-tea-right.93048339d9c769cc.png (19378 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-opera-tea-right.45d9f3b5417fcfcf.png (12381 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/park-wayfinding.f99a99aceb59bb20.png (30812 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/west-plaza-walkers.82b31aadd286aae9.png (99733 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/mahjong-table.4eea0f2ddb83bda5.png (161179 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/window-mahjong-table.bb9389f84fbea28a.png (24326 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/east-plaza-walkers.35fb0ac6216ee4e5.png (41916 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/foreground-tea.ad0eef333c54cda8.png (540529 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chengdu/pink-city-tree.28eb092308b4790c.png (115336 bytes, WeChat Referer)
+完成：77 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/chengdu/
+旧文件未删除。

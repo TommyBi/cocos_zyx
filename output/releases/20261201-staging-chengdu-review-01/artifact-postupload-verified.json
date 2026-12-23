@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261201-staging-chengdu-review-01/wechatgame-v2026.12.01.01",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261201-staging-chengdu-review-01/wechatgame-v2026.12.01.01.zip",
+  "archiveSha256": "08b196ed3a5c610877188f23bd2d7216d1eeba1248a0a90e0fc640456d734d4f",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "18739d73d0a04533bf781c11d3e0c12c4c6e183f66ef3f1fc84f04e0de4fd5e3",
+  "mainBytes": 2883165,
+  "mainBudgetRemainingBytes": 419,
+  "files": 117,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

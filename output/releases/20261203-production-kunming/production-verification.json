@@ -1,0 +1,171 @@
+{
+  "beforeRuntime": [
+    [
+      "/tcjstory-cocos-zyx-cocos_zyx_api-1",
+      "b4982a3b3e9177061f56e3b0e8a9e52f17464a6f210d2d04015c93f869cf70e7",
+      "sha256:d04d2a08fe2d27363609624f5b1919d541b3035285cada1c8c7f71f6d647ccfb"
+    ],
+    [
+      "/tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1",
+      "2f687efeae2b360646340ca2f9b7cc9e97097e29997f97bf3b47f2b770479121",
+      "sha256:03225f7dca9584d3a69e4ac87a992fa5d2adc6ba23ced64d51f83547d5072c51"
+    ],
+    [
+      "/tcjstory-dawn-gateway-1",
+      "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+      "sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17"
+    ]
+  ],
+  "afterRuntime": [
+    [
+      "/tcjstory-cocos-zyx-cocos_zyx_api-1",
+      "5ce74c79ee6f740014707b5617741c2aebb4eac49834e5c03a58b1062e5f2797",
+      "sha256:03225f7dca9584d3a69e4ac87a992fa5d2adc6ba23ced64d51f83547d5072c51"
+    ],
+    [
+      "/tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1",
+      "2f687efeae2b360646340ca2f9b7cc9e97097e29997f97bf3b47f2b770479121",
+      "sha256:03225f7dca9584d3a69e4ac87a992fa5d2adc6ba23ced64d51f83547d5072c51"
+    ],
+    [
+      "/tcjstory-dawn-gateway-1",
+      "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+      "sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17"
+    ]
+  ],
+  "releasedAt": "2026-12-03T07:40:24Z",
+  "switchSeconds": 5.5,
+  "backupDatabaseSha256": "765a5fd1d8a24841145f2ca49da79441c574e9cd87a41eeb9745a6db8bb4085e",
+  "backupImageSha256": "574c5b5036e0824096c580c12ff387759d585b9d38b0fa2a90c9e26044711c0f",
+  "dataAuditPassed": true,
+  "databaseIntegrity": "ok",
+  "schemaVersion": 15,
+  "rows": {
+    "footprint_city_passes": 0,
+    "footprint_journeys": 5,
+    "footprint_unlocks": 38,
+    "game_rounds": 1294,
+    "players": 350,
+    "release_resets": 2,
+    "reward_intents": 370,
+    "risk_admin_events": 0,
+    "risk_events": 47,
+    "risk_reviews": 0,
+    "round_checkpoints": 743,
+    "round_settlements": 1136,
+    "sqlite_sequence": 2,
+    "stamina_share_claims": 8,
+    "tool_inventory_refunds": 154,
+    "tool_transactions": 172
+  },
+  "apiVersion": 41,
+  "liveChecks": {
+    "apiHealthy": true,
+    "anonymousGameStatus": 401,
+    "anonymousFootprintsStatus": 401,
+    "gmRoutesNotFound": true,
+    "sharedDawnHealthy": true,
+    "stagingHealthy": true,
+    "publicOriginAssetsVerified": 6,
+    "localOriginAssetsVerified": 246
+  },
+  "copyCompatibility": {
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "openingSteps": [
+      {
+        "round": 5,
+        "steps": 15
+      },
+      {
+        "round": 6,
+        "steps": 10
+      }
+    ],
+    "checkpointResumeAndSettlement": true,
+    "startAndSettlementIdempotency": true,
+    "realV34Gameplay": {
+      "score": 2772,
+      "rows": 20,
+      "actions": 11,
+      "checkpointAndResume": true
+    },
+    "isolatedBackupCopy": true,
+    "duplicateChargedOnce": true
+  },
+  "footprintsPricing": [
+    {
+      "id": "chongqing",
+      "admission": 0,
+      "decorations": 48,
+      "decorationCost": 110,
+      "total": 110
+    },
+    {
+      "id": "chengdu",
+      "admission": 100,
+      "decorations": 43,
+      "decorationCost": 130,
+      "total": 230
+    },
+    {
+      "id": "kunming",
+      "admission": 100,
+      "decorations": 32,
+      "decorationCost": 130,
+      "total": 230
+    }
+  ],
+  "footprintsVideo": {
+    "videoIds": {
+      "chongqing": [
+        "bench-cat",
+        "bus-stop-sign",
+        "balcony-laundry",
+        "metro-wayfinding",
+        "restaurant-food-rack",
+        "shop-lantern-left",
+        "lantern-upper-right",
+        "lantern-lower-middle",
+        "lantern-lower-right",
+        "airplane"
+      ],
+      "chengdu": [
+        "opera-tea-back",
+        "park-wayfinding",
+        "opera-lanterns",
+        "west-plaza-walkers",
+        "shrine-gate-visitors",
+        "jinli-distant-walkers",
+        "shop-browsers",
+        "shrine-backpacker",
+        "pink-city-tree"
+      ],
+      "kunming": [
+        "winter-gulls",
+        "noodle-lamp",
+        "camellia",
+        "station-clock",
+        "uphill-walkers",
+        "cuihu-listener",
+        "noodle-stools"
+      ]
+    },
+    "receipts": {
+      "requiresCompletion": true,
+      "zeroBalanceUnlock": true,
+      "idempotent": true,
+      "oldClientSeesOwnership": true,
+      "originalQuoteForOldClient": 1,
+      "protocolSimulation": true
+    },
+    "existingFullOwnershipAfterUpgrade": true
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "releaseId": "20261203-production-footprints-video",
+  "image": "sha256:d04d2a08fe2d27363609624f5b1919d541b3035285cada1c8c7f71f6d647ccfb",
+  "imageRef": "cocos-zyx-production:20261203-production-footprints-video",
+  "promotedFrom": "20261203-staging-footprints-video-review-01",
+  "approvedReviewReleaseId": "20261203-staging-footprints-video-review-01",
+  "approvedClientVersion": "2026.12.03.01",
+  "reviewApprovedReportedByUser": true,
+  "reviewApprovalSource": "用户确认「过审了，发布到线上吧」",
+  "productionBackendMatchesApprovedReview": true,
+  "productionBackendReleasedAt": "2026-12-03T03:28:59Z",
+  "apiVersion": 41,
+  "rulesVersion": 34,
+  "schemaVersion": 15,
+  "runtimeNode": "v20.20.2",
+  "serverSourceTreeSha256": "8a88be97ba13999b6c332ddf6238c98fa2a86e0c11c11a6d6e8e78cbb210d7d8",
+  "clientSourceTreeSha256": "ede917f5b39438fa685cd209fa15e70c017d36d7054bfd40b09c9a0626bf51b2",
+  "container": "b4982a3b3e9177061f56e3b0e8a9e52f17464a6f210d2d04015c93f869cf70e7",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-production-20261203-production-footprints-video",
+  "backupDatabaseSha256": "275dbcc051926b2644fa1925e3a3656c0e513228898add7ecec30ca5430a27b9",
+  "backupImageSha256": "bc2dcd41b085279731fb1f734f2f6052b4f385603b921f1574aea9cea36b9e0f",
+  "previousReleaseId": "20261203-production-opening",
+  "previousImage": "sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d",
+  "rollbackImage": "cocos-zyx-production:20261203-production-opening",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261203-production-footprints-video",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261203-production-footprints-video/production-image.override.yml",
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "switchSeconds": 8.72,
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "runtimeSourceVerified": true,
+  "gmRoutesDisabled": true,
+  "footprintsCdnEnabled": true,
+  "productionConfigAndDataVolumePreserved": true,
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "databaseIntegrity": "ok",
+  "tablesPreserved": 16,
+  "playersUnchanged": 348,
+  "roundsUnchanged": 1290,
+  "preservedCheckpoints": 739,
+  "preservedSettlements": 1135,
+  "footprintsPricing": [
+    {
+      "id": "chongqing",
+      "admission": 0,
+      "decorations": 48,
+      "decorationCost": 110,
+      "total": 110
+    },
+    {
+      "id": "chengdu",
+      "admission": 100,
+      "decorations": 43,
+      "decorationCost": 130,
+      "total": 230
+    }
+  ],
+  "footprintsVideo": {
+    "videoIds": {
+      "chongqing": [
+        "bench-cat",
+        "bus-stop-sign",
+        "restaurant-food-rack",
+        "lantern-lower-right",
+        "airplane"
+      ],
+      "chengdu": [
+        "opera-tea-back",
+        "opera-lanterns",
+        "shrine-gate-visitors",
+        "shop-browsers",
+        "pink-city-tree"
+      ]
+    },
+    "receipts": {
+      "requiresCompletion": true,
+      "zeroBalanceUnlock": true,
+      "idempotent": true,
+      "oldClientSeesOwnership": true,
+      "originalQuoteForOldClient": 1,
+      "protocolSimulation": true
+    },
+    "existingFullOwnershipAfterUpgrade": true
+  },
+  "copyCompatibility": {
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "openingSteps": [
+      {
+        "round": 5,
+        "steps": 15
+      },
+      {
+        "round": 6,
+        "steps": 10
+      }
+    ],
+    "checkpointResumeAndSettlement": true,
+    "startAndSettlementIdempotency": true,
+    "realV34Gameplay": {
+      "score": 1660,
+      "rows": 13,
+      "actions": 11,
+      "checkpointAndResume": true
+    },
+    "isolatedBackupCopy": true,
+    "duplicateChargedOnce": true,
+    "existingCheckpointReplay": {
+      "checked": 12,
+      "returning": 8,
+      "openingCounts": {
+        "15": 12
+      },
+      "source": "read-only-production-backup"
+    }
+  },
+  "productionReadOnlyVerification": {
+    "apiHealthy": true,
+    "anonymousGameStatus": 401,
+    "anonymousFootprintsStatus": 401,
+    "gmRoutesNotFound": true,
+    "sharedDawnHealthy": true,
+    "stagingHealthy": true,
+    "publicOriginAssetsVerified": 4,
+    "localOriginAssetsVerified": 195,
+    "cdnAssetsSha256Verified": 144,
+    "writeOperationsPerformedOnUserAccounts": false
+  },
+  "stagingContainerUnchanged": "d27682a56365a5a4de212ec662b9bd025dd032826dbd3ac0aba304815bd059d5",
+  "gatewayContainerUnchanged": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "wechatUploadTaskId": "4809480313091538949",
+  "wechatArchiveSha256": "cdf8bf91cdfb8e6b3eedbda4c2f42d170c5845e774f3cbf0b23dff7e3a1cc7d3",
+  "requiresWeChatPublication": true,
+  "requiresProductionBackendUpgradeBeforePublication": false,
+  "frontendPublished": false,
+  "releaseEvidence": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-production-footprints-video"
+}

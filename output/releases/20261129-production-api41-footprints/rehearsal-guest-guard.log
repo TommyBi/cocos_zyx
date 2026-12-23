@@ -1,0 +1,7 @@
+AssertionError [ERR_ASSERTION]: /footprints/cities/chongqing WECHAT_LOGIN_REQUIRED
+
+401 !== 200
+
+    at request (/scripts/rehearsal.cjs:36:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async main (/scripts/rehearsal.cjs:42:16)

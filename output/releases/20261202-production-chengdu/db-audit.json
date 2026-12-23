@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "schemaVersion": 15,
+  "integrity": "ok",
+  "schemaSha256": "a387ba0d7954ebe7a36e6ffc739cddeea10840317c0858a4c802bbff2716e4b9",
+  "tables": {
+    "footprint_city_passes": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "footprint_journeys": {
+      "rows": 4,
+      "sha256": "b60e931fcbd1351f81f61cd0c1cdb0f8acd2de7b805dda78c56058b98c7f2ef0"
+    },
+    "footprint_unlocks": {
+      "rows": 33,
+      "sha256": "7ed6956d028925d49879191fea86043fc1909cdd88f9781c54c611acde46c565"
+    },
+    "game_rounds": {
+      "rows": 1210,
+      "sha256": "8e5476b848a9781f769f8b6244ce497891b4a5edfaac383ab22c56ddc261af4a"
+    },
+    "players": {
+      "rows": 343,
+      "sha256": "34bb1d4a7eba2e8bd010c3ef616f674054ea85996bcb0138ccacf7655d3074f8"
+    },
+    "release_resets": {
+      "rows": 2,
+      "sha256": "5c94116b831b32cce2104fec9f1b94f3511e22c6ad0413aa5af8019aa6057cdf"
+    },
+    "reward_intents": {
+      "rows": 362,
+      "sha256": "8fd6138e87da5edd347c3896084f65566a0095711f21c4979924743ce938b3e2"
+    },
+    "risk_admin_events": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "risk_events": {
+      "rows": 47,
+      "sha256": "3e318861752c47071132e925ce7724009b3148e502ccf5f09362c6cfd8680a08"
+    },
+    "risk_reviews": {
+      "rows": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "round_checkpoints": {
+      "rows": 659,
+      "sha256": "e7e72fc6cf4ff30059714e5fe1f4e82754288a52de9d4a76675a1eef118ba201"
+    },
+    "round_settlements": {
+      "rows": 1061,
+      "sha256": "f43c7c1ecc6575f2dfe4524982c987e3f188a943f6fe0256a7f0b0cae209e3b5"
+    },
+    "sqlite_sequence": {
+      "rows": 2,
+      "sha256": "b5d1515a53250db1a98831c39859ee5cf86b1efc939f1f50a03a6fed5a671175"
+    },
+    "stamina_share_claims": {
+      "rows": 8,
+      "sha256": "2dfdb8483dd7371a2482c6ad5e6caab86863218d3008cbb21c7b71ebf14bd082"
+    },
+    "tool_inventory_refunds": {
+      "rows": 154,
+      "sha256": "f58561618707961d4bb12cb4468d4af13e747c73c29729fb5e7b237a8a2116fa"
+    },
+    "tool_transactions": {
+      "rows": 172,
+      "sha256": "b3ea27565534a78476829d0149b1eb49bc23b00f1ef869cc6404d351055e3675"
+    }
+  }
+}

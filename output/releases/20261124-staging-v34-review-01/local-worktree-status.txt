@@ -1,0 +1,80 @@
+ M AGENTS.md
+ M assets/script/GameMainScene.ts
+ M assets/script/dataModule/BoardEngine.ts
+ M assets/script/dataModule/RoundReplay.ts
+ M assets/script/dataModule/ZyxGameModule.ts
+ M assets/script/gm/GmBubble.ts
+ M assets/script/gm/GmPanel.ts
+ M assets/script/manager/CloudService.ts
+ M assets/script/manager/PlatformAdapter.ts
+ M assets/script/manager/ShareReward.ts
+ M assets/script/manager/UIManager.ts
+ M assets/script/manager/WeChatFriends.ts
+ M assets/script/zyxGame/MoodArt.ts
+ M assets/script/zyxGame/ZyxGame.ts
+ M docs/CHANGELOG.md
+ M docs/agent-handoff-phase-a.md
+ M docs/release-policy.md
+ M output/current-production-release.json
+ M output/current-wechat-release.json
+ M package-lock.json
+ M package.json
+ M scripts/build-wechat.js
+ M scripts/prepare-wechat-build.js
+ M scripts/simulate-game-feel.js
+ M scripts/tests/board-engine.test.js
+ M scripts/tests/cloud-service.test.js
+ M scripts/tests/gm-isolation.test.js
+ M scripts/tests/lightning-rules.test.js
+ M scripts/tests/rescue-transition.test.js
+ M scripts/tests/reward-offer.test.js
+ M scripts/tests/wechat-friends.test.js
+ M scripts/tests/zyx-game-module.test.js
+ M scripts/upload-wechat.js
+ M server/src/boardEngine.js
+ M server/src/economyConfig.js
+ M server/src/gameEngine.js
+ M server/src/index.js
+ M server/src/replayBoardEngine.js
+ M server/src/replayWorker.js
+ M server/src/rewardSecurity.js
+ M server/src/roundProgress.js
+ M server/src/schema.js
+ M server/test/migration.test.js
+ M server/test/round-progress.test.js
+ M server/test/shop.test.js
+?? .cursor/
+?? docs/difficulty-v22.example.json
+?? docs/difficulty-v22.md
+?? docs/difficulty-v26-higher-peak.json
+?? docs/difficulty-v27-higher-peak.json
+?? docs/difficulty-v29-action-opening.json
+?? docs/difficulty-v30-score-wide.json
+?? docs/difficulty-v31-score-assistance.json
+?? docs/difficulty-v32-harder-peak.json
+?? docs/difficulty-v32-row-width.json
+?? docs/difficulty-v33-score-rise.json
+?? output/difficulty-v22/
+?? output/releases/20261120-production-api26/
+?? output/releases/20261120-production-api37/
+?? output/releases/20261120-staging-v22-review-01/
+?? output/releases/20261120-staging-v32-review-12/
+?? output/releases/20261121-production-api38-v33-clear-rounds/
+?? output/releases/20261121-production-elapsed/
+?? output/releases/20261121-production-routing-hotfix/
+?? output/releases/20261121-score-tier-v33/
+?? output/releases/20261121-staging-v32-review-13/
+?? output/releases/20261121-staging-v33-review-14/
+?? output/releases/20261121-wechat-v33-routing-05/
+?? output/releases/20261121-wechat-v33-routing-06/
+?? output/releases/20261124-staging-v34-review-01/
+?? output/score-merge-20261121/
+?? output/update-prompt-preview-20261121/
+?? scripts/preview/ad-intervals.css
+?? scripts/preview/ad-intervals.js
+?? scripts/tests/release-procedure.test.js
+?? scripts/verify-production-release.js
+?? scripts/verify-release-procedure.js
+?? scripts/verify-wechat-release.js
+?? server/src/difficultyConfig.js
+?? server/src/difficultyReport.js

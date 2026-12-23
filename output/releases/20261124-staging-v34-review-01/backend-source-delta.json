@@ -1,0 +1,9 @@
+[
+  "server/.dockerignore",
+  "server/Dockerfile",
+  "server/src/boardEngine.js",
+  "server/src/difficultyConfig.js",
+  "server/src/index.js",
+  "server/test/round-progress.test.js",
+  "server/test/shop.test.js"
+]

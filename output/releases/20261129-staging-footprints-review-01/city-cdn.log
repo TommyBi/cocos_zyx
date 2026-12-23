@@ -1,0 +1,140 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints
+
+uploaded cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg
+uploaded cocos-zyx/footprints/v4/chongqing/glass.67a1d0abb36c7d87.jpg
+uploaded cocos-zyx/footprints/v4/chongqing/base-1.7987600abc9191ce.jpg
+uploaded cocos-zyx/footprints/v4/chongqing/rim-top.1dfe2bb16d84f025.png
+uploaded cocos-zyx/footprints/v4/chongqing/base-2.1cf39ef972db68cc.jpg
+uploaded cocos-zyx/footprints/v4/chongqing/rim-bottom.adb209aacbfc7f89.png
+uploaded cocos-zyx/footprints/v4/chongqing/upper-branches.daf00fa15796d4b5.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-upper-branches.da2489c0875316ae.png
+uploaded cocos-zyx/footprints/v4/chongqing/airplane.9d9267c092377fe4.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-airplane.e518c2d41c5fc81c.png
+uploaded cocos-zyx/footprints/v4/chongqing/gondola.0fde9a9d6ca30b72.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-gondola.897f6a78137d4db5.png
+uploaded cocos-zyx/footprints/v4/chongqing/raffles.9fed3c6c209270d2.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-raffles.0d88b7d65942f226.png
+uploaded cocos-zyx/footprints/v4/chongqing/bridge.753c834122c376c9.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-bridge.dc2dd4c459af81b1.png
+uploaded cocos-zyx/footprints/v4/chongqing/ferry.56e5520f4542698d.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-ferry.b62c9621684b3a75.png
+uploaded cocos-zyx/footprints/v4/chongqing/cargo-boat.8ab201e221380d6b.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-cargo-boat.4dc673f2aef510cd.png
+uploaded cocos-zyx/footprints/v4/chongqing/dock.b4ace8584fcc4a38.png
+uploaded cocos-zyx/footprints/v4/chongqing/balcony-laundry.a236ea46564d8b69.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-balcony-laundry.c6ba5dc1f4c66ff7.png
+uploaded cocos-zyx/footprints/v4/chongqing/pink-wall-vines.5ebbaa8b8ad416aa.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-pink-wall-vines.830567903843e014.png
+uploaded cocos-zyx/footprints/v4/chongqing/steps-neighbours.7776f02a6349e571.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-steps-neighbours.87d2c932ea8b2375.png
+uploaded cocos-zyx/footprints/v4/chongqing/stairs-black-pants.45ea990838a6b25e.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-stairs-black-pants.23138e70ccfe6b2a.png
+uploaded cocos-zyx/footprints/v4/chongqing/livestreamer.0f5a846bb9cb94e7.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-livestreamer.d2fe188b280008ab.png
+uploaded cocos-zyx/footprints/v4/chongqing/stairs-blue-backpack.7e558fa6d653daf3.png
+uploaded cocos-zyx/footprints/v4/chongqing/window-stairs-blue-backpack.a163563cd2b1c50f.png
+uploaded cocos-zyx/footprints/v4/chongqing/metro-wayfinding.745f090be6606774.png
+uploaded cocos-zyx/footprints/v4/chongqing/roof-cats.b673b363104f334b.png
+uploaded cocos-zyx/footprints/v4/chongqing/shop-lantern-left.33c536e520f8ce98.png
+uploaded cocos-zyx/footprints/v4/chongqing/lantern-upper-middle.6e6861dc7d29242d.png
+uploaded cocos-zyx/footprints/v4/chongqing/lantern-upper-right.2754eef2d26ae8f2.png
+uploaded cocos-zyx/footprints/v4/chongqing/upper-table-left.f6c98d4730b39937.png
+uploaded cocos-zyx/footprints/v4/chongqing/upper-table-middle.6621d4947cb1c49d.png
+uploaded cocos-zyx/footprints/v4/chongqing/upper-table-right.8b4aac3eb2325003.png
+uploaded cocos-zyx/footprints/v4/chongqing/restaurant-sign.7fab2f8390d3397f.png
+uploaded cocos-zyx/footprints/v4/chongqing/restaurant-side-sign.08098f0dfd48f49c.png
+uploaded cocos-zyx/footprints/v4/chongqing/shop-lantern-right.20c31b4e64991384.png
+uploaded cocos-zyx/footprints/v4/chongqing/lantern-lower-middle.0ec4b5ccbd2a28e1.png
+uploaded cocos-zyx/footprints/v4/chongqing/lantern-lower-right.2b3111c094c49556.png
+uploaded cocos-zyx/footprints/v4/chongqing/hotpot-table.e70a69cddb72808b.png
+uploaded cocos-zyx/footprints/v4/chongqing/ground-table-middle.62f23040fd973bd8.png
+uploaded cocos-zyx/footprints/v4/chongqing/skewer-table.16acc42a651ea84e.png
+uploaded cocos-zyx/footprints/v4/chongqing/restaurant-food-rack.fe86a38e54f01e9e.png
+uploaded cocos-zyx/footprints/v4/chongqing/flowers-shop.ee92e7d89308e349.png
+uploaded cocos-zyx/footprints/v4/chongqing/double-decker.d35ebaab9068b1ed.png
+uploaded cocos-zyx/footprints/v4/chongqing/distant-walk.e3ed95229b1caca9.png
+uploaded cocos-zyx/footprints/v4/chongqing/evening-neighbours.2c891559cbd07be3.png
+uploaded cocos-zyx/footprints/v4/chongqing/teal-car.58a8b248d3e30c01.png
+uploaded cocos-zyx/footprints/v4/chongqing/left-couple.c13826de885892c8.png
+uploaded cocos-zyx/footprints/v4/chongqing/office-walker.69c41e8b56a2ec39.png
+uploaded cocos-zyx/footprints/v4/chongqing/motor-scooter.28d4f82694f70862.png
+uploaded cocos-zyx/footprints/v4/chongqing/headphone-cyclist.795fc2e2b8cf62b2.png
+uploaded cocos-zyx/footprints/v4/chongqing/yellow-taxi.ae54ab8bcb2cb9c2.png
+uploaded cocos-zyx/footprints/v4/chongqing/bus-stop-sign.059fc8738706646a.png
+uploaded cocos-zyx/footprints/v4/chongqing/bus-stop.80352011c9765d16.png
+uploaded cocos-zyx/footprints/v4/chongqing/stroller-family.264ac89421e4ef40.png
+uploaded cocos-zyx/footprints/v4/chongqing/photographers.36adf63b62228981.png
+uploaded cocos-zyx/footprints/v4/chongqing/bench-cat.d11e72d43ddf6c6a.png
+uploaded cocos-zyx/footprints/v4/chongqing/flowers-right.342d21eee8bb8a8b.png
+uploaded cocos-zyx/footprints/v4/chongqing/school-friends.5c68f19cc98e9339.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg (68450 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/glass.67a1d0abb36c7d87.jpg (4872 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-1.7987600abc9191ce.jpg (547346 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-top.1dfe2bb16d84f025.png (100888 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-2.1cf39ef972db68cc.jpg (475821 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-bottom.adb209aacbfc7f89.png (103384 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/upper-branches.daf00fa15796d4b5.png (1277743 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-upper-branches.da2489c0875316ae.png (6793 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/airplane.9d9267c092377fe4.png (20902 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-airplane.e518c2d41c5fc81c.png (2876 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/gondola.0fde9a9d6ca30b72.png (59169 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-gondola.897f6a78137d4db5.png (11819 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/raffles.9fed3c6c209270d2.png (227921 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-raffles.0d88b7d65942f226.png (40690 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/bridge.753c834122c376c9.png (169348 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-bridge.dc2dd4c459af81b1.png (31420 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/ferry.56e5520f4542698d.png (87462 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-ferry.b62c9621684b3a75.png (12740 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/cargo-boat.8ab201e221380d6b.png (58903 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-cargo-boat.4dc673f2aef510cd.png (12066 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/dock.b4ace8584fcc4a38.png (125738 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/balcony-laundry.a236ea46564d8b69.png (38095 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-balcony-laundry.c6ba5dc1f4c66ff7.png (1676 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/pink-wall-vines.5ebbaa8b8ad416aa.png (151519 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-pink-wall-vines.830567903843e014.png (10720 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/steps-neighbours.7776f02a6349e571.png (23244 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-steps-neighbours.87d2c932ea8b2375.png (5681 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/stairs-black-pants.45ea990838a6b25e.png (23146 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-stairs-black-pants.23138e70ccfe6b2a.png (5542 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/livestreamer.0f5a846bb9cb94e7.png (48903 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-livestreamer.d2fe188b280008ab.png (9108 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/stairs-blue-backpack.7e558fa6d653daf3.png (31332 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window-stairs-blue-backpack.a163563cd2b1c50f.png (3867 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/metro-wayfinding.745f090be6606774.png (19789 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/roof-cats.b673b363104f334b.png (24413 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/shop-lantern-left.33c536e520f8ce98.png (12060 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/lantern-upper-middle.6e6861dc7d29242d.png (11901 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/lantern-upper-right.2754eef2d26ae8f2.png (8625 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/upper-table-left.f6c98d4730b39937.png (41338 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/upper-table-middle.6621d4947cb1c49d.png (43854 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/upper-table-right.8b4aac3eb2325003.png (38941 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/restaurant-sign.7fab2f8390d3397f.png (68506 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/restaurant-side-sign.08098f0dfd48f49c.png (49744 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/shop-lantern-right.20c31b4e64991384.png (17913 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/lantern-lower-middle.0ec4b5ccbd2a28e1.png (12195 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/lantern-lower-right.2b3111c094c49556.png (14164 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/hotpot-table.e70a69cddb72808b.png (92616 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/ground-table-middle.62f23040fd973bd8.png (61024 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/skewer-table.16acc42a651ea84e.png (72405 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/restaurant-food-rack.fe86a38e54f01e9e.png (28301 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/flowers-shop.ee92e7d89308e349.png (25890 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/double-decker.d35ebaab9068b1ed.png (55992 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/distant-walk.e3ed95229b1caca9.png (20066 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/evening-neighbours.2c891559cbd07be3.png (31013 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/teal-car.58a8b248d3e30c01.png (47180 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/left-couple.c13826de885892c8.png (71253 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/office-walker.69c41e8b56a2ec39.png (86973 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/motor-scooter.28d4f82694f70862.png (70583 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/headphone-cyclist.795fc2e2b8cf62b2.png (56533 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/yellow-taxi.ae54ab8bcb2cb9c2.png (321999 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/bus-stop-sign.059fc8738706646a.png (21638 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/bus-stop.80352011c9765d16.png (105975 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/stroller-family.264ac89421e4ef40.png (45762 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/photographers.36adf63b62228981.png (68038 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/bench-cat.d11e72d43ddf6c6a.png (14440 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/flowers-right.342d21eee8bb8a8b.png (117092 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/school-friends.5c68f19cc98e9339.png (158158 bytes, WeChat Referer)
+完成：67 个文件已上传到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/
+旧文件未删除。

@@ -1,0 +1,31 @@
+[summer-compiler] forkProcess [2026-11-20 17:57:12.800]
+serialize mini-weixin
+[summer-compiler] forkProcess serialize [2026-11-20 17:57:13.771]
+[summer-compiler] forkProcess start [2026-11-20 17:57:13.771]
+[summer-compiler] forkProcess done [2026-11-20 17:57:13.969]
+child process stderr: [BABEL] Note: The code generator has deoptimised the styling of /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v32-review-12/wechatgame-v2026.11.20.12/cocos/cocos2d-js-min.js as it exceeds the max of 500KB.
+
+child process stdout: getCodeFiles: count: 15, cost: 6495ms.
+
+[info] useCOS parameter:  undefined
+[info] upload zip buffer size:  6875642
+[info] upload by COS:  true
+[info] [upload by cos multi version] rawSize: 6875642
+[info] [upload by cos multi version] get upload info succcessfuly
+[info] nonce, nonce size:  {"type":"Buffer","data":[97,123,128,14,172,137,183,105,221,228,172,130]} 12
+[info] tag, tag size:  {"type":"Buffer","data":[248,150,91,223,40,3,35,62,195,62,131,210,13,156,15,153]} 16
+[info] encrypted file size in bytes:  6875642
+[log] [upload by cos multi version] percent: 0% loaded: 0bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 28% loaded: 1966080bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 42% loaded: 2949120bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 61% loaded: 4194304bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 73% loaded: 5046272bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 76% loaded: 5242880bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 93% loaded: 6422528bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6875671bytes total: 6875671bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6875671bytes total: 6875671bytes
+[info] [upload by cos multi version] request url: https://servicewechat.com/wxa/ci/upload?codeprotect=0&type=miniGame&appid=wxdc39c78bfd045896&version=2026.11.20.12&desc=V32%20%E9%9A%BE%E5%BA%A6%E6%A2%AF%E5%BA%A6%E4%B8%8E%E9%81%93%E5%85%B7%E6%95%91%E5%9C%BA%E4%BC%98%E5%8C%96%EF%BC%8CStaging%20%E6%8F%90%E5%AE%A1%E5%80%99%E9%80%89&robot=1&debugLaunchInfo=%7B%22scene%22%3A1011%7D&task_id=4791176452224466952&new_hash=0dd5e60359b1f536b3d3e3c608cf4f6b&upload_cos_cost_time=9177&str_stored_size=6875671&async_ver=2
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...

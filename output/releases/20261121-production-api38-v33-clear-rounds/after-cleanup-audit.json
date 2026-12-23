@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 13,
+  "integrity": "ok",
+  "players": 165,
+  "playersSha256": "372aea0621ec25163d143c7d7c1b40e092e756eadf774c8af4e554787b5e022a",
+  "highestSingleGameScore": 28660,
+  "moodBeanBalanceTotal": 675,
+  "totalMoodBeans": 717,
+  "experienceTotal": 14533,
+  "roundsByStatus": {
+    "abandoned": 3,
+    "settled": 548
+  },
+  "activeRounds": 0,
+  "checkpoints": 0,
+  "activeToolTransactions": 0,
+  "activeRewardIntents": 0,
+  "settlements": 548,
+  "settlementsSha256": "553d76dea81ab92ad615e1710c5779cd228fb8a6a0a1fe0161cd095902beadb4",
+  "nonActiveRoundsSha256": "74540a40327627b33dddd34e7c7793747f3f1d2e2b69f33b3a3a5956982d136b",
+  "staminaShareClaims": 8,
+  "staminaShareClaimsSha256": "78ee52fde64faee68170432aa7bb318bc4124658a1cdca50daedf083a99f1502",
+  "riskEventsSha256": "75bebdd636882b6da3e7022a11785a32a1e182fddc576fb61d82e563cf1cbe5f",
+  "clearGenerationApplied": true
+}

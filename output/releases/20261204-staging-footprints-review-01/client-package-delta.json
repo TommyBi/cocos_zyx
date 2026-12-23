@@ -1,0 +1,19 @@
+[
+  "assets/bundles/effects/spine.meta",
+  "assets/bundles/effects/spine/get_1.atlas",
+  "assets/bundles/effects/spine/get_1.atlas.meta",
+  "assets/bundles/effects/spine/get_1.json",
+  "assets/bundles/effects/spine/get_1.json.meta",
+  "assets/bundles/effects/spine/get_1.png",
+  "assets/bundles/effects/spine/get_1.png.meta",
+  "assets/bundles/game/spine.meta",
+  "assets/bundles/game/spine/get_1.atlas",
+  "assets/bundles/game/spine/get_1.atlas.meta",
+  "assets/bundles/game/spine/get_1.json",
+  "assets/bundles/game/spine/get_1.json.meta",
+  "assets/bundles/game/spine/get_1.png",
+  "assets/bundles/game/spine/get_1.png.meta",
+  "assets/script/manager/AssetLoader.ts",
+  "assets/script/zyxGame/ZyxGame.ts",
+  "scripts/validate-assets.js"
+]

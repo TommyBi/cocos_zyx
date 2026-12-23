@@ -1,0 +1,260 @@
+---
+pid: 83712
+cwd: "/Users/liuyang/Documents/private/cocos_zyx"
+command: "cd /Users/liuyang/Documents/private/cocos_zyx && npm run build:web"
+started_at: 2026-11-21T04:47:35.264Z
+---
+
+> build:web
+> node scripts/clean-build.js web-mobile && npm run validate:assets && env -u ELECTRON_RUN_AS_NODE /Applications/Cocos/Creator/2.4.13/CocosCreator.app/Contents/MacOS/CocosCreator --path . --build "platform=web-mobile;debug=true;md5Cache=false" --nologin --force
+
+Cleaned generated build: build/web-mobile
+
+> validate:assets
+> node scripts/validate-assets.js
+
+Source asset architecture OK: game in main package, home subpackage, music on CDN; max texture 2048.
+(node:83778) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+(Use `CocosCreator --trace-warnings ...` to show where the warning was created)
+===== Initializing Editor =====
+arguments: 
+  --path
+  .
+  --build
+  platform=web-mobile;debug=true;md5Cache=false
+  --nologin
+  --force
+
+[83778] protocol editor-framework registered
+[83778] protocol app registered
+[83778] protocol theme registered
+[83778] protocol packages registered
+[83778] Load ~/.CocosCreator/settings.json
+[83778] protocol uuid registerred
+[83778] protocol db registerred
+[83778] protocol thumbnail registerred
+[83778] Initializing Asset Database
+[83778] checking language setting...
+[83778] Language: zh
+[83778] protocol unpack registerred
+[83778] protocol disable-commonjs registerred
+Load profile failed: local://settings.json
+Load profile failed: local://settings.json
+Load profile failed: local://settings.json
+[83778] connected!
+[83778] Check project /Users/liuyang/Documents/private/cocos_zyx
+[83778] Initializing project /Users/liuyang/Documents/private/cocos_zyx
+[83778] adapters loaded
+[83778] asset-db-debugger loaded
+[83778] fb-audience-network loaded
+[83778] fb-live-stream loaded
+[83778] google-play-instant loaded
+[83778] jsb-adapter loaded
+[83778] package-manager loaded
+[83778] runtime-adapters loaded
+[83778] runtime-dev-tools loaded
+[83778] ui-kit-preview-extra loaded
+[83778] ui-kit-preview loaded
+[83778] alipay-minigame loaded
+[83778] assets loaded
+[83778] baidugame-opendata loaded
+[83778] baidugame loaded
+[83778] builder loaded
+[83778] bytedance-opendata loaded
+[83778] bytedance loaded
+[83778] channel-upload-tools loaded
+[83778] cloud-function loaded
+Cocos Service Version 0.6.9
+[83778] cocos-services loaded
+[83778] console loaded
+[83778] curve-editor loaded
+[83778] fb-instant-games loaded
+[83778] game-window loaded
+[83778] google-instant-games loaded
+[83778] hierarchy loaded
+[83778] huawei-agc loaded
+[83778] huawei-runtime loaded
+[83778] inspector loaded
+[83778] cpk-publish loaded
+[83778] keystore loaded
+[83778] link-sure-runtime loaded
+[83778] node-library loaded
+[83778] open-recent-items loaded
+[83778] openharmony loaded
+[83778] oppo-runtime loaded
+[83778] package-asset loaded
+[83778] preferences loaded
+[83778] project-importer loaded
+[83778] project-settings loaded
+[83778] qtt-runtime loaded
+[83778] scene loaded
+[83778] simulator-debugger loaded
+[83778] sprite-editor loaded
+[83778] store loaded
+[83778] taobao-creativeapp loaded
+[83778] taobao-minigame loaded
+[83778] timeline loaded
+[83778] vivo-runtime loaded
+[83778] wechatgame-opendata loaded
+[83778] wechatgame loaded
+[83778] xiaomi-runtime loaded
+[83778] im-plugin loaded
+(node:83778) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+[83778] Initializing Cocos2d
+[83778] Initializing engine extends
+build jsb-adapter: 2.631ms
+[83778] Cocos Service load base data!
+Parse [/Users/liuyang/Documents/private/cocos_zyx/temp/quick-scripts/src/__qc_index__.js]: walk 40  files.
+Parse [/Users/liuyang/Documents/private/cocos_zyx/temp/quick-scripts/src/__qc_index__.js]: 367.61ms
+Generate QUICK_COMPILE_BUNDLE: 6.574ms
+QuickCompiler compileFinished: 7.243ms
+QuickCompiler rebuild finished: 387.928ms
+Init project script: 519.133ms
+Start to build platform [web-mobile]
+[83778] Start building with options : {
+  "title": "烦恼排排消",
+  "packageName": "org.cocos2d.demo",
+  "startScene": "6864309e-a883-4fbb-af0b-296d2279eef3",
+  "excludeScenes": [],
+  "orientation": {
+    "landscapeRight": false,
+    "landscapeLeft": false,
+    "portrait": true,
+    "upsideDown": true
+  },
+  "webOrientation": "auto",
+  "inlineSpriteFrames": false,
+  "inlineSpriteFrames_native": true,
+  "mainCompressionType": "default",
+  "mainIsRemote": false,
+  "optimizeHotUpdate": false,
+  "md5Cache": false,
+  "encryptJs": true,
+  "xxteaKey": "18a3da4d-dc1b-32",
+  "zipCompressJs": true,
+  "fb-instant-games": {},
+  "android": {
+    "packageName": "org.ball.com",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "ios": {
+    "packageName": "org.ball.com",
+    "REMOTE_SERVER_ROOT": "",
+    "ios_enable_jit": true
+  },
+  "mac": {
+    "packageName": "org.cocos2d.chip",
+    "REMOTE_SERVER_ROOT": "",
+    "width": 750,
+    "height": 1334
+  },
+  "win32": {
+    "REMOTE_SERVER_ROOT": "",
+    "width": 1280,
+    "height": 720
+  },
+  "android-instant": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "pathPattern": "",
+    "scheme": "https",
+    "host": "",
+    "skipRecord": false,
+    "recordPath": ""
+  },
+  "appBundle": false,
+  "agreements": {},
+  "includeAnySDK": false,
+  "openharmony": {
+    "packageName": "com.cocos.openharmony",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "platform": "web-mobile",
+  "actualPlatform": "web-mobile",
+  "template": "default",
+  "buildPath": "/Users/liuyang/Documents/private/cocos_zyx/build",
+  "debug": true,
+  "sourceMaps": false,
+  "embedWebDebugger": false,
+  "previewWidth": "1280",
+  "previewHeight": "720",
+  "useDebugKeystore": true,
+  "apiLevel": "",
+  "appABIs": [
+    "armeabi-v7a",
+    "arm64-v8a"
+  ],
+  "vsVersion": "auto",
+  "buildScriptsOnly": false,
+  "dest": "/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile",
+  "excludedModules": [
+    "DragonBones",
+    "MotionStreak",
+    "Native Socket",
+    "PageView",
+    "PageViewIndicator",
+    "ParticleSystem",
+    "TiledMap",
+    "3D",
+    "3D Primitive",
+    "3D Physics/cannon.js",
+    "3D Physics/Builtin",
+    "3D Particle"
+  ],
+  "autoCompile": false,
+  "scenes": [
+    "6864309e-a883-4fbb-af0b-296d2279eef3"
+  ],
+  "project": "/Users/liuyang/Documents/private/cocos_zyx",
+  "projectName": "烦恼排排消",
+  "debugBuildWorker": false
+}
+Builder: do custom process [build-start]
+[83778] Building /Users/liuyang/Documents/private/cocos_zyx
+[83778] Destination /Users/liuyang/Documents/private/cocos_zyx/build/web-mobile
+[83778] Start spawn build-worker
+(node:84607) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `CocosCreator Helper (Renderer) --trace-deprecation ...` to show where the warning was created)
+[83778] Finish spawn build-worker
+[83778] Delete /Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/**/*
+[83778] Compiling /Users/liuyang/Documents/private/cocos_zyx
+(node:84623) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `CocosCreator Helper (Renderer) --trace-deprecation ...` to show where the warning was created)
+[83778] Start init build-worker
+[83778] Finish init build-worker
+[83778] Start build-assets in worker
+[83778] 
+--- build-asset: {"root":"db://internal/resources","name":"internal","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/internal","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/internal","priority":11,"scenes":[],"compressionType":"merge_all_json"}
+
+[83778] 
+--- build-asset: {"root":"db://assets/bundles/game","name":"game","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/game","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/game","priority":7,"scenes":[],"compressionType":"default"}
+
+[83778] 
+--- build-asset: {"root":null,"priority":7,"dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/main","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/main","name":"main","scenes":["6864309e-a883-4fbb-af0b-296d2279eef3"],"compressionType":"default","optimizeHotUpdate":false,"inlineSpriteFrames":false,"isRemote":false}
+
+[83778] 
+--- build-asset: {"root":"db://assets/bundles/home","name":"home","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/home","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/home","priority":6,"scenes":[],"compressionType":"default"}
+
+[83778] 
+--- build-asset: {"root":"db://assets/bundles/effects","name":"effects","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/effects","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/effects","priority":5,"scenes":[],"compressionType":"default"}
+
+[83778] 
+--- build-asset: {"root":"db://assets/bundles/music","name":"music","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/music","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/assets/music","priority":5,"scenes":[],"compressionType":"default"}
+
+[83778] Finish build-assets in worker
+[83778] Start building plugin scripts
+start gulpping /Users/liuyang/Documents/private/cocos_zyx/assets/plugin/RenderQuality.js to /Users/liuyang/Documents/private/cocos_zyx/build/web-mobile/src/assets/plugin
+finish gulpping /Users/liuyang/Documents/private/cocos_zyx/assets/plugin/RenderQuality.js
+[83778] Finish building plugin scripts
+[83778] Generating main.js from /Applications/Cocos/Creator/2.4.13/CocosCreator.app/Contents/Resources/static/build-templates/shares/main.js
+[83778] Generating html from /Applications/Cocos/Creator/2.4.13/CocosCreator.app/Contents/Resources/static/build-templates/web-mobile/template-dev/index.html
+Builder: do custom process [before-change-files]
+关闭 worker
+Builder: do custom process [build-finished]
+[83778] Built to "/Users/liuyang/Documents/private/cocos_zyx/build/web-mobile" successfully
+
+---
+exit_code: 0
+elapsed_ms: 10023
+ended_at: 2026-11-21T04:47:45.286Z
+---

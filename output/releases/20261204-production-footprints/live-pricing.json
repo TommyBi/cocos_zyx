@@ -1,0 +1,23 @@
+[
+  {
+    "id": "chongqing",
+    "admission": 0,
+    "decorations": 48,
+    "decorationCost": 110,
+    "total": 110
+  },
+  {
+    "id": "chengdu",
+    "admission": 50,
+    "decorations": 43,
+    "decorationCost": 130,
+    "total": 180
+  },
+  {
+    "id": "kunming",
+    "admission": 50,
+    "decorations": 32,
+    "decorationCost": 130,
+    "total": 180
+  }
+]

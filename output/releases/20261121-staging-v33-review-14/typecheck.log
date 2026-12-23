@@ -1,0 +1,12 @@
+---
+pid: 83673
+cwd: "/Users/liuyang/Documents/private/cocos_zyx"
+command: "cd /Users/liuyang/Documents/private/cocos_zyx && npx --yes -p typescript@4.9.5 tsc --noEmit --skipLibCheck"
+started_at: 2026-11-21T04:47:34.993Z
+---
+
+---
+exit_code: 0
+elapsed_ms: 3514
+ended_at: 2026-11-21T04:47:38.505Z
+---

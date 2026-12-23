@@ -1,0 +1,54 @@
+{
+  "rawLocalTree": "Only manifest-referenced assets for all three v4 cities and backwards-compatible Chongqing static-v2; all release server source, tests, fixtures and matching profiles",
+  "cities": {
+    "chongqing-static-v2": {
+      "manifestSha256": "37491121ee7c5e49255dd86a86b6167c561330b0923acc96b1aee8c0cd880634",
+      "assets": 51,
+      "bytes": 13838576,
+      "unreferencedFilesSkipped": 0
+    },
+    "v4/chengdu": {
+      "manifestSha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+      "assets": 77,
+      "bytes": 6084857,
+      "unreferencedFilesSkipped": 726
+    },
+    "v4/chongqing": {
+      "manifestSha256": "02c29782dd6cb281b2d3bff84aa3b854725eef8458ebab33688555d7b161b79b",
+      "assets": 67,
+      "bytes": 5735558,
+      "unreferencedFilesSkipped": 19
+    },
+    "v4/kunming": {
+      "manifestSha256": "d19420daad10b1722376d68e1589bd98fab91c50c43e2325499c558c0dadf3d0",
+      "assets": 51,
+      "bytes": 3008733,
+      "unreferencedFilesSkipped": 0
+    }
+  },
+  "addedFiles": [
+    "server/Dockerfile",
+    "server/docker-compose.staging.yml",
+    "server/src/footprints-content/catalog.json",
+    "server/src/footprints-content/chengdu.json",
+    "server/src/footprints-content/chongqing.json",
+    "server/src/footprints-content/kunming.json",
+    "server/src/footprints-release.js",
+    "server/test/footprints-release.test.js"
+  ],
+  "changedFiles": [
+    "server/src/databaseAudit.js",
+    "server/src/footprints-cities.js",
+    "server/src/footprints-pricing.json",
+    "server/src/footprints.js",
+    "server/src/index.js",
+    "server/src/schema.js",
+    "server/test/bean-leaderboard.test.js",
+    "server/test/footprints-city-reset.test.js",
+    "server/test/footprints-city.test.js",
+    "server/test/migration.test.js"
+  ],
+  "excludedFromPrevious": [],
+  "oldSourceTreeSha256": "4809267de934f194acc8e8560adcd39a43faea7b2645b6d1ced8c4c87bece0c7",
+  "sourceTreeSha256": "e68cc5c0fce993025619e8741dec1833b069dc27e9d7237a82a07502a0944161"
+}

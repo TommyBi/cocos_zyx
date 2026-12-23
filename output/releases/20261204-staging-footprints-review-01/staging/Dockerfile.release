@@ -1,0 +1,3 @@
+FROM cocos-zyx-staging:20261203-staging-kunming-review-02
+COPY server/src /app/src
+ENV FOOTPRINTS_CONTENT_DIR=/app/data/footprints-content

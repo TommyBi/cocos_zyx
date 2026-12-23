@@ -1,0 +1,28 @@
+{
+  "added": [
+    "server/src/difficultyConfig.js",
+    "server/src/difficultyReport.js"
+  ],
+  "removed": [],
+  "changed": [
+    "assets/script/GameMainScene.ts",
+    "assets/script/dataModule/BoardEngine.ts",
+    "assets/script/dataModule/RoundReplay.ts",
+    "assets/script/dataModule/ZyxGameModule.ts",
+    "assets/script/manager/CloudService.ts",
+    "scripts/simulate-game-feel.js",
+    "scripts/tests/board-engine.test.js",
+    "scripts/tests/cloud-service.test.js",
+    "scripts/tests/zyx-game-module.test.js",
+    "server/src/boardEngine.js",
+    "server/src/gameEngine.js",
+    "server/src/index.js",
+    "server/src/replayBoardEngine.js",
+    "server/src/replayWorker.js",
+    "server/src/roundProgress.js",
+    "server/src/schema.js",
+    "server/test/migration.test.js",
+    "server/test/round-progress.test.js",
+    "server/test/shop.test.js"
+  ]
+}

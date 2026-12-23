@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-footprints-video-review-01/wechatgame-v2026.12.03.01",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-footprints-video-review-01/wechatgame-v2026.12.03.01.zip",
+  "archiveSha256": "cdf8bf91cdfb8e6b3eedbda4c2f42d170c5845e774f3cbf0b23dff7e3a1cc7d3",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "0d28544a7962c0632299117306013fce43fdfc21155c84873bd679a5dad44025",
+  "mainBytes": 2883431,
+  "mainBudgetRemainingBytes": 153,
+  "files": 117,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

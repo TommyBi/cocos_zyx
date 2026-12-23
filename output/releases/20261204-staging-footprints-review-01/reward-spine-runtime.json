@@ -1,0 +1,8 @@
+{
+  "bundle": "effects",
+  "animations": [
+    "action",
+    "action2"
+  ],
+  "played": "action2"
+}

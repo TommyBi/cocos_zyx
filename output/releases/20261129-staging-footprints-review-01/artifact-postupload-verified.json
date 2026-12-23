@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261129-staging-footprints-review-01/wechatgame-v2026.11.29.01",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261129-staging-footprints-review-01/wechatgame-v2026.11.29.01.zip",
+  "archiveSha256": "30a2e0d4f1d9d1c4e210b8d77c9a5008db704cd23821342dda06eb848f972c35",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "970d80c9bb2bdf3173d5191d51a6d2eb5d880294bcf1f370c1f239fbc21d36f0",
+  "mainBytes": 2882848,
+  "mainBudgetRemainingBytes": 736,
+  "files": 117,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

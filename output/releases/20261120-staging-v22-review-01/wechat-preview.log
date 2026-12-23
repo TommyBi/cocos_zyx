@@ -1,0 +1,30 @@
+[summer-compiler] forkProcess [2026-11-20 11:14:13.834]
+serialize mini-weixin
+[summer-compiler] forkProcess serialize [2026-11-20 11:14:14.965]
+[summer-compiler] forkProcess start [2026-11-20 11:14:14.965]
+[summer-compiler] forkProcess done [2026-11-20 11:14:15.190]
+child process stderr: [BABEL] Note: The code generator has deoptimised the styling of /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v22-review-01/wechatgame-v2026.11.20.01/cocos/cocos2d-js-min.js as it exceeds the max of 500KB.
+
+child process stdout: getCodeFiles: count: 15, cost: 6570ms.
+
+[info] useCOS parameter:  undefined
+[info] upload zip buffer size:  6867467
+[info] upload by COS:  true
+[info] [upload by cos multi version] rawSize: 6867467
+[info] [upload by cos multi version] get upload info succcessfuly
+[info] nonce, nonce size:  {"type":"Buffer","data":[174,118,194,191,166,219,156,60,137,60,166,239]} 12
+[info] tag, tag size:  {"type":"Buffer","data":[193,28,124,201,163,146,58,224,18,198,189,106,106,227,138,233]} 16
+[info] encrypted file size in bytes:  6867467
+[log] [upload by cos multi version] percent: 0% loaded: 0bytes total: 6867496bytes
+[log] [upload by cos multi version] percent: 35% loaded: 2424832bytes total: 6867496bytes
+[log] [upload by cos multi version] percent: 66% loaded: 4587520bytes total: 6867496bytes
+[log] [upload by cos multi version] percent: 83% loaded: 5701632bytes total: 6867496bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6867496bytes total: 6867496bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6867496bytes total: 6867496bytes
+[info] [upload by cos multi version] request url: https://servicewechat.com/wxa/ci/testSourceURL?codeprotect=0&type=miniGame&appid=wxdc39c78bfd045896&version=0.0.1&desc=V22%20Staging%20%E6%8F%90%E5%AE%A1%E9%A2%84%E8%A7%88&robot=1&debugLaunchInfo=%7B%22scene%22%3A1011%7D&task_id=4790770799710453762&new_hash=6f86e023bea92a3f3825f248931784c7&upload_cos_cost_time=5767&str_stored_size=6867496&async_ver=2
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] Qrcode image saved, file path: '/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v22-review-01/wechat-preview-qr.jpg'
+{"subPackageInfo":[{"name":"/subpackages/effects/","size":1671108},{"name":"/subpackages/home/","size":3920494},{"name":"__APP__","size":2847998},{"name":"__FULL__","size":8439600}]}

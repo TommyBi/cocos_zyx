@@ -1,0 +1,90 @@
+TAP version 13
+# Subtest: V25闪电广告原子转化一块，重复确认不扣次数，续玩可重放，每局上限5次
+ok 1 - V25闪电广告原子转化一块，重复确认不扣次数，续玩可重放，每局上限5次 # SKIP test name does not match pattern
+  ---
+  duration_ms: 334.51716
+  ...
+# Subtest: 登录可同时返回本人残局摘要，不下发日志或续玩令牌
+ok 2 - 登录可同时返回本人残局摘要，不下发日志或续玩令牌
+  ---
+  duration_ms: 634.170985
+  ...
+# Subtest: V14至V33均可保存续玩；旧客户端不接管更新规则的局
+ok 3 - V14至V33均可保存续玩；旧客户端不接管更新规则的局 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.673083
+  ...
+# Subtest: V22配置热更新按局冻结，重试、存档、冷恢复和结算仍用开局配置
+ok 4 - V22配置热更新按局冻结，重试、存档、冷恢复和结算仍用开局配置
+  ---
+  duration_ms: 1006.583257
+  ...
+# Subtest: V32与V33专用出排配置按局冻结，V22继续使用原配置
+ok 5 - V32与V33专用出排配置按局冻结，V22继续使用原配置 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.41389
+  ...
+# Subtest: V33动态辅助开关热更新只影响新局，旧局重试保留配置快照
+ok 6 - V33动态辅助开关热更新只影响新局，旧局重试保留配置快照 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.263737
+  ...
+# Subtest: V16保存并恢复救场退场时间和交替顺序
+ok 7 - V16保存并恢复救场退场时间和交替顺序 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.201741
+  ...
+# Subtest: V26后端接受第8排的早期救场，续玩保留后续冷却与气球轮次
+ok 8 - V26后端接受第8排的早期救场，续玩保留后续冷却与气球轮次 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.592418
+  ...
+# Subtest: 保存只接受本人合法重放，忽略伪造分数，不发资产；落盘后可查步数
+ok 9 - 保存只接受本人合法重放，忽略伪造分数，不发资产；落盘后可查步数 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.700304
+  ...
+# Subtest: 确认前缀不可改写，迟到短保存不回退；缺道具凭据/未完成回合/伪造救场/超长日志拒绝
+ok 10 - 确认前缀不可改写，迟到短保存不回退；缺道具凭据/未完成回合/伪造救场/超长日志拒绝 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.682316
+  ...
+# Subtest: 保存时长可超前墙钟两分钟，30秒广告和未及时关闭仍能保存
+ok 11 - 保存时长可超前墙钟两分钟，30秒广告和未及时关闭仍能保存 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.75111
+  ...
+# Subtest: 重复保存确认点保持得分和日志，允许前进时钟并拒绝回退或失效会话
+ok 12 - 重复保存确认点保持得分和日志，允许前进时钟并拒绝回退或失效会话 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.46964
+  ...
+# Subtest: 恢复核验本机尾部、请求幂等，更新会话后旧保存/道具/结算全部失效，不再扣体力
+ok 13 - 恢复核验本机尾部、请求幂等，更新会话后旧保存/道具/结算全部失效，不再扣体力 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.512823
+  ...
+# Subtest: 同时恢复只有一个代次胜出，开始不能绕过未结算局；重开成功才原子放弃旧局
+ok 14 - 同时恢复只有一个代次胜出，开始不能绕过未结算局；重开成功才原子放弃旧局 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.174445
+  ...
+# Subtest: 7天到期后不再提示但保留原始记录，客户端时间不能延长窗口
+ok 15 - 7天到期后不再提示但保留原始记录，客户端时间不能延长窗口 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.54378
+  ...
+# Subtest: 保存与恢复在写盘失败时不回成功，原请求重试可确认同一存档与会话
+ok 16 - 保存与恢复在写盘失败时不回成功，原请求重试可确认同一存档与会话 # SKIP test name does not match pattern
+  ---
+  duration_ms: 0.258547
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 14
+# todo 0
+# duration_ms 2428.362808

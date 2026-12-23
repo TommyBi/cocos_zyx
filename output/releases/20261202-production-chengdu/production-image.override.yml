@@ -1,0 +1,9 @@
+services:
+  cocos_zyx_api:
+    image: cocos-zyx-production:20261202-production-chengdu
+    environment:
+      NODE_ENV: production
+      ENABLE_GM_ROUTES: "0"
+      FOOTPRINTS_CDN: "1"
+      DIFFICULTY_PROFILE_V32_PATH: /app/review-config/difficulty-v32.json
+      DIFFICULTY_PROFILE_V33_PATH: /app/review-config/difficulty-v33.json

@@ -1,0 +1,104 @@
+{
+  "releaseId": "20261204-production-footprints",
+  "image": "sha256:7b4b6549e1237addc6628db9067c662b7ff5fbe7389bda96fbfc3b244ab23492",
+  "imageRef": "cocos-zyx-production:20261204-production-footprints",
+  "container": "4967d6084c12e003d281764f483561663d185ed9427025b84361835a06506e43",
+  "promotedFrom": "20261204-staging-footprints-review-01",
+  "approvedReviewReleaseId": "20261204-staging-footprints-review-01",
+  "approvedClientVersion": "2026.12.04.01",
+  "reviewApprovedReportedByUser": true,
+  "productionBackendMatchesApprovedReview": true,
+  "productionBackendReleasedAt": "2026-12-04T09:52:15Z",
+  "switchSeconds": 21.78,
+  "apiVersion": 43,
+  "rulesVersion": 34,
+  "schemaVersion": 17,
+  "runtimeNode": "v20.20.2",
+  "serverSourceTreeSha256": "e68cc5c0fce993025619e8741dec1833b069dc27e9d7237a82a07502a0944161",
+  "cityContentRevision": "2f7264c6d119b17a3d29adbe5cc6ead2abf9e57b5aac311c6d0cfc823bbcd919",
+  "cityContentSnapshot": "/opt/tcjstory/apps/cocos-zyx/releases/20261204-production-footprints/cities.json",
+  "cityContentPersistent": true,
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "gmRoutesDisabled": true,
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "databaseIntegrity": "ok",
+  "tablesPreserved": 16,
+  "playersUnchanged": 352,
+  "roundsUnchanged": 1315,
+  "preservedCheckpoints": 764,
+  "preservedSettlements": 1156,
+  "historicalUnlocks": 39,
+  "legacyBenefits": {
+    "beneficiaryAccounts": 5,
+    "stars": 39,
+    "refundedBeans": 0
+  },
+  "allPlayersHaveFreeChongqing": true,
+  "orphanUnlocks": 0,
+  "footprintsPricing": [
+    {
+      "id": "chongqing",
+      "admission": 0,
+      "decorations": 48,
+      "decorationCost": 110,
+      "total": 110
+    },
+    {
+      "id": "chengdu",
+      "admission": 50,
+      "decorations": 43,
+      "decorationCost": 130,
+      "total": 180
+    },
+    {
+      "id": "kunming",
+      "admission": 50,
+      "decorations": 32,
+      "decorationCost": 130,
+      "total": 180
+    }
+  ],
+  "footprintsCdnEnabled": true,
+  "copyCompatibility": {
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "checkpointResumeAndSettlement": true,
+    "startAndSettlementIdempotency": true,
+    "existingCheckpointReplay": {
+      "checked": 12,
+      "returning": 7,
+      "openingCounts": {
+        "10": 2,
+        "15": 10
+      },
+      "source": "read-only-production-backup"
+    },
+    "threeCityStars": 123
+  },
+  "backup": "/opt/tcjstory/backups/cocos-zyx-production-20261204-production-footprints",
+  "backupDatabaseSha256": "010e3a969aff47477ba3185f9be98ca8f19317a890b4d3d7b1f2bacb18dbf4d9",
+  "backupImageSha256": "2fc9f0467a543e1554f5a75eb7ecc5c52fa2f4202c0d65cf180916b264d0606a",
+  "previousReleaseId": "20261203-production-kunming",
+  "previousImage": "sha256:03225f7dca9584d3a69e4ac87a992fa5d2adc6ba23ced64d51f83547d5072c51",
+  "rollbackImage": "cocos-zyx-production:20261203-production-kunming",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261204-production-footprints/production-image.override.yml",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261204-production-footprints",
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "stagingContainerUnchanged": "9f97cae31817d808c422bf4b3e396666c7f5f82ddbb040fb1c45d11e6cdae542",
+  "gatewayContainerUnchanged": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "wechatArchiveSha256": "66a1d69024e2e533dd84b2d66e0f542ee6b7f2d81778bbe5bc22ec1e4bfe1b26",
+  "wechatUploadTaskId": "4811308205387694088",
+  "requiresProductionBackendUpgradeBeforePublication": false,
+  "frontendPublished": false,
+  "wechatPublicationVerified": false,
+  "requiresWeChatPublication": true
+}

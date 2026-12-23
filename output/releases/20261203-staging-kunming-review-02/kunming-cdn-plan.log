@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city kunming --manifest-sha256 d19420daad10b1722376d68e1589bd98fab91c50c43e2325499c558c0dadf3d0
+
+足迹资源 kunming校验通过：51 个文件，3008733 字节

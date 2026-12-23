@@ -1,0 +1,50 @@
+backend-candidate.tar.gz: OK
+{
+  "ok": true,
+  "kind": "source",
+  "treeSha256": "e15328045d516bd3d8253f28727e6b5f909031cab0ccbf42441485ad3db2daca",
+  "files": 194,
+  "skippedCount": 0,
+  "changed": [],
+  "missing": [],
+  "added": []
+}
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.release
+#1 transferring dockerfile: 124B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/cocos-zyx-staging:20261124-staging-v34-review-01
+#2 DONE 0.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 ...
+
+#5 [1/2] FROM docker.io/library/cocos-zyx-staging:20261124-staging-v34-review-01@sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848
+#5 resolve docker.io/library/cocos-zyx-staging:20261124-staging-v34-review-01@sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848 0.2s done
+#5 DONE 0.7s
+
+#4 [internal] load build context
+#4 transferring context: 23.20MB 1.5s done
+#4 DONE 1.6s
+
+#6 [2/2] COPY server/src /app/src
+#6 DONE 0.5s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 3.7s done
+#7 exporting manifest sha256:acf52a00027e93b0bc6e70abecf771cd1d36795c0fccb1c64a28bc872dda91e0 0.0s done
+#7 exporting config sha256:69f92f928a8592660f71269f44c13f157d6ae3d706b1c9a771c2d7d75580c2ab 0.0s done
+#7 exporting attestation manifest sha256:59fca47e463a52603117803aa51f5f826e8d970a6cf0f6b1221973bb0afab238 0.1s done
+#7 exporting manifest list sha256:a8baa3f0edc391538f48bd88894de33307467a2b2fe95c3a649f7ed6d5decae1
+#7 exporting manifest list sha256:a8baa3f0edc391538f48bd88894de33307467a2b2fe95c3a649f7ed6d5decae1 0.0s done
+#7 naming to docker.io/library/cocos-zyx-staging:20261129-staging-footprints-review-01 done
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261129-staging-footprints-review-01
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261129-staging-footprints-review-01 0.6s done
+#7 DONE 4.6s

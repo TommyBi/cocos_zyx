@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261124-staging-v34-review-01/wechatgame-v2026.11.24.01",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261124-staging-v34-review-01/wechatgame-v2026.11.24.01.zip",
+  "archiveSha256": "9f274b1f8823b42f3e5ec5c04fd3b8e691bc276ebf76bf958c1cfe1d96eab045",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "ecbbf7c421131280375529a0db5fe57472c9c3d71823fd67936bc9e7eae85cea",
+  "mainBytes": 2880247,
+  "mainBudgetRemainingBytes": 3337,
+  "files": 115,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

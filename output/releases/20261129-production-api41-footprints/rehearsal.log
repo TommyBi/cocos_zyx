@@ -1,0 +1,2 @@
+[slow-api] POST /v1/cocos-zyx/games/checkpoint 200 282 { validationMs: 235 }
+Rehearsal-verified

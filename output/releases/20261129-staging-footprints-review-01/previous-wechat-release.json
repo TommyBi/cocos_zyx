@@ -1,0 +1,229 @@
+{
+  "releaseId": "20261124-staging-v34-review-01",
+  "clientVersion": "2026.11.24.01",
+  "preparedAt": "2026-11-24T07:56:54.650658+00:00",
+  "releaseKind": "wechat-review-and-production",
+  "reviewBuild": false,
+  "sameArtifactForReviewAndRelease": true,
+  "routingStrategy": "runtime-wechat-envVersion",
+  "reviewMarkerAbsent": true,
+  "releaseGate": {
+    "script": "scripts/verify-wechat-release.js",
+    "standardCommand": "npm run release:wechat -- <CLIENT_VERSION> \"<说明>\"",
+    "enforcedAfterBuild": true,
+    "enforcedBeforeUpload": true,
+    "environmentsVerified": [
+      "develop",
+      "trial",
+      "release",
+      "unknown",
+      "missing",
+      "missingMethod",
+      "throws"
+    ],
+    "versionMismatchBlocked": true,
+    "implicitVersionBlocked": true,
+    "fixedStagingArtifactBlocked": true
+  },
+  "previousWeChatReleaseId": "20261121-wechat-v33-routing-06",
+  "previousClientVersion": "2026.11.21.06",
+  "stagingBackendReleaseId": "20261124-staging-v34-review-01",
+  "stagingDeployed": true,
+  "stagingUrl": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+  "productionUrl": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "stagingContainer": "3ad5f5b7042fba9ee051eef758f4c96474c5460dbec28c4a99e870d2370350b9",
+  "stagingImage": "sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848",
+  "stagingImageRef": "cocos-zyx-staging:20261124-staging-v34-review-01",
+  "rollbackImage": "cocos-zyx-staging:20261121-staging-v33-review-14",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-staging-20261124-staging-v34-review-01",
+  "apiVersion": 39,
+  "schemaVersion": 13,
+  "rulesVersion": 34,
+  "runtimeNode": "v20.20.2",
+  "assistSwitches": {
+    "heightBonus": true,
+    "missBonus": true,
+    "missRow": true,
+    "dangerRows": true
+  },
+  "difficultyProfileV33Sha256": "15490da36f2f454e944a10f2ada1a112ff59c481722df53961e3cd54f1335b63",
+  "difficultyProfileV34Sha256": "15490da36f2f454e944a10f2ada1a112ff59c481722df53961e3cd54f1335b63",
+  "difficultyProfileV32Sha256": "1782f1091364269d3853e9cbf07a9679d8c3c7471c04eef61019ad420df5da68",
+  "clientSourceTreeSha256": "a07b0691b551c80730a57fc468a63d52684f80400543633e33644d81bcbb8035",
+  "serverSourceTreeSha256": "386f0a4dfba5b433dbc9475a4099f03236868845ce058c485ca4d2da3f39c81e",
+  "dataAuditPassed": true,
+  "existingStagingPlayers": 105,
+  "existingStagingRounds": 395,
+  "stagingSwitchSeconds": 5.8,
+  "productionDeployedThisRelease": true,
+  "productionBackendChangedThisRelease": true,
+  "productionBackendReleaseId": "20261124-production-api39-v34",
+  "productionAndGatewayContainersUnchanged": false,
+  "productionBackendMatchesApprovedReview": true,
+  "productionCurrentApiVersion": 39,
+  "productionCurrentRulesVersion": 34,
+  "stagingBackendChangedThisRelease": true,
+  "routingVerified": {
+    "develop": {
+      "api": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_staging_v1",
+      "environment": "staging"
+    },
+    "trial": {
+      "api": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_staging_v1",
+      "environment": "staging"
+    },
+    "release": {
+      "api": "https://api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_v1",
+      "environment": "production"
+    },
+    "unknown": {
+      "api": "https://api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_v1",
+      "environment": "production"
+    },
+    "missing": {
+      "api": "https://api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_v1",
+      "environment": "production"
+    },
+    "missingMethod": {
+      "api": "https://api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_v1",
+      "environment": "production"
+    },
+    "throws": {
+      "api": "https://api.tcjstory.cn/v1/cocos-zyx",
+      "friendScoreKey": "zyx_best_score_v1",
+      "environment": "production"
+    }
+  },
+  "tests": {
+    "client": 293,
+    "server": 86,
+    "runtimeServer": 86,
+    "typecheck": true,
+    "wechatBuild": true,
+    "gmIsolation": true,
+    "artifactRoutingExecuted": true,
+    "releaseGatePassed": true,
+    "compiledV34Gameplay": true,
+    "strictV34HighScoreReplays": 2
+  },
+  "stagingSmoke": {
+    "passed": true,
+    "apiVersion": 39,
+    "schemaVersion": 13,
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "configuration": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "assistSwitches": {
+        "heightBonus": true,
+        "missBonus": true,
+        "missRow": true,
+        "dangerRows": true
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "configurationV32": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "legacyV22Baseline": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 0.7666666666666667,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      }
+    },
+    "checkpointResumeAndSettlement": true,
+    "oldClientRejectedForV34": true,
+    "oldSessionRejected": true,
+    "startAndSettlementIdempotency": true,
+    "rankingsVerified": true,
+    "isolatedZeroScoreProbe": "staging_v34_review_mwuef9hy",
+    "realV34Gameplay": {
+      "score": 5324,
+      "rows": 38,
+      "checkpointAndResume": true,
+      "abandonedWithoutRanking": true
+    }
+  },
+  "artifact": {
+    "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261124-staging-v34-review-01/wechatgame-v2026.11.24.01",
+    "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261124-staging-v34-review-01/wechatgame-v2026.11.24.01.zip",
+    "archiveSha256": "9f274b1f8823b42f3e5ec5c04fd3b8e691bc276ebf76bf958c1cfe1d96eab045",
+    "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+    "mainModuleSha256": "ecbbf7c421131280375529a0db5fe57472c9c3d71823fd67936bc9e7eae85cea",
+    "mainBytes": 2880247,
+    "mainBudgetRemainingBytes": 3337,
+    "files": 115,
+    "cdnFilesVerified": 11,
+    "postUploadVerified": true
+  },
+  "uploadedWeChat": true,
+  "uploadTaskId": "4796852568310300675",
+  "readyForSubmission": true,
+  "submittedForReview": true,
+  "reviewApprovedReportedByUser": true,
+  "frontendPublished": false,
+  "phoneVerifiedThisRelease": false,
+  "requiresWeChatReviewAndPublication": true,
+  "requiresWeChatPublication": true,
+  "requiresFormalProductionReleasePackage": false,
+  "requiresProductionBackendUpgradeBeforePublication": false,
+  "releaseNotes": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261124-staging-v34-review-01/提审说明.md",
+  "localWeChatProject": "/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame"
+}

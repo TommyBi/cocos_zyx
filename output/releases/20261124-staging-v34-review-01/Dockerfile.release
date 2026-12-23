@@ -1,0 +1,2 @@
+FROM cocos-zyx-staging:20261121-staging-v33-review-14
+COPY server/src /app/src

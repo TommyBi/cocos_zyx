@@ -1,0 +1,67 @@
+{
+  "client": {
+    "version": "2026.12.01.01",
+    "debug": false,
+    "mainSha256": "c9109accb146ed66e957000e9423fe8f2a836a4df38e5681f7f9e6831250b429",
+    "homeSha256": "3e1fae4f047c2f4049b40e02db967144b442a34bda611f1b254b58127e4479c7"
+  },
+  "staging": "https://staging-api.tcjstory.cn",
+  "cdnHost": "https://cdn.tcjstory.cn",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "devicePixelRatio": 2,
+  "steps": [],
+  "api": [
+    {
+      "method": "POST",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/players/bootstrap",
+      "status": 200,
+      "code": 0,
+      "qaPlayerSha256": "2dc4c76c0a6db8d713c022bff644f1348fcc44661f725b497a1f14c11e36f44e",
+      "balance": 0
+    },
+    {
+      "method": "POST",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/games/start",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/leaderboards",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "POST",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/games/checkpoint",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "POST",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/games/checkpoint",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints/home",
+      "status": 200,
+      "code": 0
+    }
+  ],
+  "assets": [],
+  "console": [],
+  "unexpected": [
+    "GET /cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg net::ERR_FAILED",
+    "GET /cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg net::ERR_FAILED",
+    "GET /cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg net::ERR_FAILED",
+    "GET /cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg net::ERR_FAILED",
+    "GET /cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg net::ERR_FAILED"
+  ],
+  "failure": "page.waitForFunction: Timeout 30000ms exceeded.",
+  "startup": "dedicated new QA account → introductory round → pause → save and return home"
+}

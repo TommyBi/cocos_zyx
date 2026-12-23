@@ -1,0 +1,557 @@
+
+> cocos-zyx-cloud@1.0.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: 新账号获得稳定默认昵称和 10 点体力，客户端伪造资料与余额被忽略
+ok 1 - 新账号获得稳定默认昵称和 10 点体力，客户端伪造资料与余额被忽略
+  ---
+  duration_ms: 2328.151149
+  ...
+# Subtest: 微信清缓存更换 deviceId 后按 openid 恢复同一 playerId、token 和资料
+ok 2 - 微信清缓存更换 deviceId 后按 openid 恢复同一 playerId、token 和资料
+  ---
+  duration_ms: 352.842601
+  ...
+# Subtest: 旧设备账号首次微信登录原地绑定 openid，不清空原玩家数据
+ok 3 - 旧设备账号首次微信登录原地绑定 openid，不清空原玩家数据
+  ---
+  duration_ms: 385.791203
+  ...
+# Subtest: 同一 deviceId 切换不同微信 openid 时不会串用旧账号
+ok 4 - 同一 deviceId 切换不同微信 openid 时不会串用旧账号
+  ---
+  duration_ms: 340.171706
+  ...
+# Subtest: 无效微信 loginCode 明确失败且不创建设备兜底账号
+ok 5 - 无效微信 loginCode 明确失败且不创建设备兜底账号
+  ---
+  duration_ms: 86.550791
+  ...
+# Subtest: 只有显式资料接口能更新微信昵称头像，非法资料不会改变原值
+ok 6 - 只有显式资料接口能更新微信昵称头像，非法资料不会改变原值
+  ---
+  duration_ms: 176.385476
+  ...
+# Subtest: 开局只扣一次体力；无服务端入局凭证的结算不能发币
+ok 7 - 开局只扣一次体力；无服务端入局凭证的结算不能发币
+  ---
+  duration_ms: 154.480698
+  ...
+# Subtest: 体力用尽后 5 分钟恢复 1 点，余额与冷却使用服务端时钟
+ok 8 - 体力用尽后 5 分钟恢复 1 点，余额与冷却使用服务端时钟
+  ---
+  duration_ms: 716.493484
+  ...
+# Subtest: 分享补体力每天一次且允许超过上限，重复请求不重复加点
+ok 9 - 分享补体力每天一次且允许超过上限，重复请求不重复加点
+  ---
+  duration_ms: 1139.708827
+  ...
+# Subtest: 每局收集的开心豆与经验正常入账，重复结算幂等，排行榜更新
+ok 10 - 每局收集的开心豆与经验正常入账，重复结算幂等，排行榜更新
+  ---
+  duration_ms: 656.936946
+  ...
+# Subtest: 旧秘境路由与新库拼画表不再存在
+ok 11 - 旧秘境路由与新库拼画表不再存在
+  ---
+  duration_ms: 89.843383
+  ...
+# Subtest: 进度规则锁定到服务端开局；真实表情推进进度但未满一颗不发豆，逐局清零
+ok 12 - 进度规则锁定到服务端开局；真实表情推进进度但未满一颗不发豆，逐局清零
+  ---
+  duration_ms: 728.797732
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 2386 {}
+# Subtest: 长局真实重放超过两万表情块，发多颗整豆且保留原资产，重试不重复奖励
+ok 13 - 长局真实重放超过两万表情块，发多颗整豆且保留原资产，重试不重复奖励
+  ---
+  duration_ms: 4689.229074
+  ...
+# Subtest: V2 新局绑定共享棋盘版本，真实连消炸弹完整结算，重复开局不能切换规则
+ok 14 - V2 新局绑定共享棋盘版本，真实连消炸弹完整结算，重复开局不能切换规则
+  ---
+  duration_ms: 272.312522
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 835 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 493 {}
+# Subtest: 1% 收集规则每100表情发一豆，旧局保留原折算且结算参数不能提倍率
+ok 15 - 1% 收集规则每100表情发一豆，旧局保留原折算且结算参数不能提倍率
+  ---
+  duration_ms: 2712.211312
+  ...
+# Subtest: 微信绑定账号不能仅凭deviceId省略登录凭证取回token
+ok 16 - 微信绑定账号不能仅凭deviceId省略登录凭证取回token
+  ---
+  duration_ms: 48.098727
+  ...
+# Subtest: 排行榜同分并列名次与self名次一致，不发生列表第二而自己显示第一
+ok 17 - 排行榜同分并列名次与self名次一致，不发生列表第二而自己显示第一
+  ---
+  duration_ms: 89.178847
+  ...
+# Subtest: 非法JSON主体返回400，不能抛500或更改资产
+ok 18 - 非法JSON主体返回400，不能抛500或更改资产
+  ---
+  duration_ms: 19.599157
+  ...
+# Subtest: 领取响应丢失后跨北京时间日期重试同ID，不500、不重复发体力且不占新一天次数
+ok 19 - 领取响应丢失后跨北京时间日期重试同ID，不500、不重复发体力且不占新一天次数
+  ---
+  duration_ms: 58.606583
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 698 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 652 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 603 {}
+# Subtest: V6/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 20 - V6/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 2094.753742
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 600 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 538 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 537 {}
+# Subtest: V7/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 21 - V7/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 1791.879846
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 537 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 557 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 607 {}
+# Subtest: V8/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 22 - V8/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 1844.957738
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 670 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 572 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 562 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 536 {}
+# Subtest: V8/clear救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 23 - V8/clear救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 2528.197015
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 551 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 528 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 565 {}
+# Subtest: V9/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 24 - V9/balloon救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 1772.380785
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 539 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 555 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 793 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 544 {}
+# Subtest: V9/clear救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+ok 25 - V9/clear救场长局通过HTTP结算，漏报出现事件或重复兑换均被拒绝
+  ---
+  duration_ms: 2603.998187
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 400 258 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 314 {}
+# Subtest: 心意气球仅第5/10局授权，重试资格固定，非授权局无法兑换，合法爱心局结算幂等
+ok 26 - 心意气球仅第5/10局授权，重试资格固定，非授权局无法兑换，合法爱心局结算幂等
+  ---
+  duration_ms: 1089.347078
+  ...
+# Subtest: 开心榜只按余额排名：消费后下降、累计获得量不参与、同余额并列且最高分榜保持独立
+ok 27 - 开心榜只按余额排名：消费后下降、累计获得量不参与、同余额并列且最高分榜保持独立
+  ---
+  duration_ms: 1144.079439
+  ...
+# Subtest: 未显式启用 ENABLE_GM_ROUTES 时调试路由为 404
+ok 28 - 未显式启用 ENABLE_GM_ROUTES 时调试路由为 404
+  ---
+  duration_ms: 770.18686
+  ...
+# Subtest: 生产环境 /debug/profile 与 /debug/reset 均为 404
+ok 29 - 生产环境 /debug/profile 与 /debug/reset 均为 404
+  ---
+  duration_ms: 889.37299
+  ...
+# Subtest: 默认名加入小字，已有小熊小鹿不重复，头像或非默认组合不变
+ok 30 - 默认名加入小字，已有小熊小鹿不重复，头像或非默认组合不变
+  ---
+  duration_ms: 6.684102
+  ...
+# Subtest: 全量迁移只修改白名单默认名和资产版本，不动排序、资产、身份或历史记录
+ok 31 - 全量迁移只修改白名单默认名和资产版本，不动排序、资产、身份或历史记录
+  ---
+  duration_ms: 323.545216
+  ...
+# Subtest: 城市 GM 重置仅清理当前玩家指定城市，按实际支付退款且重复操作不会多退
+ok 32 - 城市 GM 重置仅清理当前玩家指定城市，按实际支付退款且重复操作不会多退
+  ---
+  duration_ms: 1489.980933
+  ...
+# Subtest: 后续城市先买通行资格，原子扣豆、重试幂等且最近前往单独记录
+ok 33 - 后续城市先买通行资格，原子扣豆、重试幂等且最近前往单独记录
+  ---
+  duration_ms: 1032.157424
+  ...
+# Subtest: 成都购票和 34 件豆价合计 230 豆，九件视频解锁；重进恢复两城进度和旧实付
+ok 34 - 成都购票和 34 件豆价合计 230 豆，九件视频解锁；重进恢复两城进度和旧实付
+  ---
+  duration_ms: 1147.056824
+  ...
+# Subtest: 路线按目录顺序开放，旧存档、直调接口与未制作城市都无法跳序或多扣豆
+ok 35 - 路线按目录顺序开放，旧存档、直调接口与未制作城市都无法跳序或多扣豆
+  ---
+  duration_ms: 209.978095
+  ...
+# Subtest: 重庆按完整批准价格扣 110 豆，价格随三锁窗口推进，旧付款保留
+ok 36 - 重庆按完整批准价格扣 110 豆，价格随三锁窗口推进，旧付款保留
+  ---
+  duration_ms: 654.142017
+  ...
+# Subtest: 零余额点视频锁需要本城本件的完整观看记录，失败保留锁，确认后可断线补领且只点亮一次
+ok 37 - 零余额点视频锁需要本城本件的完整观看记录，失败保留锁，确认后可断线补领且只点亮一次
+  ---
+  duration_ms: 223.892896
+  ...
+# Subtest: 昆明实购 100 豆通行，七个视频点和二十五件豆锁合计 130 豆，重进保留全景
+ok 38 - 昆明实购 100 豆通行，七个视频点和二十五件豆锁合计 130 豆，重进保留全景
+  ---
+  duration_ms: 467.494797
+  ...
+# Subtest: 已发布客户端沿用原报价点亮全城，升级后共用同一份所有权
+ok 39 - 已发布客户端沿用原报价点亮全城，升级后共用同一份所有权
+  ---
+  duration_ms: 1466.138519
+  ...
+# Subtest: 旧版花豆买过的视频点直接恢复，重试仍保留原实付
+ok 40 - 旧版花豆买过的视频点直接恢复，重试仍保留原实付
+  ---
+  duration_ms: 68.553135
+  ...
+# Subtest: 试玩城市即使拥有并点亮也不完成路线，零装饰的正式城市不让路线就绪
+ok 41 - 试玩城市即使拥有并点亮也不完成路线，零装饰的正式城市不让路线就绪
+  ---
+  duration_ms: 43.462014
+  ...
+# Subtest: 旧档案余额不变，体力初始化 10，旧画作表被清理
+ok 42 - 旧档案余额不变，体力初始化 10，旧画作表被清理
+  ---
+  duration_ms: 912.472856
+  ...
+# Subtest: 历史默认昵称升级为小动物，保留自定义昵称且迁移可重复执行
+ok 43 - 历史默认昵称升级为小动物，保留自定义昵称且迁移可重复执行
+  ---
+  duration_ms: 21.042644
+  ...
+# Subtest: 历史库中的新账号显式获得 10 点体力，不依赖旧列默认值
+ok 44 - 历史库中的新账号显式获得 10 点体力，不依赖旧列默认值
+  ---
+  duration_ms: 86.59812
+  ...
+# Subtest: 复活卡字段原地补零，重复迁移保留已有卡片和旧玩家资产
+ok 45 - 复活卡字段原地补零，重复迁移保留已有卡片和旧玩家资产
+  ---
+  duration_ms: 20.395257
+  ...
+# Subtest: V12旧锤棒每个退3豆，清库存与凭据原子，重启不重复返还且身份/卡片/榜单保留
+ok 46 - V12旧锤棒每个退3豆，清库存与凭据原子，重启不重复返还且身份/卡片/榜单保留
+  ---
+  duration_ms: 31.63567
+  ...
+# Subtest: 开局写盘失败后重试同一 roundId，只扣一次体力
+ok 47 - 开局写盘失败后重试同一 roundId，只扣一次体力
+  ---
+  duration_ms: 910.403549
+  ...
+# Subtest: 结算写盘失败后重试同一 roundId，只发一次开心豆
+ok 48 - 结算写盘失败后重试同一 roundId，只发一次开心豆
+  ---
+  duration_ms: 265.782501
+  ...
+# Subtest: 分享领取写盘失败后重试同一 claimId，只补一次体力
+ok 49 - 分享领取写盘失败后重试同一 claimId，只补一次体力
+  ---
+  duration_ms: 315.816539
+  ...
+# Subtest: 系统短写时完整写出数据库后才返回2xx，不会把只写一部分的文件当作持久化成功
+ok 50 - 系统短写时完整写出数据库后才返回2xx，不会把只写一部分的文件当作持久化成功
+  ---
+  duration_ms: 44.303335
+  ...
+# Subtest: 发布重置清空资产和对局，排行榜最高分与名次依据保持不变
+ok 51 - 发布重置清空资产和对局，排行榜最高分与名次依据保持不变
+  ---
+  duration_ms: 339.73742
+  ...
+# Subtest: 重置发生异常时整笔回滚，错误代际不动数据，资产版本递增且同代际不重复重置
+ok 52 - 重置发生异常时整笔回滚，错误代际不动数据，资产版本递增且同代际不重复重置
+  ---
+  duration_ms: 94.134027
+  ...
+# Subtest: 24豆不足、25豆恰好购买1张，伪造价格数量无效，重复及并发不透支
+ok 53 - 24豆不足、25豆恰好购买1张，伪造价格数量无效，重复及并发不透支
+  ---
+  duration_ms: 1136.444552
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 400 1570 {}
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 400 2068 {}
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 409 1617 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 1429 {}
+# Subtest: 第一次失败不能用卡，未失败不能用卡，无卡第二次失败也不产生消费
+ok 54 - 第一次失败不能用卡，未失败不能用卡，无卡第二次失败也不产生消费
+  ---
+  duration_ms: 13758.302607
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 200 5647 {}
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 200 6151 {}
+# [slow-api] POST /v1/cocos-zyx/games/checkpoint 200 2063 { validationMs: 2044 }
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 1980 {}
+# Subtest: 第二次失败用卡原子扣库存并保存完整棋盘；并发、丢响应重试、冷恢复与结算均只认一次
+ok 55 - 第二次失败用卡原子扣库存并保存完整棋盘；并发、丢响应重试、冷恢复与结算均只认一次
+  ---
+  duration_ms: 13427.977215
+  ...
+# Subtest: 无服务端用卡凭据的复活、第二次广告复活、超范围与伪造前缀，保存及最终结算均拒绝
+ok 56 - 无服务端用卡凭据的复活、第二次广告复活、超范围与伪造前缀，保存及最终结算均拒绝
+  ---
+  duration_ms: 3043.238877
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 500 1655 {}
+# Subtest: 落盘失败后原请求重试只扣一张，重新登录可见完整复活存档
+ok 57 - 落盘失败后原请求重试只扣一张，重新登录可见完整复活存档
+  ---
+  duration_ms: 2592.967637
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/checkpoint 200 1259 { validationMs: 1240 }
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 1280 {}
+# Subtest: V10在途存档仍可恢复和结算，不能借新版接口增加一次复活；卡片库存不受影响
+ok 58 - V10在途存档仍可恢复和结算，不能借新版接口增加一次复活；卡片库存不受影响
+  ---
+  duration_ms: 4738.27189
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 1382 {}
+# Subtest: 有卡选择结算不消费，也不能跨账号或使用错误会话消费
+ok 59 - 有卡选择结算不消费，也不能跨账号或使用错误会话消费
+  ---
+  duration_ms: 2711.067048
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/revive-card 200 2161 {}
+# [slow-api] POST /v1/cocos-zyx/games/settlements 200 1908 {}
+# Subtest: V12保留广告后卡片各一次的上限，完整复活存档可重放并继续到第三次失败
+ok 60 - V12保留广告后卡片各一次的上限，完整复活存档可重放并继续到第三次失败
+  ---
+  duration_ms: 6828.2924
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/reward-intents 200 263 { validationMs: 212 }
+# Subtest: V25闪电广告原子转化一块，重复确认不扣次数，续玩可重放，每局上限5次
+ok 61 - V25闪电广告原子转化一块，重复确认不扣次数，续玩可重放，每局上限5次
+  ---
+  duration_ms: 3197.630501
+  ...
+# Subtest: 登录可同时返回本人残局摘要，不下发日志或续玩令牌
+ok 62 - 登录可同时返回本人残局摘要，不下发日志或续玩令牌
+  ---
+  duration_ms: 75.639633
+  ...
+# Subtest: V14至V34均可保存续玩；旧客户端不接管更新规则的局
+ok 63 - V14至V34均可保存续玩；旧客户端不接管更新规则的局
+  ---
+  duration_ms: 1603.263314
+  ...
+# Subtest: V22配置热更新按局冻结，重试、存档、冷恢复和结算仍用开局配置
+ok 64 - V22配置热更新按局冻结，重试、存档、冷恢复和结算仍用开局配置
+  ---
+  duration_ms: 532.23951
+  ...
+# Subtest: V34按账号实际开局次数缩短第六局起的辅助，重试和续玩沿用原局
+ok 65 - V34按账号实际开局次数缩短第六局起的辅助，重试和续玩沿用原局
+  ---
+  duration_ms: 300.92432
+  ...
+# 读取出排配置失败 找不到 V32 出排配置
+# 读取出排配置失败 找不到 V33 出排配置
+# 读取出排配置失败 找不到 V34 出排配置
+# Subtest: V32至V34专用出排配置按局冻结，V22继续使用原配置
+ok 66 - V32至V34专用出排配置按局冻结，V22继续使用原配置
+  ---
+  duration_ms: 276.613051
+  ...
+# Subtest: V33动态辅助开关热更新只影响新局，旧局重试保留配置快照
+ok 67 - V33动态辅助开关热更新只影响新局，旧局重试保留配置快照
+  ---
+  duration_ms: 105.498907
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/checkpoint 200 973 { validationMs: 961 }
+# Subtest: V16保存并恢复救场退场时间和交替顺序
+ok 68 - V16保存并恢复救场退场时间和交替顺序
+  ---
+  duration_ms: 2715.261289
+  ...
+# Subtest: V26后端接受第8排的早期救场，续玩保留后续冷却与气球轮次
+ok 69 - V26后端接受第8排的早期救场，续玩保留后续冷却与气球轮次
+  ---
+  duration_ms: 271.109297
+  ...
+# Subtest: 保存只接受本人合法重放，忽略伪造分数，不发资产；落盘后可查步数
+ok 70 - 保存只接受本人合法重放，忽略伪造分数，不发资产；落盘后可查步数
+  ---
+  duration_ms: 111.631386
+  ...
+# Subtest: 确认前缀不可改写，迟到短保存不回退；缺道具凭据/未完成回合/伪造救场/超长日志拒绝
+ok 71 - 确认前缀不可改写，迟到短保存不回退；缺道具凭据/未完成回合/伪造救场/超长日志拒绝
+  ---
+  duration_ms: 332.996364
+  ...
+# Subtest: 保存时长可超前墙钟两分钟，30秒广告和未及时关闭仍能保存
+ok 72 - 保存时长可超前墙钟两分钟，30秒广告和未及时关闭仍能保存
+  ---
+  duration_ms: 74.359377
+  ...
+# Subtest: 重复保存确认点保持得分和日志，允许前进时钟并拒绝回退或失效会话
+ok 73 - 重复保存确认点保持得分和日志，允许前进时钟并拒绝回退或失效会话
+  ---
+  duration_ms: 139.778501
+  ...
+# Subtest: 恢复核验本机尾部、请求幂等，更新会话后旧保存/道具/结算全部失效，不再扣体力
+ok 74 - 恢复核验本机尾部、请求幂等，更新会话后旧保存/道具/结算全部失效，不再扣体力
+  ---
+  duration_ms: 231.055971
+  ...
+# Subtest: 同时恢复只有一个代次胜出，开始不能绕过未结算局；重开成功才原子放弃旧局
+ok 75 - 同时恢复只有一个代次胜出，开始不能绕过未结算局；重开成功才原子放弃旧局
+  ---
+  duration_ms: 122.258727
+  ...
+# Subtest: 7天到期后不再提示但保留原始记录，客户端时间不能延长窗口
+ok 76 - 7天到期后不再提示但保留原始记录，客户端时间不能延长窗口
+  ---
+  duration_ms: 48.894147
+  ...
+# Subtest: 保存与恢复在写盘失败时不回成功，原请求重试可确认同一存档与会话
+ok 77 - 保存与恢复在写盘失败时不回成功，原请求重试可确认同一存档与会话
+  ---
+  duration_ms: 80.804822
+  ...
+# Subtest: V14旧局各三次视频；V20锤分享棒视频各五次，幂等和续玩不刷新额度
+ok 78 - V14旧局各三次视频；V20锤分享棒视频各五次，幂等和续玩不刷新额度
+  ---
+  duration_ms: 4589.116516
+  ...
+# Subtest: 当前规则不能省略安全协议开局，旧规则仍可开局
+ok 79 - 当前规则不能省略安全协议开局，旧规则仍可开局
+  ---
+  duration_ms: 57.84578
+  ...
+# Subtest: 广告复活没有服务端凭据时不能写入进度，风险只记核验事实
+ok 80 - 广告复活没有服务端凭据时不能写入进度，风险只记核验事实
+  ---
+  duration_ms: 51.322161
+  ...
+# Subtest: 省略续玩会话不能放弃旧局；奖励未到观察时间不能领取
+ok 81 - 省略续玩会话不能放弃旧局；奖励未到观察时间不能领取
+  ---
+  duration_ms: 144.4024
+  ...
+# Subtest: 未配置管理令牌时风险接口不存在；导出表不带公式，且默认不含 openid
+ok 82 - 未配置管理令牌时风险接口不存在；导出表不带公式，且默认不含 openid
+  ---
+  duration_ms: 57.432474
+  ...
+# Subtest: 严格重放接受救场固定补排；仍拒绝漏补、改排数、重复补排和未结束操作
+ok 83 - 严格重放接受救场固定补排；仍拒绝漏补、改排数、重复补排和未结束操作
+  ---
+  duration_ms: 14986.886542
+  ...
+# [slow-api] POST /v1/cocos-zyx/games/reward-intents 200 544 { validationMs: 534 }
+# [slow-api] POST /v1/cocos-zyx/games/checkpoint 200 549 { validationMs: 536 }
+# [slow-api] POST /v1/cocos-zyx/games/reward-intents 200 573 { validationMs: 560 }
+# [slow-api] POST /v1/cocos-zyx/games/reward-intents 200 584 { validationMs: 573 }
+# Subtest: 安全协议清屏只补两排后，锤子分享和魔法棒视频仍可申请、确认和领取
+ok 84 - 安全协议清屏只补两排后，锤子分享和魔法棒视频仍可申请、确认和领取
+  ---
+  duration_ms: 2995.765344
+  ...
+# Subtest: 足迹静态资源与目录对应，解锁拒绝透支，断线重试只扣一次并从磁盘恢复
+ok 85 - 足迹静态资源与目录对应，解锁拒绝透支，断线重试只扣一次并从磁盘恢复
+  ---
+  duration_ms: 1282.504736
+  ...
+# Subtest: 余额只够点亮一件时，多个装饰的并发购买不能透支
+ok 86 - 余额只够点亮一件时，多个装饰的并发购买不能透支
+  ---
+  duration_ms: 95.471207
+  ...
+# Subtest: 商城仅保留3豆体力与25豆复活卡，原子扣款、并发幂等及持久化正确
+ok 87 - 商城仅保留3豆体力与25豆复活卡，原子扣款、并发幂等及持久化正确
+  ---
+  duration_ms: 159.313959
+  ...
+# Subtest: 余额不足、并发透支、未知商品和同ID换商品均不会错误扣款
+ok 88 - 余额不足、并发透支、未知商品和同ID换商品均不会错误扣款
+  ---
+  duration_ms: 93.190101
+  ...
+# Subtest: 落盘失败后用原ID重试，只扣3豆并只入库一件
+ok 89 - 落盘失败后用原ID重试，只扣3豆并只入库一件
+  ---
+  duration_ms: 57.119268
+  ...
+# Subtest: 当前规则禁止伪造道具动作；合法使用只扣一次，刷新/结算不返还已用道具
+ok 90 - 当前规则禁止伪造道具动作；合法使用只扣一次，刷新/结算不返还已用道具
+  ---
+  duration_ms: 598.878167
+  ...
+# Subtest: 新开局不再支持旧免重放奖励协议；补给有幂等和每局上限
+ok 91 - 新开局不再支持旧免重放奖励协议；补给有幂等和每局上限
+  ---
+  duration_ms: 240.494164
+  ...
+# Subtest: V5至V34客户端可并行幂等开局、重放结算，旧协议仍不能新开局
+ok 92 - V5至V34客户端可并行幂等开局、重放结算，旧协议仍不能新开局
+  ---
+  duration_ms: 4986.579397
+  ...
+# Subtest: GM重置清空资产/道具/对局记录，恢复10体力，新开局重新进入教学
+ok 93 - GM重置清空资产/道具/对局记录，恢复10体力，新开局重新进入教学
+  ---
+  duration_ms: 93.475883
+  ...
+# Subtest: 3豆换1体力、与自然恢复累加、保留恢复时钟，幂等重试不能重复加体力
+ok 94 - 3豆换1体力、与自然恢复累加、保留恢复时钟，幂等重试不能重复加体力
+  ---
+  duration_ms: 95.461948
+  ...
+# Subtest: 体力兑换不重置未满时的自然恢复倒计时；余额不足与并发不透支
+ok 95 - 体力兑换不重置未满时的自然恢复倒计时；余额不足与并发不透支
+  ---
+  duration_ms: 106.660872
+  ...
+# Subtest: 所有商城商品2豆不足、3豆恰好成功，客户端伪造价格数量不能改变扣款或发货
+ok 96 - 所有商城商品2豆不足、3豆恰好成功，客户端伪造价格数量不能改变扣款或发货
+  ---
+  duration_ms: 109.848256
+  ...
+# Subtest: 当前规则拒绝重复复活、超过8排复活和短时间重复清屏，不能伪造救场绕过上升
+ok 97 - 当前规则拒绝重复复活、超过8排复活和短时间重复清屏，不能伪造救场绕过上升
+  ---
+  duration_ms: 80.020652
+  ...
+# Subtest: 过期未结算对局不能继续扣道具或领取补给
+ok 98 - 过期未结算对局不能继续扣道具或领取补给
+  ---
+  duration_ms: 65.307751
+  ...
+# Subtest: V12道具绑定单局：锤三次、棒一次、未使用不重复领、同ID重试和重启恢复不刷新
+ok 99 - V12道具绑定单局：锤三次、棒一次、未使用不重复领、同ID重试和重启恢复不刷新
+  ---
+  duration_ms: 266.591808
+  ...
+1..99
+# tests 99
+# suites 0
+# pass 99
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 138393.175717

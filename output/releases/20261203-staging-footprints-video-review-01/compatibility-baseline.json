@@ -1,0 +1,13 @@
+{
+  "previousClient": "2026.12.02.01",
+  "frozenClientMainSha256": "d6735080c73a4de87f8d73ad3ea0c928d43a17a03ee6f83a1d41a3195a9ecac6",
+  "advertisesFootprintsVideo": false,
+  "previousStagingImage": "sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d",
+  "unchangedProductionRelease": "20261203-production-opening",
+  "unchangedProductionImage": "sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d",
+  "sharedProgressKeys": [
+    "player_id",
+    "city_id",
+    "element_id"
+  ]
+}

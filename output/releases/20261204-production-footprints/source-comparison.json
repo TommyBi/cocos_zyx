@@ -1,0 +1,8 @@
+{
+  "frozenSourceTreeSha256": "e68cc5c0fce993025619e8741dec1833b069dc27e9d7237a82a07502a0944161",
+  "currentLocalDifferences": [
+    "server/src/footprints-content/kunming.json"
+  ],
+  "usingFrozenImage": "sha256:7b4b6549e1237addc6628db9067c662b7ff5fbe7389bda96fbfc3b244ab23492",
+  "wechatArchiveSha256": "66a1d69024e2e533dd84b2d66e0f542ee6b7f2d81778bbe5bc22ec1e4bfe1b26"
+}

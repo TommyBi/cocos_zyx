@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "runningLocalFallback": {
+    "chongqing-static-v2": {
+      "files": 51,
+      "bytes": 13838576
+    },
+    "v4/chongqing": {
+      "files": 67,
+      "bytes": 5735558
+    },
+    "v4/chengdu": {
+      "files": 77,
+      "bytes": 6084857
+    }
+  }
+}

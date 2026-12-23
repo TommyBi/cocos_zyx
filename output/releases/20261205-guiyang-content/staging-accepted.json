@@ -1,0 +1,56 @@
+{
+  "revision": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+  "acceptedAt": "2026-12-05T13:53:12.940823+00:00",
+  "publicEndpoint": {
+    "checkedAt": "2026-12-05T10:02:43.511Z",
+    "revision": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+    "environment": "staging",
+    "caption": "不要走太快，不然会错过太多美好",
+    "completionQuote": "饿时馒头贵，饱时玫瑰香，人生无常，珍惜碗中汤\n来贵阳吧，尝尝贵阳的酸汤鱼吧~",
+    "entry": 50,
+    "groups": 18,
+    "video": [
+      "persimmon-fruit",
+      "lane-lanterns",
+      "balcony-laundry",
+      "hillside-plumes"
+    ],
+    "cdnVerified": 31
+  },
+  "fundedIsolatedWallet": {
+    "checkedAt": "2026-12-05T13:51:24.969Z",
+    "revision": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+    "environment": "staging-image-isolated-wallet",
+    "caption": "不要走太快，不然会错过太多美好",
+    "completionQuote": "饿时馒头贵，饱时玫瑰香，人生无常，珍惜碗中汤\n来贵阳吧，尝尝贵阳的酸汤鱼吧~",
+    "entry": 50,
+    "groups": 18,
+    "video": [
+      "persimmon-fruit",
+      "lane-lanterns",
+      "balcony-laundry",
+      "hillside-plumes"
+    ],
+    "paid": 180,
+    "stars": 18,
+    "duplicateReceipts": true,
+    "reentry": true
+  },
+  "publicClient": {
+    "endpoint": "staging",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 1,
+    "paidPassAndFirstUnlock": false,
+    "reentry": false
+  },
+  "fundedClient": {
+    "endpoint": "staging-image-isolated-wallet",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 2,
+    "paidPassAndFirstUnlock": true,
+    "reentry": true
+  },
+  "compositingPassed": true
+}

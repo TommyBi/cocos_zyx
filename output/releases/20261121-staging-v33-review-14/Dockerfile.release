@@ -1,0 +1,4 @@
+FROM cocos-zyx-staging:20261121-staging-v32-review-13
+COPY server/src /app/src
+COPY docs/difficulty-v32-harder-peak.json /app/review-config/difficulty-v32.json
+COPY docs/difficulty-v33-score-rise.json /app/review-config/difficulty-v33.json

@@ -1,0 +1,36 @@
+{
+  "client": "Cocos Web Mobile",
+  "viewport": "390x844",
+  "seed": "c6b47fec81b1869e487ece1231b3a06727289e48de808ddd0f32a06144f34a2b",
+  "fixture": "c9621a0d259d2e1729292091ae213124bba2275a5c678a9cc62cdaedd7558ff1",
+  "before": [
+    "chongqing",
+    "chengdu",
+    "kunming"
+  ],
+  "after": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "fixture-city"
+  ],
+  "purchased": {
+    "city": "fixture-city",
+    "count": 1,
+    "balance": 246,
+    "stars": 1
+  },
+  "rollback": [
+    "chongqing",
+    "chengdu",
+    "kunming"
+  ],
+  "restored": {
+    "city": "fixture-city",
+    "count": 1,
+    "balance": 246,
+    "stars": 1
+  },
+  "frozenHomeSha256": "0f04c857fafdfc147993be62129274988a350c874f29b031faac06411e2226f8",
+  "frozenHomeLoads": 2
+}

@@ -1,0 +1,124 @@
+{
+  "releaseId": "20261120-staging-v22-review-01",
+  "clientVersion": "2026.11.20.01",
+  "preparedAt": "2026-11-20T03:17:56.888Z",
+  "stagingDeployed": true,
+  "stagingUrl": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+  "stagingImage": "sha256:9223af9c7e602bc789e15c305c4325f935dff6590f02d0e0909b7a35275a1efb",
+  "stagingContainer": "0ddf6f2de065d9c002b5075b54da4deb2ed109e1ea4aec845140e1499f184a7b",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-staging-20261120-staging-v22-review-01",
+  "rollbackImage": "cocos-zyx-staging:20261119-staging-v21-review-05",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261120-staging-v22-review-01/staging-image.override.yml",
+  "apiVersion": 27,
+  "schemaVersion": 13,
+  "rulesVersion": 22,
+  "productionDeployedThisRelease": false,
+  "productionCurrentApiVersion": 26,
+  "productionPromotedReleaseId": "20261120-production-api26",
+  "productionAndGatewayContainersUnchanged": true,
+  "reviewRoutingVerified": {
+    "develop": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "trial": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "release": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "throws": "https://staging-api.tcjstory.cn/v1/cocos-zyx"
+  },
+  "tests": {
+    "client": 266,
+    "server": 81,
+    "runtimeServer": 81,
+    "typecheck": true
+  },
+  "wechatPreviewGenerated": true,
+  "readyForStagingAcceptance": true,
+  "uploadedWeChat": true,
+  "experienceVersionConfigured": false,
+  "submittedForReview": false,
+  "frontendPublished": false,
+  "phoneVerifiedThisRelease": false,
+  "sourceTreeSha256": "10911d2dfbafb91c6c42956741715fc7938faba7663804e90bb3296889f0dd82",
+  "backendSourceTreeSha256": "2b1b288689b02efaaa9fe45a7918d73e64a095aeeb43d3100e3b0b82ce717926",
+  "artifactTreeSha256": "3f59b983317b75b3109735c933889d950d597fd26bd93fe32688fd111ea9274a",
+  "archiveSha256": "f87f3b66faa3cc74350ee072bb08cc120f248409a6518bc9a88c5ac38660f74d",
+  "backendArchiveSha256": "812b34c3ed7b0c3cab5155c0499eede220760a0d24bb140eb68530e34a3c39ab",
+  "qrcodeSha256": "bbd690c3655c4b3ece26a57ef69e0051f4af97efe83f5ae62a50ce9eb2c3443f",
+  "previousWeChatReleaseId": "20261119-staging-v21-review-05",
+  "stagingBackendReleaseId": "20261120-staging-v22-review-01",
+  "stagingRuntimeReused": false,
+  "stagingSmoke": {
+    "passed": true,
+    "apiVersion": 27,
+    "schemaVersion": 13,
+    "versions": [
+      5,
+      15,
+      20,
+      21,
+      22
+    ],
+    "configuration": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 0.7666666666666667,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      }
+    },
+    "checkpointResumeAndSettlement": true,
+    "oldClientRejectedForV22": true,
+    "oldSessionRejected": true,
+    "startAndSettlementIdempotency": true,
+    "rankingsVerified": true,
+    "isolatedZeroScoreProbe": "staging_v22_review_mwoeov75"
+  },
+  "readyForSubmission": true,
+  "wechatUpload": {
+    "subPackageInfo": [
+      {
+        "name": "/subpackages/effects/",
+        "size": 1671108
+      },
+      {
+        "name": "/subpackages/home/",
+        "size": 3920494
+      },
+      {
+        "name": "__APP__",
+        "size": 2847998
+      },
+      {
+        "name": "__FULL__",
+        "size": 8439600
+      }
+    ]
+  },
+  "wechatPreview": {
+    "subPackageInfo": [
+      {
+        "name": "/subpackages/effects/",
+        "size": 1671108
+      },
+      {
+        "name": "/subpackages/home/",
+        "size": 3920494
+      },
+      {
+        "name": "__APP__",
+        "size": 2847998
+      },
+      {
+        "name": "__FULL__",
+        "size": 8439600
+      }
+    ]
+  },
+  "artifactFiles": 115,
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v22-review-01/wechatgame-v2026.11.20.01.zip",
+  "qrcode": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v22-review-01/wechat-preview-qr.jpg",
+  "releaseNotes": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261120-staging-v22-review-01/提审说明.md",
+  "localWeChatProject": "/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame"
+}

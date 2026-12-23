@@ -1,0 +1,8 @@
+/opt/tcjstory/backups/cocos-zyx-production-20261202-production-chengdu/running-image.tar.gz: OK
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopping 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopped 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreate 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreated 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Starting 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Started 
+Production verified. Backup: /opt/tcjstory/backups/cocos-zyx-production-20261202-production-chengdu

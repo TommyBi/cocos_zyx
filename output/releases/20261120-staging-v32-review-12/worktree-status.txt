@@ -1,0 +1,49 @@
+## v1.3...origin/v1.3
+ M assets/script/GameMainScene.ts
+ M assets/script/dataModule/BoardEngine.ts
+ M assets/script/dataModule/RoundReplay.ts
+ M assets/script/dataModule/ZyxGameModule.ts
+ M assets/script/manager/CloudService.ts
+ M assets/script/manager/ShareReward.ts
+ M assets/script/manager/UIManager.ts
+ M assets/script/zyxGame/ZyxGame.ts
+ M docs/CHANGELOG.md
+ M docs/agent-handoff-phase-a.md
+ M docs/release-policy.md
+ M output/current-production-release.json
+ M output/current-wechat-release.json
+ M scripts/simulate-game-feel.js
+ M scripts/tests/board-engine.test.js
+ M scripts/tests/cloud-service.test.js
+ M scripts/tests/lightning-rules.test.js
+ M scripts/tests/rescue-transition.test.js
+ M scripts/tests/reward-offer.test.js
+ M scripts/tests/zyx-game-module.test.js
+ M server/src/boardEngine.js
+ M server/src/gameEngine.js
+ M server/src/index.js
+ M server/src/replayBoardEngine.js
+ M server/src/replayWorker.js
+ M server/src/rewardSecurity.js
+ M server/src/roundProgress.js
+ M server/src/schema.js
+ M server/test/migration.test.js
+ M server/test/round-progress.test.js
+ M server/test/shop.test.js
+?? docs/difficulty-v22.example.json
+?? docs/difficulty-v22.md
+?? docs/difficulty-v26-higher-peak.json
+?? docs/difficulty-v27-higher-peak.json
+?? docs/difficulty-v29-action-opening.json
+?? docs/difficulty-v30-score-wide.json
+?? docs/difficulty-v31-score-assistance.json
+?? docs/difficulty-v32-harder-peak.json
+?? docs/difficulty-v32-row-width.json
+?? output/difficulty-v22/
+?? output/releases/20261120-production-api26/
+?? output/releases/20261120-staging-v22-review-01/
+?? output/releases/20261120-staging-v32-review-12/
+?? scripts/preview/ad-intervals.css
+?? scripts/preview/ad-intervals.js
+?? server/src/difficultyConfig.js
+?? server/src/difficultyReport.js

@@ -1,0 +1,68 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city guiyang --manifest-sha256 3f4df4cafb0ae938ab0576d5d179c9ca1e9747e3be3d24dd4d5f349b91b56e15
+
+uploaded cocos-zyx/footprints/v4/guiyang/window.0f21a5d6e18fc78d.jpg
+uploaded cocos-zyx/footprints/v4/guiyang/glass.7b66a2e224a5bad9.jpg
+uploaded cocos-zyx/footprints/v4/guiyang/base-1.51b0f42d94b877c4.jpg
+uploaded cocos-zyx/footprints/v4/guiyang/rim-top.a1833d6deebb0d90.png
+uploaded cocos-zyx/footprints/v4/guiyang/base-2.5db7b09cef740d62.jpg
+uploaded cocos-zyx/footprints/v4/guiyang/rim-bottom.09aab38faa4794a0.png
+uploaded cocos-zyx/footprints/v4/guiyang/pencil-roll.cffbdfd9728a21fe.png
+uploaded cocos-zyx/footprints/v4/guiyang/blue-bus.847ca9982d9fe2fb.png
+uploaded cocos-zyx/footprints/v4/guiyang/persimmon-fruit.10f924b3d929a5ec.png
+uploaded cocos-zyx/footprints/v4/guiyang/sketch-thermos.95436937bd6212d4.png
+uploaded cocos-zyx/footprints/v4/guiyang/hill-walkers.efc2f146dbf071f1.png
+uploaded cocos-zyx/footprints/v4/guiyang/lane-lanterns.7cf87e2780dfc241.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-lane-lanterns.f6d295153a381636.png
+uploaded cocos-zyx/footprints/v4/guiyang/overlook-friends.2ef14a96b31bda7e.png
+uploaded cocos-zyx/footprints/v4/guiyang/balcony-laundry.22eff11808010892.png
+uploaded cocos-zyx/footprints/v4/guiyang/lakeside-blossoms.aadad57e823a3bb6.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-lakeside-blossoms.04bbe6e49f642a75.png
+uploaded cocos-zyx/footprints/v4/guiyang/jiaxiu-pavilion.0c5f87dde192c743.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-jiaxiu-pavilion.3f4c3c042daaa44c.png
+uploaded cocos-zyx/footprints/v4/guiyang/river-willows.8fecf3ecc3adbb79.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-river-willows.2c3c9fc9585eebad.png
+uploaded cocos-zyx/footprints/v4/guiyang/arts-center.ef0e64c621f31129.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-arts-center.a374d1d1a23ecca1.png
+uploaded cocos-zyx/footprints/v4/guiyang/lake-twin-towers.f76e9a48800cee31.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-lake-twin-towers.2c9e0ad99d401569.png
+uploaded cocos-zyx/footprints/v4/guiyang/hillside-plumes.b154d7328f66c622.png
+uploaded cocos-zyx/footprints/v4/guiyang/distant-viaduct.610d1e678b457922.png
+uploaded cocos-zyx/footprints/v4/guiyang/canyon-arch.21b6935000c735a6.png
+uploaded cocos-zyx/footprints/v4/guiyang/yachi-bridge.3e211dfea67b279e.png
+uploaded cocos-zyx/footprints/v4/guiyang/window-yachi-bridge.1e535d096f10e4fc.png
+uploaded cocos-zyx/footprints/v4/guiyang/family-sketch.0ce92fc12430b141.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window.0f21a5d6e18fc78d.jpg (85325 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/glass.7b66a2e224a5bad9.jpg (6010 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/base-1.51b0f42d94b877c4.jpg (260844 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/rim-top.a1833d6deebb0d90.png (69446 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/base-2.5db7b09cef740d62.jpg (363543 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/rim-bottom.09aab38faa4794a0.png (77911 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/pencil-roll.cffbdfd9728a21fe.png (105625 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/blue-bus.847ca9982d9fe2fb.png (20132 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/persimmon-fruit.10f924b3d929a5ec.png (64855 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/sketch-thermos.95436937bd6212d4.png (62373 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/hill-walkers.efc2f146dbf071f1.png (43832 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/lane-lanterns.7cf87e2780dfc241.png (14586 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-lane-lanterns.f6d295153a381636.png (1379 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/overlook-friends.2ef14a96b31bda7e.png (51403 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/balcony-laundry.22eff11808010892.png (12102 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/lakeside-blossoms.aadad57e823a3bb6.png (27348 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-lakeside-blossoms.04bbe6e49f642a75.png (9944 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/jiaxiu-pavilion.0c5f87dde192c743.png (74294 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-jiaxiu-pavilion.3f4c3c042daaa44c.png (16085 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/river-willows.8fecf3ecc3adbb79.png (42527 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-river-willows.2c3c9fc9585eebad.png (8099 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/arts-center.ef0e64c621f31129.png (267094 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-arts-center.a374d1d1a23ecca1.png (83122 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/lake-twin-towers.f76e9a48800cee31.png (155080 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-lake-twin-towers.2c9e0ad99d401569.png (39644 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/hillside-plumes.b154d7328f66c622.png (149233 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/distant-viaduct.610d1e678b457922.png (25616 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/canyon-arch.21b6935000c735a6.png (30807 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/yachi-bridge.3e211dfea67b279e.png (453098 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/window-yachi-bridge.1e535d096f10e4fc.png (55576 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guiyang/family-sketch.0ce92fc12430b141.png (1275335 bytes, WeChat Referer)
+完成：31 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/guiyang/
+旧文件未删除。

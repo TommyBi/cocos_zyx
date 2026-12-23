@@ -1,0 +1,1 @@
+{"version":"2026.11.20.12","rulesVersion":32,"markerBeforeModuleLoader":true,"routing":{"develop":"https://staging-api.tcjstory.cn/v1/cocos-zyx","trial":"https://staging-api.tcjstory.cn/v1/cocos-zyx","release":"https://staging-api.tcjstory.cn/v1/cocos-zyx","throws":"https://staging-api.tcjstory.cn/v1/cocos-zyx"},"verifiedWidthBoundaries":[0.6,0.95],"peakAssistanceAt7000":0.05}

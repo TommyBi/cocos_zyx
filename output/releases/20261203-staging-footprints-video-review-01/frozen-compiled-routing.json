@@ -1,0 +1,33 @@
+{
+  "version": "2026.12.03.01",
+  "sameArtifactForReviewAndRelease": true,
+  "reviewMarkerAbsent": true,
+  "legacyMarkerCannotOverrideRoute": true,
+  "routing": {
+    "develop": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "trial": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "release": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "unknown": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missing": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missingMethod": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "throws": "https://api.tcjstory.cn/v1/cocos-zyx"
+  },
+  "friendScoreKeys": {
+    "develop": "zyx_best_score_staging_v1",
+    "trial": "zyx_best_score_staging_v1",
+    "release": "zyx_best_score_v1",
+    "unknown": "zyx_best_score_v1",
+    "missing": "zyx_best_score_v1",
+    "missingMethod": "zyx_best_score_v1",
+    "throws": "zyx_best_score_v1"
+  },
+  "environmentNames": {
+    "develop": "staging",
+    "trial": "staging",
+    "release": "production",
+    "unknown": "production",
+    "missing": "production",
+    "missingMethod": "production",
+    "throws": "production"
+  }
+}

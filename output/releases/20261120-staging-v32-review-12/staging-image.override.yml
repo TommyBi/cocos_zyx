@@ -1,0 +1,10 @@
+services:
+  cocos_zyx_api_staging:
+    image: cocos-zyx-staging:20261120-staging-v32-review-12
+    build:
+      context: /opt/tcjstory/apps/cocos-zyx/releases/20261120-staging-v32-review-12/source
+      dockerfile: ../Dockerfile.release
+    environment:
+      NODE_ENV: staging
+      ENABLE_GM_ROUTES: "1"
+      DIFFICULTY_PROFILE_V32_PATH: /app/review-config/difficulty-v32.json

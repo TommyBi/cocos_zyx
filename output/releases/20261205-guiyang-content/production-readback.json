@@ -1,0 +1,31 @@
+{
+  "releaseId": "20261205-guiyang-content",
+  "environment": "production",
+  "checkedAt": "2026-12-05T13:55:24.705Z",
+  "previous": "2f7264c6d119b17a3d29adbe5cc6ead2abf9e57b5aac311c6d0cfc823bbcd919",
+  "revision": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+  "api": 43,
+  "schema": 17,
+  "city": "guiyang",
+  "caption": "不要走太快，不然会错过太多美好",
+  "completionQuote": "饿时馒头贵，饱时玫瑰香，人生无常，珍惜碗中汤\n来贵阳吧，尝尝贵阳的酸汤鱼吧~",
+  "cityOrder": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang"
+  ],
+  "priorCitiesIdentical": true,
+  "entryCost": 50,
+  "decorationCost": 130,
+  "video": [
+    "persimmon-fruit",
+    "lane-lanterns",
+    "balcony-laundry",
+    "hillside-plumes"
+  ],
+  "unlocks": 18,
+  "cdnFilesVerified": 31,
+  "publicFootprintsHeader": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+  "rollbackBackup": "/opt/tcjstory/apps/cocos-zyx/releases/20261205-guiyang-content/backup-production/2f7264c6d119b17a3d29adbe5cc6ead2abf9e57b5aac311c6d0cfc823bbcd919.json"
+}

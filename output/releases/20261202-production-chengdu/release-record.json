@@ -1,0 +1,115 @@
+{
+  "releaseId": "20261202-production-chengdu",
+  "image": "sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7",
+  "imageRef": "cocos-zyx-production:20261202-production-chengdu",
+  "promotedFrom": "20261201-staging-chengdu-review-01",
+  "approvedReviewReleaseId": "20261201-staging-chengdu-review-01",
+  "approvedClientVersion": "2026.12.01.01",
+  "reviewApprovedReportedByUser": true,
+  "reviewApprovalSource": "user_report",
+  "productionBackendMatchesApprovedReview": true,
+  "productionBackendReleasedAt": "2026-12-01T23:50:51Z",
+  "apiVersion": 41,
+  "rulesVersion": 34,
+  "schemaVersion": 15,
+  "runtimeNode": "v20.20.2",
+  "serverSourceTreeSha256": "a2eb93a54eb742deb51a29b8b7d73fecf095e794d27b86bc6b57ce6a62ea0c45",
+  "clientSourceTreeSha256": "02c60bdcfcb68f42c2c2ece19b396c16ceb8f6cb48b1e52b612ede9cf32c3c6c",
+  "container": "350c15e2893dbe87cebfda6a2251d0f0266d5e3cf7c64210d9e32d61af79935d",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-production-20261202-production-chengdu",
+  "backupDatabaseSha256": "451df7c599954da3bcc61cb7b87da072dcf5f174e2b2b4ead38d111a86a0bece",
+  "backupImageSha256": "3d5b4dcf9c60c3cd482f744d9cc055ba3da5ae030bb2780775a7eb09900bdd4b",
+  "previousReleaseId": "20261129-production-api41-footprints",
+  "previousImage": "sha256:a8baa3f0edc391538f48bd88894de33307467a2b2fe95c3a649f7ed6d5decae1",
+  "rollbackImage": "cocos-zyx-production:20261129-production-api41-footprints",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261202-production-chengdu",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261202-production-chengdu/production-image.override.yml",
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "switchSeconds": 10.12,
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "runtimeSourceVerified": true,
+  "gmRoutesDisabled": true,
+  "footprintsCdnEnabled": true,
+  "productionConfigAndDataVolumePreserved": true,
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "databaseIntegrity": "ok",
+  "tablesPreserved": 16,
+  "playersUnchanged": 343,
+  "roundsUnchanged": 1210,
+  "preservedCheckpoints": 659,
+  "preservedSettlements": 1061,
+  "footprintsPricing": [
+    {
+      "id": "chongqing",
+      "admission": 0,
+      "decorations": 48,
+      "decorationCost": 110,
+      "total": 110
+    },
+    {
+      "id": "chengdu",
+      "admission": 100,
+      "decorations": 43,
+      "decorationCost": 130,
+      "total": 230
+    }
+  ],
+  "copyCompatibility": {
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "checkpointResumeAndSettlement": true,
+    "startAndSettlementIdempotency": true,
+    "realV34Gameplay": {
+      "score": 12,
+      "rows": 1,
+      "checkpointAndResume": true,
+      "abandonedWithoutRanking": true
+    },
+    "isolatedBackupCopy": true,
+    "paidCities": [
+      {
+        "id": "chengdu",
+        "admission": 100,
+        "decorations": 43,
+        "decorationCost": 130,
+        "total": 230
+      },
+      {
+        "id": "chongqing",
+        "admission": 0,
+        "decorations": 48,
+        "decorationCost": 110,
+        "total": 110
+      }
+    ],
+    "duplicateChargedOnce": true
+  },
+  "productionReadOnlyVerification": {
+    "healthApiVersion": 41,
+    "unauthenticatedActiveStatus": 401,
+    "unauthenticatedFootprintsStatus": 401,
+    "gmRouteStatus": 404,
+    "sharedDawnHealthy": true,
+    "publicOriginAssetsVerified": 4,
+    "localOriginAssetsVerified": 195,
+    "cdnAssetsSha256Verified": 144,
+    "writeOperationsPerformedOnUserAccounts": false
+  },
+  "stagingContainerUnchanged": "157bd71a90926aaa2d8be7998ccaca45c1c0a792e157d1e9421cf3a467040e9b",
+  "gatewayContainerUnchanged": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "wechatUploadTaskId": "4807219901767761925",
+  "wechatArchiveSha256": "08b196ed3a5c610877188f23bd2d7216d1eeba1248a0a90e0fc640456d734d4f",
+  "requiresWeChatPublication": true,
+  "requiresProductionBackendUpgradeBeforePublication": false,
+  "frontendPublished": false,
+  "releaseEvidence": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261202-production-chengdu"
+}

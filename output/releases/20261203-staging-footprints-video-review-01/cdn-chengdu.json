@@ -1,0 +1,391 @@
+{
+  "verified": 77,
+  "checkedUtc": "2026-12-03T00:55:25.262Z",
+  "files": [
+    {
+      "file": "footprints/v4/chengdu/anshun-bridge.e930cf84ae48cf56.png",
+      "sha256": "e930cf84ae48cf56390c79bbaab324c057b67cd8203aafa6e6a9d02561cd1126",
+      "bytes": 141779
+    },
+    {
+      "file": "footprints/v4/chengdu/base-1.d13190281089b504.jpg",
+      "sha256": "d13190281089b504dd287f6a55d19d53cdf17df0e89907cecb1cdcb37f9d29a8",
+      "bytes": 271184
+    },
+    {
+      "file": "footprints/v4/chengdu/base-2.d295282c796c7fbc.jpg",
+      "sha256": "d295282c796c7fbca95ecc61dc8688c7ccd63c097e385e3c722890a487728852",
+      "bytes": 212182
+    },
+    {
+      "file": "footprints/v4/chengdu/central-plaza-left.8af1b5a217b3e517.png",
+      "sha256": "8af1b5a217b3e5176eaf58895d79e269d49c69d23c895afaa22dbf18fc966531",
+      "bytes": 24853
+    },
+    {
+      "file": "footprints/v4/chengdu/central-plaza-right.5c57c80dd28c31af.png",
+      "sha256": "5c57c80dd28c31af592a30188b09a7a5fe64a381ab2ad92a8abf0849a6ec7f5a",
+      "bytes": 65569
+    },
+    {
+      "file": "footprints/v4/chengdu/chunxi-sign.c5469f70f21f57dd.png",
+      "sha256": "c5469f70f21f57ddcfdc7eb8fb5fed85fb6bdbb18d3480101dbc183ebf737d63",
+      "bytes": 8913
+    },
+    {
+      "file": "footprints/v4/chengdu/cottage-walkers.4ad25c11bb7412fc.png",
+      "sha256": "4ad25c11bb7412fc06ee3412e2987a6aed78de49c054c5e484dcae9af24ec9f2",
+      "bytes": 29250
+    },
+    {
+      "file": "footprints/v4/chengdu/dufu-bamboo.21c3bb9aa43f3cf3.png",
+      "sha256": "21c3bb9aa43f3cf383d8e63396852ad40c199daefa83ed84285b31c20996b662",
+      "bytes": 448702
+    },
+    {
+      "file": "footprints/v4/chengdu/dufu-cottage.122fd2339762e2bf.png",
+      "sha256": "122fd2339762e2bfcd41601dc320a365906c12e4d5a5f7d22b258f65f6efb33c",
+      "bytes": 256824
+    },
+    {
+      "file": "footprints/v4/chengdu/east-plaza-far.da3092763dbb4782.png",
+      "sha256": "da3092763dbb4782400e4fdf0eb660a7ea93a214518ae40ea7a2df41dab09632",
+      "bytes": 120762
+    },
+    {
+      "file": "footprints/v4/chengdu/east-plaza-walkers.35fb0ac6216ee4e5.png",
+      "sha256": "35fb0ac6216ee4e52bb9f25744585395caa52e9437f5efa81f0a976e0ce387c9",
+      "bytes": 41916
+    },
+    {
+      "file": "footprints/v4/chengdu/foreground-tea.ad0eef333c54cda8.png",
+      "sha256": "ad0eef333c54cda8e6f13115c74171cb07350c0817485f61fefe9c70f3e732ef",
+      "bytes": 540529
+    },
+    {
+      "file": "footprints/v4/chengdu/gateway-lanterns.e94dfd169770f9b8.png",
+      "sha256": "e94dfd169770f9b8f36b00754e5fd16ecf9924011d4a799b875be6780f1558c4",
+      "bytes": 15988
+    },
+    {
+      "file": "footprints/v4/chengdu/glass.f7493c6c91a6a676.jpg",
+      "sha256": "f7493c6c91a6a67684bec544ffcb45bdc5919ea9bfc936fd9736a74565f38ca2",
+      "bytes": 4938
+    },
+    {
+      "file": "footprints/v4/chengdu/heming-teahouse.b37cf1d36f5b29a0.png",
+      "sha256": "b37cf1d36f5b29a0a12068f2161e4ac557dd40ec8815df9cc14ce96ab37fadaa",
+      "bytes": 32767
+    },
+    {
+      "file": "footprints/v4/chengdu/ifs-panda.0bcbd9ef0aa31171.png",
+      "sha256": "0bcbd9ef0aa311710c37f6c6672991c766cfdeaa06d5af7fc0e2943d450a512b",
+      "bytes": 45926
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-distant-walkers.d5eaf1c527967f9d.png",
+      "sha256": "d5eaf1c527967f9db670b66c286d7c3bc74f8df01edcc8d3a47fee6b1d86dd29",
+      "bytes": 8677
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-houses-left.42f4d81c15cdc48a.png",
+      "sha256": "42f4d81c15cdc48a151656854cea81d98b252443790683f486b19bcb95ef19f0",
+      "bytes": 183695
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-houses-right.1b88e2ca79838100.png",
+      "sha256": "1b88e2ca798381002f7e0048fdd1460486dc059b22866030c866959e3b0b935c",
+      "bytes": 368032
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-middle-walkers.f0960f3b8cad7c76.png",
+      "sha256": "f0960f3b8cad7c76652991bdce646c0082b6b65415f68ad353098cb1732d2a63",
+      "bytes": 16615
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-near-pair.ead90e535180efa7.png",
+      "sha256": "ead90e535180efa7c91299fe52ee645a12e2e32288caea419298b1b2e8073711",
+      "bytes": 18883
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-plaque.7fd88973cb882aa6.png",
+      "sha256": "7fd88973cb882aa6620fc7d7bdbe6ce95a4da5eb994797684643a8b7f6f11ba9",
+      "bytes": 51176
+    },
+    {
+      "file": "footprints/v4/chengdu/jinli-west-walkers.e3c52489db92fb1e.png",
+      "sha256": "e3c52489db92fb1ec2d0ed0ea0f6d5bdb7033609539df353a3d2fd722eada6d3",
+      "bytes": 157379
+    },
+    {
+      "file": "footprints/v4/chengdu/left-tree.43cde4897e0cf4fa.png",
+      "sha256": "43cde4897e0cf4faf6bbf8e7dbdd78e66a0c94399072ab5f59fc0bfe773ab244",
+      "bytes": 254130
+    },
+    {
+      "file": "footprints/v4/chengdu/mahjong-table.4eea0f2ddb83bda5.png",
+      "sha256": "4eea0f2ddb83bda5b6ecd1f15762c7b64470308e93ab55cd86bbc865538602e3",
+      "bytes": 161179
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-lanterns.51e23a12d1d20ce4.png",
+      "sha256": "51e23a12d1d20ce43130e9807593b39387b2d67844b22ed79e7b64da5dafaf66",
+      "bytes": 18002
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-performer.e660b2ed7ff27047.png",
+      "sha256": "e660b2ed7ff27047a8b729e0c02edc6439d870190ecf07ce527c4440f21d4d46",
+      "bytes": 39589
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-stage.9461609b33ebea42.png",
+      "sha256": "9461609b33ebea42ca143de896e3a53d6634579f38b6adf02636f439177ea4f3",
+      "bytes": 231231
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-tea-back.0cfafcdf30466e98.png",
+      "sha256": "0cfafcdf30466e98e9a22ee8a3bd3ee680bd870a8a18d26ab35a98ef01f0469b",
+      "bytes": 106766
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-tea-left.1e480a13327215cf.png",
+      "sha256": "1e480a13327215cf5424883066ee49e35f207fb84b5384041d60d713a5fe0214",
+      "bytes": 44522
+    },
+    {
+      "file": "footprints/v4/chengdu/opera-tea-right.93048339d9c769cc.png",
+      "sha256": "93048339d9c769cc951d520177ca2a474c3fc21bcee3ea520a9baa68b7c0f558",
+      "bytes": 19378
+    },
+    {
+      "file": "footprints/v4/chengdu/park-wayfinding.f99a99aceb59bb20.png",
+      "sha256": "f99a99aceb59bb20bf47a9d7af82ff77a5a6d9b4384110b34d2a00e8cb562742",
+      "bytes": 30812
+    },
+    {
+      "file": "footprints/v4/chengdu/pink-city-tree.28eb092308b4790c.png",
+      "sha256": "28eb092308b4790c881c804c04fbff1b7b2f9cecf43c2b4a3da18696a122ee90",
+      "bytes": 115336
+    },
+    {
+      "file": "footprints/v4/chengdu/rim-bottom.dc35979c37d125d3.png",
+      "sha256": "dc35979c37d125d3ccaf58317ab3452c05688b0d5aebbb26c24404ea6643208e",
+      "bytes": 60263
+    },
+    {
+      "file": "footprints/v4/chengdu/rim-top.301beaa7aaa98b4a.png",
+      "sha256": "301beaa7aaa98b4a064142937dd52b341c5fe9defd88a7be86e2a09929f453e6",
+      "bytes": 38070
+    },
+    {
+      "file": "footprints/v4/chengdu/shop-browsers.b2106b3e987550fa.png",
+      "sha256": "b2106b3e987550fa9dd3673b86d7619073e403ddd63e55f0a95cdc3534a6c0b9",
+      "bytes": 11738
+    },
+    {
+      "file": "footprints/v4/chengdu/shop-lanterns.7bf76d7c7abe1bb0.png",
+      "sha256": "7bf76d7c7abe1bb0166a67bcac8f57e07ae34fcae18640408f841b7cc9e383cb",
+      "bytes": 15212
+    },
+    {
+      "file": "footprints/v4/chengdu/shrine-backpacker.7ad7354ef409e8f6.png",
+      "sha256": "7ad7354ef409e8f643b592ca9278bdf713ef51314ae7a37b73b18e22fc7b22b1",
+      "bytes": 9804
+    },
+    {
+      "file": "footprints/v4/chengdu/shrine-gate-visitors.dd12fdecafb4b928.png",
+      "sha256": "dd12fdecafb4b928cb33a27f3c1e7092370fb84a01eaefbfd83a68700a5076b8",
+      "bytes": 9411
+    },
+    {
+      "file": "footprints/v4/chengdu/shrine-lions.17ab541748ce8fd0.png",
+      "sha256": "17ab541748ce8fd02cd2c2f7b56fdb569e8217a83c3fab9afbca766718988c9a",
+      "bytes": 14485
+    },
+    {
+      "file": "footprints/v4/chengdu/shrine-near-couple.5ad269e31523d361.png",
+      "sha256": "5ad269e31523d3618b5cbaed31be8e65fe4e33cebf4a7dad31ab9ad0926a0f92",
+      "bytes": 13460
+    },
+    {
+      "file": "footprints/v4/chengdu/shrine-wall-visitors.466c5e60e9290f0e.png",
+      "sha256": "466c5e60e9290f0e818029314f1ae41e6d27aa5bd31431f17c045d629c65288a",
+      "bytes": 5732
+    },
+    {
+      "file": "footprints/v4/chengdu/steamer-stall.666ed801df505d4a.png",
+      "sha256": "666ed801df505d4a4e3701bd8b21bda22956179c3034ade8f62ee3cffe768b3c",
+      "bytes": 49977
+    },
+    {
+      "file": "footprints/v4/chengdu/street-link-walkers.695f5bb8f6652323.png",
+      "sha256": "695f5bb8f6652323966bed90ffcd7a2d59e610da2a98a80aa9a3496ace062431",
+      "bytes": 12837
+    },
+    {
+      "file": "footprints/v4/chengdu/sugar-art-stall.435d2c90d860f7ab.png",
+      "sha256": "435d2c90d860f7ab7236b40b6d4dc2d10f9a82ffbfda271c6df30a87d8c2f440",
+      "bytes": 34507
+    },
+    {
+      "file": "footprints/v4/chengdu/west-plaza-walkers.82b31aadd286aae9.png",
+      "sha256": "82b31aadd286aae9d72ad77ecda582086cfcfb8d5db20909646bc0895e90a341",
+      "bytes": 99733
+    },
+    {
+      "file": "footprints/v4/chengdu/window-central-plaza-right.6b05bc285f980897.png",
+      "sha256": "6b05bc285f980897e5a02538c7225c258f7b93cba82115347247b1be9e5c3fd2",
+      "bytes": 37378
+    },
+    {
+      "file": "footprints/v4/chengdu/window-cottage-walkers.3661683170b9354b.png",
+      "sha256": "3661683170b9354b4813def64cb2086569d61fe2397260af7399f0cad6566378",
+      "bytes": 17686
+    },
+    {
+      "file": "footprints/v4/chengdu/window-dufu-bamboo.422c98e36f064e14.png",
+      "sha256": "422c98e36f064e140dbf3ff3da17334d5012f3816f3886c2bb27c15272992145",
+      "bytes": 59190
+    },
+    {
+      "file": "footprints/v4/chengdu/window-dufu-cottage.779df5692300ea25.png",
+      "sha256": "779df5692300ea25ef89ca761f4f14c2f06fad35ca214087d34cfde1df4b85f5",
+      "bytes": 14497
+    },
+    {
+      "file": "footprints/v4/chengdu/window-heming-teahouse.fab77429dbd95b15.png",
+      "sha256": "fab77429dbd95b156caad9a9a4c49a1ecf9b59de7acb62af5686d7b4dcdaaf56",
+      "bytes": 17648
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-houses-left.5d06acb5f582b812.png",
+      "sha256": "5d06acb5f582b812162978683b459c5d406ee9457f037355b0c28497d336c025",
+      "bytes": 21659
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-houses-right.4cb62b33e0ef46e0.png",
+      "sha256": "4cb62b33e0ef46e03c1003c55414f93fd6a1b158db3931057c3b35beb66ca01d",
+      "bytes": 50070
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-middle-walkers.5b02b8c1dc2f385a.png",
+      "sha256": "5b02b8c1dc2f385ad89f74f5a39e17c863ed57c7d3d78c8374e0e8e565f528cb",
+      "bytes": 9732
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-near-pair.51167c77ddbfd2ba.png",
+      "sha256": "51167c77ddbfd2ba0f90a3245e3b18fa503592521a6fc29e8a0a7ecb553ce1a5",
+      "bytes": 9145
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-plaque.8bc26d7cea520acd.png",
+      "sha256": "8bc26d7cea520acd23b6657bf6fcb2cf68f9c0842d88fb2d0ae562bafaa1eb45",
+      "bytes": 810
+    },
+    {
+      "file": "footprints/v4/chengdu/window-jinli-west-walkers.b9f69e2c1769f168.png",
+      "sha256": "b9f69e2c1769f16870a51d2fabf25ea2b72e9a6ed61642913e5ba1ccd3231c71",
+      "bytes": 13110
+    },
+    {
+      "file": "footprints/v4/chengdu/window-mahjong-table.bb9389f84fbea28a.png",
+      "sha256": "bb9389f84fbea28a49bc976b7ac6ba57afaa1de64ae5e97d5a303631ad8a61d5",
+      "bytes": 24326
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-lanterns.34ca6dfdcf50d7c8.png",
+      "sha256": "34ca6dfdcf50d7c818736d527de20b3608db04b8843e0dd536998dd08f8cbc90",
+      "bytes": 12029
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-performer.f0050df519c518c5.png",
+      "sha256": "f0050df519c518c5138db0d14c4b83adcf66f863a9bcc0d9f20733755e05e50e",
+      "bytes": 21635
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-stage.5391dbff25dd2ace.png",
+      "sha256": "5391dbff25dd2acea49801e7b43349d7c7499fc51a641da5812043bbe69bf309",
+      "bytes": 113288
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-tea-back.0dcca981079fcf43.png",
+      "sha256": "0dcca981079fcf43c10638acfe910384e67087399208e6ef83dc75a2c6a6d284",
+      "bytes": 47004
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-tea-left.523ab9f3aaf0cd8f.png",
+      "sha256": "523ab9f3aaf0cd8f7c6dcb4c780b66edb71005e51414e6c2b1c6106164270500",
+      "bytes": 23396
+    },
+    {
+      "file": "footprints/v4/chengdu/window-opera-tea-right.45d9f3b5417fcfcf.png",
+      "sha256": "45d9f3b5417fcfcfd6352e64c7cf35644eea36b9f13f2e3009bfe8e9c3017e6b",
+      "bytes": 12381
+    },
+    {
+      "file": "footprints/v4/chengdu/window-shop-browsers.bb7bf04baeda7938.png",
+      "sha256": "bb7bf04baeda79380b630ad581662468b0709a91fe5716676632d6c39e9d4348",
+      "bytes": 1636
+    },
+    {
+      "file": "footprints/v4/chengdu/window-shop-lanterns.93200da21bce57eb.png",
+      "sha256": "93200da21bce57ebe4c67c9c0386455552002d24ca36c89c9cfec3b7073f5c4e",
+      "bytes": 623
+    },
+    {
+      "file": "footprints/v4/chengdu/window-shrine-backpacker.4060d68769c1b180.png",
+      "sha256": "4060d68769c1b180d1e0c52fdb8edb204db6cf6626c367b860b9ce38158db644",
+      "bytes": 6118
+    },
+    {
+      "file": "footprints/v4/chengdu/window-shrine-gate-visitors.cc5858265f518c7a.png",
+      "sha256": "cc5858265f518c7ac16292e01cc48d8fec16c6ad8837426cf9751b002cf3db66",
+      "bytes": 1238
+    },
+    {
+      "file": "footprints/v4/chengdu/window-shrine-near-couple.6aa5114b095c36ec.png",
+      "sha256": "6aa5114b095c36ec3a445670ece1d9b60f1f05afa3055bde34d12800a90f6e79",
+      "bytes": 8213
+    },
+    {
+      "file": "footprints/v4/chengdu/window-steamer-stall.2ed0a20dbe754558.png",
+      "sha256": "2ed0a20dbe754558a415f20121b2a8c2576779193580f7e3801a38d593adade7",
+      "bytes": 15846
+    },
+    {
+      "file": "footprints/v4/chengdu/window-street-link-walkers.01e3257f09865934.png",
+      "sha256": "01e3257f09865934ea2b674c8ea4e69a01f0b3d3389c7115c0218e12d5d3a874",
+      "bytes": 7518
+    },
+    {
+      "file": "footprints/v4/chengdu/window-sugar-art-stall.e5f11587cddb59a9.png",
+      "sha256": "e5f11587cddb59a9bdaae2d22aad666690ec1233f01a5153f9d4ab434c4885ab",
+      "bytes": 17564
+    },
+    {
+      "file": "footprints/v4/chengdu/window-wuhou-plaque.a47179efad153f1f.png",
+      "sha256": "a47179efad153f1f2da917e65911e126e44c5b91efe6738829f30cecec0dbc6d",
+      "bytes": 8941
+    },
+    {
+      "file": "footprints/v4/chengdu/window-wuhou-red-wall.17eb09728e74053e.png",
+      "sha256": "17eb09728e74053e06af1f40d33e6c007863fa2be26bd64ef5c9473d7c362737",
+      "bytes": 75094
+    },
+    {
+      "file": "footprints/v4/chengdu/window.d360ab31b45f37d4.jpg",
+      "sha256": "d360ab31b45f37d4f1a9f8eb11c829b825ba2ef00a8826e2a500b8f7f7648d7d",
+      "bytes": 55997
+    },
+    {
+      "file": "footprints/v4/chengdu/wuhou-plaque.a01390513ba7c5c5.png",
+      "sha256": "a01390513ba7c5c5020d0eba0176b9d134e043622508ee6255349264527e0631",
+      "bytes": 193544
+    },
+    {
+      "file": "footprints/v4/chengdu/wuhou-red-wall.3d337ae49ef3fe60.png",
+      "sha256": "3d337ae49ef3fe6053d0151b7bbbdbcaa7f70473eb2543f0098586576fd626da",
+      "bytes": 724828
+    }
+  ]
+}

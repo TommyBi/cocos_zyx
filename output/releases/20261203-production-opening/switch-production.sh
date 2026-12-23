@@ -1,0 +1,172 @@
+#!/usr/bin/env bash
+set -eEuo pipefail
+umask 077
+cd "$(dirname "$0")"
+
+app=/opt/tcjstory/apps/cocos-zyx
+release=20261203-production-opening
+approved="$app/releases/20261202-staging-opening-review-01"
+backup="/opt/tcjstory/backups/cocos-zyx-production-$release"
+base="$app/server/docker-compose.yml"
+old_override="$app/releases/20261202-production-chengdu/production-image.override.yml"
+new_override="$PWD/production-image.override.yml"
+old_image=sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7
+approved_image=sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d
+old_tag=cocos-zyx-production:20261202-production-chengdu
+stage_tag=cocos-zyx-staging:20261202-staging-opening-review-01
+new_tag="cocos-zyx-production:$release"
+service=cocos_zyx_api
+production=tcjstory-cocos-zyx-cocos_zyx_api-1
+staging=tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1
+gateway=tcjstory-dawn-gateway-1
+db=/app/data/game.sqlite
+url=https://api.tcjstory.cn/v1/cocos-zyx
+
+exec 9>"$app/.production-release.lock"
+flock -n 9
+test ! -e "$backup/before.sqlite"
+cmp -s "$app/production-current-release.json" "$backup/previous-pointer.json"
+cmp -s "$base" "$backup/docker-compose.yml"
+cmp -s "$old_override" "$backup/previous.override.yml"
+cmp -s "$app/server/.env" "$backup/.env"
+docker inspect -f '{{.Name}} {{.Id}} {{.Image}}' "$production" "$staging" "$gateway" > before-runtime.txt
+diff -u baseline-runtime.txt before-runtime.txt
+test "$(docker image inspect -f '{{.Id}}' "$old_tag")" = "$old_image"
+test "$(docker image inspect -f '{{.Id}}' "$stage_tag")" = "$approved_image"
+sha256sum -c "$backup/running-image.sha256"
+python3 - <<'PY'
+import json
+r=json.load(open('rehearsal-smoke.json'))
+assert r['passed'] and r['versions']==[5,15,22,31,32,33,34]
+assert r['openingSteps']==[{'round':5,'steps':15},{'round':6,'steps':10}] and r['realV34Gameplay']['actions']>=11
+assert r['checkpointResumeAndSettlement'] and r['rankingsVerified'] and r['duplicateChargedOnce']
+assert r['cities']==[
+    {'id':'chengdu','admission':100,'decorations':43,'decorationCost':130,'total':230},
+    {'id':'chongqing','admission':0,'decorations':48,'decorationCost':110,'total':110},
+]
+PY
+
+verify_config() {
+    test "$(docker exec "$production" printenv NODE_ENV)" = production
+    test "$(docker exec "$production" printenv ENABLE_GM_ROUTES)" = 0
+    test "$(docker exec "$production" printenv FOOTPRINTS_CDN)" = 1
+    test "$(docker exec "$production" printenv DB_PATH)" = "$db"
+    test "$(docker inspect -f '{{range .Mounts}}{{if eq .Destination "/app/data"}}{{.Name}}{{end}}{{end}}' "$production")" = tcjstory-cocos-zyx_cocos_zyx_data
+}
+
+config_without_image() {
+    docker compose -f "$base" -f "$1" config --format json |
+        python3 -c 'import json,sys; c=json.load(sys.stdin); del c["services"]["cocos_zyx_api"]["image"]; print(json.dumps(c,sort_keys=True))' |
+        sha256sum | cut -d ' ' -f 1
+}
+
+verify_config
+docker image tag "$approved_image" "$new_tag"
+test "$(docker compose -f "$base" -f "$new_override" config --services)" = "$service"
+test "$(docker compose -f "$base" -f "$new_override" config --images)" = "$new_tag"
+previous_config=$(config_without_image "$old_override")
+candidate_config=$(config_without_image "$new_override")
+test "$previous_config" = "$candidate_config"
+printf '%s\n' "$candidate_config" > compose-config-excluding-image.sha256
+
+rollback() {
+    local status=$?
+    trap - ERR
+    echo 'Production verification failed. Restoring previous container image.' >&2
+    if docker compose -f "$base" -f "$old_override" up -d --no-deps --no-build "$service"; then
+        for attempt in {1..18}; do
+            if [[ "$(docker inspect -f '{{.Image}}' "$production")" == "$old_image" ]] &&
+                curl -fsS --max-time 2 "$url/health" > rollback-health.json; then
+                echo 'Previous Production image restored and HTTPS healthy.' >&2
+                exit "$status"
+            fi
+            sleep 1
+        done
+    fi
+    echo 'Rollback did not verify.' >&2
+    exit "$status"
+}
+
+trap rollback ERR
+switch_started=$(date +%s.%N)
+docker compose -f "$base" -f "$old_override" stop "$service"
+docker cp "$production:$db" "$backup/before.sqlite"
+chmod 600 "$backup/before.sqlite"
+test ! -e "$backup/after.sqlite"
+sha256sum "$backup/before.sqlite" > before.sqlite.sha256
+docker compose -f "$base" -f "$new_override" up -d --no-deps --no-build "$service"
+for attempt in {1..20}; do
+    if curl -fsS --max-time 2 "$url/health" > health.json 2>/dev/null; then break; fi
+    sleep 1
+done
+switch_ended=$(date +%s.%N)
+docker cp "$production:$db" "$backup/after.sqlite"
+chmod 600 "$backup/after.sqlite"
+python3 audit-sqlite.py "$backup/before.sqlite" "$backup/after.sqlite" > db-audit.json
+python3 - <<'PY'
+import json
+x=json.load(open('health.json'))['data']
+assert x['ok'] and x['apiVersion']==41 and x['schemaVersion']==15
+assert {'top-space-rise-v34','footprints-v4'}.issubset(x['capabilities'])
+PY
+test "$(docker inspect -f '{{.Image}}' "$production")" = "$approved_image"
+verify_config
+cmp -s "$app/server/.env" "$backup/.env"
+docker exec -i "$production" sh -c 'cd /app && sha256sum -c -' < "$approved/expected-runtime.sha256" > actual-runtime-verified.txt
+docker exec -i "$production" node - < verify-running-fallback.cjs > running-fallback.json
+docker exec -i "$production" node - > live-pricing.json <<'JS'
+const assert = require('node:assert/strict');
+const { prepareCities } = require('/app/src/footprints-cities');
+const { published } = prepareCities();
+const summary = ['chongqing','chengdu'].map(id => {
+    const city = published.get(id);
+    const decorationCost = city.unlocks.reduce((total, offer) => total + offer.beanCost, 0);
+    return { id, admission: city.entryCost, decorations: city.unlocks.length,
+        decorationCost, total: city.entryCost + decorationCost };
+});
+assert.deepEqual(summary,[
+    { id:'chongqing',admission:0,decorations:48,decorationCost:110,total:110 },
+    { id:'chengdu',admission:100,decorations:43,decorationCost:130,total:230 },
+]);
+console.log(JSON.stringify(summary,null,2));
+JS
+
+test "$(curl -sS -o auth.json -w '%{http_code}' --max-time 8 "$url/games/active")" = 401
+test "$(curl -sS -o footprints-auth.json -w '%{http_code}' --max-time 8 "$url/footprints")" = 401
+for route in profile reset footprints/cities/chengdu/reset; do
+    test "$(curl -sS -X POST -o "gm-${route//\//-}.json" -w '%{http_code}' --max-time 8 "$url/debug/$route")" = 404
+done
+
+python3 - "$approved" "$url" <<'PY'
+import hashlib,json,sys
+from pathlib import Path
+from urllib.request import urlopen
+approved=Path(sys.argv[1])/'source/server/src/footprints-art/v4'
+evidence=[]
+for city in ('chongqing','chengdu'):
+    d=json.loads((approved/city/'manifest.json').read_text())
+    for name in (d['window']['file'],d['blur']):
+        uri=f'{sys.argv[2]}/footprints/art/v4/{city}/{name}'
+        with urlopen(uri,timeout=8) as resp:
+            data=resp.read()
+            expected=d['files'][name]
+            digest=hashlib.sha256(data).hexdigest()
+            assert resp.status==200 and len(data)==expected['bytes'] and digest==expected['sha256']
+            evidence.append({'url':uri,'status':resp.status,'bytes':len(data),'sha256':digest})
+Path('https-assets.json').write_text(json.dumps(evidence,indent=2)+'\n')
+PY
+
+docker inspect -f '{{.Name}} {{.Id}} {{.Image}}' "$production" "$staging" "$gateway" > after-runtime.txt
+diff -u <(tail -n 2 before-runtime.txt) <(tail -n 2 after-runtime.txt)
+curl -fsS --max-time 8 https://staging-api.tcjstory.cn/v1/cocos-zyx/health > staging-health.json
+curl -fsS --max-time 8 https://api.tcjstory.cn/health > dawn-health.json
+python3 - "$switch_started" "$switch_ended" <<'PY'
+import json,sys
+from pathlib import Path
+assert json.load(open('staging-health.json'))['data']['apiVersion']==41
+assert json.load(open('dawn-health.json'))['ok']
+Path('switch-seconds.txt').write_text(str(round(float(sys.argv[2])-float(sys.argv[1]),2))+'\n')
+PY
+date -u +%Y-%m-%dT%H:%M:%SZ > released-at.txt
+trap - ERR
+printf 'Production verified. Backup: %s\n' "$backup"

@@ -1,0 +1,364 @@
+
+> release:wechat
+> npm run build:wechat && node scripts/upload-wechat.js 2026.12.04.01 足迹支持自由选城与场景收集。重庆免费开放，成都和昆明各50开心豆。新增足迹榜与头像星数，优化城市进度环和路线滑动。
+
+
+> build:wechat
+> node scripts/clean-build.js wechatgame && npm run validate:assets && node scripts/build-wechat.js
+
+Cleaned generated build: build/wechatgame
+
+> validate:assets
+> node scripts/validate-assets.js && node scripts/publish-remote.js --footprints-check && node scripts/publish-remote.js --footprints-music-check
+
+Source asset architecture OK: game in main package, home subpackage, music on CDN; max texture 2048.
+足迹资源校验通过：195 个文件，14829148 字节
+足迹配乐校验通过：3 个文件，4755876 字节
+{"procedure":"review-and-production","sourceRouting":"runtime-wechat-envVersion"}
+发布流程回归通过：提审与正式发布仍使用唯一入口，客户端源码按微信环境分流。
+(node:14245) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+(Use `CocosCreator --trace-warnings ...` to show where the warning was created)
+===== Initializing Editor =====
+arguments: 
+  --path
+  .
+  --build
+  platform=wechatgame;debug=false;md5Cache=true;appid=wxdc39c78bfd045896
+  --nologin
+  --force
+
+[14245] protocol editor-framework registered
+[14245] protocol app registered
+[14245] protocol theme registered
+[14245] protocol packages registered
+[14245] Load ~/.CocosCreator/settings.json
+[14245] protocol uuid registerred
+[14245] protocol db registerred
+[14245] protocol thumbnail registerred
+[14245] Initializing Asset Database
+[14245] checking language setting...
+[14245] Language: zh
+[14245] protocol unpack registerred
+[14245] protocol disable-commonjs registerred
+Load profile failed: local://settings.json
+Load profile failed: local://settings.json
+Load profile failed: local://settings.json
+[14245] connected!
+[14245] Check project /Users/liuyang/Documents/private/cocos_zyx
+[14245] Initializing project /Users/liuyang/Documents/private/cocos_zyx
+[14245] adapters loaded
+[14245] asset-db-debugger loaded
+[14245] fb-audience-network loaded
+[14245] fb-live-stream loaded
+[14245] google-play-instant loaded
+[14245] jsb-adapter loaded
+[14245] package-manager loaded
+[14245] runtime-adapters loaded
+[14245] runtime-dev-tools loaded
+[14245] ui-kit-preview-extra loaded
+[14245] ui-kit-preview loaded
+[14245] alipay-minigame loaded
+[14245] assets loaded
+[14245] baidugame-opendata loaded
+[14245] baidugame loaded
+[14245] builder loaded
+[14245] bytedance-opendata loaded
+[14245] bytedance loaded
+[14245] channel-upload-tools loaded
+[14245] cloud-function loaded
+Cocos Service Version 0.6.9
+[14245] cocos-services loaded
+[14245] console loaded
+[14245] curve-editor loaded
+[14245] fb-instant-games loaded
+[14245] game-window loaded
+[14245] google-instant-games loaded
+[14245] hierarchy loaded
+[14245] huawei-agc loaded
+[14245] huawei-runtime loaded
+[14245] inspector loaded
+[14245] cpk-publish loaded
+[14245] keystore loaded
+[14245] link-sure-runtime loaded
+[14245] node-library loaded
+[14245] open-recent-items loaded
+[14245] openharmony loaded
+[14245] oppo-runtime loaded
+[14245] package-asset loaded
+[14245] preferences loaded
+[14245] project-importer loaded
+[14245] project-settings loaded
+[14245] qtt-runtime loaded
+[14245] scene loaded
+[14245] simulator-debugger loaded
+[14245] sprite-editor loaded
+[14245] store loaded
+[14245] taobao-creativeapp loaded
+[14245] taobao-minigame loaded
+[14245] timeline loaded
+[14245] vivo-runtime loaded
+[14245] wechatgame-opendata loaded
+[14245] wechatgame loaded
+[14245] xiaomi-runtime loaded
+[14245] im-plugin loaded
+(node:14245) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+[14245] Initializing Cocos2d
+[14245] Initializing engine extends
+build jsb-adapter: 1.367ms
+[14245] Cocos Service load base data!
+Cannot resolve module [./gm/GmBubble] when parse [/Users/liuyang/Documents/private/cocos_zyx/temp/quick-scripts/src/assets/script/GameMainScene.js]
+Parse [/Users/liuyang/Documents/private/cocos_zyx/temp/quick-scripts/src/__qc_index__.js]: walk 46  files.
+Parse [/Users/liuyang/Documents/private/cocos_zyx/temp/quick-scripts/src/__qc_index__.js]: 514.024ms
+Generate QUICK_COMPILE_BUNDLE: 8.678ms
+QuickCompiler compileFinished: 9.653ms
+QuickCompiler rebuild finished: 541.769ms
+Init project script: 635.622ms
+Start to build platform [mini-game]
+[14245] Start building with options : {
+  "title": "烦恼排排消",
+  "packageName": "org.cocos2d.demo",
+  "startScene": "6864309e-a883-4fbb-af0b-296d2279eef3",
+  "excludeScenes": [],
+  "orientation": {
+    "landscapeRight": false,
+    "landscapeLeft": false,
+    "portrait": true,
+    "upsideDown": true
+  },
+  "webOrientation": "auto",
+  "inlineSpriteFrames": false,
+  "inlineSpriteFrames_native": true,
+  "mainCompressionType": "default",
+  "mainIsRemote": false,
+  "optimizeHotUpdate": false,
+  "md5Cache": true,
+  "encryptJs": true,
+  "xxteaKey": "18a3da4d-dc1b-32",
+  "zipCompressJs": true,
+  "fb-instant-games": {},
+  "android": {
+    "packageName": "org.ball.com",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "ios": {
+    "packageName": "org.ball.com",
+    "REMOTE_SERVER_ROOT": "",
+    "ios_enable_jit": true
+  },
+  "mac": {
+    "packageName": "org.cocos2d.chip",
+    "REMOTE_SERVER_ROOT": "",
+    "width": 750,
+    "height": 1334
+  },
+  "win32": {
+    "REMOTE_SERVER_ROOT": "",
+    "width": 1280,
+    "height": 720
+  },
+  "android-instant": {
+    "packageName": "org.cocos2d.demo",
+    "REMOTE_SERVER_ROOT": "",
+    "pathPattern": "",
+    "scheme": "https",
+    "host": "",
+    "skipRecord": false,
+    "recordPath": ""
+  },
+  "appBundle": false,
+  "agreements": {},
+  "includeAnySDK": false,
+  "openharmony": {
+    "packageName": "com.cocos.openharmony",
+    "REMOTE_SERVER_ROOT": ""
+  },
+  "platform": "mini-game",
+  "actualPlatform": "wechatgame",
+  "template": "default",
+  "buildPath": "/Users/liuyang/Documents/private/cocos_zyx/build",
+  "debug": false,
+  "sourceMaps": false,
+  "embedWebDebugger": false,
+  "previewWidth": "1280",
+  "previewHeight": "720",
+  "useDebugKeystore": true,
+  "apiLevel": "",
+  "appABIs": [
+    "armeabi-v7a",
+    "arm64-v8a"
+  ],
+  "vsVersion": "auto",
+  "buildScriptsOnly": false,
+  "dest": "/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame",
+  "excludedModules": [
+    "DragonBones",
+    "MotionStreak",
+    "Native Socket",
+    "PageView",
+    "PageViewIndicator",
+    "ParticleSystem",
+    "TiledMap",
+    "3D",
+    "3D Primitive",
+    "3D Physics/cannon.js",
+    "3D Physics/Builtin",
+    "3D Particle"
+  ],
+  "autoCompile": false,
+  "appid": "wxdc39c78bfd045896",
+  "scenes": [
+    "6864309e-a883-4fbb-af0b-296d2279eef3"
+  ],
+  "project": "/Users/liuyang/Documents/private/cocos_zyx",
+  "projectName": "烦恼排排消",
+  "debugBuildWorker": false
+}
+Builder: do custom process [build-start]
+[14245] Building /Users/liuyang/Documents/private/cocos_zyx
+[14245] Destination /Users/liuyang/Documents/private/cocos_zyx/build/wechatgame
+[14245] Start spawn build-worker
+(node:15008) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `CocosCreator Helper (Renderer) --trace-deprecation ...` to show where the warning was created)
+[14245] Finish spawn build-worker
+[14245] Delete /Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/**/*,!/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/game.json,!/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/project.config.json
+[14245] Compiling /Users/liuyang/Documents/private/cocos_zyx
+(node:15021) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `CocosCreator Helper (Renderer) --trace-deprecation ...` to show where the warning was created)
+[14245] Start init build-worker
+[14245] Finish init build-worker
+[14245] Start build-assets in worker
+[14245] 
+--- build-asset: {"root":"db://internal/resources","name":"internal","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/internal","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/internal","priority":11,"scenes":[],"compressionType":"merge_all_json"}
+
+[14245] 
+--- build-asset: {"root":"db://assets/bundles/game","name":"game","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/game","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/game","priority":7,"scenes":[],"compressionType":"none","optimizeHotUpdate":false,"inlineSpriteFrames":false,"isRemote":false}
+
+[14245] 
+--- build-asset: {"root":null,"priority":7,"dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/main","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/assets/main","name":"main","scenes":["6864309e-a883-4fbb-af0b-296d2279eef3"],"compressionType":"default","optimizeHotUpdate":false,"inlineSpriteFrames":false,"isRemote":false}
+
+[14245] 
+--- build-asset: {"root":"db://assets/bundles/home","name":"home","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/subpackages/home","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/subpackages/home","priority":6,"scenes":[],"compressionType":"subpackage","optimizeHotUpdate":false,"inlineSpriteFrames":false,"isRemote":false}
+
+[14245] 
+--- build-asset: {"root":"db://assets/bundles/effects","name":"effects","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/subpackages/effects","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/subpackages/effects","priority":5,"scenes":[],"compressionType":"subpackage","isRemote":false}
+
+[14245] 
+--- build-asset: {"root":"db://assets/bundles/music","name":"music","dest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/remote/music","scriptDest":"/Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/src/scripts/music","priority":5,"scenes":[],"compressionType":"none","optimizeHotUpdate":false,"inlineSpriteFrames":false,"isRemote":true}
+
+[14245] Finish build-assets in worker
+[14245] Start building plugin scripts
+start gulpping /Users/liuyang/Documents/private/cocos_zyx/assets/plugin/RenderQuality.js to /Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/src/assets/plugin
+finish gulpping /Users/liuyang/Documents/private/cocos_zyx/assets/plugin/RenderQuality.js
+[14245] Finish building plugin scripts
+Builder: do custom process [script-build-finished]
+Builder: do custom process [before-change-files]
+revision: 155.939ms
+关闭 worker
+Builder: do custom process [build-finished]
+[14245] Built wechatgame successfully
+{"pngFilesCompressed": 12, "deflateFilesRecompressed": 2, "beforeBytes": 3373016, "afterBytes": 3156278, "savedBytes": 216738}
+Prepared WeChat mini game: wxdc39c78bfd045896
+Main package: 2.71MiB (CDN directory is outside the WeChat project)
+Subpackage effects: 1.66MiB
+Subpackage home: 3.85MiB
+Remote music: 2.41MiB -> https://cdn.tcjstory.cn/cocos-zyx/remote/music/
+Upload build/wechatgame-cdn/remote to the CDN. Do not publish it from the API origin.
+在此工程的「游戏深度保护」中点击「全部加固」：/Users/liuyang/Documents/private/cocos_zyx/build/wechat-fortify-pJkV8U
+- 初始化
+
+(node:15333) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Electron --trace-deprecation ...` to show where the warning was created)
+✔ IDE 已启动，HTTP 服务地址 http://127.0.0.1:23798
+- 准备中
+✔ open
+微信深度保护已验证 [{"file":"subpackages/home/game.js","level":1,"sha256":"5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643"}]
+微信产物 GM 检查通过：gmFloatingBubble / GM 补给 / debug/profile / debug/reset / debug/footprints/cities / resetFootprintsCity / confirmFootprintsCityReset 均无结果
+{
+  "version": "2026.12.04.01",
+  "sameArtifactForReviewAndRelease": true,
+  "reviewMarkerAbsent": true,
+  "legacyMarkerCannotOverrideRoute": true,
+  "routing": {
+    "develop": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "trial": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "release": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "unknown": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missing": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missingMethod": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "throws": "https://api.tcjstory.cn/v1/cocos-zyx"
+  },
+  "friendScoreKeys": {
+    "develop": "zyx_best_score_staging_v1",
+    "trial": "zyx_best_score_staging_v1",
+    "release": "zyx_best_score_v1",
+    "unknown": "zyx_best_score_v1",
+    "missing": "zyx_best_score_v1",
+    "missingMethod": "zyx_best_score_v1",
+    "throws": "zyx_best_score_v1"
+  },
+  "environmentNames": {
+    "develop": "staging",
+    "trial": "staging",
+    "release": "production",
+    "unknown": "production",
+    "missing": "production",
+    "missingMethod": "production",
+    "throws": "production"
+  }
+}
+微信发布硬门禁通过：提审与正式共用同一产物，所有运行环境路由正确。
+{"procedure":"review-and-production","sourceRouting":"runtime-wechat-envVersion"}
+发布流程回归通过：提审与正式发布仍使用唯一入口，客户端源码按微信环境分流。
+{
+  "version": "2026.12.04.01",
+  "sameArtifactForReviewAndRelease": true,
+  "reviewMarkerAbsent": true,
+  "legacyMarkerCannotOverrideRoute": true,
+  "routing": {
+    "develop": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "trial": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+    "release": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "unknown": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missing": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "missingMethod": "https://api.tcjstory.cn/v1/cocos-zyx",
+    "throws": "https://api.tcjstory.cn/v1/cocos-zyx"
+  },
+  "friendScoreKeys": {
+    "develop": "zyx_best_score_staging_v1",
+    "trial": "zyx_best_score_staging_v1",
+    "release": "zyx_best_score_v1",
+    "unknown": "zyx_best_score_v1",
+    "missing": "zyx_best_score_v1",
+    "missingMethod": "zyx_best_score_v1",
+    "throws": "zyx_best_score_v1"
+  },
+  "environmentNames": {
+    "develop": "staging",
+    "trial": "staging",
+    "release": "production",
+    "unknown": "production",
+    "missing": "production",
+    "missingMethod": "production",
+    "throws": "production"
+  }
+}
+微信发布硬门禁通过：提审与正式共用同一产物，所有运行环境路由正确。
+[summer-compiler] forkProcess [2026-12-04 15:16:22.096]
+serialize mini-weixin
+[summer-compiler] forkProcess serialize [2026-12-04 15:16:23.449]
+[summer-compiler] forkProcess start [2026-12-04 15:16:23.449]
+[summer-compiler] forkProcess done [2026-12-04 15:16:23.764]
+child process stdout: getCodeFiles: count: 15, cost: 1461ms.
+
+微信上传 0%
+微信上传 10%
+微信上传 12%
+微信上传 21%
+微信上传 36%
+微信上传 61%
+微信上传 73%
+微信上传 98%
+微信上传 100%
+WeChat upload task_id=4811308205387694088
+上传成功：wxdc39c78bfd045896 v2026.12.04.01
+请到 mp.weixin.qq.com 版本管理查看体验版二维码或提交审核。

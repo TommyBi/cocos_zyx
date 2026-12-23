@@ -1,0 +1,5 @@
+AssertionError [ERR_ASSERTION]: V34 playable progress did not reach a stable four-wide row
+    at checkV34Gameplay (/scripts/rehearsal-compatibility.cjs:69:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async main (/scripts/rehearsal-compatibility.cjs:192:17)
+

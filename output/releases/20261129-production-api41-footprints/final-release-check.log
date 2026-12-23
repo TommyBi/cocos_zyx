@@ -1,0 +1,14 @@
+
+> check:production-release
+> node scripts/verify-production-release.js 2026.11.29.01 --approved-by-user
+
+{
+  "clientVersion": "2026.11.29.01",
+  "artifactDirectory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261129-staging-footprints-review-01/wechatgame-v2026.11.29.01",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "970d80c9bb2bdf3173d5191d51a6d2eb5d880294bcf1f370c1f239fbc21d36f0",
+  "routingVerified": true,
+  "status": "ready",
+  "productionVersion": "2026.11.29.01"
+}
+正式发布检查通过：冻结产物 2026.11.29.01 与正式服记录一致，可以在微信后台发布这个版本。不要重新构建或换包。

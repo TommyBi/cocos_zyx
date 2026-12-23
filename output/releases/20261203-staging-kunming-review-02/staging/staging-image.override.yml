@@ -1,0 +1,12 @@
+services:
+  cocos_zyx_api_staging:
+    image: cocos-zyx-staging:20261203-staging-kunming-review-02
+    build:
+      context: /opt/tcjstory/apps/cocos-zyx/releases/20261203-staging-kunming-review-02/source
+      dockerfile: ../Dockerfile.release
+    environment:
+      NODE_ENV: staging
+      ENABLE_GM_ROUTES: "0"
+      FOOTPRINTS_CDN: "1"
+      DIFFICULTY_PROFILE_V32_PATH: /app/review-config/difficulty-v32.json
+      DIFFICULTY_PROFILE_V33_PATH: /app/review-config/difficulty-v33.json

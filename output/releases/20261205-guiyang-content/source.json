@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-05T09:55:35.405573+00:00",
+  "includes": [
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers",
+    "scripts/prepare-footprints-art.js",
+    "scripts/publish-remote.js",
+    "server/package-lock.json",
+    "server/src/footprints-art/v4/guiyang",
+    "server/src/footprints-cities.js",
+    "server/src/footprints-content",
+    "server/src/footprints-pricing.json",
+    "server/src/footprints-release.js"
+  ],
+  "files": {
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/arts-center.png": {
+      "sha256": "ef0e64c621f31129cdbb883f707b5d48fd28298200c852bc5ccfa2b8a387eadd",
+      "bytes": 267094
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/balcony-laundry.png": {
+      "sha256": "22eff118080108923d26d3b8cfbd16525346dfa47d748095da36948506851b62",
+      "bytes": 12102
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/base-1.png": {
+      "sha256": "9aaea4d0750b287bf7d248cf9f0609215ff63b52058c8bcee514f2b374a01c2e",
+      "bytes": 1528815
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/base-2.png": {
+      "sha256": "9a4f2109aa0bae57ca87a7b12564fa3044bed64cc9ef4f8662f4ac67c27ab282",
+      "bytes": 1756089
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/blue-bus.png": {
+      "sha256": "847ca9982d9fe2fb002daa6fb0282683719589d5cc51b53d7a65655bdfb99f16",
+      "bytes": 20132
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/canyon-arch.png": {
+      "sha256": "21b6935000c735a6ddb5d13818416ca5801be3b72ce22e675f79eb3091d38f81",
+      "bytes": 30807
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/distant-viaduct.png": {
+      "sha256": "610d1e678b457922edefec4a6717c553d3dfeb28817100003c2b143d52780367",
+      "bytes": 25616
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/family-sketch.png": {
+      "sha256": "3535bffba36ad39d5338922cc0acc5c349469cfe7e25a44d6ea16852a28ed710",
+      "bytes": 1259205
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/hill-walkers.png": {
+      "sha256": "efc2f146dbf071f1817b6f9a4a2d87dd023002f5a82861bcfa6fcf7f3b2fa848",
+      "bytes": 43832
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/hillside-plumes.png": {
+      "sha256": "b154d7328f66c6226af1478be287ac6eadf31591bbcc588df77c11cc1d61e68d",
+      "bytes": 149233
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/jiaxiu-pavilion.png": {
+      "sha256": "0c5f87dde192c7434085b5f44f6093af62d36097ba8a9794e2eef6c342914abe",
+      "bytes": 74294
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/lake-twin-towers.png": {
+      "sha256": "f76e9a48800cee3169c3c4f7768a7c960c2e2368e2b9c6ed49e6135b4993ca4b",
+      "bytes": 155080
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/lakeside-blossoms.png": {
+      "sha256": "aadad57e823a3bb608c97ccf0445aeb32e7f10b46f8cfce3f0dc5262b2c0eff3",
+      "bytes": 27348
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/lane-lanterns.png": {
+      "sha256": "7cf87e2780dfc241c5e4cf2c1fca3edf16af6d3bf30780f6d05d0579b48f19fc",
+      "bytes": 14586
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/manifest.json": {
+      "sha256": "2377a9d6bdf03ec3bd16f5490edf1e444a2a85818d3d70ce91eaa8435947160f",
+      "bytes": 6054
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/overlook-friends.png": {
+      "sha256": "2ef14a96b31bda7e9c5bbfb2c77008bae5fd3bd18592d2d7e0db08bcbf3c37b3",
+      "bytes": 51403
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/pencil-roll.png": {
+      "sha256": "32a09b06145dce8919148c00338c163c87564a924bc19d6e5d32097a6912fbd9",
+      "bytes": 102284
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/persimmon-fruit.png": {
+      "sha256": "3f67d8263affe62e9b31190fed240272acfcf7752c6970248aac424cdf6beffc",
+      "bytes": 63867
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/river-willows.png": {
+      "sha256": "8fecf3ecc3adbb79a8e617d542b38bacd5a91c5152c03bc161b095cf1a18697c",
+      "bytes": 42527
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/sketch-thermos.png": {
+      "sha256": "95436937bd6212d421e257fd6b2482d731cb703802d154e0363ba537ee74a6ab",
+      "bytes": 62373
+    },
+    "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers/yachi-bridge.png": {
+      "sha256": "3e211dfea67b279eb91b4ebd95f5b101939dcd19bfe724f995f9b38b410cf12e",
+      "bytes": 453098
+    },
+    "scripts/prepare-footprints-art.js": {
+      "sha256": "615ef7cc11cdfd7d324b9f744532f553017bfb956068da8ab7ad5b84e84c6a03",
+      "bytes": 6039
+    },
+    "scripts/publish-remote.js": {
+      "sha256": "f10cdecdff53127ec6e1823b2ba8af443743e861b746336f01d929f2db5574ab",
+      "bytes": 13438
+    },
+    "server/package-lock.json": {
+      "sha256": "97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868",
+      "bytes": 31452
+    },
+    "server/src/footprints-art/v4/guiyang/arts-center.ef0e64c621f31129.png": {
+      "sha256": "ef0e64c621f31129cdbb883f707b5d48fd28298200c852bc5ccfa2b8a387eadd",
+      "bytes": 267094
+    },
+    "server/src/footprints-art/v4/guiyang/balcony-laundry.22eff11808010892.png": {
+      "sha256": "22eff118080108923d26d3b8cfbd16525346dfa47d748095da36948506851b62",
+      "bytes": 12102
+    },
+    "server/src/footprints-art/v4/guiyang/base-1.51b0f42d94b877c4.jpg": {
+      "sha256": "51b0f42d94b877c4764141505d9a8fac446d3572212d8bce5cbfa1911294eaca",
+      "bytes": 260844
+    },
+    "server/src/footprints-art/v4/guiyang/base-2.5db7b09cef740d62.jpg": {
+      "sha256": "5db7b09cef740d62f6d0e8a8e1010847f49b2b33cff9662deda0a294909effd4",
+      "bytes": 363543
+    },
+    "server/src/footprints-art/v4/guiyang/blue-bus.847ca9982d9fe2fb.png": {
+      "sha256": "847ca9982d9fe2fb002daa6fb0282683719589d5cc51b53d7a65655bdfb99f16",
+      "bytes": 20132
+    },
+    "server/src/footprints-art/v4/guiyang/canyon-arch.21b6935000c735a6.png": {
+      "sha256": "21b6935000c735a6ddb5d13818416ca5801be3b72ce22e675f79eb3091d38f81",
+      "bytes": 30807
+    },
+    "server/src/footprints-art/v4/guiyang/distant-viaduct.610d1e678b457922.png": {
+      "sha256": "610d1e678b457922edefec4a6717c553d3dfeb28817100003c2b143d52780367",
+      "bytes": 25616
+    },
+    "server/src/footprints-art/v4/guiyang/family-sketch.0ce92fc12430b141.png": {
+      "sha256": "0ce92fc12430b14164fd48b3a0e3facf42b6f6dfd0b7546b5fc80b6d27d99062",
+      "bytes": 1275335
+    },
+    "server/src/footprints-art/v4/guiyang/glass.7b66a2e224a5bad9.jpg": {
+      "sha256": "7b66a2e224a5bad94adbf74912873a342ffafa9a55a176bd7debdaaced660f88",
+      "bytes": 6010
+    },
+    "server/src/footprints-art/v4/guiyang/hill-walkers.efc2f146dbf071f1.png": {
+      "sha256": "efc2f146dbf071f1817b6f9a4a2d87dd023002f5a82861bcfa6fcf7f3b2fa848",
+      "bytes": 43832
+    },
+    "server/src/footprints-art/v4/guiyang/hillside-plumes.b154d7328f66c622.png": {
+      "sha256": "b154d7328f66c6226af1478be287ac6eadf31591bbcc588df77c11cc1d61e68d",
+      "bytes": 149233
+    },
+    "server/src/footprints-art/v4/guiyang/jiaxiu-pavilion.0c5f87dde192c743.png": {
+      "sha256": "0c5f87dde192c7434085b5f44f6093af62d36097ba8a9794e2eef6c342914abe",
+      "bytes": 74294
+    },
+    "server/src/footprints-art/v4/guiyang/lake-twin-towers.f76e9a48800cee31.png": {
+      "sha256": "f76e9a48800cee3169c3c4f7768a7c960c2e2368e2b9c6ed49e6135b4993ca4b",
+      "bytes": 155080
+    },
+    "server/src/footprints-art/v4/guiyang/lakeside-blossoms.aadad57e823a3bb6.png": {
+      "sha256": "aadad57e823a3bb608c97ccf0445aeb32e7f10b46f8cfce3f0dc5262b2c0eff3",
+      "bytes": 27348
+    },
+    "server/src/footprints-art/v4/guiyang/lane-lanterns.7cf87e2780dfc241.png": {
+      "sha256": "7cf87e2780dfc241c5e4cf2c1fca3edf16af6d3bf30780f6d05d0579b48f19fc",
+      "bytes": 14586
+    },
+    "server/src/footprints-art/v4/guiyang/manifest.json": {
+      "sha256": "3f4df4cafb0ae938ab0576d5d179c9ca1e9747e3be3d24dd4d5f349b91b56e15",
+      "bytes": 12831
+    },
+    "server/src/footprints-art/v4/guiyang/overlook-friends.2ef14a96b31bda7e.png": {
+      "sha256": "2ef14a96b31bda7e9c5bbfb2c77008bae5fd3bd18592d2d7e0db08bcbf3c37b3",
+      "bytes": 51403
+    },
+    "server/src/footprints-art/v4/guiyang/pencil-roll.cffbdfd9728a21fe.png": {
+      "sha256": "cffbdfd9728a21fe572c1aa820a6a99644fed29bb1722191a9a4d12bb695bdde",
+      "bytes": 105625
+    },
+    "server/src/footprints-art/v4/guiyang/persimmon-fruit.10f924b3d929a5ec.png": {
+      "sha256": "10f924b3d929a5ec44f6c072563786ca3081ac2568171e59a8bdc920fa1119db",
+      "bytes": 64855
+    },
+    "server/src/footprints-art/v4/guiyang/rim-bottom.09aab38faa4794a0.png": {
+      "sha256": "09aab38faa4794a08797ad1234155616c93c25ae5ccd06efafd0d7e450f41813",
+      "bytes": 77911
+    },
+    "server/src/footprints-art/v4/guiyang/rim-top.a1833d6deebb0d90.png": {
+      "sha256": "a1833d6deebb0d90562ed39766cc1a3b2313fbe420b220aa20bfacacb94ec509",
+      "bytes": 69446
+    },
+    "server/src/footprints-art/v4/guiyang/river-willows.8fecf3ecc3adbb79.png": {
+      "sha256": "8fecf3ecc3adbb79a8e617d542b38bacd5a91c5152c03bc161b095cf1a18697c",
+      "bytes": 42527
+    },
+    "server/src/footprints-art/v4/guiyang/sketch-thermos.95436937bd6212d4.png": {
+      "sha256": "95436937bd6212d421e257fd6b2482d731cb703802d154e0363ba537ee74a6ab",
+      "bytes": 62373
+    },
+    "server/src/footprints-art/v4/guiyang/window-arts-center.a374d1d1a23ecca1.png": {
+      "sha256": "a374d1d1a23ecca1c45bc2f2c8249c59b87e3e989757af334c6123c4fb0536bf",
+      "bytes": 83122
+    },
+    "server/src/footprints-art/v4/guiyang/window-jiaxiu-pavilion.3f4c3c042daaa44c.png": {
+      "sha256": "3f4c3c042daaa44c723289fb93f4de606e47264a5596acb146c1cb96ee5082bf",
+      "bytes": 16085
+    },
+    "server/src/footprints-art/v4/guiyang/window-lake-twin-towers.2c9e0ad99d401569.png": {
+      "sha256": "2c9e0ad99d401569dfe835e89452271b3c49ce4d1bb81ad26fa248c135f19081",
+      "bytes": 39644
+    },
+    "server/src/footprints-art/v4/guiyang/window-lakeside-blossoms.04bbe6e49f642a75.png": {
+      "sha256": "04bbe6e49f642a75a4eb1a1d2ee770e67788ab9e83e3ed5077144c96a05897da",
+      "bytes": 9944
+    },
+    "server/src/footprints-art/v4/guiyang/window-lane-lanterns.f6d295153a381636.png": {
+      "sha256": "f6d295153a3816363735948f12ea7cf26b4a5e1ef3ddca2e44c5db337b0b6e3b",
+      "bytes": 1379
+    },
+    "server/src/footprints-art/v4/guiyang/window-river-willows.2c3c9fc9585eebad.png": {
+      "sha256": "2c3c9fc9585eebad41c308032c34566f6ad19e021e9a865ef0d36b1b10ffab46",
+      "bytes": 8099
+    },
+    "server/src/footprints-art/v4/guiyang/window-yachi-bridge.1e535d096f10e4fc.png": {
+      "sha256": "1e535d096f10e4fc5afdbc5b742878912c537ec6f52d0b683ef243831a075964",
+      "bytes": 55576
+    },
+    "server/src/footprints-art/v4/guiyang/window.0f21a5d6e18fc78d.jpg": {
+      "sha256": "0f21a5d6e18fc78debb5e3c838df48035e57dce1516729a4680a72b0adb28dba",
+      "bytes": 85325
+    },
+    "server/src/footprints-art/v4/guiyang/yachi-bridge.3e211dfea67b279e.png": {
+      "sha256": "3e211dfea67b279eb91b4ebd95f5b101939dcd19bfe724f995f9b38b410cf12e",
+      "bytes": 453098
+    },
+    "server/src/footprints-cities.js": {
+      "sha256": "de1c2ca4605d0c09b006a8408217123b2ca3e0502ff7ac1a462e80d1aa58d912",
+      "bytes": 9979
+    },
+    "server/src/footprints-content/catalog.json": {
+      "sha256": "70edad58e9a0775c5a67be5b33bda583c75036a45ce3ecaba1e2fd027875b5f9",
+      "bytes": 1007
+    },
+    "server/src/footprints-content/chengdu.json": {
+      "sha256": "2c8e653c61ceb83c3899bab6fa1734c281c50ae11ea11d0c5d3ad17731235faf",
+      "bytes": 3291
+    },
+    "server/src/footprints-content/chongqing.json": {
+      "sha256": "99d5c92359ad634cea8d28c951b6fd84d4764cae6dd23827260924b4c6e9284f",
+      "bytes": 3249
+    },
+    "server/src/footprints-content/guiyang.json": {
+      "sha256": "2392cd687175d396bcf1dea94fe72aa3343376e4b27bd5d3509e427357c306a7",
+      "bytes": 1710
+    },
+    "server/src/footprints-content/kunming.json": {
+      "sha256": "a6a91fa4e0a1e35e46aef26cbddf3d73cdd6ab0c0aec44019e149ed27fb9f10e",
+      "bytes": 2411
+    },
+    "server/src/footprints-pricing.json": {
+      "sha256": "ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203",
+      "bytes": 227
+    },
+    "server/src/footprints-release.js": {
+      "sha256": "e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94",
+      "bytes": 6479
+    }
+  },
+  "treeSha256": "e668ca2720a4c78fb8c100d90a7d17afedb3ed794c54765b18f5659c57660c3b",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

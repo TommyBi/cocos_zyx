@@ -1,0 +1,35 @@
+/opt/tcjstory/apps/cocos-zyx/server/docker-compose.staging.yml: OK
+{"preserved":true,"integrity":"ok","fromSchema":13,"toSchema":13,"tables":{"game_rounds":{"rows":395,"sha256":"24417e398b22ab92cb48a143c39cb85a9e436ec052d9bc08340d8741d2661eb9"},"players":{"rows":105,"sha256":"b723398f5931d2195968f529b2c6d5307dbd978dc8b167376142e3d359d941ab"},"release_resets":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"reward_intents":{"rows":71,"sha256":"accb92b306e5f36ce12c2790e64d049c6655eabdfdc27e21a8fb94decf95d93b"},"risk_admin_events":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"risk_events":{"rows":28,"sha256":"6d33df115273f920c12e49e4c695f7a0ae273a94fab3dfd1dc4b2cee5fd71b23"},"risk_reviews":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"round_checkpoints":{"rows":79,"sha256":"ffa654397cebc5b1828c4bf805c485d12be118261a3e98e57e6df7847cd4ed34"},"round_settlements":{"rows":144,"sha256":"3e5266f78cc4fa3d19973428813dd2a7bf819769ba235c7f30d7fbceb01b51f7"},"sqlite_sequence":{"rows":2,"sha256":"9476a689bbf1b2c0a37244cf08a22ac37cc582a24025c8ef722f3ea7ae2f9eec"},"stamina_share_claims":{"rows":14,"sha256":"40e3d5fb38f904b232b7be091b121325a9fa26c36363d2ed63a532faa3158979"},"tool_inventory_refunds":{"rows":64,"sha256":"b483a8aec248bb882ddd8b1c0e04113997e5d4553bd683568374b1a3c6454167"},"tool_transactions":{"rows":53,"sha256":"b0ba79a5508fca806ba4bad8d0535e556afe4cf20a814bc219d28ae7fa7ae5b4"}}}
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopping 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopped 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreate 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreated 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Starting 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Started 
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+{"preserved":true,"integrity":"ok","fromSchema":13,"toSchema":13,"tables":{"game_rounds":{"rows":395,"sha256":"24417e398b22ab92cb48a143c39cb85a9e436ec052d9bc08340d8741d2661eb9"},"players":{"rows":105,"sha256":"b723398f5931d2195968f529b2c6d5307dbd978dc8b167376142e3d359d941ab"},"release_resets":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"reward_intents":{"rows":71,"sha256":"accb92b306e5f36ce12c2790e64d049c6655eabdfdc27e21a8fb94decf95d93b"},"risk_admin_events":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"risk_events":{"rows":28,"sha256":"6d33df115273f920c12e49e4c695f7a0ae273a94fab3dfd1dc4b2cee5fd71b23"},"risk_reviews":{"rows":0,"sha256":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"round_checkpoints":{"rows":79,"sha256":"ffa654397cebc5b1828c4bf805c485d12be118261a3e98e57e6df7847cd4ed34"},"round_settlements":{"rows":144,"sha256":"3e5266f78cc4fa3d19973428813dd2a7bf819769ba235c7f30d7fbceb01b51f7"},"sqlite_sequence":{"rows":2,"sha256":"9476a689bbf1b2c0a37244cf08a22ac37cc582a24025c8ef722f3ea7ae2f9eec"},"stamina_share_claims":{"rows":14,"sha256":"40e3d5fb38f904b232b7be091b121325a9fa26c36363d2ed63a532faa3158979"},"tool_inventory_refunds":{"rows":64,"sha256":"b483a8aec248bb882ddd8b1c0e04113997e5d4553bd683568374b1a3c6454167"},"tool_transactions":{"rows":53,"sha256":"b0ba79a5508fca806ba4bad8d0535e556afe4cf20a814bc219d28ae7fa7ae5b4"}}}
+1fab771b371199d858cf1c5025cbbdaddb31a2dc89a409a71e3d263665ac3cb9  package.json
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  package-lock.json
+c876481ce9c88e0413f70f38d73d093b3a7b92ff52a0fed877c3a84d791358d5  src/boardEngine.js
+0d7f91cc058f19d9fb85e4ddf5750e59deeff34f47ee005264d5fa59992bb009  src/databaseAudit.js
+09d2ed5a2c9a2898b591697e34d4ca671cc57d29c43dc8fa9949c6ce534ae4e0  src/defaultNickname.js
+c8e1eacc04086cfde190ca78a6be6280ee69c79dac43db23864ef1bc71b71592  src/difficultyConfig.js
+d222cffd2795c6fc94465546f1ded5656b299df4abfb98ff2e45eb75b0f47d11  src/difficultyReport.js
+55d4cbb008f8d36bfd47287ab961e27d5353457bcdf97825444f084d3898eb82  src/economyConfig.js
+ab3c49c78299b3cf7aecda95fa2d9277969e80893be58e4c630e1b2a446693e4  src/exportRisk.js
+33560217e557e58e5499421d93345a43a9849a36ac70af9f7f620a7efafde31b  src/gameEngine.js
+070c873a772073d41a4c118534ce8686c218f58840a9b14fc57cfb8805d6868d  src/index.js
+0118074386fdc81d66089d658f810aa03109d87b8b4fd7fef0f91ef801ce0d77  src/replayBoardEngine.js
+c26834a21f4aba81ede6c2c4110a926c858909edd4f5b36a6b211d77ee84f1df  src/replayService.js
+ac8b08ffa41a784b76d2e63b4270f75a2867feb6f7492bcdaaf4d32d682786e9  src/replayWorker.js
+50974f175b5c304efa315b4633b181f619a1a87d41ea30253161532eb19e890b  src/resetProgress.js
+9332791b2a52dce4c2981b6b925a2c2ba40595e6b88a12b009e5965e0ade6c68  src/rewardSecurity.js
+751042e7f73ede81dbfed67e266366dadc9c92bfd36bf2ba124149953ec6cc7f  src/riskControl.js
+b01bab323f38da49641cefe9b6a62a71a5bfaabde6dc5f24424e1befc5f9626c  src/roundProgress.js
+fb7126990b9ccee37a1b5170e78ef60349b6a533170aa96f1334c7d8f7ac4b59  src/schema.js
+1b6cf373ef2ee3ff2fad6e66e1061c4384909cf7d612427cae8f21d3929fb6ed  src/wechatAuth.js
+/tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 3ad5f5b7042fba9ee051eef758f4c96474c5460dbec28c4a99e870d2370350b9 sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848
+/tcjstory-cocos-zyx-cocos_zyx_api-1 0e82549153653f7364d0011f2c36b839d1a6f64492f0db01e9e1d32a0ee9c893 sha256:5730ed6afb2545f657911c3a906270ddffc7df7ab64ab8e004222d87bf96e5a3
+/tcjstory-dawn-gateway-1 543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32 sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17
+Staging V34 verified. Backup: /opt/tcjstory/backups/cocos-zyx-staging-20261124-staging-v34-review-01

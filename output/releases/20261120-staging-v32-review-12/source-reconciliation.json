@@ -1,0 +1,41 @@
+{
+  "stagingSourceMatchesRuntime": true,
+  "sharedSourceMatchesStagingRuntime": false,
+  "oldRuntime": [
+    "/tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 0ddf6f2de065d9c002b5075b54da4deb2ed109e1ea4aec845140e1499f184a7b sha256:9223af9c7e602bc789e15c305c4325f935dff6590f02d0e0909b7a35275a1efb",
+    "/tcjstory-cocos-zyx-cocos_zyx_api-1 7e9b7a6d5c5ad18956edbd8a1937f5331424d0a6a7e2418b2b8f01fb1d2f22a0 sha256:f38d0176811c5c9c1bab124dd219f8e6416754bcf6981b319f46b4049abff635",
+    "/tcjstory-dawn-gateway-1 543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32 sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17"
+  ],
+  "newCandidatePreservesAllPriorPaths": true,
+  "addedSourcePaths": [
+    "docs/difficulty-v32-harder-peak.json",
+    "scripts/preview/ad-intervals.css",
+    "scripts/preview/ad-intervals.js",
+    "server/.dockerignore"
+  ],
+  "changedSourcePaths": [
+    "assets/script/GameMainScene.ts",
+    "assets/script/dataModule/BoardEngine.ts",
+    "assets/script/dataModule/RoundReplay.ts",
+    "assets/script/manager/CloudService.ts",
+    "assets/script/manager/ShareReward.ts",
+    "assets/script/manager/UIManager.ts",
+    "assets/script/zyxGame/ZyxGame.ts",
+    "scripts/tests/board-engine.test.js",
+    "scripts/tests/cloud-service.test.js",
+    "scripts/tests/lightning-rules.test.js",
+    "scripts/tests/rescue-transition.test.js",
+    "scripts/tests/reward-offer.test.js",
+    "scripts/tests/zyx-game-module.test.js",
+    "server/src/boardEngine.js",
+    "server/src/difficultyConfig.js",
+    "server/src/difficultyReport.js",
+    "server/src/index.js",
+    "server/src/replayBoardEngine.js",
+    "server/src/rewardSecurity.js",
+    "server/src/roundProgress.js",
+    "server/test/round-progress.test.js",
+    "server/test/shop.test.js"
+  ],
+  "selection": "Current local V32 approved candidate with version-scoped difficulty configuration"
+}

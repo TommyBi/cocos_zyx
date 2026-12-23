@@ -1,0 +1,59 @@
+backend-candidate.tar.gz: OK
+{
+  "ok": true,
+  "kind": "source",
+  "treeSha256": "db2de26dee03681bd4311560d1c54c2c6e005a2144dbcf268661fc4c69d84fb1",
+  "files": 250,
+  "skippedCount": 0,
+  "changed": [],
+  "missing": [],
+  "added": []
+}
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.release
+#1 transferring dockerfile: 128B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/cocos-zyx-staging:20261201-staging-chengdu-review-01
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 ...
+
+#5 [1/2] FROM docker.io/library/cocos-zyx-staging:20261201-staging-chengdu-review-01@sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7
+#5 resolve docker.io/library/cocos-zyx-staging:20261201-staging-chengdu-review-01@sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7 0.3s done
+#5 DONE 0.8s
+
+#4 [internal] load build context
+#4 transferring context: 26.03MB 1.6s done
+#4 DONE 1.6s
+
+#6 [2/2] COPY server/src /app/src
+#6 DONE 0.6s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 4.1s done
+#7 exporting manifest sha256:a16063feedc5c3b7654b289de7e58a020f3eeafb94b466ad027b0d1bb121fc3a 0.0s done
+#7 exporting config sha256:37178e5bf7e18ac5bcd54b328a6049130e36885b747592ba28b066d5b6a54f75 0.0s done
+#7 exporting attestation manifest sha256:f155da15fd9b518094c5891dd0083fe814b540aa56edee45fd3de389cc7d1dfb 0.1s done
+#7 exporting manifest list sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d
+#7 exporting manifest list sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d 0.0s done
+#7 naming to docker.io/library/cocos-zyx-staging:20261202-staging-opening-review-01 done
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261202-staging-opening-review-01
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261202-staging-opening-review-01 0.7s done
+#7 DONE 5.1s
+1..95
+# tests 95
+# suites 0
+# pass 95
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 130086.978754

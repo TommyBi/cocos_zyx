@@ -1,0 +1,8 @@
+services:
+  cocos_zyx_api:
+    image: cocos-zyx-production:20261121-production-api38-v33-clear-rounds
+    environment:
+      NODE_ENV: production
+      ENABLE_GM_ROUTES: "0"
+      DIFFICULTY_PROFILE_V32_PATH: /app/review-config/difficulty-v32.json
+      DIFFICULTY_PROFILE_V33_PATH: /app/review-config/difficulty-v33.json

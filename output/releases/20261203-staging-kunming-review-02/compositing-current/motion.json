@@ -1,0 +1,46 @@
+[
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "zoom": {
+      "kind": "zoom",
+      "id": "academy",
+      "zoom": 1.001740045757805,
+      "scale": 0.7984113010822037,
+      "alpha": null,
+      "shot": "motion-390-zoom.png"
+    },
+    "fade": {
+      "kind": "reveal",
+      "id": "academy",
+      "zoom": 1,
+      "scale": 0.8065887353878852,
+      "alpha": 36.920927077084116,
+      "shot": "motion-390-reveal.png"
+    }
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 568
+    },
+    "zoom": {
+      "kind": "zoom",
+      "id": "academy",
+      "zoom": 1.001740045757805,
+      "scale": 0.7992351800483922,
+      "alpha": null,
+      "shot": "motion-320-zoom.png"
+    },
+    "fade": {
+      "kind": "reveal",
+      "id": "academy",
+      "zoom": 1,
+      "scale": 0.807421052631579,
+      "alpha": 36.92092707708361,
+      "shot": "motion-320-reveal.png"
+    }
+  }
+]

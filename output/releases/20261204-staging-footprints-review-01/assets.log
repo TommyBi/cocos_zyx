@@ -1,0 +1,7 @@
+
+> validate:assets
+> node scripts/validate-assets.js && node scripts/publish-remote.js --footprints-check && node scripts/publish-remote.js --footprints-music-check
+
+Source asset architecture OK: game in main package, home subpackage, music on CDN; max texture 2048.
+足迹资源校验通过：195 个文件，14829148 字节
+足迹配乐校验通过：3 个文件，4755876 字节

@@ -1,0 +1,31 @@
+{
+  "rawLocalTree": "Only manifest-referenced assets for both v4 cities and backwards-compatible Chongqing static-v2; all release server source, tests, fixtures and matching profiles",
+  "cities": {
+    "chongqing-static-v2": {
+      "manifestSha256": "37491121ee7c5e49255dd86a86b6167c561330b0923acc96b1aee8c0cd880634",
+      "assets": 51,
+      "bytes": 13838576,
+      "unreferencedFilesSkipped": 0
+    },
+    "v4/chengdu": {
+      "manifestSha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+      "assets": 77,
+      "bytes": 6084857,
+      "unreferencedFilesSkipped": 726
+    },
+    "v4/chongqing": {
+      "manifestSha256": "02c29782dd6cb281b2d3bff84aa3b854725eef8458ebab33688555d7b161b79b",
+      "assets": 67,
+      "bytes": 5735558,
+      "unreferencedFilesSkipped": 19
+    }
+  },
+  "addedFiles": [],
+  "changedFiles": [
+    "server/src/index.js",
+    "server/test/round-progress.test.js"
+  ],
+  "excludedFromPrevious": [],
+  "oldSourceTreeSha256": "a2eb93a54eb742deb51a29b8b7d73fecf095e794d27b86bc6b57ce6a62ea0c45",
+  "sourceTreeSha256": "db2de26dee03681bd4311560d1c54c2c6e005a2144dbcf268661fc4c69d84fb1"
+}

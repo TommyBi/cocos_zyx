@@ -1,0 +1,153 @@
+{
+  "releaseId": "20261124-staging-v34-review-01",
+  "clientVersion": "2026.11.24.01",
+  "verifiedAt": "2026-11-24T07:56:54.650658+00:00",
+  "apiVersion": 39,
+  "rulesVersion": 34,
+  "schemaVersion": 13,
+  "stagingContainer": "3ad5f5b7042fba9ee051eef758f4c96474c5460dbec28c4a99e870d2370350b9",
+  "stagingImage": "sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848",
+  "stagingImageRef": "cocos-zyx-staging:20261124-staging-v34-review-01",
+  "rollbackImage": "cocos-zyx-staging:20261121-staging-v33-review-14",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-staging-20261124-staging-v34-review-01",
+  "stagingUrl": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+  "serverSourceTreeSha256": "386f0a4dfba5b433dbc9475a4099f03236868845ce058c485ca4d2da3f39c81e",
+  "dataAuditPassed": true,
+  "stagingSmokePassed": true,
+  "productionAndGatewayContainersUnchanged": true,
+  "preparedAt": "2026-11-24T07:56:54.650658+00:00",
+  "stagingDeployed": true,
+  "source": "/opt/tcjstory/apps/cocos-zyx/releases/20261124-staging-v34-review-01/source",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261124-staging-v34-review-01/staging-image.override.yml",
+  "backendSourceTreeSha256": "386f0a4dfba5b433dbc9475a4099f03236868845ce058c485ca4d2da3f39c81e",
+  "sourceTreeSha256": "a07b0691b551c80730a57fc468a63d52684f80400543633e33644d81bcbb8035",
+  "runtimeNode": "v20.20.2",
+  "existingStagingPlayers": 105,
+  "existingStagingRounds": 395,
+  "switchSeconds": 5.8,
+  "difficultyProfileVariable": "DIFFICULTY_PROFILE_V33_PATH",
+  "difficultyProfileSha256": "15490da36f2f454e944a10f2ada1a112ff59c481722df53961e3cd54f1335b63",
+  "difficultyForV32": {
+    "openingActions": 15,
+    "advancedAction": 20,
+    "hardAction": 28,
+    "peakPressure": 1,
+    "openingDoubleEvery": 4,
+    "doubleEvery": 2,
+    "peakWideBlockChance": 0.6,
+    "wideBlockUnlockScore": 5000,
+    "adRelief": {
+      "rows": 6,
+      "rampRows": 3,
+      "assistanceBoostPoints": 20
+    },
+    "scoreAssistance": {
+      "startScore": 5000,
+      "stepScore": 1000,
+      "stepPoints": 5,
+      "minPoints": 5
+    },
+    "peakThreeBlockChance": 0.35
+  },
+  "stagingSmoke": {
+    "passed": true,
+    "apiVersion": 39,
+    "schemaVersion": 13,
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "configuration": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "assistSwitches": {
+        "heightBonus": true,
+        "missBonus": true,
+        "missRow": true,
+        "dangerRows": true
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "configurationV32": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "legacyV22Baseline": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 0.7666666666666667,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      }
+    },
+    "checkpointResumeAndSettlement": true,
+    "oldClientRejectedForV34": true,
+    "oldSessionRejected": true,
+    "startAndSettlementIdempotency": true,
+    "rankingsVerified": true,
+    "isolatedZeroScoreProbe": "staging_v34_review_mwuef9hy",
+    "realV34Gameplay": {
+      "score": 5324,
+      "rows": 38,
+      "checkpointAndResume": true,
+      "abandonedWithoutRanking": true
+    }
+  },
+  "tests": {
+    "client": 293,
+    "server": 86,
+    "runtimeServer": 86,
+    "typecheck": true,
+    "wechatBuild": true,
+    "gmIsolation": true,
+    "artifactRoutingExecuted": true,
+    "releaseGatePassed": true,
+    "compiledV34Gameplay": true,
+    "strictV34HighScoreReplays": 2
+  }
+}

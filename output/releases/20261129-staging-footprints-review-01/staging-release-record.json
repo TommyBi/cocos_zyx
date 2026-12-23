@@ -1,0 +1,143 @@
+{
+  "releaseId": "20261129-staging-footprints-review-01",
+  "clientVersion": "2026.11.29.01",
+  "preparedAt": "2026-11-29T11:00:14.357766+00:00",
+  "verifiedAt": "2026-11-29T11:00:14.357766+00:00",
+  "stagingDeployed": true,
+  "stagingContainer": "8b4843a12a649e954f648b720263f0fada3704fb45693ff4cd0fd41691a181b4",
+  "stagingImage": "sha256:a8baa3f0edc391538f48bd88894de33307467a2b2fe95c3a649f7ed6d5decae1",
+  "stagingImageRef": "cocos-zyx-staging:20261129-staging-footprints-review-01",
+  "rollbackImage": "cocos-zyx-staging:20261124-staging-v34-review-01",
+  "source": "/opt/tcjstory/apps/cocos-zyx/releases/20261129-staging-footprints-review-01/source",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261129-staging-footprints-review-01/staging-image.override.yml",
+  "stagingUrl": "https://staging-api.tcjstory.cn/v1/cocos-zyx",
+  "apiVersion": 41,
+  "schemaVersion": 15,
+  "rulesVersion": 34,
+  "runtimeNode": "v20.20.2",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-staging-20261129-staging-footprints-review-01",
+  "backupDatabaseSha256": "68da0524f5e53fb9a091dada2986498d18e30cb6752989f560d7ddc421e15e0a",
+  "serverSourceTreeSha256": "e15328045d516bd3d8253f28727e6b5f909031cab0ccbf42441485ad3db2daca",
+  "clientSourceTreeSha256": "1a3426a07a59ff27cc45a0ef986dc6c4d9d923d2aa8573b007cd7b7a9f7ef41e",
+  "difficultyProfileV32Sha256": "1782f1091364269d3853e9cbf07a9679d8c3c7471c04eef61019ad420df5da68",
+  "difficultyProfileV33Sha256": "15490da36f2f454e944a10f2ada1a112ff59c481722df53961e3cd54f1335b63",
+  "productionAndGatewayContainersUnchanged": true,
+  "productionContainer": "199242d53128386e7691af6ef023297258b90269ddafb539e87ccef176e52007",
+  "productionImage": "sha256:ea5e6f853e9a326c0057e8b588d4594dea431c2049723ee96b703b056e79f848",
+  "gatewayContainer": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "existingStagingPlayers": 106,
+  "existingStagingRounds": 407,
+  "preservedCheckpoints": 90,
+  "preservedSettlements": 153,
+  "tablesPreserved": 13,
+  "dataAuditPassed": true,
+  "stagingSmokePassed": true,
+  "stagingGmRoutesDisabled": true,
+  "footprintsCdnEnabled": true,
+  "stagingSmoke": {
+    "passed": true,
+    "apiVersion": 41,
+    "schemaVersion": 15,
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "configuration": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "assistSwitches": {
+        "heightBonus": true,
+        "missBonus": true,
+        "missRow": true,
+        "dangerRows": true
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "configurationV32": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 1,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "peakWideBlockChance": 0.6,
+      "wideBlockUnlockScore": 5000,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      },
+      "scoreAssistance": {
+        "startScore": 5000,
+        "stepScore": 1000,
+        "stepPoints": 5,
+        "minPoints": 5
+      },
+      "peakThreeBlockChance": 0.35
+    },
+    "legacyV22Baseline": {
+      "openingActions": 15,
+      "advancedAction": 20,
+      "hardAction": 28,
+      "peakPressure": 0.7666666666666667,
+      "openingDoubleEvery": 4,
+      "doubleEvery": 2,
+      "adRelief": {
+        "rows": 6,
+        "rampRows": 3,
+        "assistanceBoostPoints": 20
+      }
+    },
+    "checkpointResumeAndSettlement": true,
+    "oldClientRejectedForV34": true,
+    "oldSessionRejected": true,
+    "startAndSettlementIdempotency": true,
+    "rankingsVerified": true,
+    "isolatedZeroScoreProbe": "staging_footprints_review_mx1pl7k1",
+    "realV34Gameplay": {
+      "score": 5464,
+      "rows": 39,
+      "checkpointAndResume": true,
+      "abandonedWithoutRanking": true
+    },
+    "footprints": {
+      "playableCities": 1,
+      "decorations": 48,
+      "pricedWindow": 3,
+      "cdnServing": true,
+      "anonymousDenied": true,
+      "insufficientVerified": true,
+      "visitVerified": true,
+      "gmDisabled": true
+    }
+  },
+  "tests": {
+    "client": 301,
+    "server": 93,
+    "deployedImage": 93,
+    "typescript": true,
+    "compositing": true
+  }
+}

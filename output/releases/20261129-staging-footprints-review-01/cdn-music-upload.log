@@ -1,0 +1,17 @@
+
+> publish:remote
+> node scripts/publish-remote.js
+
+uploaded cocos-zyx/remote/music/config.49453.json
+uploaded cocos-zyx/remote/music/import/01/01423f92-0353-48dc-9d72-9d78fd227930.6e467.json
+uploaded cocos-zyx/remote/music/import/1c/1cc6d4e9-bd63-42a1-963c-6db80e144a7f.f2c28.json
+uploaded cocos-zyx/remote/music/import/75/759aa7c0-f31e-4186-ae5b-d4ad825bcfe5.b91e9.json
+uploaded cocos-zyx/remote/music/import/9a/9a11ce8c-54ac-49d5-8187-38b165d7f81e.fb0c0.json
+uploaded cocos-zyx/remote/music/import/da/dae04b2c-a48e-45da-9ad4-2e101714a90b.f5e34.json
+uploaded cocos-zyx/remote/music/native/01/01423f92-0353-48dc-9d72-9d78fd227930.0611a.mp3
+uploaded cocos-zyx/remote/music/native/1c/1cc6d4e9-bd63-42a1-963c-6db80e144a7f.d6a78.mp3
+uploaded cocos-zyx/remote/music/native/75/759aa7c0-f31e-4186-ae5b-d4ad825bcfe5.50052.mp3
+uploaded cocos-zyx/remote/music/native/9a/9a11ce8c-54ac-49d5-8187-38b165d7f81e.43a97.mp3
+uploaded cocos-zyx/remote/music/native/da/dae04b2c-a48e-45da-9ad4-2e101714a90b.98c1c.mp3
+完成：11 个文件已上传到 oss://tcjstory-cocos-zyx/cocos-zyx/remote/
+旧文件未删除。

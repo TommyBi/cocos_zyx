@@ -1,0 +1,6 @@
+v24.19.0
+11.17.0
+Python 3.9.6
+Pillow 11.3.0
+39a9a2b3ea66d4abff1907f6dafea6aa50211a5f7ccf9d80709d20af0c3b6d73  /var/folders/ys/sxwj4gdx103d56tfh__fnjr00000gp/T//zyx-v22-review.1inKsZ/package-lock.json
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  /var/folders/ys/sxwj4gdx103d56tfh__fnjr00000gp/T//zyx-v22-review.1inKsZ/server/package-lock.json

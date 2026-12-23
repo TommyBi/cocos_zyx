@@ -1,0 +1,12 @@
+[
+  "assets/bundles/home/FootprintsLock.ts",
+  "assets/bundles/home/FootprintsPanel.ts",
+  "assets/script/GameMainScene.ts",
+  "assets/script/manager/CloudService.ts",
+  "assets/script/manager/ShareReward.ts",
+  "scripts/preview/footprints-v4.html",
+  "scripts/tests/reward-offer.test.js",
+  "scripts/verify-footprints-compositing.cjs",
+  "server/src/footprints-cities.js",
+  "server/src/footprints-pricing.json"
+]

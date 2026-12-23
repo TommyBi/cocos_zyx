@@ -1,0 +1,341 @@
+{
+  "verified": 67,
+  "checkedUtc": "2026-12-03T00:55:23.204Z",
+  "files": [
+    {
+      "file": "footprints/v4/chongqing/airplane.9d9267c092377fe4.png",
+      "sha256": "9d9267c092377fe499cd8b8c1a7bd9ff2927d82aaf0e95bfc56f79246608b738",
+      "bytes": 20902
+    },
+    {
+      "file": "footprints/v4/chongqing/balcony-laundry.a236ea46564d8b69.png",
+      "sha256": "a236ea46564d8b698f805422a0eea6718901eaba5a821387f9c40fe66267b084",
+      "bytes": 38095
+    },
+    {
+      "file": "footprints/v4/chongqing/base-1.7987600abc9191ce.jpg",
+      "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba",
+      "bytes": 547346
+    },
+    {
+      "file": "footprints/v4/chongqing/base-2.1cf39ef972db68cc.jpg",
+      "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b",
+      "bytes": 475821
+    },
+    {
+      "file": "footprints/v4/chongqing/bench-cat.d11e72d43ddf6c6a.png",
+      "sha256": "d11e72d43ddf6c6a43d4ee111c64aeb93dc0caa502bf02cf3c7337a0ab264624",
+      "bytes": 14440
+    },
+    {
+      "file": "footprints/v4/chongqing/bridge.753c834122c376c9.png",
+      "sha256": "753c834122c376c97193ad6e172c9e4d2bc9aefe04c42987b692322bf1639c9e",
+      "bytes": 169348
+    },
+    {
+      "file": "footprints/v4/chongqing/bus-stop-sign.059fc8738706646a.png",
+      "sha256": "059fc8738706646a75f97fba2bd9ae6bb5a0871ef32f1cef9c5c17b5e057a5f8",
+      "bytes": 21638
+    },
+    {
+      "file": "footprints/v4/chongqing/bus-stop.80352011c9765d16.png",
+      "sha256": "80352011c9765d16a4e17444b1bd78f0d071e15b90d106b17919e573877f2213",
+      "bytes": 105975
+    },
+    {
+      "file": "footprints/v4/chongqing/cargo-boat.8ab201e221380d6b.png",
+      "sha256": "8ab201e221380d6b8e0c29aef95f118d612e8ffb2237afbb94e175714a00dc16",
+      "bytes": 58903
+    },
+    {
+      "file": "footprints/v4/chongqing/distant-walk.e3ed95229b1caca9.png",
+      "sha256": "e3ed95229b1caca9708904cc4139d43c1ecbe675b969ecb6f3fa43c07e976bf0",
+      "bytes": 20066
+    },
+    {
+      "file": "footprints/v4/chongqing/dock.b4ace8584fcc4a38.png",
+      "sha256": "b4ace8584fcc4a387edf0f3b0268cbc1ac1434e9066c2062aed0b941d9a3da91",
+      "bytes": 125738
+    },
+    {
+      "file": "footprints/v4/chongqing/double-decker.d35ebaab9068b1ed.png",
+      "sha256": "d35ebaab9068b1ede76ddeeb400eef5504dc10366dad07e83650acf1acc7b0c6",
+      "bytes": 55992
+    },
+    {
+      "file": "footprints/v4/chongqing/evening-neighbours.2c891559cbd07be3.png",
+      "sha256": "2c891559cbd07be3f9f5257e9413e5a6bc8140809ba83e89946590592cd0fb6d",
+      "bytes": 31013
+    },
+    {
+      "file": "footprints/v4/chongqing/ferry.56e5520f4542698d.png",
+      "sha256": "56e5520f4542698da8f656e2b9071b221d914223da3f14b5df1a758fc2610b11",
+      "bytes": 87462
+    },
+    {
+      "file": "footprints/v4/chongqing/flowers-right.342d21eee8bb8a8b.png",
+      "sha256": "342d21eee8bb8a8bb43de0e6003e26b4d1975071b32ff70afdb29fa6e3db673f",
+      "bytes": 117092
+    },
+    {
+      "file": "footprints/v4/chongqing/flowers-shop.ee92e7d89308e349.png",
+      "sha256": "ee92e7d89308e34979c31e810a3d73e568c8e4f9e4461696cf991ec7f2210b8f",
+      "bytes": 25890
+    },
+    {
+      "file": "footprints/v4/chongqing/glass.67a1d0abb36c7d87.jpg",
+      "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b",
+      "bytes": 4872
+    },
+    {
+      "file": "footprints/v4/chongqing/gondola.0fde9a9d6ca30b72.png",
+      "sha256": "0fde9a9d6ca30b729851d218a33deffa7232ebe5421038dd72bc14d110821e1a",
+      "bytes": 59169
+    },
+    {
+      "file": "footprints/v4/chongqing/ground-table-middle.62f23040fd973bd8.png",
+      "sha256": "62f23040fd973bd8452739c53b0ceff28766d5031dfd5b48b18b5228ac2a23b0",
+      "bytes": 61024
+    },
+    {
+      "file": "footprints/v4/chongqing/headphone-cyclist.795fc2e2b8cf62b2.png",
+      "sha256": "795fc2e2b8cf62b2cb7af5f3a757d1646f37d35abcf9bc5230295833f8cdd320",
+      "bytes": 56533
+    },
+    {
+      "file": "footprints/v4/chongqing/hotpot-table.e70a69cddb72808b.png",
+      "sha256": "e70a69cddb72808b6c2851b90d53d634bed3ba24a57da0140cd44c98aef5f602",
+      "bytes": 92616
+    },
+    {
+      "file": "footprints/v4/chongqing/lantern-lower-middle.0ec4b5ccbd2a28e1.png",
+      "sha256": "0ec4b5ccbd2a28e15671c16e90c55f36acaa113a9571aa810c591a381c292006",
+      "bytes": 12195
+    },
+    {
+      "file": "footprints/v4/chongqing/lantern-lower-right.2b3111c094c49556.png",
+      "sha256": "2b3111c094c49556414e75666df5d837fe1b7508e3bb27eeae0a87b2bef7ae00",
+      "bytes": 14164
+    },
+    {
+      "file": "footprints/v4/chongqing/lantern-upper-middle.6e6861dc7d29242d.png",
+      "sha256": "6e6861dc7d29242d928e4086d6a28c34761c2576d1b819ba713171049a616fee",
+      "bytes": 11901
+    },
+    {
+      "file": "footprints/v4/chongqing/lantern-upper-right.2754eef2d26ae8f2.png",
+      "sha256": "2754eef2d26ae8f27061de92fa6046665d123ba6398997a78e032fcf2c4f1c5e",
+      "bytes": 8625
+    },
+    {
+      "file": "footprints/v4/chongqing/left-couple.c13826de885892c8.png",
+      "sha256": "c13826de885892c89ed2bc8631a1ee07796fe3bd3b95f7f099439b03835b5964",
+      "bytes": 71253
+    },
+    {
+      "file": "footprints/v4/chongqing/livestreamer.0f5a846bb9cb94e7.png",
+      "sha256": "0f5a846bb9cb94e7169190151803f233f20253eee7c1aac804327dab1d03a3d4",
+      "bytes": 48903
+    },
+    {
+      "file": "footprints/v4/chongqing/metro-wayfinding.745f090be6606774.png",
+      "sha256": "745f090be6606774ebe3886db3963150205af9a3a0d370e1a0b89482142e3132",
+      "bytes": 19789
+    },
+    {
+      "file": "footprints/v4/chongqing/motor-scooter.28d4f82694f70862.png",
+      "sha256": "28d4f82694f70862ba6a0fb06d6923f17eb1f355a8f88f19d250d41557f5f08a",
+      "bytes": 70583
+    },
+    {
+      "file": "footprints/v4/chongqing/office-walker.69c41e8b56a2ec39.png",
+      "sha256": "69c41e8b56a2ec39aa7f23703608a67d2651ad7afb7dae4d3b8233ddc96e344c",
+      "bytes": 86973
+    },
+    {
+      "file": "footprints/v4/chongqing/photographers.36adf63b62228981.png",
+      "sha256": "36adf63b62228981ba2b8dffcad102c5fc2a17d3f7fa21c9fa8199165c987f97",
+      "bytes": 68038
+    },
+    {
+      "file": "footprints/v4/chongqing/pink-wall-vines.5ebbaa8b8ad416aa.png",
+      "sha256": "5ebbaa8b8ad416aaa81a5b4d3ae31c5a1bd8c227963da93b7bbbf3596d31e65c",
+      "bytes": 151519
+    },
+    {
+      "file": "footprints/v4/chongqing/raffles.9fed3c6c209270d2.png",
+      "sha256": "9fed3c6c209270d23618c93665485a9cd590d7b55e4f1c2f7c221884fbd65b55",
+      "bytes": 227921
+    },
+    {
+      "file": "footprints/v4/chongqing/restaurant-food-rack.fe86a38e54f01e9e.png",
+      "sha256": "fe86a38e54f01e9ed92baf386843a9903fcda8c78cb9d1a5654b72a412bc8d0b",
+      "bytes": 28301
+    },
+    {
+      "file": "footprints/v4/chongqing/restaurant-side-sign.08098f0dfd48f49c.png",
+      "sha256": "08098f0dfd48f49cb627f1292d15c98da6e2fd967723fd8224bb756acefacdb4",
+      "bytes": 49744
+    },
+    {
+      "file": "footprints/v4/chongqing/restaurant-sign.7fab2f8390d3397f.png",
+      "sha256": "7fab2f8390d3397f1f72242e6e10e69159f5547e39b0f7413fbbd8f75dc32e6f",
+      "bytes": 68506
+    },
+    {
+      "file": "footprints/v4/chongqing/rim-bottom.adb209aacbfc7f89.png",
+      "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c",
+      "bytes": 103384
+    },
+    {
+      "file": "footprints/v4/chongqing/rim-top.1dfe2bb16d84f025.png",
+      "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904",
+      "bytes": 100888
+    },
+    {
+      "file": "footprints/v4/chongqing/roof-cats.b673b363104f334b.png",
+      "sha256": "b673b363104f334bcb40b98422ff4bffec618b55c6538be24ac9bcb40c944f28",
+      "bytes": 24413
+    },
+    {
+      "file": "footprints/v4/chongqing/school-friends.5c68f19cc98e9339.png",
+      "sha256": "5c68f19cc98e93390b63471bd80e7d95a11e6ff784cb82e3c61045cc46d2dd2c",
+      "bytes": 158158
+    },
+    {
+      "file": "footprints/v4/chongqing/shop-lantern-left.33c536e520f8ce98.png",
+      "sha256": "33c536e520f8ce98fe6b49f7a950b4701972fbca6f938d0b8de35f12feb81625",
+      "bytes": 12060
+    },
+    {
+      "file": "footprints/v4/chongqing/shop-lantern-right.20c31b4e64991384.png",
+      "sha256": "20c31b4e649913843eaddc83f9d8acb4dd87c0f4a2f32f6d984ac1e3cac60df1",
+      "bytes": 17913
+    },
+    {
+      "file": "footprints/v4/chongqing/skewer-table.16acc42a651ea84e.png",
+      "sha256": "16acc42a651ea84ef0d232e075afcb0f0eb9efda64ed0624c9f2cf0db37cef9e",
+      "bytes": 72405
+    },
+    {
+      "file": "footprints/v4/chongqing/stairs-black-pants.45ea990838a6b25e.png",
+      "sha256": "45ea990838a6b25e136c61cca568619a5e0ca4c68680c42736489b6d450eb36f",
+      "bytes": 23146
+    },
+    {
+      "file": "footprints/v4/chongqing/stairs-blue-backpack.7e558fa6d653daf3.png",
+      "sha256": "7e558fa6d653daf3f366849390545c84e486d0674d447b084184437bbe5743f7",
+      "bytes": 31332
+    },
+    {
+      "file": "footprints/v4/chongqing/steps-neighbours.7776f02a6349e571.png",
+      "sha256": "7776f02a6349e5712094be97ab4943b5b7f12ce16a10710873bcbd1d794da53b",
+      "bytes": 23244
+    },
+    {
+      "file": "footprints/v4/chongqing/stroller-family.264ac89421e4ef40.png",
+      "sha256": "264ac89421e4ef40a4d2cb594184ec5e836287c0c1d9d71b9a880a0dae00a626",
+      "bytes": 45762
+    },
+    {
+      "file": "footprints/v4/chongqing/teal-car.58a8b248d3e30c01.png",
+      "sha256": "58a8b248d3e30c0199a185980d4030782036298e79a22b6347dbbb3796fdb506",
+      "bytes": 47180
+    },
+    {
+      "file": "footprints/v4/chongqing/upper-branches.daf00fa15796d4b5.png",
+      "sha256": "daf00fa15796d4b5c931554ff08219d7f6b6aa04148e41d0a7e26b32dd293c01",
+      "bytes": 1277743
+    },
+    {
+      "file": "footprints/v4/chongqing/upper-table-left.f6c98d4730b39937.png",
+      "sha256": "f6c98d4730b3993798b40a26f41f596720f54c61c4ce6938d0aac170df14e5e7",
+      "bytes": 41338
+    },
+    {
+      "file": "footprints/v4/chongqing/upper-table-middle.6621d4947cb1c49d.png",
+      "sha256": "6621d4947cb1c49d3fccc43bb32bc3cdd6f2e88f82dff1d254556b1ab82ea2ad",
+      "bytes": 43854
+    },
+    {
+      "file": "footprints/v4/chongqing/upper-table-right.8b4aac3eb2325003.png",
+      "sha256": "8b4aac3eb2325003a8681e621edeb76bd2d065436e886c1d6fc73298f1fd1021",
+      "bytes": 38941
+    },
+    {
+      "file": "footprints/v4/chongqing/window-airplane.e518c2d41c5fc81c.png",
+      "sha256": "e518c2d41c5fc81c965a85d550c91553858471da067c827b5b6334f9b8444a61",
+      "bytes": 2876
+    },
+    {
+      "file": "footprints/v4/chongqing/window-balcony-laundry.c6ba5dc1f4c66ff7.png",
+      "sha256": "c6ba5dc1f4c66ff78c1e5b0aa8b061a8c5ddac300825fafbeec4d268354a25b9",
+      "bytes": 1676
+    },
+    {
+      "file": "footprints/v4/chongqing/window-bridge.dc2dd4c459af81b1.png",
+      "sha256": "dc2dd4c459af81b16a8d6df476d797120fd41730e3df228a7dc89d98b93c2bf8",
+      "bytes": 31420
+    },
+    {
+      "file": "footprints/v4/chongqing/window-cargo-boat.4dc673f2aef510cd.png",
+      "sha256": "4dc673f2aef510cd1b8e31f3c164a736e5d74b881f8d9c2fa107bb142bfce82d",
+      "bytes": 12066
+    },
+    {
+      "file": "footprints/v4/chongqing/window-ferry.b62c9621684b3a75.png",
+      "sha256": "b62c9621684b3a75e698cf7d513b1fe029035489373a7b0fe520127c4765684f",
+      "bytes": 12740
+    },
+    {
+      "file": "footprints/v4/chongqing/window-gondola.897f6a78137d4db5.png",
+      "sha256": "897f6a78137d4db5f46ba58ecf50051e092b8bf0c45219cc85e055983bed89ed",
+      "bytes": 11819
+    },
+    {
+      "file": "footprints/v4/chongqing/window-livestreamer.d2fe188b280008ab.png",
+      "sha256": "d2fe188b280008ab926d7760f3ad39081ffd819c3d23db637e1c8f40f2ec3d19",
+      "bytes": 9108
+    },
+    {
+      "file": "footprints/v4/chongqing/window-pink-wall-vines.830567903843e014.png",
+      "sha256": "830567903843e014a54cc96adc33bbe5efe6914a2ab468ace2cdbabc2fa03910",
+      "bytes": 10720
+    },
+    {
+      "file": "footprints/v4/chongqing/window-raffles.0d88b7d65942f226.png",
+      "sha256": "0d88b7d65942f2267787a8598996887c72fae95c0b3955b0143e534ad57d3ab6",
+      "bytes": 40690
+    },
+    {
+      "file": "footprints/v4/chongqing/window-stairs-black-pants.23138e70ccfe6b2a.png",
+      "sha256": "23138e70ccfe6b2a96209f92836455f8a48c4e43b9378dc3ff0b1c5d166a5fc2",
+      "bytes": 5542
+    },
+    {
+      "file": "footprints/v4/chongqing/window-stairs-blue-backpack.a163563cd2b1c50f.png",
+      "sha256": "a163563cd2b1c50f9ce5664670c20c1019c6a957ecc0e4b47104c2930ee96fe4",
+      "bytes": 3867
+    },
+    {
+      "file": "footprints/v4/chongqing/window-steps-neighbours.87d2c932ea8b2375.png",
+      "sha256": "87d2c932ea8b237518cba78087768ff023722ea812eea129d8822af0c1d385d7",
+      "bytes": 5681
+    },
+    {
+      "file": "footprints/v4/chongqing/window-upper-branches.da2489c0875316ae.png",
+      "sha256": "da2489c0875316ae7b23da3be720ba95aebe81b6d5ab417ddd9b700fc255572e",
+      "bytes": 6793
+    },
+    {
+      "file": "footprints/v4/chongqing/window.b1a8b41b1860354d.jpg",
+      "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967",
+      "bytes": 68450
+    },
+    {
+      "file": "footprints/v4/chongqing/yellow-taxi.ae54ab8bcb2cb9c2.png",
+      "sha256": "ae54ab8bcb2cb9c282db05983273dfe3ed8f2f65f203cc789000b9ad36bf0736",
+      "bytes": 321999
+    }
+  ]
+}

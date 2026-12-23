@@ -1,0 +1,12 @@
+{
+  "directory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-locks-review-03/wechatgame-v2026.12.03.03",
+  "archive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-staging-locks-review-03/wechatgame-v2026.12.03.03.zip",
+  "archiveSha256": "5745eab6d990948bb397963d12da32cbf630a9261a74c95371e63ab09756ef4a",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "38d26c8b65f54d322425454ba23a50456c4f01b2ed9dd1688cf11d0685cf933c",
+  "mainBytes": 2882337,
+  "mainBudgetRemainingBytes": 1247,
+  "files": 119,
+  "cdnFilesVerified": 11,
+  "postUploadVerified": true
+}

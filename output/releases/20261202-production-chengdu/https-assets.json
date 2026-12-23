@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://api.tcjstory.cn/v1/cocos-zyx/footprints/art/v4/chongqing/window.b1a8b41b1860354d.jpg",
+    "status": 200,
+    "bytes": 68450,
+    "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967"
+  },
+  {
+    "url": "https://api.tcjstory.cn/v1/cocos-zyx/footprints/art/v4/chongqing/glass.67a1d0abb36c7d87.jpg",
+    "status": 200,
+    "bytes": 4872,
+    "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b"
+  },
+  {
+    "url": "https://api.tcjstory.cn/v1/cocos-zyx/footprints/art/v4/chengdu/window.d360ab31b45f37d4.jpg",
+    "status": 200,
+    "bytes": 55997,
+    "sha256": "d360ab31b45f37d4f1a9f8eb11c829b825ba2ef00a8826e2a500b8f7f7648d7d"
+  },
+  {
+    "url": "https://api.tcjstory.cn/v1/cocos-zyx/footprints/art/v4/chengdu/glass.f7493c6c91a6a676.jpg",
+    "status": 200,
+    "bytes": 4938,
+    "sha256": "f7493c6c91a6a67684bec544ffcb45bdc5919ea9bfc936fd9736a74565f38ca2"
+  }
+]

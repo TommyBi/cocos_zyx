@@ -1,0 +1,37 @@
+[summer-compiler] forkProcess [2026-11-21 13:15:44.539]
+serialize mini-weixin
+[summer-compiler] forkProcess serialize [2026-11-21 13:15:47.318]
+[summer-compiler] forkProcess start [2026-11-21 13:15:47.318]
+[summer-compiler] forkProcess done [2026-11-21 13:15:47.546]
+child process stderr: [BABEL] Note: The code generator has deoptimised the styling of /Users/liuyang/Documents/private/cocos_zyx/build/wechatgame/cocos/cocos2d-js-min.js as it exceeds the max of 500KB.
+
+child process stdout: getCodeFiles: count: 15, cost: 6442ms.
+
+[info] useCOS parameter:  undefined
+[info] upload zip buffer size:  6876376
+[info] upload by COS:  true
+[info] [upload by cos multi version] rawSize: 6876376
+[info] [upload by cos multi version] get upload info succcessfuly
+[info] nonce, nonce size:  {"type":"Buffer","data":[45,108,164,152,192,16,88,63,85,74,173,24]} 12
+[info] tag, tag size:  {"type":"Buffer","data":[60,138,23,200,79,152,99,54,192,231,193,116,246,221,197,95]} 16
+[info] encrypted file size in bytes:  6876376
+[log] [upload by cos multi version] percent: 0% loaded: 0bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 2% loaded: 196608bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 6% loaded: 458752bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 13% loaded: 917504bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 22% loaded: 1572864bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 28% loaded: 2031616bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 38% loaded: 2621440bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 50% loaded: 3473408bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 60% loaded: 4194304bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 75% loaded: 5177344bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 84% loaded: 5832704bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 97% loaded: 6684672bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6876405bytes total: 6876405bytes
+[log] [upload by cos multi version] percent: 100% loaded: 6876405bytes total: 6876405bytes
+[info] [upload by cos multi version] request url: https://servicewechat.com/wxa/ci/upload?codeprotect=0&type=miniGame&appid=wxdc39c78bfd045896&version=2026.11.21.04&desc=V33%E9%AB%98%E5%88%86%E6%B6%A8%E8%A1%8C%E4%B8%8E%E5%9B%9B%E7%B1%BB%E5%8A%A8%E6%80%81%E8%BE%85%E5%8A%A9%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%85%B3%EF%BC%8CStaging%E6%8F%90%E5%AE%A1%E5%80%99%E9%80%89&robot=1&debugLaunchInfo=%7B%22scene%22%3A1011%7D&task_id=4792342698768875522&new_hash=5bee37f0fed75419d81600df8c106c8b&upload_cos_cost_time=16795&str_stored_size=6876405&async_ver=2
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+[info] [upload by cos multi version] running async task...
+上传成功：wxdc39c78bfd045896 v2026.11.21.04
+请到 mp.weixin.qq.com 版本管理查看体验版二维码或提交审核。

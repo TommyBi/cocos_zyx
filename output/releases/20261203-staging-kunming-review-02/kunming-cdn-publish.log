@@ -1,0 +1,108 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city kunming --manifest-sha256 d19420daad10b1722376d68e1589bd98fab91c50c43e2325499c558c0dadf3d0
+
+uploaded cocos-zyx/footprints/v4/kunming/window.39b7172686a3cbe7.jpg
+uploaded cocos-zyx/footprints/v4/kunming/glass.a0cfb3f26b8ceb9d.jpg
+uploaded cocos-zyx/footprints/v4/kunming/base-1.9f2e3dede137d39d.jpg
+uploaded cocos-zyx/footprints/v4/kunming/rim-top.c18cc5260576ea6f.png
+uploaded cocos-zyx/footprints/v4/kunming/base-2.12fad463ac345439.jpg
+uploaded cocos-zyx/footprints/v4/kunming/rim-bottom.38d33339ae82fc97.png
+uploaded cocos-zyx/footprints/v4/kunming/winter-gulls.36e5014e5778f2e2.png
+uploaded cocos-zyx/footprints/v4/kunming/window-winter-gulls.7f7ee72b342dc656.png
+uploaded cocos-zyx/footprints/v4/kunming/academy.abbfff19d6baf374.png
+uploaded cocos-zyx/footprints/v4/kunming/window-academy.1fb65c2060e42366.png
+uploaded cocos-zyx/footprints/v4/kunming/noodle-lamp.b31bea3f174d047b.png
+uploaded cocos-zyx/footprints/v4/kunming/spring-city-66.cc605531d54af1a9.png
+uploaded cocos-zyx/footprints/v4/kunming/window-spring-city-66.e3da5a262aa0a614.png
+uploaded cocos-zyx/footprints/v4/kunming/waterside-pavilion.c9844828e9ddfd35.png
+uploaded cocos-zyx/footprints/v4/kunming/window-waterside-pavilion.7302a4c8f90e6dbf.png
+uploaded cocos-zyx/footprints/v4/kunming/bus-and-stop.9144b3ad76a8b50c.png
+uploaded cocos-zyx/footprints/v4/kunming/window-bus-and-stop.46ee6a5f4288f68f.png
+uploaded cocos-zyx/footprints/v4/kunming/flower-bicycle.d3fd1ff3601e958d.png
+uploaded cocos-zyx/footprints/v4/kunming/railcar.3cf78444a8acb07d.png
+uploaded cocos-zyx/footprints/v4/kunming/window-railcar.d6434968a1dc9507.png
+uploaded cocos-zyx/footprints/v4/kunming/cuihu-musicians.7c9b7125f8931943.png
+uploaded cocos-zyx/footprints/v4/kunming/noodle-cook.547c89e6c345a640.png
+uploaded cocos-zyx/footprints/v4/kunming/wanda-twins.9c91f01fc11f811f.png
+uploaded cocos-zyx/footprints/v4/kunming/window-wanda-twins.1c328d19e2749420.png
+uploaded cocos-zyx/footprints/v4/kunming/craftsman.bfa366c705699768.png
+uploaded cocos-zyx/footprints/v4/kunming/morning-couple.4690821a65ba1912.png
+uploaded cocos-zyx/footprints/v4/kunming/camellia.e752533c3849a092.png
+uploaded cocos-zyx/footprints/v4/kunming/station-clock.685f77b88c87c827.png
+uploaded cocos-zyx/footprints/v4/kunming/window-station-clock.7208a634a96950e2.png
+uploaded cocos-zyx/footprints/v4/kunming/haigeng-watchers.040974d6dfabd0ba.png
+uploaded cocos-zyx/footprints/v4/kunming/window-haigeng-watchers.f5c575617c97dae5.png
+uploaded cocos-zyx/footprints/v4/kunming/academy-visitors.a75c042dfd914499.png
+uploaded cocos-zyx/footprints/v4/kunming/window-academy-visitors.40e9ccd28ba2a693.png
+uploaded cocos-zyx/footprints/v4/kunming/pavilion-promenade.084624560fb42c1a.png
+uploaded cocos-zyx/footprints/v4/kunming/window-pavilion-promenade.b197dfc2b310b9d4.png
+uploaded cocos-zyx/footprints/v4/kunming/rail-family.9f575dbebf8fe222.png
+uploaded cocos-zyx/footprints/v4/kunming/window-rail-family.ea1b5cec1aed99b4.png
+uploaded cocos-zyx/footprints/v4/kunming/uphill-walkers.8ef56485a30b9ba5.png
+uploaded cocos-zyx/footprints/v4/kunming/workshop-lamp.f049f80db5dae91d.png
+uploaded cocos-zyx/footprints/v4/kunming/seated-diner.7e04292d24a921b0.png
+uploaded cocos-zyx/footprints/v4/kunming/silver-vase.ee5364503e4f9e3e.png
+uploaded cocos-zyx/footprints/v4/kunming/lane-crowd.dece62f6d411aee4.png
+uploaded cocos-zyx/footprints/v4/kunming/cuihu-listener.aaef61f8f7769e1d.png
+uploaded cocos-zyx/footprints/v4/kunming/museum-walkers.0b62d3e3ed234c13.png
+uploaded cocos-zyx/footprints/v4/kunming/window-museum-walkers.78e256b66c6e8891.png
+uploaded cocos-zyx/footprints/v4/kunming/corner-walkers.4387ea15e29f6b26.png
+uploaded cocos-zyx/footprints/v4/kunming/cap-neighbor.d1560b8ad96d4ca8.png
+uploaded cocos-zyx/footprints/v4/kunming/workbench-tools.a1d65e11bb562fb7.png
+uploaded cocos-zyx/footprints/v4/kunming/noodle-stools.54b987e0b9bb99e8.png
+uploaded cocos-zyx/footprints/v4/kunming/waiting-guest.6276b11c90a84239.png
+uploaded cocos-zyx/footprints/v4/kunming/ink-box.bba30f56e5a7b92f.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window.39b7172686a3cbe7.jpg (84552 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/glass.a0cfb3f26b8ceb9d.jpg (5635 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/base-1.9f2e3dede137d39d.jpg (303987 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/rim-top.c18cc5260576ea6f.png (69549 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/base-2.12fad463ac345439.jpg (215793 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/rim-bottom.38d33339ae82fc97.png (68550 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/winter-gulls.36e5014e5778f2e2.png (11492 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-winter-gulls.7f7ee72b342dc656.png (5162 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/academy.abbfff19d6baf374.png (152826 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-academy.1fb65c2060e42366.png (43781 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/noodle-lamp.b31bea3f174d047b.png (24031 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/spring-city-66.cc605531d54af1a9.png (10845 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-spring-city-66.e3da5a262aa0a614.png (4329 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/waterside-pavilion.c9844828e9ddfd35.png (51796 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-waterside-pavilion.7302a4c8f90e6dbf.png (18455 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/bus-and-stop.9144b3ad76a8b50c.png (40686 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-bus-and-stop.46ee6a5f4288f68f.png (14345 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/flower-bicycle.d3fd1ff3601e958d.png (162970 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/railcar.3cf78444a8acb07d.png (46345 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-railcar.d6434968a1dc9507.png (15656 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/cuihu-musicians.7c9b7125f8931943.png (53108 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/noodle-cook.547c89e6c345a640.png (263756 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/wanda-twins.9c91f01fc11f811f.png (12251 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-wanda-twins.1c328d19e2749420.png (5046 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/craftsman.bfa366c705699768.png (213729 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/morning-couple.4690821a65ba1912.png (51144 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/camellia.e752533c3849a092.png (117444 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/station-clock.685f77b88c87c827.png (7512 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-station-clock.7208a634a96950e2.png (3042 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/haigeng-watchers.040974d6dfabd0ba.png (17753 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-haigeng-watchers.f5c575617c97dae5.png (7104 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/academy-visitors.a75c042dfd914499.png (20475 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-academy-visitors.40e9ccd28ba2a693.png (8393 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/pavilion-promenade.084624560fb42c1a.png (48105 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-pavilion-promenade.b197dfc2b310b9d4.png (10824 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/rail-family.9f575dbebf8fe222.png (48111 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-rail-family.ea1b5cec1aed99b4.png (16925 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/uphill-walkers.8ef56485a30b9ba5.png (22221 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/workshop-lamp.f049f80db5dae91d.png (20498 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/seated-diner.7e04292d24a921b0.png (115185 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/silver-vase.ee5364503e4f9e3e.png (47328 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/lane-crowd.dece62f6d411aee4.png (82830 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/cuihu-listener.aaef61f8f7769e1d.png (20438 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/museum-walkers.0b62d3e3ed234c13.png (22558 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/window-museum-walkers.78e256b66c6e8891.png (8932 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/corner-walkers.4387ea15e29f6b26.png (46795 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/cap-neighbor.d1560b8ad96d4ca8.png (32487 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/workbench-tools.a1d65e11bb562fb7.png (67878 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/noodle-stools.54b987e0b9bb99e8.png (54725 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/waiting-guest.6276b11c90a84239.png (178805 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/ink-box.bba30f56e5a7b92f.png (32546 bytes, WeChat Referer)
+完成：51 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/kunming/
+旧文件未删除。

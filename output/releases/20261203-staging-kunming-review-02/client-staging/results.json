@@ -1,0 +1,216 @@
+{
+  "client": {
+    "version": "2026.12.03.02",
+    "debug": true,
+    "mainSha256": "e90c29c2f8392adfc54fc5ebea6527946983f23a7a490b44a9d67eff5238aef7",
+    "homeSha256": "c6ccde3acdb16990dbbc1773d76e44cf80e58eb5dc401869d60db4223b5295d0"
+  },
+  "staging": "https://staging-api.tcjstory.cn",
+  "cdnHost": "https://cdn.tcjstory.cn",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "devicePixelRatio": 2,
+  "transport": {
+    "api": "web client directly to Staging HTTPS",
+    "cdn": "real HTTPS object GET with the project-approved WeChat Referer; local browser response adds CORS for WebGL",
+    "wxReferer": "https://servicewechat.com/wxdc39c78bfd045896/0/page-frame.html"
+  },
+  "steps": [
+    "01-首页",
+    "02-西南路线",
+    "03-昆明购票概览"
+  ],
+  "api": [
+    {
+      "method": "POST",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/players/bootstrap",
+      "status": 200,
+      "code": 0,
+      "qaPlayerSha256": "274a87299f32650075c924bf0c50229f04b516e1b61015679f8e92115f2c7efc",
+      "balance": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints/home",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints/cities/chongqing",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints/cities/kunming",
+      "status": 200,
+      "code": 0
+    }
+  ],
+  "assets": [
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 68450,
+      "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967",
+      "matchesManifest": true
+    },
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/glass.67a1d0abb36c7d87.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 4872,
+      "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b",
+      "matchesManifest": true
+    },
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-1.7987600abc9191ce.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 547346,
+      "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba",
+      "matchesManifest": true
+    },
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-top.1dfe2bb16d84f025.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 100888,
+      "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904",
+      "matchesManifest": true
+    },
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-bottom.adb209aacbfc7f89.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 103384,
+      "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c",
+      "matchesManifest": true
+    },
+    {
+      "city": "chongqing",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-2.1cf39ef972db68cc.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 475821,
+      "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b",
+      "matchesManifest": true
+    },
+    {
+      "city": "kunming",
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/glass.a0cfb3f26b8ceb9d.jpg",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 5635,
+      "sha256": "a0cfb3f26b8ceb9de16a5afde921f9bef65886bb943c51384532052ee30847c0",
+      "matchesManifest": true
+    }
+  ],
+  "cdnNetwork": [
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/window.b1a8b41b1860354d.jpg",
+      "status": 200,
+      "bytes": 68450,
+      "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967",
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"61F471DA0FD3DB0D9CC513C9E0DD9E46\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/glass.67a1d0abb36c7d87.jpg",
+      "status": 200,
+      "bytes": 4872,
+      "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b",
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"EAD444B215BD997EA6760C09293FA54C\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-1.7987600abc9191ce.jpg",
+      "status": 200,
+      "bytes": 547346,
+      "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba",
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"88A930C40B9657869314E9780BECCD09\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-top.1dfe2bb16d84f025.png",
+      "status": 200,
+      "bytes": 100888,
+      "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"C488486A4C74AC887E83B3EA3F5B7CA7\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/rim-bottom.adb209aacbfc7f89.png",
+      "status": 200,
+      "bytes": 103384,
+      "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c",
+      "contentType": "image/png",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"3046CAB5181E9C0FBB368117266A458C\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/chongqing/base-2.1cf39ef972db68cc.jpg",
+      "status": 200,
+      "bytes": 475821,
+      "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b",
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"D8C0FCC05AF3B81BD9FF2BEC3623F7EF\"",
+      "rawAccessControlAllowOrigin": null
+    },
+    {
+      "url": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming/glass.a0cfb3f26b8ceb9d.jpg",
+      "status": 200,
+      "bytes": 5635,
+      "sha256": "a0cfb3f26b8ceb9de16a5afde921f9bef65886bb943c51384532052ee30847c0",
+      "contentType": "image/jpeg",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "eTag": "\"57EF996BE1219F882A1B217D281BDD5E\"",
+      "rawAccessControlAllowOrigin": null
+    }
+  ],
+  "console": [],
+  "unexpected": [],
+  "failure": null,
+  "runtime": {
+    "version": "v2026.12.03.02",
+    "webgl": true,
+    "debug": true,
+    "gmControl": true
+  },
+  "kunming": {
+    "city": "kunming",
+    "title": "春城赶早",
+    "owned": false,
+    "entryCost": 100,
+    "shownPrice": "× 100",
+    "total": 32,
+    "artRoot": "https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/kunming",
+    "blur": "glass.a0cfb3f26b8ceb9d.jpg"
+  },
+  "result": "passed"
+}

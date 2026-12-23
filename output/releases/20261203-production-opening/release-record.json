@@ -1,0 +1,116 @@
+{
+  "releaseId": "20261203-production-opening",
+  "image": "sha256:b6c177de24a3b46bac84ee4701ad2c973d89e0bd310b6c2fad6bf1d99309590d",
+  "imageRef": "cocos-zyx-production:20261203-production-opening",
+  "promotedFrom": "20261202-staging-opening-review-01",
+  "approvedReviewReleaseId": "20261202-staging-opening-review-01",
+  "approvedClientVersion": "2026.12.02.01",
+  "reviewApprovedReportedByUser": true,
+  "reviewApprovalSource": "user_report",
+  "productionBackendMatchesApprovedReview": true,
+  "productionBackendReleasedAt": "2026-12-02T23:59:37Z",
+  "apiVersion": 41,
+  "rulesVersion": 34,
+  "schemaVersion": 15,
+  "runtimeNode": "v20.20.2",
+  "serverSourceTreeSha256": "db2de26dee03681bd4311560d1c54c2c6e005a2144dbcf268661fc4c69d84fb1",
+  "clientSourceTreeSha256": "5f7d93f3584c4c995c75ccdaafc278b570a3a92f5329952cc796c76a87d67e75",
+  "container": "f6180c0856fcb9eaf6bebe3cb17240966a6e84cec6a8a28f1c19198b22c668ec",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-production-20261203-production-opening",
+  "backupDatabaseSha256": "804a841d9b25bad14bb720abcc132149852cd1efa45c595a47acf81db6eb06bc",
+  "backupImageSha256": "13408ccd0f13f721f6522ce426ef8760616e9d9186fe70ca6bfc1c2e8eddaac6",
+  "previousReleaseId": "20261202-production-chengdu",
+  "previousImage": "sha256:c8f728546c2fd76adde998cb59c742012d0d0610e78ad40451631377b7006ce7",
+  "rollbackImage": "cocos-zyx-production:20261202-production-chengdu",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261203-production-opening",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261203-production-opening/production-image.override.yml",
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "switchSeconds": 10.12,
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "runtimeSourceVerified": true,
+  "gmRoutesDisabled": true,
+  "footprintsCdnEnabled": true,
+  "productionConfigAndDataVolumePreserved": true,
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "databaseIntegrity": "ok",
+  "tablesPreserved": 16,
+  "playersUnchanged": 347,
+  "roundsUnchanged": 1283,
+  "preservedCheckpoints": 732,
+  "preservedSettlements": 1128,
+  "footprintsPricing": [
+    {
+      "id": "chongqing",
+      "admission": 0,
+      "decorations": 48,
+      "decorationCost": 110,
+      "total": 110
+    },
+    {
+      "id": "chengdu",
+      "admission": 100,
+      "decorations": 43,
+      "decorationCost": 130,
+      "total": 230
+    }
+  ],
+  "copyCompatibility": {
+    "versions": [
+      5,
+      15,
+      22,
+      31,
+      32,
+      33,
+      34
+    ],
+    "openingSteps": [
+      {
+        "round": 5,
+        "steps": 15
+      },
+      {
+        "round": 6,
+        "steps": 10
+      }
+    ],
+    "checkpointResumeAndSettlement": true,
+    "startAndSettlementIdempotency": true,
+    "realV34Gameplay": {
+      "score": 1610,
+      "rows": 13,
+      "actions": 11,
+      "checkpointAndResume": true
+    },
+    "isolatedBackupCopy": true,
+    "duplicateChargedOnce": true,
+    "existingCheckpointReplay": {
+      "checked": 12,
+      "returning": 9,
+      "openingActions": 15,
+      "source": "read-only-production-backup"
+    }
+  },
+  "productionReadOnlyVerification": {
+    "apiHealthy": true,
+    "anonymousGameStatus": 401,
+    "anonymousFootprintsStatus": 401,
+    "gmRoutesNotFound": true,
+    "sharedDawnHealthy": true,
+    "stagingHealthy": true,
+    "publicOriginAssetsVerified": 4,
+    "localOriginAssetsVerified": 195,
+    "cdnAssetsSha256Verified": 144,
+    "writeOperationsPerformedOnUserAccounts": false
+  },
+  "stagingContainerUnchanged": "bf11b4a1cc067ecab9aeb3af66109cce74e6932f34835edf80425a6fa2b5ef56",
+  "gatewayContainerUnchanged": "543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32",
+  "wechatUploadTaskId": "4808440800361725953",
+  "wechatArchiveSha256": "016eb7a1c0ec95712e22e4c6ea98f09a4564ac854d41ef9e817b96646550ca80",
+  "requiresWeChatPublication": true,
+  "requiresProductionBackendUpgradeBeforePublication": false,
+  "frontendPublished": false,
+  "releaseEvidence": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261203-production-opening"
+}
