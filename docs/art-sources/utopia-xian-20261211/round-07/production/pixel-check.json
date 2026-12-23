@@ -1,0 +1,141 @@
+{
+  "sha256": "20d9f7ae775370853dbe3033997ee1da95f394852e00ee6a5e806dc428db5628",
+  "width": 1942,
+  "height": 3240,
+  "unlocks": 26,
+  "differentPixels": 0,
+  "verifiedPixels": 6292080,
+  "threshold320": 16,
+  "groups": [
+    {
+      "id": "drum-tower",
+      "changed": 183296,
+      "visibleAt320": 4935
+    },
+    {
+      "id": "twin-lamps",
+      "changed": 48959,
+      "visibleAt320": 1326
+    },
+    {
+      "id": "biang-sign",
+      "changed": 327497,
+      "visibleAt320": 8395
+    },
+    {
+      "id": "window-dinner",
+      "changed": 142492,
+      "visibleAt320": 3863
+    },
+    {
+      "id": "flower-sill",
+      "changed": 111802,
+      "visibleAt320": 3153
+    },
+    {
+      "id": "evening-walk",
+      "changed": 174736,
+      "visibleAt320": 4306
+    },
+    {
+      "id": "green-taxi",
+      "changed": 16488,
+      "visibleAt320": 436
+    },
+    {
+      "id": "blue-bus",
+      "changed": 29459,
+      "visibleAt320": 733
+    },
+    {
+      "id": "parked-bikes",
+      "changed": 57928,
+      "visibleAt320": 1552
+    },
+    {
+      "id": "bench-friends",
+      "changed": 41883,
+      "visibleAt320": 1154
+    },
+    {
+      "id": "tang-portrait",
+      "changed": 198338,
+      "visibleAt320": 5172
+    },
+    {
+      "id": "rabbit-walk",
+      "changed": 215026,
+      "visibleAt320": 5812
+    },
+    {
+      "id": "flower-stall",
+      "changed": 131904,
+      "visibleAt320": 3740
+    },
+    {
+      "id": "white-dog",
+      "changed": 28341,
+      "visibleAt320": 782
+    },
+    {
+      "id": "pomegranates",
+      "changed": 120145,
+      "visibleAt320": 3209
+    },
+    {
+      "id": "kitchen-shelf",
+      "changed": 67362,
+      "visibleAt320": 1810
+    },
+    {
+      "id": "soup-stove",
+      "changed": 134024,
+      "visibleAt320": 3631
+    },
+    {
+      "id": "garlic",
+      "changed": 44610,
+      "visibleAt320": 1207
+    },
+    {
+      "id": "noodle-maker",
+      "changed": 463487,
+      "visibleAt320": 12644
+    },
+    {
+      "id": "sleepy-cat",
+      "changed": 151488,
+      "visibleAt320": 4078
+    },
+    {
+      "id": "drum-noodle-counter",
+      "changed": 609795,
+      "visibleAt320": 16487
+    },
+    {
+      "id": "chili-chopsticks",
+      "changed": 96541,
+      "visibleAt320": 2609
+    },
+    {
+      "id": "spring-onions",
+      "changed": 63422,
+      "visibleAt320": 1704
+    },
+    {
+      "id": "belt-noodles",
+      "changed": 110152,
+      "visibleAt320": 2939
+    },
+    {
+      "id": "roujiamo",
+      "changed": 65244,
+      "visibleAt320": 1791
+    },
+    {
+      "id": "satchel",
+      "changed": 294276,
+      "visibleAt320": 7960
+    }
+  ]
+}

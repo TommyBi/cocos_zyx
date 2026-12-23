@@ -1,0 +1,21 @@
+{
+  "cityId": "xian",
+  "region": "西北",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "refinement",
+  "selectedConcept": "B",
+  "title": "钟楼亮了，伞往你那边偏",
+  "subjectId": "bell-umbrella",
+  "base": "../round-02/B2-bell-tower-umbrella.png",
+  "baseSha256": "72f726759b24624b03a4fecc84752cc3d9c49f856d80cdf74e45a0a475a12b7d",
+  "version": "B3",
+  "artwork": "B3-bell-tower-lanterns.png",
+  "original": "exec-93330f78-910e-4d04-8656-ec783d54114a.png",
+  "width": 1003,
+  "height": 1569,
+  "sha256": "2f2b97de669273e0c327a0d2258ffcafcda49d2fc8e27ab1d6d50b20eef1b6ef",
+  "generator": "ImageGen (built-in)",
+  "prompt": "prompt.md",
+  "masterApproved": false
+}

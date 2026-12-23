@@ -1,0 +1,64 @@
+{
+  "cityId": "xian",
+  "region": "西北",
+  "station": 1,
+  "stage": "concepts",
+  "date": "2026-12-11",
+  "generator": "ImageGen (built-in)",
+  "prompts": "prompts.md",
+  "selected": "B",
+  "originals": [
+    {
+      "concept": "A",
+      "title": "骑到南门，等等我",
+      "artwork": "A-yongning-cyclists.png",
+      "original": "exec-b7902032-cc80-468c-a142-04fbd82db896.png",
+      "subjectId": "wall-riders",
+      "width": 981,
+      "height": 1602,
+      "sha256": "1b7db2dac308861f350e5ed591f3b17e426016898eb3e5f30bd0f8591de606bd"
+    },
+    {
+      "concept": "B",
+      "title": "钟楼亮了，伞往你那边偏",
+      "artwork": "B-bell-tower-umbrella.png",
+      "original": "exec-ca7a7f40-f261-4da9-ac12-9c1680af8cf0.png",
+      "subjectId": "bell-umbrella",
+      "width": 981,
+      "height": 1602,
+      "sha256": "c55f925c98d5bcc1a65e4614efd7cd67c666e8e2dafc1b13cb0435e86525fa48"
+    },
+    {
+      "concept": "C",
+      "title": "小南门，枣多的那块",
+      "artwork": "C-xiaonanmen-sweet-rice.png",
+      "original": "exec-22989158-5ef3-4f50-8d7a-16a0c9f801cd.png",
+      "subjectId": "morning-zenggao",
+      "width": 981,
+      "height": 1602,
+      "sha256": "cc986eca3f917781e2604c08c953538aaa1a75064393551b08d4c7b9a20a9787"
+    },
+    {
+      "concept": "D",
+      "title": "风把长安吹进镜头",
+      "artwork": "D-dayanta-ribbon.png",
+      "original": "exec-9ae068d4-b93d-4b9f-8e01-517cf88f5038.png",
+      "subjectId": "pagoda-photo",
+      "width": 981,
+      "height": 1602,
+      "sha256": "a13787e5a9d9e3549eebe3b8d2964a36d81dfdcddf018a1b3713ca7485d5ecee"
+    },
+    {
+      "concept": "E",
+      "title": "灞河边，接住啦",
+      "artwork": "E-bahe-frisbee.png",
+      "original": "exec-f67dece6-5882-4a6f-a851-cbee0272042b.png",
+      "subjectId": "riverside-frisbee",
+      "width": 981,
+      "height": 1602,
+      "sha256": "eb302dd88fd92c6876ed175bcd417cb94b0ed02d193e2a5653e861d7a88e27f7"
+    }
+  ],
+  "refinement": "../round-05/source-index.json",
+  "redesign": "../round-06/source-index.json"
+}

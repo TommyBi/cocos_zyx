@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>西安 B5 · 钟楼亮了，冰峰还凉着</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f9f6ef;color:#25374b;font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+main{margin:auto;max-width:860px;padding:24px 30px}
+header,nav,footer{display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+header{margin-bottom:17px}h1{font:600 clamp(21px,3.6vw,29px)/1.4 "Songti SC",serif;letter-spacing:.03em;margin:0}
+small{font-size:13px;letter-spacing:.11em;color:#954c3a}
+nav{gap:0 19px;justify-content:flex-start}a{color:inherit;text-underline-offset:4px}
+button{cursor:pointer;border:0;background:none;padding:7px 1px 6px;font:inherit;color:#536070;border-bottom:2px solid transparent}
+button[aria-pressed=true]{color:#92442e;border-color:currentColor;font-weight:600}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+figure{margin:0;min-width:0}figcaption{margin:0 0 7px;font-size:14px;letter-spacing:.06em}figcaption b{margin-right:10px;color:#994531;font:600 16px Georgia,serif}
+figure a{display:block;cursor:zoom-in;overflow:hidden;aspect-ratio:1013/1552;position:relative}figure:nth-child(2) a{aspect-ratio:1013/1552}
+img{display:block;width:100%;height:auto;position:absolute;left:0;top:0}
+footer{border-top:1px solid #d6cdbf;padding:13px 0 0;margin-top:17px;font-size:13px;color:#536070}
+footer a{white-space:nowrap}footer div{display:flex;gap:16px}p{margin:0}
+#switch{display:none}
+@media(max-width:650px){
+ main{padding:16px 14px;max-width:510px}header{margin-bottom:10px}nav{width:100%;gap:0;justify-content:space-between}button{font-size:14px}
+ #switch{display:flex;margin-bottom:8px;justify-content:flex-start;gap:24px}
+ section{display:block}figure{display:none}figure.active{display:block}figcaption{display:none}footer{margin-top:14px}
+}
+</style></head>
+<body><main>
+<header><div><small>西北线 · 西安</small><h1>钟楼亮了，冰峰还凉着</h1></div>
+<nav id="areas" aria-label="查看位置"><button aria-pressed="true">全景</button><button aria-pressed="false">面馆招牌</button><button aria-pressed="false">街上行人</button><button aria-pressed="false">递冰峰</button></nav></header>
+<nav id="switch" aria-label="查看版本"><button aria-pressed="false">B4　雨天</button><button aria-pressed="true">B5　晴夜</button></nav>
+<section>
+<figure><figcaption><b>B4</b>雨天</figcaption><a href="../round-04/B4-biangbiang-rain.png"><img src="../round-04/B4-biangbiang-rain.png" alt="B4，街上落着小雨，两个人共撑透明伞"></a></figure>
+<figure class="active"><figcaption><b>B5</b>晴夜</figcaption><a href="B5-bell-tower-bingfeng.png"><img src="B5-bell-tower-bingfeng.png" alt="B5，面馆挂着𰻞𰻞面招牌。晴夜的钟楼前，男生递给姑娘一瓶冰峰"></a></figure>
+</section>
+<footer><p>点开画面可查看原图</p><div><a href="sign-detail.png">店招</a><a href="bottle-detail.png">瓶标</a><a href="phone-390.png">手机预览</a><a href="B5-bell-tower-bingfeng.png">B5 整图 ↗</a></div></footer>
+</main>
+<script>
+const areas=[
+ [[0,0,1013,1552],[0,0,1013,1552]],
+ [[0,131,281,260],[0,131,281,260]],
+ [[82,530,722,705],[82,530,722,705]],
+ [[467,828,493,411],[467,828,493,411]]
+]
+const figures=[...document.querySelectorAll('figure')]
+function choose(id,update){
+ const buttons=[...document.querySelectorAll('#'+id+' button')]
+ buttons.forEach((button,index)=>button.onclick=()=>{
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))
+   update(index)
+ })
+}
+choose('areas',index=>{
+ figures.forEach((figure,n)=>{
+   const [x,y,w,h]=areas[index][n]
+   figure.querySelector('a').style.aspectRatio=w+'/'+h
+   const img=figure.querySelector('img')
+   img.style.width=areas[0][n][2]*100/w+'%'
+   img.style.left=-x*100/w+'%'
+   img.style.top=-y*100/h+'%'
+ })
+})
+choose('switch',index=>figures.forEach((f,i)=>f.classList.toggle('active',i===index)))
+</script></body></html>

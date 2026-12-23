@@ -1,0 +1,543 @@
+{
+  "title": "龟山把风筝托起来",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "windowCrop": {
+    "x": 0,
+    "y": 289,
+    "width": 941,
+    "height": 603,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 836
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 836,
+      "width": 941,
+      "height": 836
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "river-ferry",
+      "label": "沿岸客船",
+      "order": 1,
+      "paintOrder": 54,
+      "marker": {
+        "x": 249,
+        "y": 933
+      },
+      "layer": {
+        "file": "river-ferry.png",
+        "x": 63,
+        "y": 894,
+        "width": 262,
+        "height": 126
+      }
+    },
+    {
+      "id": "evening-cloud",
+      "label": "天边的晚霞",
+      "order": 2,
+      "paintOrder": 2,
+      "marker": {
+        "x": 818,
+        "y": 219
+      },
+      "layer": {
+        "file": "evening-cloud.png",
+        "x": 571,
+        "y": 30,
+        "width": 370,
+        "height": 316
+      }
+    },
+    {
+      "id": "flower-border",
+      "label": "台阶边的花丛",
+      "order": 3,
+      "paintOrder": 18,
+      "marker": {
+        "x": 536,
+        "y": 1217
+      },
+      "layer": {
+        "file": "flower-border.png",
+        "x": 433,
+        "y": 1135,
+        "width": 508,
+        "height": 227
+      }
+    },
+    {
+      "id": "west-towers",
+      "label": "江边的高楼",
+      "order": 4,
+      "paintOrder": 3,
+      "marker": {
+        "x": 57,
+        "y": 388
+      },
+      "layer": {
+        "file": "west-towers.png",
+        "x": 0,
+        "y": 341,
+        "width": 146,
+        "height": 99
+      }
+    },
+    {
+      "id": "grass-leaves",
+      "label": "落在草坡上的叶子",
+      "order": 5,
+      "paintOrder": 17,
+      "marker": {
+        "x": 297,
+        "y": 1608
+      },
+      "layer": {
+        "file": "grass-leaves.png",
+        "x": 0,
+        "y": 1270,
+        "width": 472,
+        "height": 402
+      }
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "label": "陪你踩一下水",
+      "order": 6,
+      "paintOrder": 115,
+      "marker": {
+        "x": 775,
+        "y": 1405
+      },
+      "layer": {
+        "file": "mother-daughter-puddle.png",
+        "x": 499,
+        "y": 1197,
+        "width": 442,
+        "height": 336
+      }
+    },
+    {
+      "id": "river-light",
+      "label": "一江碎金",
+      "order": 7,
+      "paintOrder": 8,
+      "marker": {
+        "x": 864,
+        "y": 631
+      },
+      "layer": {
+        "file": "river-light.png",
+        "x": 768,
+        "y": 594,
+        "width": 173,
+        "height": 165
+      }
+    },
+    {
+      "id": "west-cloud",
+      "label": "江面上方的云朵",
+      "order": 8,
+      "paintOrder": 1,
+      "marker": {
+        "x": 200,
+        "y": 291
+      },
+      "layer": {
+        "file": "west-cloud.png",
+        "x": 0,
+        "y": 216,
+        "width": 448,
+        "height": 134
+      }
+    },
+    {
+      "id": "island-street",
+      "label": "洲头小街",
+      "order": 9,
+      "paintOrder": 10,
+      "marker": {
+        "x": 211,
+        "y": 618
+      },
+      "layer": {
+        "file": "island-street.png",
+        "x": 0,
+        "y": 531,
+        "width": 404,
+        "height": 149
+      }
+    },
+    {
+      "id": "slope-homes",
+      "label": "半山楼院",
+      "order": 10,
+      "paintOrder": 12,
+      "marker": {
+        "x": 804,
+        "y": 817
+      },
+      "layer": {
+        "file": "slope-homes.png",
+        "x": 607,
+        "y": 743,
+        "width": 334,
+        "height": 198
+      }
+    },
+    {
+      "id": "autumn-canopy",
+      "label": "探进画框的秋枝",
+      "order": 11,
+      "paintOrder": 65,
+      "marker": {
+        "x": 159,
+        "y": 98
+      },
+      "layer": {
+        "file": "autumn-canopy.png",
+        "x": 0,
+        "y": 0,
+        "width": 519,
+        "height": 330
+      }
+    },
+    {
+      "id": "left-bush",
+      "label": "坡边的红叶",
+      "order": 12,
+      "paintOrder": 15,
+      "marker": {
+        "x": 89,
+        "y": 1130
+      },
+      "layer": {
+        "file": "left-bush.png",
+        "x": 0,
+        "y": 974,
+        "width": 399,
+        "height": 295
+      }
+    },
+    {
+      "id": "hill-homes",
+      "label": "山脚下的人家",
+      "order": 13,
+      "paintOrder": 7,
+      "marker": {
+        "x": 755,
+        "y": 452
+      },
+      "layer": {
+        "file": "hill-homes.png",
+        "x": 539,
+        "y": 343,
+        "width": 402,
+        "height": 147
+      }
+    },
+    {
+      "id": "bund-clock",
+      "label": "江岸钟楼",
+      "order": 14,
+      "paintOrder": 6,
+      "marker": {
+        "x": 165,
+        "y": 446
+      },
+      "layer": {
+        "file": "bund-clock.png",
+        "x": 139,
+        "y": 392,
+        "width": 168,
+        "height": 107
+      }
+    },
+    {
+      "id": "gold-tree",
+      "label": "石阶旁的银杏色秋树",
+      "order": 15,
+      "paintOrder": 14,
+      "marker": {
+        "x": 549,
+        "y": 953
+      },
+      "layer": {
+        "file": "gold-tree.png",
+        "x": 280,
+        "y": 805,
+        "width": 456,
+        "height": 342
+      }
+    },
+    {
+      "id": "bank-skyline",
+      "label": "汉口沿岸楼群",
+      "order": 16,
+      "paintOrder": 4,
+      "marker": {
+        "x": 277,
+        "y": 382
+      },
+      "layer": {
+        "file": "bank-skyline.png",
+        "x": 120,
+        "y": 324,
+        "width": 466,
+        "height": 135
+      }
+    },
+    {
+      "id": "river-foam",
+      "label": "江心白浪",
+      "order": 17,
+      "paintOrder": 9,
+      "marker": {
+        "x": 572,
+        "y": 754
+      },
+      "layer": {
+        "file": "river-foam.png",
+        "x": 412,
+        "y": 671,
+        "width": 342,
+        "height": 148
+      }
+    },
+    {
+      "id": "terrace-awning",
+      "label": "坡上凉棚",
+      "order": 18,
+      "paintOrder": 13,
+      "marker": {
+        "x": 867,
+        "y": 1008
+      },
+      "layer": {
+        "file": "terrace-awning.png",
+        "x": 707,
+        "y": 848,
+        "width": 234,
+        "height": 364
+      }
+    },
+    {
+      "id": "red-roofs",
+      "label": "近岸的红瓦屋",
+      "order": 19,
+      "paintOrder": 11,
+      "marker": {
+        "x": 100,
+        "y": 749
+      },
+      "layer": {
+        "file": "red-roofs.png",
+        "x": 0,
+        "y": 690,
+        "width": 233,
+        "height": 139
+      }
+    },
+    {
+      "id": "stair-walker",
+      "label": "石阶上的行人",
+      "order": 20,
+      "paintOrder": 95,
+      "marker": {
+        "x": 392,
+        "y": 1192
+      },
+      "layer": {
+        "file": "stair-walker.png",
+        "x": 360,
+        "y": 1139,
+        "width": 65,
+        "height": 140
+      }
+    },
+    {
+      "id": "wildflowers",
+      "label": "石阶下的小花",
+      "order": 21,
+      "paintOrder": 16,
+      "marker": {
+        "x": 635,
+        "y": 1556
+      },
+      "layer": {
+        "file": "wildflowers.png",
+        "x": 604,
+        "y": 1512,
+        "width": 337,
+        "height": 160
+      }
+    },
+    {
+      "id": "plane-trail",
+      "label": "越过江城的客机",
+      "order": 22,
+      "paintOrder": 66,
+      "marker": {
+        "x": 442,
+        "y": 125
+      },
+      "layer": {
+        "file": "plane-trail.png",
+        "x": 159,
+        "y": 111,
+        "width": 315,
+        "height": 82
+      }
+    },
+    {
+      "id": "yellow-crane-tower",
+      "label": "远望黄鹤楼",
+      "order": 23,
+      "paintOrder": 38,
+      "marker": {
+        "x": 850,
+        "y": 369
+      },
+      "layer": {
+        "file": "yellow-crane-tower.png",
+        "x": 815,
+        "y": 328,
+        "width": 69,
+        "height": 77
+      }
+    },
+    {
+      "id": "bund-houses",
+      "label": "沿江的街坊",
+      "order": 24,
+      "paintOrder": 5,
+      "marker": {
+        "x": 66,
+        "y": 475
+      },
+      "layer": {
+        "file": "bund-houses.png",
+        "x": 0,
+        "y": 411,
+        "width": 152,
+        "height": 120
+      }
+    },
+    {
+      "id": "hill-pavilion",
+      "label": "临水的楼阁",
+      "order": 25,
+      "paintOrder": 47,
+      "marker": {
+        "x": 260,
+        "y": 745
+      },
+      "layer": {
+        "file": "hill-pavilion.png",
+        "x": 189,
+        "y": 679,
+        "width": 142,
+        "height": 133
+      }
+    },
+    {
+      "id": "river-barge",
+      "label": "横过桥下的长船",
+      "order": 26,
+      "paintOrder": 51,
+      "marker": {
+        "x": 700,
+        "y": 631
+      },
+      "layer": {
+        "file": "river-barge.png",
+        "x": 556,
+        "y": 546,
+        "width": 385,
+        "height": 135
+      }
+    },
+    {
+      "id": "umbrella-table",
+      "label": "小阳伞下歇脚",
+      "order": 27,
+      "paintOrder": 80,
+      "marker": {
+        "x": 489,
+        "y": 1124
+      },
+      "layer": {
+        "file": "umbrella-table.png",
+        "x": 408,
+        "y": 1047,
+        "width": 145,
+        "height": 150
+      }
+    },
+    {
+      "id": "hillside-tea-table",
+      "label": "坡上吃小龙虾",
+      "order": 28,
+      "paintOrder": 90,
+      "marker": {
+        "x": 837,
+        "y": 1208
+      },
+      "layer": {
+        "file": "hillside-tea-table.png",
+        "x": 517,
+        "y": 1011,
+        "width": 424,
+        "height": 540
+      }
+    },
+    {
+      "id": "yangtze-bridge",
+      "label": "武汉长江大桥",
+      "order": 29,
+      "paintOrder": 45,
+      "marker": {
+        "x": 514,
+        "y": 524
+      },
+      "layer": {
+        "file": "yangtze-bridge.png",
+        "x": 0,
+        "y": 474,
+        "width": 941,
+        "height": 161
+      }
+    },
+    {
+      "id": "father-son-kite",
+      "label": "一起放飞红燕子",
+      "order": 30,
+      "paintOrder": 120,
+      "marker": {
+        "x": 397,
+        "y": 1317
+      },
+      "layer": {
+        "file": "father-son-kite.png",
+        "x": 0,
+        "y": 45,
+        "width": 784,
+        "height": 1606
+      }
+    }
+  ]
+}

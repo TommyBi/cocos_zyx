@@ -1,0 +1,39 @@
+{
+  "mode": "local file, headless Chrome",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "checkedItems": 48,
+      "zoom": true,
+      "filter": true,
+      "download": true,
+      "noPageOverflow": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "checkedItems": 48,
+      "zoom": true,
+      "filter": true,
+      "download": true,
+      "noPageOverflow": true
+    },
+    {
+      "viewport": [
+        1200,
+        860
+      ],
+      "checkedItems": 48,
+      "zoom": true,
+      "filter": true,
+      "download": true,
+      "noPageOverflow": true
+    }
+  ],
+  "errors": []
+}

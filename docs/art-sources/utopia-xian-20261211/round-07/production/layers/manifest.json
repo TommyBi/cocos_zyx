@@ -1,0 +1,475 @@
+{
+  "title": "等面的时候",
+  "canvas": {
+    "width": 1942,
+    "height": 3240
+  },
+  "windowCrop": {
+    "x": 0,
+    "y": 594,
+    "width": 1942,
+    "height": 1244,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1942,
+      "height": 1620
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 1620,
+      "width": 1942,
+      "height": 1620
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "twin-lamps",
+      "label": "树下两盏灯",
+      "order": 1,
+      "paintOrder": 12,
+      "marker": {
+        "x": 1596,
+        "y": 446
+      },
+      "layer": {
+        "x": 1454,
+        "y": 222,
+        "width": 306,
+        "height": 406,
+        "file": "twin-lamps.png"
+      }
+    },
+    {
+      "id": "garlic",
+      "label": "一串白蒜",
+      "order": 2,
+      "paintOrder": 59,
+      "marker": {
+        "x": 72,
+        "y": 1678
+      },
+      "layer": {
+        "x": 0,
+        "y": 1398,
+        "width": 156,
+        "height": 504,
+        "file": "garlic.png"
+      }
+    },
+    {
+      "id": "pomegranates",
+      "label": "石榴摊",
+      "order": 3,
+      "paintOrder": 47,
+      "marker": {
+        "x": 1838,
+        "y": 2310
+      },
+      "layer": {
+        "x": 1622,
+        "y": 2092,
+        "width": 320,
+        "height": 608,
+        "file": "pomegranates.png"
+      }
+    },
+    {
+      "id": "flower-sill",
+      "label": "二楼花窗",
+      "order": 4,
+      "paintOrder": 17,
+      "marker": {
+        "x": 298,
+        "y": 540
+      },
+      "layer": {
+        "x": 0,
+        "y": 272,
+        "width": 572,
+        "height": 532,
+        "file": "flower-sill.png"
+      }
+    },
+    {
+      "id": "green-taxi",
+      "label": "街口的出租车",
+      "order": 5,
+      "paintOrder": 27,
+      "marker": {
+        "x": 1474,
+        "y": 1296
+      },
+      "layer": {
+        "x": 1344,
+        "y": 1222,
+        "width": 262,
+        "height": 130,
+        "file": "green-taxi.png"
+      }
+    },
+    {
+      "id": "sleepy-cat",
+      "label": "桌下三花",
+      "order": 6,
+      "paintOrder": 61,
+      "marker": {
+        "x": 568,
+        "y": 3084
+      },
+      "layer": {
+        "x": 222,
+        "y": 2864,
+        "width": 670,
+        "height": 376,
+        "file": "sleepy-cat.png"
+      }
+    },
+    {
+      "id": "window-dinner",
+      "label": "楼上靠窗那桌",
+      "order": 7,
+      "paintOrder": 16,
+      "marker": {
+        "x": 600,
+        "y": 564
+      },
+      "layer": {
+        "x": 100,
+        "y": 256,
+        "width": 678,
+        "height": 494,
+        "file": "window-dinner.png"
+      }
+    },
+    {
+      "id": "kitchen-shelf",
+      "label": "碗碟和笼屉",
+      "order": 8,
+      "paintOrder": 50,
+      "marker": {
+        "x": 374,
+        "y": 1508
+      },
+      "layer": {
+        "x": 54,
+        "y": 1426,
+        "width": 664,
+        "height": 212,
+        "file": "kitchen-shelf.png"
+      }
+    },
+    {
+      "id": "blue-bus",
+      "label": "蓝白公交",
+      "order": 9,
+      "paintOrder": 28,
+      "marker": {
+        "x": 1828,
+        "y": 1286
+      },
+      "layer": {
+        "x": 1688,
+        "y": 1174,
+        "width": 254,
+        "height": 178,
+        "file": "blue-bus.png"
+      }
+    },
+    {
+      "id": "bench-friends",
+      "label": "石凳上歇会儿",
+      "order": 10,
+      "paintOrder": 37,
+      "marker": {
+        "x": 1096,
+        "y": 1540
+      },
+      "layer": {
+        "x": 994,
+        "y": 1408,
+        "width": 234,
+        "height": 332,
+        "file": "bench-friends.png"
+      }
+    },
+    {
+      "id": "spring-onions",
+      "label": "篮里的鲜葱",
+      "order": 11,
+      "paintOrder": 78,
+      "marker": {
+        "x": 112,
+        "y": 2712
+      },
+      "layer": {
+        "x": 0,
+        "y": 2544,
+        "width": 304,
+        "height": 446,
+        "file": "spring-onions.png"
+      }
+    },
+    {
+      "id": "tang-portrait",
+      "label": "唐装合影",
+      "order": 12,
+      "paintOrder": 39,
+      "marker": {
+        "x": 1628,
+        "y": 1528
+      },
+      "layer": {
+        "x": 1370,
+        "y": 1312,
+        "width": 572,
+        "height": 694,
+        "file": "tang-portrait.png"
+      }
+    },
+    {
+      "id": "parked-bikes",
+      "label": "树边的单车",
+      "order": 13,
+      "paintOrder": 36,
+      "marker": {
+        "x": 962,
+        "y": 1642
+      },
+      "layer": {
+        "x": 866,
+        "y": 1314,
+        "width": 266,
+        "height": 492,
+        "file": "parked-bikes.png"
+      }
+    },
+    {
+      "id": "chili-chopsticks",
+      "label": "油辣子与筷筒",
+      "order": 14,
+      "paintOrder": 75,
+      "marker": {
+        "x": 750,
+        "y": 2492
+      },
+      "layer": {
+        "x": 540,
+        "y": 2250,
+        "width": 358,
+        "height": 498,
+        "file": "chili-chopsticks.png"
+      }
+    },
+    {
+      "id": "flower-stall",
+      "label": "街边卖花人",
+      "order": 15,
+      "paintOrder": 44,
+      "marker": {
+        "x": 1788,
+        "y": 1824
+      },
+      "layer": {
+        "x": 1600,
+        "y": 1524,
+        "width": 342,
+        "height": 750,
+        "file": "flower-stall.png"
+      }
+    },
+    {
+      "id": "soup-stove",
+      "label": "后厨的汤锅",
+      "order": 16,
+      "paintOrder": 52,
+      "marker": {
+        "x": 630,
+        "y": 1684
+      },
+      "layer": {
+        "x": 260,
+        "y": 1532,
+        "width": 540,
+        "height": 576,
+        "file": "soup-stove.png"
+      }
+    },
+    {
+      "id": "white-dog",
+      "label": "跑过花摊的小狗",
+      "order": 17,
+      "paintOrder": 45,
+      "marker": {
+        "x": 1624,
+        "y": 2024
+      },
+      "layer": {
+        "x": 1504,
+        "y": 1868,
+        "width": 218,
+        "height": 304,
+        "file": "white-dog.png"
+      }
+    },
+    {
+      "id": "evening-walk",
+      "label": "晚饭后的人潮",
+      "order": 18,
+      "paintOrder": 24,
+      "marker": {
+        "x": 1228,
+        "y": 1344
+      },
+      "layer": {
+        "x": 900,
+        "y": 1150,
+        "width": 1042,
+        "height": 428,
+        "file": "evening-walk.png"
+      }
+    },
+    {
+      "id": "roujiamo",
+      "label": "纸包肉夹馍",
+      "order": 19,
+      "paintOrder": 85,
+      "marker": {
+        "x": 838,
+        "y": 2718
+      },
+      "layer": {
+        "x": 578,
+        "y": 2556,
+        "width": 456,
+        "height": 290,
+        "file": "roujiamo.png"
+      }
+    },
+    {
+      "id": "biang-sign",
+      "label": "檐下的𰻞𰻞面",
+      "order": 20,
+      "paintOrder": 14,
+      "marker": {
+        "x": 478,
+        "y": 1190
+      },
+      "layer": {
+        "x": 56,
+        "y": 914,
+        "width": 924,
+        "height": 522,
+        "file": "biang-sign.png"
+      }
+    },
+    {
+      "id": "rabbit-walk",
+      "label": "牵着妈妈去看灯",
+      "order": 21,
+      "paintOrder": 42,
+      "marker": {
+        "x": 1360,
+        "y": 1750
+      },
+      "layer": {
+        "x": 1066,
+        "y": 1372,
+        "width": 530,
+        "height": 858,
+        "file": "rabbit-walk.png"
+      }
+    },
+    {
+      "id": "drum-tower",
+      "label": "暮色里的西安鼓楼",
+      "order": 22,
+      "paintOrder": 10,
+      "marker": {
+        "x": 1652,
+        "y": 920
+      },
+      "layer": {
+        "x": 1272,
+        "y": 660,
+        "width": 670,
+        "height": 442,
+        "file": "drum-tower.png"
+      }
+    },
+    {
+      "id": "belt-noodles",
+      "label": "一碗油泼宽面",
+      "order": 23,
+      "paintOrder": 82,
+      "marker": {
+        "x": 434,
+        "y": 2694
+      },
+      "layer": {
+        "x": 100,
+        "y": 2524,
+        "width": 596,
+        "height": 392,
+        "file": "belt-noodles.png"
+      }
+    },
+    {
+      "id": "satchel",
+      "label": "替书包留个座",
+      "order": 24,
+      "paintOrder": 90,
+      "marker": {
+        "x": 1490,
+        "y": 2760
+      },
+      "layer": {
+        "x": 1166,
+        "y": 2498,
+        "width": 644,
+        "height": 742,
+        "file": "satchel.png"
+      }
+    },
+    {
+      "id": "noodle-maker",
+      "label": "师傅扯面",
+      "order": 25,
+      "paintOrder": 60,
+      "marker": {
+        "x": 340,
+        "y": 1996
+      },
+      "layer": {
+        "x": 0,
+        "y": 1560,
+        "width": 816,
+        "height": 884,
+        "file": "noodle-maker.png"
+      }
+    },
+    {
+      "id": "drum-noodle-counter",
+      "label": "等面的人和冰峰",
+      "order": 26,
+      "paintOrder": 72,
+      "marker": {
+        "x": 1190,
+        "y": 2266
+      },
+      "layer": {
+        "x": 826,
+        "y": 1750,
+        "width": 1014,
+        "height": 1490,
+        "file": "drum-noodle-counter.png"
+      }
+    }
+  ]
+}

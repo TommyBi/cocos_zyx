@@ -1,0 +1,190 @@
+{
+  "masterSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "width": 941,
+  "height": 1672,
+  "groups": 30,
+  "differentPixelsAtFull": 0,
+  "minimumChannelDelta": 12,
+  "checks": [
+    {
+      "id": "river-ferry",
+      "step": 10463,
+      "alone": 10463,
+      "last": 10435
+    },
+    {
+      "id": "evening-cloud",
+      "step": 66617,
+      "alone": 66617,
+      "last": 54645
+    },
+    {
+      "id": "flower-border",
+      "step": 55531,
+      "alone": 55531,
+      "last": 5186
+    },
+    {
+      "id": "west-towers",
+      "step": 11872,
+      "alone": 11872,
+      "last": 11589
+    },
+    {
+      "id": "grass-leaves",
+      "step": 59035,
+      "alone": 59035,
+      "last": 28649
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "step": 87290,
+      "alone": 88534,
+      "last": 88851
+    },
+    {
+      "id": "river-light",
+      "step": 17926,
+      "alone": 17926,
+      "last": 17747
+    },
+    {
+      "id": "west-cloud",
+      "step": 41351,
+      "alone": 41436,
+      "last": 29510
+    },
+    {
+      "id": "island-street",
+      "step": 36800,
+      "alone": 36800,
+      "last": 26210
+    },
+    {
+      "id": "slope-homes",
+      "step": 37265,
+      "alone": 37444,
+      "last": 36579
+    },
+    {
+      "id": "autumn-canopy",
+      "step": 82288,
+      "alone": 90831,
+      "last": 81838
+    },
+    {
+      "id": "left-bush",
+      "step": 71794,
+      "alone": 71812,
+      "last": 12541
+    },
+    {
+      "id": "hill-homes",
+      "step": 36817,
+      "alone": 36817,
+      "last": 32533
+    },
+    {
+      "id": "bund-clock",
+      "step": 6923,
+      "alone": 6942,
+      "last": 6663
+    },
+    {
+      "id": "gold-tree",
+      "step": 91279,
+      "alone": 91844,
+      "last": 68986
+    },
+    {
+      "id": "bank-skyline",
+      "step": 37903,
+      "alone": 38483,
+      "last": 37734
+    },
+    {
+      "id": "river-foam",
+      "step": 21119,
+      "alone": 21285,
+      "last": 20639
+    },
+    {
+      "id": "terrace-awning",
+      "step": 59410,
+      "alone": 59917,
+      "last": 28218
+    },
+    {
+      "id": "red-roofs",
+      "step": 18572,
+      "alone": 18572,
+      "last": 18019
+    },
+    {
+      "id": "stair-walker",
+      "step": 6065,
+      "alone": 6065,
+      "last": 3828
+    },
+    {
+      "id": "wildflowers",
+      "step": 33242,
+      "alone": 33425,
+      "last": 30933
+    },
+    {
+      "id": "plane-trail",
+      "step": 3807,
+      "alone": 3933,
+      "last": 3807
+    },
+    {
+      "id": "yellow-crane-tower",
+      "step": 2807,
+      "alone": 3126,
+      "last": 2807
+    },
+    {
+      "id": "bund-houses",
+      "step": 11958,
+      "alone": 12180,
+      "last": 10404
+    },
+    {
+      "id": "hill-pavilion",
+      "step": 12349,
+      "alone": 12460,
+      "last": 12349
+    },
+    {
+      "id": "river-barge",
+      "step": 11138,
+      "alone": 11138,
+      "last": 9956
+    },
+    {
+      "id": "umbrella-table",
+      "step": 15911,
+      "alone": 16756,
+      "last": 15893
+    },
+    {
+      "id": "hillside-tea-table",
+      "step": 95816,
+      "alone": 183059,
+      "last": 95816
+    },
+    {
+      "id": "yangtze-bridge",
+      "step": 78475,
+      "alone": 80982,
+      "last": 78423
+    },
+    {
+      "id": "father-son-kite",
+      "step": 220203,
+      "alone": 246228,
+      "last": 220203
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "cityId": "xian",
+  "region": "西北",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "refinement",
+  "selectedConcept": "B",
+  "title": "钟楼亮了，冰峰还凉着",
+  "subjectId": "bell-umbrella",
+  "subjectDescription": "钟楼前的两位主角，B5 改为递冰峰。延续首轮素材索引，未分配解锁 ID。",
+  "base": "../round-04/B4-biangbiang-rain.png",
+  "baseSha256": "258f3e629a0fce02c1f8935a94849b3c78c08d7c4ab31efb22e0dac9eaa3ded1",
+  "version": "B5",
+  "artwork": "B5-bell-tower-bingfeng.png",
+  "width": 3039,
+  "height": 4656,
+  "sha256": "0717ecb626e6776090b12469b4af61ded5684138c7aed0d447ca43b2b871990e",
+  "generator": "ImageGen (built-in)",
+  "prompt": "prompt.md",
+  "originals": [
+    {
+      "artwork": "originals/evening-first-pass.png",
+      "original": "exec-2898c0cf-86c3-45f0-b162-b12700f516e8.png",
+      "width": 1013,
+      "height": 1552,
+      "sha256": "dec2ac9b13994894b00b316601e9b671d02ee20719a8f98bd74ee4c0389dfd60"
+    },
+    {
+      "artwork": "originals/clear-night.png",
+      "original": "exec-639a2a26-d75f-4544-a420-9538ff6f26da.png",
+      "width": 1013,
+      "height": 1552,
+      "sha256": "a9415ad93cce0356fa508880f7671198769dc9e60825f21150efa28a646802ed"
+    }
+  ],
+  "typesetting": {
+    "source": "artwork.html",
+    "deviceScaleFactor": 3,
+    "artwork": "lettering.svg",
+    "sha256": "5a5a2c087c4fce82f07618f920cd8d5d63aae50e01340fe9af1db5c21881a6aa",
+    "font": "Noto Serif CJK SC SemiBold",
+    "fontSha256": "d627b53dbcde61e07de1498d2623a8b287f78585ffbc90cc0618d0caaa2ed6b0",
+    "lettering": [
+      {
+        "text": "𰻞𰻞面",
+        "glyphIds": [
+          61780,
+          61780,
+          43571
+        ]
+      },
+      {
+        "text": "冰峰",
+        "glyphIds": [
+          11009,
+          16137
+        ]
+      }
+    ]
+  },
+  "masterApproved": false
+}

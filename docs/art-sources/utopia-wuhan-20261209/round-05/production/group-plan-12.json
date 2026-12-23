@@ -1,0 +1,220 @@
+{
+  "cityId": "wuhan",
+  "revision": "hanyang-family-crayfish-e3",
+  "imageSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "units": "母图左上原点，像素",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "evening-cloud",
+      "bank-skyline",
+      "river-bend",
+      "bank-wall",
+      "river-light",
+      "gold-tree",
+      "stair-rail",
+      "landing",
+      "flower-border",
+      "grass-leaves",
+      "terrace-awning"
+    ],
+    "retain": "天空与云、远山楼群、江面与岸线、两岸树色、凉棚与花丛、石阶平台、平静浅水、草坡与落叶。"
+  },
+  "groups": [
+    {
+      "id": "river-ferry",
+      "label": "沿岸客船",
+      "order": 1,
+      "paintOrder": 24,
+      "marker": {
+        "x": 249,
+        "y": 933
+      },
+      "pointIds": [
+        "river-ferry",
+        "ferry-wake"
+      ],
+      "include": "近岸白色客船、船底倒影、两道白浪和草坡前散开的浪尖。",
+      "restore": "用近岸净水面补回船身、倒影和尾浪，保留岸边枝叶。"
+    },
+    {
+      "id": "autumn-canopy",
+      "label": "探进画框的秋枝",
+      "order": 2,
+      "paintOrder": 35,
+      "marker": {
+        "x": 159,
+        "y": 98
+      },
+      "pointIds": [
+        "maple-leaves"
+      ],
+      "include": "左上枝条与整簇橙红叶片。",
+      "restore": "补天空色阶与云缘，枝叶间每个透光孔保留透明。"
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "label": "陪你踩一下水",
+      "order": 3,
+      "paintOrder": 85,
+      "marker": {
+        "x": 775,
+        "y": 1405
+      },
+      "pointIds": [
+        "mother-daughter-puddle",
+        "red-boots",
+        "puddle-splash"
+      ],
+      "include": "妈妈、女孩、两双鞋、专属倒影、飞溅水珠和同心涟漪。",
+      "restore": "保留平台上一汪平静浅水，补齐妈妈脚下砖缝、女孩身后花丛和锅架。"
+    },
+    {
+      "id": "hill-pavilion",
+      "label": "临水的楼阁",
+      "order": 4,
+      "paintOrder": 17,
+      "marker": {
+        "x": 260,
+        "y": 745
+      },
+      "pointIds": [
+        "waterside-pavilion"
+      ],
+      "include": "近侧岸线上红柱绿瓦的楼阁与台基。",
+      "restore": "补近岸树冠、沿岸矮楼与阁后水色，岸线保持连续。"
+    },
+    {
+      "id": "plane-trail",
+      "label": "越过江城的客机",
+      "order": 5,
+      "paintOrder": 36,
+      "marker": {
+        "x": 442,
+        "y": 125
+      },
+      "pointIds": [
+        "plane-trail",
+        "vapor-trail"
+      ],
+      "include": "远方客机与向左淡去的白色尾迹。",
+      "restore": "取两侧天空笔触补齐，避免留下截断的白线。"
+    },
+    {
+      "id": "stair-walker",
+      "label": "石阶上的行人",
+      "order": 6,
+      "paintOrder": 65,
+      "marker": {
+        "x": 392,
+        "y": 1192
+      },
+      "pointIds": [
+        "stair-walker"
+      ],
+      "include": "中央背向行人、随身物和脚边投影。",
+      "restore": "补全窄梯级与踏面，检查男孩头顶附近的遮挡。"
+    },
+    {
+      "id": "river-barge",
+      "label": "横过桥下的长船",
+      "order": 7,
+      "paintOrder": 21,
+      "marker": {
+        "x": 700,
+        "y": 631
+      },
+      "pointIds": [
+        "working-barge"
+      ],
+      "include": "江心的长船、右侧远船、两条船的贴水倒影和航迹。",
+      "restore": "沿船底补回横向水纹，让右侧远船完整地随长船出现。"
+    },
+    {
+      "id": "umbrella-table",
+      "label": "小阳伞下歇脚",
+      "order": 8,
+      "paintOrder": 50,
+      "marker": {
+        "x": 489,
+        "y": 1124
+      },
+      "pointIds": [
+        "tea-parasol",
+        "small-tea-party"
+      ],
+      "include": "中段浅色小阳伞、伞杆、桌椅、伞下客人与器物。",
+      "restore": "补树干、远处房屋与石径，花丛遮住的椅脚画全。"
+    },
+    {
+      "id": "yellow-crane-tower",
+      "label": "远望黄鹤楼",
+      "order": 9,
+      "paintOrder": 8,
+      "marker": {
+        "x": 850,
+        "y": 369
+      },
+      "pointIds": [
+        "yellow-crane-tower"
+      ],
+      "include": "黄鹤楼各层金檐、楼身与可见楼脚。",
+      "restore": "补背后远山和坡顶树丛，树梢前缘压住楼脚。"
+    },
+    {
+      "id": "hillside-tea-table",
+      "label": "坡上吃小龙虾",
+      "order": 10,
+      "paintOrder": 60,
+      "marker": {
+        "x": 837,
+        "y": 1208
+      },
+      "pointIds": [
+        "table-camera",
+        "table-company",
+        "crayfish-pot",
+        "table-ladle"
+      ],
+      "include": "右侧食客与举相机的朋友、桌椅、虾锅、碗勺、蒸汽和投影；上方凉棚固定。",
+      "restore": "补凉棚下树色和铺面；补齐被母女遮住的锅架、椅腿与食客衣角。"
+    },
+    {
+      "id": "yangtze-bridge",
+      "label": "武汉长江大桥",
+      "order": 11,
+      "paintOrder": 15,
+      "marker": {
+        "x": 514,
+        "y": 524
+      },
+      "pointIds": [
+        "yangtze-bridge",
+        "bridge-towers",
+        "bridge-pier"
+      ],
+      "include": "桥头、钢桁梁、桥墩、墩脚倒影和斜贯江面的桥影。",
+      "restore": "补回连续的江面与两岸树色，分开货船、江面夕照和风筝线。"
+    },
+    {
+      "id": "father-son-kite",
+      "label": "一起放飞红燕子",
+      "order": 12,
+      "paintOrder": 90,
+      "marker": {
+        "x": 397,
+        "y": 1317
+      },
+      "pointIds": [
+        "swallow-kite",
+        "kite-ribbons",
+        "father-son-kite",
+        "kite-reel",
+        "running-shoe"
+      ],
+      "include": "爸爸、儿子、鞋底影、线轴、风筝线、燕子风筝与两条飘带一起出现。",
+      "restore": "风筝与父子按同一 ID 分块导出；沿细线分段补回天空、水、树和石径，逐段核查线头。"
+    }
+  ]
+}

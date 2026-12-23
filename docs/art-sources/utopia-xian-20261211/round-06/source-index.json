@@ -1,0 +1,210 @@
+{
+  "cityId": "xian",
+  "region": "西北",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "redesign",
+  "round": 6,
+  "selected": "B",
+  "masterApproved": false,
+  "previous": "../round-05/README.md",
+  "generator": "ImageGen (built-in)",
+  "prompts": "prompts.md",
+  "sourceSign": {
+    "path": "sources/sign-master.png",
+    "sha256": "8a69972d34a2fe0e734bdbb0df06d51951f0e32c6cd0d3f009de30c954e4da50",
+    "width": 454,
+    "height": 166
+  },
+  "typesetting": {
+    "font": "Noto Serif CJK SC SemiBold",
+    "fontSha256": "d627b53dbcde61e07de1498d2623a8b287f78585ffbc90cc0618d0caaa2ed6b0",
+    "deviceScaleFactor": 2,
+    "lettering": [
+      {
+        "text": "𰻞𰻞面",
+        "codepoints": [
+          "U+30EDE",
+          "U+30EDE",
+          "U+9762"
+        ],
+        "glyphIds": [
+          61780,
+          61780,
+          43571
+        ]
+      },
+      {
+        "text": "冰峰",
+        "codepoints": [
+          "U+51B0",
+          "U+5CF0"
+        ],
+        "glyphIds": [
+          11009,
+          16137
+        ]
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "concept": "A",
+      "title": "二楼的晚风",
+      "subjectId": "bell-terrace-date",
+      "artwork": {
+        "path": "A-terrace.png",
+        "sha256": "1ccddda0daa50e34f124dd2a3ef49a1ddd66aa2cc33847dbd1413ad823a0def6",
+        "width": 1942,
+        "height": 3240
+      },
+      "painting": {
+        "path": "sources/A-terrace.png",
+        "sha256": "f64f99ce686c93ea1789a77733fda3cb5228a769b67355755d36545a8ef969cf",
+        "width": 971,
+        "height": 1620,
+        "original": "exec-d812bb0d-5305-4bf9-91ec-326913c49149.png"
+      },
+      "lettering": {
+        "path": "sources/A-lettering.svg",
+        "sha256": "7dd4d2f9bd064f489cce8085252e46951a52e8a4e551a4f27f5977e317348689"
+      },
+      "signCropInSource": [
+        18,
+        221,
+        389,
+        212
+      ],
+      "signTextWidthAt320": 94,
+      "bottleTypeset": true,
+      "candidateGroupCount": 27
+    },
+    {
+      "concept": "B",
+      "title": "等面的时候",
+      "subjectId": "drum-noodle-counter",
+      "artwork": {
+        "path": "B-noodle-lane.png",
+        "sha256": "a733f0d8a0f4c48f31d6d2f5914924aac66ec3e79c0ae565ca10c026a9f841fb",
+        "width": 1942,
+        "height": 3240
+      },
+      "painting": {
+        "path": "sources/B-noodle-lane.png",
+        "sha256": "5b070fb792f1a70eae3e9799bb6330447c7c63b413304fb2f56ddafd7be78cd0",
+        "width": 971,
+        "height": 1620,
+        "original": "exec-bab4f880-02b6-4815-9c45-c957d9de08e8.png"
+      },
+      "lettering": {
+        "path": "sources/B-lettering.svg",
+        "sha256": "dff3fc191e489b15a835daeff4a731eaf5df402ec75e9ce193e340d4e8614326"
+      },
+      "signCropInSource": [
+        30,
+        463,
+        463,
+        253
+      ],
+      "signTextWidthAt320": 112,
+      "bottleTypeset": true,
+      "candidateGroupCount": 26
+    },
+    {
+      "concept": "C",
+      "title": "骑到南门吃碗面",
+      "subjectId": "south-gate-bike-stop",
+      "artwork": {
+        "path": "C-city-wall.png",
+        "sha256": "589e063448ae091d0deddf4766eeb57419a037d775c8e5aa0b26798581d6518e",
+        "width": 1942,
+        "height": 3240
+      },
+      "painting": {
+        "path": "sources/C-city-wall.png",
+        "sha256": "86bcb62d6f78064a68b3352da6207b91e35c3fa49e23326e8122e100c99ae56c",
+        "width": 971,
+        "height": 1620,
+        "original": "exec-c2cfd851-b956-428b-b242-245318ecd7ed.png"
+      },
+      "lettering": {
+        "path": "sources/C-lettering.svg",
+        "sha256": "d499696d7ed51691520f80bc2c4dbdfd73946514a0e66321a07a5625974f7424"
+      },
+      "signCropInSource": [
+        52,
+        557,
+        379,
+        206
+      ],
+      "signTextWidthAt320": 91,
+      "bottleTypeset": true,
+      "candidateGroupCount": 25
+    },
+    {
+      "concept": "D",
+      "title": "雁塔下的回眸",
+      "subjectId": "dayanta-ribbon-turn",
+      "artwork": {
+        "path": "D-pagoda.png",
+        "sha256": "0157df9a8703cafa7bba1be461d59a32115695517de4f2de2907030419023d45",
+        "width": 1942,
+        "height": 3240
+      },
+      "painting": {
+        "path": "sources/D-pagoda.png",
+        "sha256": "ba3872189d79a31305ae60ad48d10a657e615abd2545feb4206a35df2af329bd",
+        "width": 971,
+        "height": 1620,
+        "original": "exec-d9775b76-aafc-491d-962a-c05e363ebf6d.png"
+      },
+      "lettering": {
+        "path": "sources/D-lettering.svg",
+        "sha256": "248ca4af0694f6685a46f7c80575b1a8be9e9a8bb67e110c3019b2c8a87d999e"
+      },
+      "signCropInSource": [
+        56,
+        505,
+        413,
+        225
+      ],
+      "signTextWidthAt320": 98,
+      "bottleTypeset": true,
+      "candidateGroupCount": 26
+    },
+    {
+      "concept": "E",
+      "title": "小兔灯亮了",
+      "subjectId": "bell-rabbit-lantern",
+      "artwork": {
+        "path": "E-rabbit-lamps.png",
+        "sha256": "2304a65c7ca19d7aa1afbd70a9aa022bc56d2e22778a193070e75a285408818f",
+        "width": 1942,
+        "height": 3240
+      },
+      "painting": {
+        "path": "sources/E-rabbit-lamps.png",
+        "sha256": "0f5bf2e7a313ca0e3b3db6e870707b361802e1fc074d6f5a6b3d416beace3cfb",
+        "width": 971,
+        "height": 1620,
+        "original": "exec-72b8cc43-1c0a-464c-b3a1-5aebfcfc5dc5.png"
+      },
+      "lettering": {
+        "path": "sources/E-lettering.svg",
+        "sha256": "232806d43398279cf7d28808eeebcb02e42a0929218be5966e5159fe4aebf60d"
+      },
+      "signCropInSource": [
+        46,
+        259,
+        348,
+        190
+      ],
+      "signTextWidthAt320": 85,
+      "bottleTypeset": true,
+      "candidateGroupCount": 29
+    }
+  ],
+  "selectedSubject": "drum-noodle-counter",
+  "borrowedDetails": [],
+  "refinement": "../round-07/source-index.json"
+}

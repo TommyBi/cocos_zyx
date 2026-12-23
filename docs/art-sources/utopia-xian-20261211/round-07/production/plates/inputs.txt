@@ -1,0 +1,6 @@
+empty-street exec-d57e542b-a766-494b-bbbf-90f46c27ec2a.png
+behind-bag exec-113cc023-2417-487c-a163-205ccb71e9a9.png
+behind-counter exec-4f8e5009-9644-43e5-b673-c89a714ca2ac.png
+open-lane exec-239eb65a-a308-4494-a9b9-296991062837.png
+photographer exec-31af54a8-eb03-400d-baa2-ddbf605b65bc.png
+seated-customer exec-e7364072-3c68-41a1-be74-d6cb1a694e97.png, mother-art crop (904,2216,1024,1024), hidden customer and his chair

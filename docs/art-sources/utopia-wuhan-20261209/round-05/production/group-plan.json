@@ -1,0 +1,483 @@
+{
+  "cityId": "wuhan",
+  "revision": "hanyang-family-crayfish-e3",
+  "imageSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "units": "母图左上原点，像素",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "river-bend",
+      "bank-wall",
+      "stair-rail",
+      "landing"
+    ],
+    "retain": "天光、远山、两岸绿树、江湾与护岸、扶手和石阶、平台浅水与草坡。"
+  },
+  "groups": [
+    {
+      "id": "river-ferry",
+      "label": "沿岸客船",
+      "order": 1,
+      "paintOrder": 54,
+      "marker": {
+        "x": 249,
+        "y": 933
+      },
+      "pointIds": [
+        "river-ferry",
+        "ferry-wake"
+      ],
+      "include": "近岸白色客船、船底倒影、两道白浪和草坡前散开的浪尖。",
+      "restore": "用近岸净水面补回船身、倒影和尾浪，保留岸边枝叶。"
+    },
+    {
+      "id": "evening-cloud",
+      "label": "天边的晚霞",
+      "paintOrder": 2,
+      "marker": {
+        "x": 818,
+        "y": 219
+      },
+      "pointIds": [
+        "evening-cloud"
+      ],
+      "include": "天边的晚霞。",
+      "restore": "右上方的浅蓝天空。",
+      "order": 2
+    },
+    {
+      "id": "flower-border",
+      "label": "台阶边的花丛",
+      "paintOrder": 18,
+      "marker": {
+        "x": 536,
+        "y": 1217
+      },
+      "pointIds": [
+        "flower-border"
+      ],
+      "include": "台阶边的花丛。",
+      "restore": "保留绿色篱笆、石柱、平台。",
+      "order": 3
+    },
+    {
+      "id": "west-towers",
+      "label": "江边的高楼",
+      "paintOrder": 3,
+      "marker": {
+        "x": 57,
+        "y": 388
+      },
+      "pointIds": [
+        "west-towers"
+      ],
+      "include": "江边的高楼。",
+      "restore": "远山与岸边树冠。",
+      "order": 4
+    },
+    {
+      "id": "grass-leaves",
+      "label": "落在草坡上的叶子",
+      "paintOrder": 17,
+      "marker": {
+        "x": 297,
+        "y": 1608
+      },
+      "pointIds": [
+        "grass-leaves"
+      ],
+      "include": "落在草坡上的叶子。",
+      "restore": "草坡上的细草和明暗变化。",
+      "order": 5
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "label": "陪你踩一下水",
+      "order": 6,
+      "paintOrder": 115,
+      "marker": {
+        "x": 775,
+        "y": 1405
+      },
+      "pointIds": [
+        "mother-daughter-puddle",
+        "red-boots",
+        "puddle-splash"
+      ],
+      "include": "妈妈、女孩、两双鞋、专属倒影、飞溅水珠和同心涟漪。",
+      "restore": "保留平台上一汪平静浅水，补齐妈妈脚下砖缝、女孩身后花丛和锅架。"
+    },
+    {
+      "id": "river-light",
+      "label": "一江碎金",
+      "paintOrder": 8,
+      "marker": {
+        "x": 864,
+        "y": 631
+      },
+      "pointIds": [
+        "river-light"
+      ],
+      "include": "一江碎金。",
+      "restore": "蓝灰色水纹。",
+      "order": 7
+    },
+    {
+      "id": "west-cloud",
+      "label": "江面上方的云朵",
+      "paintOrder": 1,
+      "marker": {
+        "x": 200,
+        "y": 291
+      },
+      "pointIds": [
+        "west-cloud"
+      ],
+      "include": "江面上方的云朵。",
+      "restore": "蓝天和远山之间的霞色。",
+      "order": 8
+    },
+    {
+      "id": "island-street",
+      "label": "洲头小街",
+      "paintOrder": 10,
+      "marker": {
+        "x": 211,
+        "y": 618
+      },
+      "pointIds": [
+        "island-street"
+      ],
+      "include": "洲头小街。",
+      "restore": "洲头树丛和岸墙。",
+      "order": 9
+    },
+    {
+      "id": "slope-homes",
+      "label": "半山楼院",
+      "paintOrder": 12,
+      "marker": {
+        "x": 804,
+        "y": 817
+      },
+      "pointIds": [
+        "slope-homes"
+      ],
+      "include": "半山楼院。",
+      "restore": "坡下江水和远处枝叶。",
+      "order": 10
+    },
+    {
+      "id": "autumn-canopy",
+      "label": "探进画框的秋枝",
+      "order": 11,
+      "paintOrder": 65,
+      "marker": {
+        "x": 159,
+        "y": 98
+      },
+      "pointIds": [
+        "maple-leaves"
+      ],
+      "include": "左上枝条与整簇橙红叶片。",
+      "restore": "补天空色阶与云缘，枝叶间每个透光孔保留透明。"
+    },
+    {
+      "id": "left-bush",
+      "label": "坡边的红叶",
+      "paintOrder": 15,
+      "marker": {
+        "x": 89,
+        "y": 1130
+      },
+      "pointIds": [
+        "left-bush"
+      ],
+      "include": "坡边的红叶。",
+      "restore": "保留草坡和绿色灌木。",
+      "order": 12
+    },
+    {
+      "id": "hill-homes",
+      "label": "山脚下的人家",
+      "paintOrder": 7,
+      "marker": {
+        "x": 755,
+        "y": 452
+      },
+      "pointIds": [
+        "hill-homes"
+      ],
+      "include": "山脚下的人家。",
+      "restore": "对岸山坡的林木。",
+      "order": 13
+    },
+    {
+      "id": "bund-clock",
+      "label": "江岸钟楼",
+      "paintOrder": 6,
+      "marker": {
+        "x": 165,
+        "y": 446
+      },
+      "pointIds": [
+        "bund-clock"
+      ],
+      "include": "江岸钟楼。",
+      "restore": "钟楼背后的树色。",
+      "order": 14
+    },
+    {
+      "id": "gold-tree",
+      "label": "石阶旁的银杏色秋树",
+      "paintOrder": 14,
+      "marker": {
+        "x": 549,
+        "y": 953
+      },
+      "pointIds": [
+        "gold-tree"
+      ],
+      "include": "石阶旁的银杏色秋树。",
+      "restore": "树后的水面、灌木和栏杆。",
+      "order": 15
+    },
+    {
+      "id": "bank-skyline",
+      "label": "汉口沿岸楼群",
+      "paintOrder": 4,
+      "marker": {
+        "x": 277,
+        "y": 382
+      },
+      "pointIds": [
+        "bank-skyline"
+      ],
+      "include": "汉口沿岸楼群。",
+      "restore": "后方山脊与江湾。",
+      "order": 16
+    },
+    {
+      "id": "river-foam",
+      "label": "江心白浪",
+      "paintOrder": 9,
+      "marker": {
+        "x": 572,
+        "y": 754
+      },
+      "pointIds": [
+        "river-foam"
+      ],
+      "include": "江心白浪。",
+      "restore": "洲头向外的平缓江水。",
+      "order": 17
+    },
+    {
+      "id": "terrace-awning",
+      "label": "坡上凉棚",
+      "paintOrder": 13,
+      "marker": {
+        "x": 867,
+        "y": 1008
+      },
+      "pointIds": [
+        "terrace-awning"
+      ],
+      "include": "坡上凉棚。",
+      "restore": "延续露台地砖、栏杆与树篱。",
+      "order": 18
+    },
+    {
+      "id": "red-roofs",
+      "label": "近岸的红瓦屋",
+      "paintOrder": 11,
+      "marker": {
+        "x": 100,
+        "y": 749
+      },
+      "pointIds": [
+        "red-roofs"
+      ],
+      "include": "近岸的红瓦屋。",
+      "restore": "树冠与近岸山坡。",
+      "order": 19
+    },
+    {
+      "id": "stair-walker",
+      "label": "石阶上的行人",
+      "order": 20,
+      "paintOrder": 95,
+      "marker": {
+        "x": 392,
+        "y": 1192
+      },
+      "pointIds": [
+        "stair-walker"
+      ],
+      "include": "中央背向行人、随身物和脚边投影。",
+      "restore": "补全窄梯级与踏面，检查男孩头顶附近的遮挡。"
+    },
+    {
+      "id": "wildflowers",
+      "label": "石阶下的小花",
+      "paintOrder": 16,
+      "marker": {
+        "x": 635,
+        "y": 1556
+      },
+      "pointIds": [
+        "wildflowers"
+      ],
+      "include": "石阶下的小花。",
+      "restore": "还原坡脚与末级石阶。",
+      "order": 21
+    },
+    {
+      "id": "plane-trail",
+      "label": "越过江城的客机",
+      "order": 22,
+      "paintOrder": 66,
+      "marker": {
+        "x": 442,
+        "y": 125
+      },
+      "pointIds": [
+        "plane-trail",
+        "vapor-trail"
+      ],
+      "include": "远方客机与向左淡去的白色尾迹。",
+      "restore": "取两侧天空笔触补齐，避免留下截断的白线。"
+    },
+    {
+      "id": "yellow-crane-tower",
+      "label": "远望黄鹤楼",
+      "order": 23,
+      "paintOrder": 38,
+      "marker": {
+        "x": 850,
+        "y": 369
+      },
+      "pointIds": [
+        "yellow-crane-tower"
+      ],
+      "include": "黄鹤楼各层金檐、楼身与可见楼脚。",
+      "restore": "补背后远山和坡顶树丛，树梢前缘压住楼脚。"
+    },
+    {
+      "id": "bund-houses",
+      "label": "沿江的街坊",
+      "paintOrder": 5,
+      "marker": {
+        "x": 66,
+        "y": 475
+      },
+      "pointIds": [
+        "bund-houses"
+      ],
+      "include": "沿江的街坊。",
+      "restore": "岸边绿树与步道。",
+      "order": 24
+    },
+    {
+      "id": "hill-pavilion",
+      "label": "临水的楼阁",
+      "order": 25,
+      "paintOrder": 47,
+      "marker": {
+        "x": 260,
+        "y": 745
+      },
+      "pointIds": [
+        "waterside-pavilion"
+      ],
+      "include": "近侧岸线上红柱绿瓦的楼阁与台基。",
+      "restore": "补近岸树冠、沿岸矮楼与阁后水色，岸线保持连续。"
+    },
+    {
+      "id": "river-barge",
+      "label": "横过桥下的长船",
+      "order": 26,
+      "paintOrder": 51,
+      "marker": {
+        "x": 700,
+        "y": 631
+      },
+      "pointIds": [
+        "working-barge"
+      ],
+      "include": "江心的长船、右侧远船、两条船的贴水倒影和航迹。",
+      "restore": "沿船底补回横向水纹，让右侧远船完整地随长船出现。"
+    },
+    {
+      "id": "umbrella-table",
+      "label": "小阳伞下歇脚",
+      "order": 27,
+      "paintOrder": 80,
+      "marker": {
+        "x": 489,
+        "y": 1124
+      },
+      "pointIds": [
+        "tea-parasol",
+        "small-tea-party"
+      ],
+      "include": "中段浅色小阳伞、伞杆、桌椅、伞下客人与器物。",
+      "restore": "补树干、远处房屋与石径，花丛遮住的椅脚画全。"
+    },
+    {
+      "id": "hillside-tea-table",
+      "label": "坡上吃小龙虾",
+      "order": 28,
+      "paintOrder": 90,
+      "marker": {
+        "x": 837,
+        "y": 1208
+      },
+      "pointIds": [
+        "table-camera",
+        "table-company",
+        "crayfish-pot",
+        "table-ladle"
+      ],
+      "include": "右侧食客与举相机的朋友、桌椅、虾锅、碗勺、蒸汽和投影；上方凉棚固定。",
+      "restore": "补凉棚下树色和铺面；补齐被母女遮住的锅架、椅腿与食客衣角。"
+    },
+    {
+      "id": "yangtze-bridge",
+      "label": "武汉长江大桥",
+      "order": 29,
+      "paintOrder": 45,
+      "marker": {
+        "x": 514,
+        "y": 524
+      },
+      "pointIds": [
+        "yangtze-bridge",
+        "bridge-towers",
+        "bridge-pier"
+      ],
+      "include": "桥头、钢桁梁、桥墩、墩脚倒影和斜贯江面的桥影。",
+      "restore": "补回连续的江面与两岸树色，分开货船、江面夕照和风筝线。"
+    },
+    {
+      "id": "father-son-kite",
+      "label": "一起放飞红燕子",
+      "order": 30,
+      "paintOrder": 120,
+      "marker": {
+        "x": 397,
+        "y": 1317
+      },
+      "pointIds": [
+        "swallow-kite",
+        "kite-ribbons",
+        "father-son-kite",
+        "kite-reel",
+        "running-shoe"
+      ],
+      "include": "爸爸、儿子、鞋底影、线轴、风筝线、燕子风筝与两条飘带一起出现。",
+      "restore": "风筝与父子按同一 ID 分块导出；沿细线分段补回天空、水、树和石径，逐段核查线头。"
+    }
+  ]
+}

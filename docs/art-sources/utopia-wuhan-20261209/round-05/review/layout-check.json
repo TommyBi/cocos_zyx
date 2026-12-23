@@ -1,0 +1,36 @@
+{
+  "cityId": "wuhan",
+  "masterSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "points": 48,
+  "fixed": 4,
+  "groups": 30,
+  "method": "项目锁布局函数；设计数据，静态手机视口；未使用游戏运行包",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "first": [
+        "river-ferry",
+        "evening-cloud",
+        "flower-border"
+      ],
+      "triples": 4060,
+      "deferredTriples": 402
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "first": [
+        "river-ferry",
+        "evening-cloud",
+        "flower-border"
+      ],
+      "triples": 4060,
+      "deferredTriples": 375
+    }
+  ]
+}
