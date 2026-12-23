@@ -1,0 +1,115 @@
+{
+  "id": "hongkong",
+  "name": "香港",
+  "revision": "20261213-r01",
+  "stage": "production",
+  "master": "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+  "layers": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers",
+  "annotations": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/group-plan.json",
+      "path": "authoring/production/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/pricing-draft.json",
+      "path": "authoring/production/pricing-draft.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/build.cjs",
+      "path": "authoring/production/runtime/build.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/regions.json",
+      "path": "authoring/production/runtime/regions.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/pixel-check.json",
+      "path": "authoring/production/runtime/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/cabin.png",
+      "path": "authoring/production/runtime/plates/cabin.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/crew.png",
+      "path": "authoring/production/runtime/plates/crew.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/deck.png",
+      "path": "authoring/production/runtime/plates/deck.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/figure.png",
+      "path": "authoring/production/runtime/plates/figure.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/harbour.png",
+      "path": "authoring/production/runtime/plates/harbour.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/reader.png",
+      "path": "authoring/production/runtime/plates/reader.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/plates/shore.png",
+      "path": "authoring/production/runtime/plates/shore.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+      "path": "authoring/elements.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/prompts.md",
+      "path": "authoring/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/refinement.json",
+      "path": "authoring/refinement.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/README.md",
+      "path": "authoring/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+      "path": "authoring/A-star-ferry-breeze-refined.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/annotated-map.png",
+      "path": "notes/annotated-map.png"
+    },
+    {
+      "source": "output/hongkong-trial/cocos/results.json",
+      "path": "notes/validation/cocos/results.json"
+    },
+    {
+      "source": "output/hongkong-trial/desktop-ending.png",
+      "path": "notes/validation/desktop-ending.png"
+    },
+    {
+      "source": "output/hongkong-trial/complete-320.png",
+      "path": "notes/validation/complete-320.png"
+    },
+    {
+      "source": "output/hongkong-trial/opening-320.png",
+      "path": "notes/validation/opening-320.png"
+    },
+    {
+      "source": "output/hongkong-trial/share-390.jpg",
+      "path": "notes/validation/share-390.jpg"
+    },
+    {
+      "source": "output/hongkong-trial/motion-320.json",
+      "path": "notes/validation/motion-320.json"
+    },
+    {
+      "source": "server/src/footprints-content/hongkong.json",
+      "path": "config/published-source.json"
+    }
+  ]
+}

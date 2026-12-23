@@ -1,0 +1,137 @@
+[
+  {
+    "file": "park-and-station.png",
+    "sourceName": "exec-2e16904c-8300-4831-9850-c08b252964b2.png",
+    "size": [
+      1438,
+      1094
+    ],
+    "sha256": "7b237f76e07ef70f16c1c89718b0455aa88b63b2411d132b13587a5c8873b413",
+    "label": "翠湖、站台与车道",
+    "elementIds": [
+      "bus-and-stop",
+      "railcar",
+      "cuihu-musicians",
+      "waterside-pavilion"
+    ]
+  },
+  {
+    "file": "shop-interiors.png",
+    "sourceName": "exec-634468dd-ebc2-429e-a87b-523994c1ef12.png",
+    "size": [
+      1492,
+      1054
+    ],
+    "sha256": "9f9973049f27d0b9a58dbdd896208ea774ca58042e746847721b5790dd719210",
+    "label": "米线铺与乌铜作坊室内",
+    "elementIds": [
+      "noodle-cook",
+      "craftsman",
+      "seated-diner"
+    ]
+  },
+  {
+    "file": "seated-diner.png",
+    "sourceName": "exec-645ced2f-3f98-46f4-8f3b-e3a6e32cb487.png",
+    "size": [
+      1492,
+      1054
+    ],
+    "sha256": "472e225f7e162eac798e765c668cfa5b99994918c7ef7945d60d0ee48869eadc",
+    "label": "移开等餐人后的食客",
+    "elementIds": [
+      "seated-diner",
+      "waiting-guest",
+      "noodle-stools"
+    ]
+  },
+  {
+    "file": "railway-exhibition-hall.png",
+    "sourceName": "exec-6d2d4ad3-1a35-410d-88b6-1c070fbfa4f6.png",
+    "size": [
+      1402,
+      1122
+    ],
+    "sha256": "4e4fddfa6ebb64060d061e0d08cb38463e4069a125dc2b180a0aa153db42ce38",
+    "label": "铁路展棚净景",
+    "elementIds": [
+      "railcar",
+      "station-clock",
+      "rail-family",
+      "museum-walkers"
+    ]
+  },
+  {
+    "file": "modern-skyline.png",
+    "sourceName": "exec-6d793dea-327c-4ec8-b7f4-c9124f8cc366.png",
+    "size": [
+      1610,
+      977
+    ],
+    "sha256": "a292170cf3e38bf278a74935d15bed9f2357d19fbe4b9f1b6a84f029e5baef94",
+    "label": "现代昆明天际线",
+    "elementIds": [
+      "spring-city-66",
+      "wanda-twins"
+    ]
+  },
+  {
+    "file": "workshop-table.png",
+    "sourceName": "exec-bb59031e-903b-4392-a86a-069eb14f2c47.png",
+    "size": [
+      1492,
+      1054
+    ],
+    "sha256": "56e976314cb463dd21fc5c4926b1a86d009d8ada72cf0818db421ba72beaa677",
+    "label": "移开器物后的桌案",
+    "elementIds": [
+      "silver-vase",
+      "ink-box",
+      "workbench-tools",
+      "camellia"
+    ]
+  },
+  {
+    "file": "haigeng-promenade.png",
+    "sourceName": "exec-c335c099-814c-4c25-b24b-5779689a9fc3.png",
+    "size": [
+      2041,
+      770
+    ],
+    "sha256": "7d8c3c10709c7beb06522a3e3586049ebefdda4816f9b2d702e69a5c5ea34f61",
+    "label": "海埂观鸥步道",
+    "elementIds": [
+      "haigeng-watchers"
+    ]
+  },
+  {
+    "file": "park-before-monuments.png",
+    "sourceName": "exec-e66d5527-4103-44c0-806e-c436f9ea5cec.png",
+    "size": [
+      1438,
+      1094
+    ],
+    "sha256": "e24df0bd0d106bc487e14157d1245483b4129dad12b4f87e0f95fbb354ea0209",
+    "label": "讲武堂与水亭背后的公园",
+    "elementIds": [
+      "academy",
+      "waterside-pavilion"
+    ]
+  },
+  {
+    "file": "old-street.png",
+    "sourceName": "exec-fab76144-50bd-48ee-b6d6-0fbf84a68792.png",
+    "size": [
+      1369,
+      1149
+    ],
+    "sha256": "acad6b16c0970158eb196d625f64e70d986a3aec4405faf5130dfd585b7838d8",
+    "label": "光华街石板路与店面",
+    "elementIds": [
+      "flower-bicycle",
+      "morning-couple",
+      "cap-neighbor",
+      "lane-crowd"
+    ]
+  }
+]

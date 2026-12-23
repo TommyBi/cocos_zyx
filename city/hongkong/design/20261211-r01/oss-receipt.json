@@ -1,0 +1,24 @@
+{
+  "cityId": "hongkong",
+  "stage": "approved-master-annotations",
+  "revision": "20261211-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "masterSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "objectKey": "cocos-zyx/city/hongkong/design/20261211-r01/hongkong-design-20261211-r01.zip",
+  "sha256": "973a87165bf72bf6b39b83b74848a45b4d0bce58e78430b131a2f2157decd97e",
+  "bytes": 121634283,
+  "verified": [
+    {
+      "objectKey": "cocos-zyx/city/hongkong/design/20261211-r01/hongkong-design-20261211-r01.zip",
+      "sha256": "973a87165bf72bf6b39b83b74848a45b4d0bce58e78430b131a2f2157decd97e",
+      "bytes": 121634283
+    },
+    {
+      "objectKey": "cocos-zyx/city/hongkong/design/20261211-r01/sources.json",
+      "sha256": "8f7e287914004d50230ee067d1be6ade1c2d023e741aadeb19635de07936461c",
+      "bytes": 26124
+    }
+  ],
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-11T14:23:45+08:00"
+}

@@ -1,0 +1,794 @@
+{
+  "cityId": "kunming",
+  "elements": [
+    {
+      "id": "winter-gulls",
+      "name": "飞过滇池的三只红嘴鸥",
+      "art": "layers/winter-gulls.png",
+      "marker": {
+        "x": 642,
+        "y": 111
+      },
+      "placement": {
+        "x": 541,
+        "y": 90,
+        "width": 132,
+        "height": 91
+      },
+      "paintOrder": 3,
+      "description": "从1985年那次大规模到访起，冬天等红嘴鸥回来，渐渐成了昆明人的习惯。",
+      "pointIds": [
+        "winter-gulls"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "academy",
+      "name": "讲武堂黄楼",
+      "art": "layers/academy.png",
+      "marker": {
+        "x": 237,
+        "y": 261
+      },
+      "placement": {
+        "x": 19,
+        "y": 195,
+        "width": 481,
+        "height": 150
+      },
+      "paintOrder": 4,
+      "description": "翠湖西岸的这片黄墙是云南陆军讲武堂旧址。今天，人们从院门走进去参观。",
+      "pointIds": [
+        "academy"
+      ],
+      "originalFiles": [
+        "originals/park-before-monuments.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "noodle-lamp",
+      "name": "米线铺的暖灯",
+      "art": "layers/noodle-lamp.png",
+      "marker": {
+        "x": 113,
+        "y": 1110
+      },
+      "placement": {
+        "x": 54,
+        "y": 1005,
+        "width": 108,
+        "height": 137
+      },
+      "paintOrder": 21,
+      "description": "天已经亮了，铺子深处还留着一盏灯，好让师傅看清锅里的汤。",
+      "pointIds": [
+        "shop-lamp"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "spring-city-66",
+      "name": "恒隆办公塔",
+      "art": "layers/spring-city-66.png",
+      "marker": {
+        "x": 693,
+        "y": 153
+      },
+      "placement": {
+        "x": 671,
+        "y": 98,
+        "width": 43,
+        "height": 126
+      },
+      "paintOrder": 1,
+      "description": "看最左边这座斜顶高楼。设计师从云南石林取意，把岩壁般的转折画进了春城的天际线。",
+      "pointIds": [
+        "spring-city-66"
+      ],
+      "originalFiles": [
+        "originals/modern-skyline.png"
+      ],
+      "storyIds": [
+        "silver-and-glass"
+      ]
+    },
+    {
+      "id": "waterside-pavilion",
+      "name": "翠湖水亭",
+      "art": "layers/waterside-pavilion.png",
+      "marker": {
+        "x": 225,
+        "y": 459
+      },
+      "placement": {
+        "x": 136,
+        "y": 381,
+        "width": 177,
+        "height": 151
+      },
+      "paintOrder": 6,
+      "description": "亭檐伸到水边。沿堤绕过去，刚坐过的地方又会出现在对岸。",
+      "pointIds": [
+        "waterside-pavilion"
+      ],
+      "originalFiles": [
+        "originals/park-and-station.png",
+        "originals/park-before-monuments.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bus-and-stop",
+      "name": "进站的公交和候车人",
+      "art": "layers/bus-and-stop.png",
+      "marker": {
+        "x": 542,
+        "y": 370
+      },
+      "placement": {
+        "x": 433,
+        "y": 326,
+        "width": 223,
+        "height": 79
+      },
+      "paintOrder": 10,
+      "description": "远处是老车的展台，今天的公交就在旁边靠站。等车的人往前挪了一步。 “是这趟。你先上，我还有一站才换车。”",
+      "pointIds": [
+        "city-bus",
+        "bus-stop"
+      ],
+      "originalFiles": [
+        "originals/park-and-station.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "flower-bicycle",
+      "name": "花商、玫瑰和送花单车",
+      "art": "layers/flower-bicycle.png",
+      "marker": {
+        "x": 567,
+        "y": 1008
+      },
+      "placement": {
+        "x": 435,
+        "y": 935,
+        "width": 279,
+        "height": 283
+      },
+      "paintOrder": 20,
+      "description": "斗南的鲜切花一路来到街坊手里。花商先拢齐花头，再把纸边往里折。 这些玫瑰从枝上剪下，扎成花束出售。带回家，还得找个盛水的花瓶。 纸包的花搁稳了，按一下车铃，下一束花就要送出街口。",
+      "pointIds": [
+        "flower-seller",
+        "rose-buckets",
+        "flower-bicycle"
+      ],
+      "originalFiles": [
+        "originals/old-street.png"
+      ],
+      "storyIds": [
+        "flowers-and-music"
+      ]
+    },
+    {
+      "id": "railcar",
+      "name": "米轨客车",
+      "art": "layers/railcar.png",
+      "marker": {
+        "x": 857,
+        "y": 453
+      },
+      "placement": {
+        "x": 793,
+        "y": 394,
+        "width": 148,
+        "height": 132
+      },
+      "paintOrder": 13,
+      "description": "米轨，两根钢轨之间相距一米。这辆画中客车借昆明的铁路记忆而来；馆中还收藏着“米其林”胶轮动车。",
+      "pointIds": [
+        "historic-railcar"
+      ],
+      "originalFiles": [
+        "originals/park-and-station.png",
+        "originals/railway-exhibition-hall.png"
+      ],
+      "storyIds": [
+        "out-of-the-station"
+      ]
+    },
+    {
+      "id": "cuihu-musicians",
+      "name": "翠湖琴友与谱架",
+      "art": "layers/cuihu-musicians.png",
+      "marker": {
+        "x": 140,
+        "y": 658
+      },
+      "placement": {
+        "x": 60,
+        "y": 595,
+        "width": 172,
+        "height": 160
+      },
+      "paintOrder": 8,
+      "description": "翠湖边常有市民结伴奏乐。这一小段刚收住，另一位琴友就接了上来。 风也来翻谱。翻得早了，还得把这一句接着奏完。",
+      "pointIds": [
+        "music-friends",
+        "music-stand"
+      ],
+      "originalFiles": [
+        "originals/park-and-station.png"
+      ],
+      "storyIds": [
+        "flowers-and-music"
+      ]
+    },
+    {
+      "id": "noodle-cook",
+      "name": "小锅米线出餐台",
+      "art": "layers/noodle-cook.png",
+      "marker": {
+        "x": 144,
+        "y": 1236
+      },
+      "placement": {
+        "x": 0,
+        "y": 1125,
+        "width": 355,
+        "height": 447
+      },
+      "paintOrder": 25,
+      "description": "“你的这碗好了，当心烫。” 昆明小锅米线用带把的小铜锅现煮。肉末、酸腌菜和韭菜在汤里煮出滋味，再趁热盛碗。 汤面上浮着一层翠绿。筷子一挑起米线，热气便扑到脸上了。 一碗翠绿，一碗金黄。韭菜的鲜和酸腌菜的酸，都是小锅米线里熟悉的滋味。 筷子在这儿，往前挪一步就可以接碗了。",
+      "pointIds": [
+        "noodle-cook",
+        "copper-pot",
+        "noodle-bowl",
+        "condiment-tray",
+        "chopstick-cup"
+      ],
+      "originalFiles": [
+        "originals/shop-interiors.png"
+      ],
+      "storyIds": [
+        "first-bowl"
+      ]
+    },
+    {
+      "id": "wanda-twins",
+      "name": "西山万达双塔",
+      "art": "layers/wanda-twins.png",
+      "marker": {
+        "x": 778,
+        "y": 182
+      },
+      "placement": {
+        "x": 747,
+        "y": 139,
+        "width": 68,
+        "height": 92
+      },
+      "paintOrder": 2,
+      "description": "双塔上的弧线取意昆明市花山茶。把目光移到米线铺脚边，再看一朵真正的花。",
+      "pointIds": [
+        "wanda-twins"
+      ],
+      "originalFiles": [
+        "originals/modern-skyline.png"
+      ],
+      "storyIds": [
+        "silver-and-glass"
+      ]
+    },
+    {
+      "id": "craftsman",
+      "name": "乌铜匠人和掌中墨盒",
+      "art": "layers/craftsman.png",
+      "marker": {
+        "x": 811,
+        "y": 1264
+      },
+      "placement": {
+        "x": 687,
+        "y": 1181,
+        "width": 254,
+        "height": 387
+      },
+      "paintOrder": 24,
+      "description": "“别急，靠近一点。看得见这条细线拐到哪儿了吗？” 匠人先在铜胎上錾出纹路，再让银进入纹槽。经过打磨、变色，银纹从深色铜底上显出来。",
+      "pointIds": [
+        "silversmith",
+        "workpiece"
+      ],
+      "originalFiles": [
+        "originals/shop-interiors.png"
+      ],
+      "storyIds": [
+        "silver-and-glass"
+      ]
+    },
+    {
+      "id": "morning-couple",
+      "name": "酒杯楼前迎面走来的两人",
+      "art": "layers/morning-couple.png",
+      "marker": {
+        "x": 318,
+        "y": 938
+      },
+      "placement": {
+        "x": 259,
+        "y": 851,
+        "width": 120,
+        "height": 198
+      },
+      "paintOrder": 17,
+      "description": "“回去走哪边？”“有花的那边。”",
+      "pointIds": [
+        "morning-couple"
+      ],
+      "originalFiles": [
+        "originals/old-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "camellia",
+      "name": "柜台脚边的红山茶",
+      "art": "layers/camellia.png",
+      "marker": {
+        "x": 111,
+        "y": 1578
+      },
+      "placement": {
+        "x": 0,
+        "y": 1471,
+        "width": 249,
+        "height": 201
+      },
+      "paintOrder": 28,
+      "description": "山茶是昆明市花。看过这朵花，再去看双塔玻璃上的弧线，那里也藏着花瓣。",
+      "pointIds": [
+        "camellia"
+      ],
+      "originalFiles": [
+        "originals/workshop-table.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "station-clock",
+      "name": "站台挂钟",
+      "art": "layers/station-clock.png",
+      "marker": {
+        "x": 733,
+        "y": 405
+      },
+      "placement": {
+        "x": 706,
+        "y": 379,
+        "width": 55,
+        "height": 54
+      },
+      "paintOrder": 11,
+      "description": "一抬头就能看清时间，这是站台上最容易约人的地方。",
+      "pointIds": [
+        "station-clock"
+      ],
+      "originalFiles": [
+        "originals/railway-exhibition-hall.png"
+      ],
+      "storyIds": [
+        "out-of-the-station"
+      ]
+    },
+    {
+      "id": "haigeng-watchers",
+      "name": "海埂堤上的观鸥人",
+      "art": "layers/haigeng-watchers.png",
+      "marker": {
+        "x": 877,
+        "y": 192
+      },
+      "placement": {
+        "x": 739,
+        "y": 169,
+        "width": 202,
+        "height": 40
+      },
+      "paintOrder": 0,
+      "description": "想象有人在堤上招手：“往这边看，今年的鸥又来了！”",
+      "pointIds": [
+        "haigeng"
+      ],
+      "originalFiles": [
+        "originals/haigeng-promenade.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "academy-visitors",
+      "name": "走进讲武堂的参观者",
+      "art": "layers/academy-visitors.png",
+      "marker": {
+        "x": 333,
+        "y": 348
+      },
+      "placement": {
+        "x": 237,
+        "y": 299,
+        "width": 188,
+        "height": 71
+      },
+      "paintOrder": 5,
+      "description": "“你看这排窗，一直连到那头。我们从院门走进去看看。”",
+      "pointIds": [
+        "academy-visitors"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "pavilion-promenade",
+      "name": "水亭长廊与岸边的游人",
+      "art": "layers/pavilion-promenade.png",
+      "marker": {
+        "x": 83,
+        "y": 596
+      },
+      "placement": {
+        "x": 40,
+        "y": 479,
+        "width": 355,
+        "height": 220
+      },
+      "paintOrder": 7,
+      "description": "有人绕湖走一圈，有人走到亭子就停了下来。",
+      "pointIds": [
+        "park-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "rail-family",
+      "name": "指车的一家人与展牌",
+      "art": "layers/rail-family.png",
+      "marker": {
+        "x": 761,
+        "y": 500
+      },
+      "placement": {
+        "x": 681,
+        "y": 444,
+        "width": 260,
+        "height": 115
+      },
+      "paintOrder": 14,
+      "description": "“它以前也载着小朋友去很远的地方吗？” 站近一点读展签，看看一辆老车是从哪条铁路驶来的。",
+      "pointIds": [
+        "rail-family",
+        "exhibit-label"
+      ],
+      "originalFiles": [
+        "originals/railway-exhibition-hall.png"
+      ],
+      "storyIds": [
+        "out-of-the-station"
+      ]
+    },
+    {
+      "id": "uphill-walkers",
+      "name": "往翠湖走的街坊",
+      "art": "layers/uphill-walkers.png",
+      "marker": {
+        "x": 304,
+        "y": 811
+      },
+      "placement": {
+        "x": 259,
+        "y": 763,
+        "width": 98,
+        "height": 104
+      },
+      "paintOrder": 15,
+      "description": "沿着这条小巷再走一段，就听得见水边的琴声了。",
+      "pointIds": [
+        "uphill-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "workshop-lamp",
+      "name": "作坊吊灯",
+      "art": "layers/workshop-lamp.png",
+      "marker": {
+        "x": 835,
+        "y": 1159
+      },
+      "placement": {
+        "x": 790,
+        "y": 1063,
+        "width": 93,
+        "height": 135
+      },
+      "paintOrder": 22,
+      "description": "灯光落在案面上。师傅低头转一转盒盖，细细的花纹就显出来了。",
+      "pointIds": [
+        "workshop-lamp"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "seated-diner",
+      "name": "埋头吃米线的客人和桌凳",
+      "art": "layers/seated-diner.png",
+      "marker": {
+        "x": 292,
+        "y": 1201
+      },
+      "placement": {
+        "x": 204,
+        "y": 1130,
+        "width": 196,
+        "height": 277
+      },
+      "paintOrder": 23,
+      "description": "门口的人还在等，他已经在挑第二筷了。",
+      "pointIds": [
+        "seated-diner"
+      ],
+      "originalFiles": [
+        "originals/shop-interiors.png",
+        "originals/seated-diner.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "silver-vase",
+      "name": "银花乌铜瓶",
+      "art": "layers/silver-vase.png",
+      "marker": {
+        "x": 693,
+        "y": 1517
+      },
+      "placement": {
+        "x": 633,
+        "y": 1430,
+        "width": 122,
+        "height": 157
+      },
+      "paintOrder": 29,
+      "description": "这只瓶把银纹留给花和叶，把乌铜底色留给空处。隔着一条街，也能看见这朵亮花。",
+      "pointIds": [
+        "silver-vase"
+      ],
+      "originalFiles": [
+        "originals/workshop-table.png"
+      ],
+      "storyIds": [
+        "silver-and-glass"
+      ]
+    },
+    {
+      "id": "lane-crowd",
+      "name": "灰瓦街巷里的赶早人",
+      "art": "layers/lane-crowd.png",
+      "marker": {
+        "x": 756,
+        "y": 773
+      },
+      "placement": {
+        "x": 517,
+        "y": 686,
+        "width": 295,
+        "height": 311
+      },
+      "paintOrder": 16,
+      "description": "过了屋檐，脚步声一下近了。有人赶路，也有人一家铺子一家铺子地看。",
+      "pointIds": [
+        "lane-crowd"
+      ],
+      "originalFiles": [
+        "originals/old-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "cuihu-listener",
+      "name": "石凳上的听曲人",
+      "art": "layers/cuihu-listener.png",
+      "marker": {
+        "x": 255,
+        "y": 683
+      },
+      "placement": {
+        "x": 200,
+        "y": 626,
+        "width": 90,
+        "height": 124
+      },
+      "paintOrder": 9,
+      "description": "“我就坐这儿，把这一段听完。”",
+      "pointIds": [
+        "park-listener"
+      ],
+      "originalFiles": [],
+      "storyIds": [
+        "flowers-and-music"
+      ]
+    },
+    {
+      "id": "museum-walkers",
+      "name": "展棚下的参观者",
+      "art": "layers/museum-walkers.png",
+      "marker": {
+        "x": 677,
+        "y": 470
+      },
+      "placement": {
+        "x": 632,
+        "y": 435,
+        "width": 170,
+        "height": 92
+      },
+      "paintOrder": 12,
+      "description": "从站棚这头走到那头，可以把车身从头看到尾。",
+      "pointIds": [
+        "museum-visitors"
+      ],
+      "originalFiles": [
+        "originals/railway-exhibition-hall.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "corner-walkers",
+      "name": "右街口的晨行人",
+      "art": "layers/corner-walkers.png",
+      "marker": {
+        "x": 765,
+        "y": 916
+      },
+      "placement": {
+        "x": 700,
+        "y": 830,
+        "width": 140,
+        "height": 197
+      },
+      "paintOrder": 19,
+      "description": "“我到转角了，你看见那栋圆头的黄楼没有？”",
+      "pointIds": [
+        "right-corner-pair"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "cap-neighbor",
+      "name": "戴帽子的老街坊",
+      "art": "layers/cap-neighbor.png",
+      "marker": {
+        "x": 436,
+        "y": 993
+      },
+      "placement": {
+        "x": 387,
+        "y": 905,
+        "width": 91,
+        "height": 177
+      },
+      "paintOrder": 18,
+      "description": "“先去街口转一圈，等会儿回来吃米线。”",
+      "pointIds": [
+        "cap-neighbor"
+      ],
+      "originalFiles": [
+        "originals/old-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "workbench-tools",
+      "name": "作坊案头的手工具",
+      "art": "layers/workbench-tools.png",
+      "marker": {
+        "x": 901,
+        "y": 1601
+      },
+      "placement": {
+        "x": 587,
+        "y": 1451,
+        "width": 354,
+        "height": 208
+      },
+      "paintOrder": 31,
+      "description": "一把一把工具摊在手边，拿起哪一把，要看眼前这道纹还差什么。",
+      "pointIds": [
+        "craft-tools"
+      ],
+      "originalFiles": [
+        "originals/workshop-table.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "noodle-stools",
+      "name": "柜台边的木凳",
+      "art": "layers/noodle-stools.png",
+      "marker": {
+        "x": 307,
+        "y": 1577
+      },
+      "placement": {
+        "x": 188,
+        "y": 1490,
+        "width": 171,
+        "height": 182
+      },
+      "paintOrder": 26,
+      "description": "空凳就在柜台边，端了米线，转个身便能坐下。",
+      "pointIds": [
+        "stools"
+      ],
+      "originalFiles": [
+        "originals/seated-diner.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "waiting-guest",
+      "name": "系围巾的等餐人",
+      "art": "layers/waiting-guest.png",
+      "marker": {
+        "x": 372,
+        "y": 1322
+      },
+      "placement": {
+        "x": 291,
+        "y": 1193,
+        "width": 172,
+        "height": 479
+      },
+      "paintOrder": 27,
+      "description": "“是我的吧？我在这儿闻了好一会儿了。”",
+      "pointIds": [
+        "waiting-guest"
+      ],
+      "originalFiles": [
+        "originals/seated-diner.png"
+      ],
+      "storyIds": [
+        "first-bowl"
+      ]
+    },
+    {
+      "id": "ink-box",
+      "name": "银竹圆墨盒",
+      "art": "layers/ink-box.png",
+      "marker": {
+        "x": 821,
+        "y": 1553
+      },
+      "placement": {
+        "x": 748,
+        "y": 1497,
+        "width": 137,
+        "height": 97
+      },
+      "paintOrder": 30,
+      "description": "圆盖上几片竹叶舒展开来。目光从盒沿走一圈，就能看见盖与盒身的接缝。",
+      "pointIds": [
+        "round-ink-box"
+      ],
+      "originalFiles": [
+        "originals/workshop-table.png"
+      ],
+      "storyIds": []
+    }
+  ]
+}

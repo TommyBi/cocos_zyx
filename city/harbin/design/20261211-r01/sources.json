@@ -1,0 +1,644 @@
+{
+  "cityId": "harbin",
+  "title": "下着雪，吃根冰棍",
+  "revision": "20261211-r01",
+  "stage": "approved-master-annotations",
+  "selected": "A5",
+  "master": "docs/art-sources/utopia-harbin-20261211/round-05/A5-madier-ice-cream.png",
+  "masterInPackage": "master/scene.png",
+  "masterSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "canvas": {
+    "width": 942,
+    "height": 1670,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "annotations": "docs/art-sources/utopia-harbin-20261211/round-05/elements.json",
+  "groups": "docs/art-sources/utopia-harbin-20261211/round-05/production/group-plan.json",
+  "ownership": "docs/art-sources/utopia-harbin-20261211/round-05/production/element-owners.json",
+  "pointCount": 56,
+  "groupCount": 30,
+  "fixedPointCount": 8,
+  "videoCount": 9,
+  "pricingStatus": "draft",
+  "review": "design/round-05/index.html",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/README.md",
+      "path": "design/README.md",
+      "bytes": 1139,
+      "sha256": "59f6f72f86ea35b7de21bf14ead433bbfb24ddb15b8c3f0df77a4fd496484124"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/A-sophia-ice-pops.png",
+      "path": "design/round-01/A-sophia-ice-pops.png",
+      "bytes": 3627408,
+      "sha256": "d40b06cffd5545449f5b1d1643139ba58021d16013710458e062192a30523164",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/B-songhua-first-glide.png",
+      "path": "design/round-01/B-songhua-first-glide.png",
+      "bytes": 3361069,
+      "sha256": "f8b16d757eb8883137c49ab7a82d2df012b5b93b0bd35a3c6c9320a4bac773c2",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/C-ice-swan.png",
+      "path": "design/round-01/C-ice-swan.png",
+      "bytes": 3558644,
+      "sha256": "8b09b7007bacdbce8ad37522db64c584fd7d927ca5dcbb0bf9a335a7dd18a8cf",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/D-lilac-balcony.png",
+      "path": "design/round-01/D-lilac-balcony.png",
+      "bytes": 3633055,
+      "sha256": "90fa251a9eafa7e78fd14e6bb39c050bd3d1fc4f5dfc0410f87654e663671bf6",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/E-daowai-steam.png",
+      "path": "design/round-01/E-daowai-steam.png",
+      "bytes": 3707035,
+      "sha256": "88b9deaf6265f1b42ff8c803df231d67248965596eac5438f869cb73f2192149",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/README.md",
+      "path": "design/round-01/README.md",
+      "bytes": 9180,
+      "sha256": "a5a6ac04a6933fe8e60d75810bfb8e2e96da60e196a1d3b90b57ddabc25baf7a"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/five-concepts.png",
+      "path": "design/round-01/five-concepts.png",
+      "bytes": 2053250,
+      "sha256": "e70017a2f305603e5b2ae5b63644b000d16d2e81b23f9ff889eb2a1a9d1e3500",
+      "size": [
+        1680,
+        646
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/originals.json",
+      "path": "design/round-01/originals.json",
+      "bytes": 1979,
+      "sha256": "ee90c983a44e6f2023f6c467bc1a0e03dfc762cba7beef69a8e65cade3c7fc0d"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-01/prompts.md",
+      "path": "design/round-01/prompts.md",
+      "bytes": 13767,
+      "sha256": "d0972f15b0922ab9baa88d2a6d57b4692490b15990c6e6ec64d7c9e6413a78e3"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/A-A2-comparison.png",
+      "path": "design/round-02/A-A2-comparison.png",
+      "bytes": 809919,
+      "sha256": "7d1303ee8be1e2c0bd551d37f846ccb3fa36bfb222ca958c025511f64e18008d",
+      "size": [
+        682,
+        632
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/A2-sophia-ice-pops.png",
+      "path": "design/round-02/A2-sophia-ice-pops.png",
+      "bytes": 3296922,
+      "sha256": "645d099e3009ff9101ffc999c5df990851498aac63308c951b4123b03dcca7e3",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/README.md",
+      "path": "design/round-02/README.md",
+      "bytes": 2690,
+      "sha256": "73847d48ac4c9e4b96cab25b43b0d250bcc522b453472c38a2d4327be4feda92"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/originals.json",
+      "path": "design/round-02/originals.json",
+      "bytes": 1100,
+      "sha256": "f63264ccdc4eeaad51a7f722cb8d30590e63120623a6cebd11e74dcc71ed911e"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/phone-320.png",
+      "path": "design/round-02/phone-320.png",
+      "bytes": 395155,
+      "sha256": "8dd8bb7a946cdcdbfdce0603e972cede10e6263562d443591977ea38d43b4805",
+      "size": [
+        320,
+        569
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/phone-390.png",
+      "path": "design/round-02/phone-390.png",
+      "bytes": 566579,
+      "sha256": "b17662918add5464b3869428d62c29045d9b655e2ec4ec6fed7b8c3fd1cbf96a",
+      "size": [
+        390,
+        693
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-02/prompt.md",
+      "path": "design/round-02/prompt.md",
+      "bytes": 5371,
+      "sha256": "bf8300774f8af103bba02d3c2d60b719a27264ea2de9e17ad1b0f052b34cede6"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/A2-A3-comparison.png",
+      "path": "design/round-03/A2-A3-comparison.png",
+      "bytes": 784414,
+      "sha256": "d99af998f0dbb0b506b96617979aa84426e1e56b31794b8ea8843230b16684e6",
+      "size": [
+        682,
+        632
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/A3-sophia-ice-pops.png",
+      "path": "design/round-03/A3-sophia-ice-pops.png",
+      "bytes": 2727312,
+      "sha256": "80d56c72508be9f33ccd2de83504a7411b049bae894e1a61376c4f83002f2734",
+      "size": [
+        941,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/README.md",
+      "path": "design/round-03/README.md",
+      "bytes": 1367,
+      "sha256": "e80b80cbd7a9f8991eb126178f1ff6d1eff890b19033ff7fc67c8d87d18e6dca"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/originals/reader-puppy-and-photos.png",
+      "path": "design/round-03/originals/reader-puppy-and-photos.png",
+      "bytes": 2895065,
+      "sha256": "7fd8f0a942940c124481aacce7fd0bed05a0aea68bfdbd57684864ea1184cb3e",
+      "size": [
+        941,
+        1671
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/originals.json",
+      "path": "design/round-03/originals.json",
+      "bytes": 1783,
+      "sha256": "8b2fd61457949a53ca6473a3fa4fede30c40ec3d5e061830b1463e8ef76fa320"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/phone-320.png",
+      "path": "design/round-03/phone-320.png",
+      "bytes": 373103,
+      "sha256": "653af0cdd03944d3bd71663fc67453c3cbdf2788bfbf1f0cab56b976c6acb82c",
+      "size": [
+        320,
+        568
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/phone-390.png",
+      "path": "design/round-03/phone-390.png",
+      "bytes": 536632,
+      "sha256": "82256a31ce98ced4705f388c1982e17837e60f70496291b832d22079593d5f99",
+      "size": [
+        390,
+        692
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-03/prompt.md",
+      "path": "design/round-03/prompt.md",
+      "bytes": 6688,
+      "sha256": "4d0ce46d3b6f751e8c996bc81663a6976ce18d6aeec32f2e20551fb77f2cf605"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/A3-A4-comparison.png",
+      "path": "design/round-04/A3-A4-comparison.png",
+      "bytes": 769870,
+      "sha256": "9db588894c62345d2ac2f788f676389763dbeabf5a4e130c48373267bd211be0",
+      "size": [
+        682,
+        632
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/A4-sophia-ice-pops.png",
+      "path": "design/round-04/A4-sophia-ice-pops.png",
+      "bytes": 2832592,
+      "sha256": "477a25740527c4bb1279b42950004d407a15c15500b4c5a87e1b99efc185555a",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/README.md",
+      "path": "design/round-04/README.md",
+      "bytes": 2228,
+      "sha256": "9adb24818de1b851afa4ad5bbeeb2336bff034d17a507d70a6e9d6d49454947f"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/originals/lamppost-perspective.png",
+      "path": "design/round-04/originals/lamppost-perspective.png",
+      "bytes": 3072035,
+      "sha256": "32377d27cdcba0040975f69e6807eecc1f870d889fbee0b446016652c0d85560",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/originals/plaza-winter-portraits.png",
+      "path": "design/round-04/originals/plaza-winter-portraits.png",
+      "bytes": 3040437,
+      "sha256": "5b7df277a32846b6c25b63192d9c54c3943fe91846676a81e17344aab942c803",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/originals.json",
+      "path": "design/round-04/originals.json",
+      "bytes": 2629,
+      "sha256": "100a8671bec5b3dbb23f59fb06c6ca3f70b900151995501352da9098dd8208d0"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/phone-320.png",
+      "path": "design/round-04/phone-320.png",
+      "bytes": 384721,
+      "sha256": "addc35b08b5a167d7bfffe20e7fe63047dc523366b9602a50726c29c617a5e36",
+      "size": [
+        320,
+        567
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/phone-390.png",
+      "path": "design/round-04/phone-390.png",
+      "bytes": 547829,
+      "sha256": "72050fadc53c3fce42eb155a5d73dec643a678b48212c0668b1b6b6a7dd0566b",
+      "size": [
+        390,
+        691
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/plaza-comparison.png",
+      "path": "design/round-04/plaza-comparison.png",
+      "bytes": 1693521,
+      "sha256": "305bf9a80645b30a427dc5b4104057dd3c15c0d3ccb9f88fa79295d70bff7ba7",
+      "size": [
+        1926,
+        570
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-04/prompt.md",
+      "path": "design/round-04/prompt.md",
+      "bytes": 13283,
+      "sha256": "b8b3d89441ffafbbdbf222901c46a3ed133dc0468570a7e6d5132fa48dff8749"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/A5-madier-ice-cream.png",
+      "path": "design/round-05/A5-madier-ice-cream.png",
+      "bytes": 2669599,
+      "sha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/README.md",
+      "path": "design/round-05/README.md",
+      "bytes": 2967,
+      "sha256": "fa4f6c73400fde25e62645ddccb3cdaa4ad9cef0de685cc613175081915cc593"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/annotated-map.png",
+      "path": "design/round-05/annotated-map.png",
+      "bytes": 3028004,
+      "sha256": "cca176ef8c5eff6d55d9a900e3830d6f7e6fbdb70b666392a5e08cb2e1392d40",
+      "size": [
+        1582,
+        1807
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/before-after.png",
+      "path": "design/round-05/before-after.png",
+      "bytes": 768193,
+      "sha256": "68f2c7b25601eb4e4d02c57c5a9057733149eb478475dd3a9dd12af5ed3779ea",
+      "size": [
+        682,
+        632
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/elements.json",
+      "path": "design/round-05/elements.json",
+      "bytes": 45195,
+      "sha256": "f02415cc7c615fac5332cbc68b672acdf6b7f6f6101d449d1f6daede5bc90156"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/index.html",
+      "path": "design/round-05/index.html",
+      "bytes": 58454,
+      "sha256": "ab8cff3b570e397d350324da5a2c0fe6f7fd7eab348f6dca23668879e77ca576"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/kiosk-comparison.png",
+      "path": "design/round-05/kiosk-comparison.png",
+      "bytes": 935368,
+      "sha256": "8b35e2e53987b55338d98f329d0ea9d87805be188129e78e84318184da7934d3",
+      "size": [
+        1182,
+        629
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/originals/sophia-plaza-selected.png",
+      "path": "design/round-05/originals/sophia-plaza-selected.png",
+      "bytes": 2895953,
+      "sha256": "b06c8e46c7012308d831772fa744e3a9f8f4c3b8aac59da9b411188cf984c3c5",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/originals.json",
+      "path": "design/round-05/originals.json",
+      "bytes": 2174,
+      "sha256": "c4f844d8c37d8e11dd04f09acfb1bfc5914a811c90eed5154f54f0de4f0f4481"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/phone-320.png",
+      "path": "design/round-05/phone-320.png",
+      "bytes": 374335,
+      "sha256": "c3997922bc396690a0cd1dc5257e8a6f9db5a670b5390f9f1185cd8413b44f23",
+      "size": [
+        320,
+        567
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/phone-390.png",
+      "path": "design/round-05/phone-390.png",
+      "bytes": 531356,
+      "sha256": "db0ef746b87bc7b27bbb73652711ce42a7549ceea0883a1451be33a60a57e2c4",
+      "size": [
+        390,
+        691
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/README.md",
+      "path": "design/round-05/production/README.md",
+      "bytes": 5646,
+      "sha256": "d368d841af86ab1b0f113a39376d103029e8426599ffdf0c45ea7d69cd524070"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/element-owners.json",
+      "path": "design/round-05/production/element-owners.json",
+      "bytes": 7225,
+      "sha256": "81d6a0f36cb669abb4c1c9347627b8d923907e63d27c38182ca46637ca7aa25f"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/group-plan.json",
+      "path": "design/round-05/production/group-plan.json",
+      "bytes": 13393,
+      "sha256": "b9940c3bbc38e313d74c84233594bf9811acf2969098b4dd47c7fa657f93fbdd"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/groups.html",
+      "path": "design/round-05/production/groups.html",
+      "bytes": 28173,
+      "sha256": "45bdf7bf0e4f7c7a0ade045ffca8da851ea09346fadc2b1b4b478c890509f6fa"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/pricing-draft.json",
+      "path": "design/round-05/production/pricing-draft.json",
+      "bytes": 2424,
+      "sha256": "d98c2966ad751403bfdeb89de62d9fde5ef30ea03aeebdf5c51526e1a920a5f6"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/prompt.md",
+      "path": "design/round-05/prompt.md",
+      "bytes": 3289,
+      "sha256": "a34715fdbd74d47ea700434d162680eccadb2e7721ab480c39329d188a11499b"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/annotations-1280.png",
+      "path": "design/round-05/review/annotations-1280.png",
+      "bytes": 823937,
+      "sha256": "1b4fa4fa30ebd6fe041525af2afc8bd64fd8b7e50d3012d5499d28777cec7ba4",
+      "size": [
+        1280,
+        900
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/annotations-320.png",
+      "path": "design/round-05/review/annotations-320.png",
+      "bytes": 320624,
+      "sha256": "05e7d1f3e1de0ebf9575643e101a91c986ad9cfb1e1b256304dd9a40353a19e7",
+      "size": [
+        320,
+        1367
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/annotations-390.png",
+      "path": "design/round-05/review/annotations-390.png",
+      "bytes": 469838,
+      "sha256": "d29d5ce944092962d57f0f14286b5431eefef4d17bccf6aa4cb6195794c6f0d8",
+      "size": [
+        390,
+        1421
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/browser-check.json",
+      "path": "design/round-05/review/browser-check.json",
+      "bytes": 1091,
+      "sha256": "a21ddd996d9d5923a01d11a3a689d4f82de8b60102ba8b693f79e7c5af02adc1"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/check-layout.cjs",
+      "path": "design/round-05/review/check-layout.cjs",
+      "bytes": 4806,
+      "sha256": "5aa70310ec1a45df0c4f1c1e81f300e077b7667013baf478f7480c61b9ede12c"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/check-page.cjs",
+      "path": "design/round-05/review/check-page.cjs",
+      "bytes": 6160,
+      "sha256": "1e224e558e65afe91e378600f7e97d6b8d3efd647ff10bc19a9b0e50eb7e7f0f"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/groups-1280.png",
+      "path": "design/round-05/review/groups-1280.png",
+      "bytes": 238098,
+      "sha256": "50521a66a21796f0f1dd7349f10ecc92f5800ef7c538fb51b346486c3d25debf",
+      "size": [
+        1280,
+        900
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/groups-320.png",
+      "path": "design/round-05/review/groups-320.png",
+      "bytes": 92381,
+      "sha256": "7cc6d6cde19e16697f84614852f9a039950e858c01408c35370c9f447f686aee",
+      "size": [
+        320,
+        568
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/groups-390.png",
+      "path": "design/round-05/review/groups-390.png",
+      "bytes": 143970,
+      "sha256": "7ddf28cf86483885328235c683714e1d4b8e166307d6e08225f11b7e5f31d549",
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/review/layout-check.json",
+      "path": "design/round-05/review/layout-check.json",
+      "bytes": 877,
+      "sha256": "cfe07580a8d63cdb2d50cbc27d75dada99ace1a11613d8e76322a10c2b420565"
+    },
+    {
+      "source": "city/harbin/originals/ice-swan-concept.png",
+      "path": "originals/ice-swan-concept.png",
+      "bytes": 3558644,
+      "sha256": "8b09b7007bacdbce8ad37522db64c584fd7d927ca5dcbb0bf9a335a7dd18a8cf",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "city/harbin/originals/index.json",
+      "path": "originals/index.json",
+      "bytes": 2079,
+      "sha256": "b6701ee14c12f3789e684c83013616bd1551b58a85fc3d8cd660835ef4b51ee5"
+    },
+    {
+      "source": "city/harbin/originals/sophia-ice-pops-concept.png",
+      "path": "originals/sophia-ice-pops-concept.png",
+      "bytes": 3627408,
+      "sha256": "d40b06cffd5545449f5b1d1643139ba58021d16013710458e062192a30523164",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "city/harbin/originals/sophia-ice-pops-madier.png",
+      "path": "originals/sophia-ice-pops-madier.png",
+      "bytes": 2669599,
+      "sha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "city/harbin/originals/sophia-plaza-selected.png",
+      "path": "originals/sophia-plaza-selected.png",
+      "bytes": 2895953,
+      "sha256": "b06c8e46c7012308d831772fa744e3a9f8f4c3b8aac59da9b411188cf984c3c5",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/A5-madier-ice-cream.png",
+      "path": "master/scene.png",
+      "bytes": 2669599,
+      "sha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+      "size": [
+        942,
+        1670
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/elements.json",
+      "path": "config/annotations.json",
+      "bytes": 45191,
+      "sha256": "e0b675e102775e2a82a57e65e6f98cbb98a0ee2e5edd3ef7258d264f6f9b3543"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/group-plan.json",
+      "path": "config/group-plan.json",
+      "bytes": 13393,
+      "sha256": "03a2ffbaa5b8f77d2a80bf0ef06e6c01608ea9a36d886ee2fc40182de1b938de"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/element-owners.json",
+      "path": "config/element-owners.json",
+      "bytes": 7225,
+      "sha256": "299b4ca9a78d4ab011aa53bb6c5be681f92d510c256bf592b9baa89eef8f12c3"
+    },
+    {
+      "source": "docs/art-sources/utopia-harbin-20261211/round-05/production/pricing-draft.json",
+      "path": "config/pricing-draft.json",
+      "bytes": 2424,
+      "sha256": "d98c2966ad751403bfdeb89de62d9fde5ef30ea03aeebdf5c51526e1a920a5f6"
+    },
+    {
+      "source": "city/harbin/stories.json",
+      "path": "config/stories.json",
+      "bytes": 1761,
+      "sha256": "561bffb956b4d9936fbd5b72459e98f205d2dce5abab5bebf9b9e7e5f3bd51af"
+    },
+    {
+      "source": "group-plan + annotations + stories + originals",
+      "path": "config/elements.json",
+      "bytes": 15486,
+      "sha256": "23b5a55d825b028e91a160d0deefe7983c3fd772073eab5f7f1be23b391401b3"
+    },
+    {
+      "source": "design metadata",
+      "path": "config/city.json",
+      "bytes": 527,
+      "sha256": "854dd4846f058672d0b36bdcb70958c7f8030a18cbd8b771dd1ba3aaccba2b96"
+    },
+    {
+      "source": "design handoff",
+      "path": "README.md",
+      "bytes": 1054,
+      "sha256": "d09021d2da4a73fece91d55b717cada604aaa2b91652e1169fc792def9e18d82"
+    }
+  ]
+}

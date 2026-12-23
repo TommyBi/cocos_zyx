@@ -1,0 +1,60 @@
+{
+  "cityId": "hongkong",
+  "kind": "情境创作",
+  "synopsis": "一班从尖沙咀去中环的小轮。相片刚铺开，海风就到了。",
+  "stories": [
+    {
+      "id": "last-print",
+      "title": "一人一半",
+      "kind": "情境创作",
+      "elementIds": [
+        "prints",
+        "portrait",
+        "twin-ended",
+        "camera"
+      ],
+      "groupIds": [
+        "star-ferry-photographer",
+        "star-ferry-crossing-ferry"
+      ],
+      "text": "“两张相片，分开装？”照相铺的师傅问。她点点头，一张寄给搬走的阿晴，一张自己留。过海时，她把相片并排翻过来，在背面画了一艘小轮。船头归阿晴，船尾归她。可天星小轮两头都能当船头呀。"
+    },
+    {
+      "id": "save-my-page",
+      "title": "帮我记住这一页",
+      "kind": "情境创作",
+      "elementIds": [
+        "book",
+        "reader",
+        "window-smile",
+        "window-listener",
+        "milk-tea"
+      ],
+      "groupIds": [
+        "star-ferry-reader",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter"
+      ],
+      "text": "船舱里传来一阵笑声，读书的先生也抬了头。“一百零七。”邻座忽然报了个数。他一愣。年轻人用拿着冻奶茶的那只手指了指被风翻乱的书。“刚才您读到一百零七页。”"
+    },
+    {
+      "id": "another-crossing",
+      "title": "搭返转头",
+      "kind": "情境创作",
+      "elementIds": [
+        "bench",
+        "bun",
+        "red-bus",
+        "ferry-people",
+        "ribbon"
+      ],
+      "groupIds": [
+        "star-ferry-pineapple-bun",
+        "star-ferry-shore-bus",
+        "star-ferry-crossing-ferry",
+        "star-ferry-photographer"
+      ],
+      "text": "她把最后一口菠萝包塞进嘴里，看见岸上的红巴士开走了。手机亮了一下。阿晴发来一张照片，是隔着车窗拍的这艘小轮。接着又来一条消息。“我提早返嚟喇！你喺码头等我，我搭返转头。”"
+    }
+  ]
+}

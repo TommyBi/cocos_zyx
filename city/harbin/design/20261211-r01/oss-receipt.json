@@ -1,0 +1,24 @@
+{
+  "cityId": "harbin",
+  "stage": "approved-master-annotations",
+  "revision": "20261211-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "masterSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "objectKey": "cocos-zyx/city/harbin/design/20261211-r01/harbin-design-20261211-r01.zip",
+  "sha256": "36fb0110f09bc6871794184e12fa2a79ff08cd2776ccef91844741a1d0e0cb9f",
+  "bytes": 73517358,
+  "verified": [
+    {
+      "objectKey": "cocos-zyx/city/harbin/design/20261211-r01/harbin-design-20261211-r01.zip",
+      "sha256": "36fb0110f09bc6871794184e12fa2a79ff08cd2776ccef91844741a1d0e0cb9f",
+      "bytes": 73517358
+    },
+    {
+      "objectKey": "cocos-zyx/city/harbin/design/20261211-r01/sources.json",
+      "sha256": "f3ab0ab8beccff0d0c1ed077ad28fb7877c3063a058883b8c1287b4189c3e5b3",
+      "bytes": 22182
+    }
+  ],
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-11T13:26:42+08:00"
+}

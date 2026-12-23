@@ -1,0 +1,51 @@
+{
+  "cityId": "hongkong",
+  "name": "香港",
+  "title": "海风吹过相纸",
+  "stage": "production",
+  "revision": "20261213-r01",
+  "archive": "hongkong-20261213-r01.zip",
+  "assets": 111,
+  "elements": 22,
+  "points": 53,
+  "originals": 4,
+  "stories": 3,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 44203,
+      "sha256": "c675ff889b011f985eaefd8315767184b63f23d9c0670d2e481476419929737f"
+    },
+    "config/city.json": {
+      "bytes": 744,
+      "sha256": "2a95c358abc1bfa02c4a8ae4e90cb87d6ef9a609d1abcb019ba7ebd1f5001084"
+    },
+    "config/element-owners.json": {
+      "bytes": 7030,
+      "sha256": "e5acdbed222ef72663830791fd80279bf53e2ea058f2d1814484d7300a13d7dc"
+    },
+    "config/elements.json": {
+      "bytes": 17820,
+      "sha256": "bd0547908b6776c7521f68981a40c8bb01dc3c54df0eacbefb4567ccbd10118e"
+    },
+    "config/game.json": {
+      "bytes": 5968,
+      "sha256": "d0e99f507a975091650aa8e56d3d71703854f2d7a3d9ac03eac334420a0f2f52"
+    },
+    "config/published-source.json": {
+      "bytes": 2368,
+      "sha256": "89bcbc2dea8193fbf092be94944c69700c0ba6c3d61cd1a923f518a72aed305d"
+    },
+    "config/stories.json": {
+      "bytes": 2038,
+      "sha256": "e83ae304bfbd59ec1b13c28129bb5ea508ce59bfee62ffdfacb7585599ad8260"
+    },
+    "hongkong-20261213-r01.zip": {
+      "bytes": 52437275,
+      "sha256": "507884047d97cd7eb78d083ab0fc80f69a1800b39d0bec1fa5da66dc0d01a3db"
+    },
+    "inventory.json": {
+      "bytes": 17912,
+      "sha256": "bf0e988ffc3c42cc3cb1c01e8a8025cfd33a198d91ae5b89cf80e72d65dfaa93"
+    }
+  }
+}

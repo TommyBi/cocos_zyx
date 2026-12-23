@@ -1,0 +1,313 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "authoring/cuts.json": {
+      "bytes": 51157,
+      "sha256": "d5e3adada828aa2bc08f58b09e27cae68c68ae16672f7d06c002d16c3d9e6a38"
+    },
+    "authoring/underpaint/guest.png": {
+      "bytes": 176768,
+      "sha256": "acdc51bd1c63ae0520f80d5bb2f7a8d5389f621731d45391bdccc17eb662bb14"
+    },
+    "authoring/underpaint/monuments.png": {
+      "bytes": 400955,
+      "sha256": "e1bd340916d180092f0e640a736669b2e84e49c73a1e17a41902da81024eb3e9"
+    },
+    "authoring/underpaint/museum.png": {
+      "bytes": 196711,
+      "sha256": "6fa1e87e2922e6c505119757c0790778d3a5d6e2eaa58e6cc60d36230887de0f"
+    },
+    "authoring/underpaint/origins.json": {
+      "bytes": 629,
+      "sha256": "b14125e8aee72a5935e14d1c5ecbd893fc6ac2c12d7f115dfac1cbc588165aaf"
+    },
+    "authoring/underpaint/park.png": {
+      "bytes": 1307279,
+      "sha256": "b32101aad1805d13093e75df88990e004bd965af020689a6421ab9286c3826e6"
+    },
+    "authoring/underpaint/props.png": {
+      "bytes": 420565,
+      "sha256": "c8703d20e5899c83029995c415bfdf94053949354c3cfd4549120af605b1ccc7"
+    },
+    "authoring/underpaint/quay.png": {
+      "bytes": 50107,
+      "sha256": "85f07e2441a86f1b8d1906ec97b473f73b76f73b601133e3617204caff3adbe3"
+    },
+    "authoring/underpaint/shop.png": {
+      "bytes": 1149494,
+      "sha256": "9c45c0fbfde65c1701e04506f3e3cedaa73e0a8d70a1d157bef8ccae4eea6e89"
+    },
+    "authoring/underpaint/sky.png": {
+      "bytes": 75376,
+      "sha256": "0c835418a0dfd2af33b1fa6bc442230284cfad383200258a8b96e363306406ca"
+    },
+    "authoring/underpaint/street.png": {
+      "bytes": 676819,
+      "sha256": "29828bcd73421497ddf8daf87a12fce0e93fb4893333ca839b15591cb1130078"
+    },
+    "config/annotations.json": {
+      "bytes": 43600,
+      "sha256": "8bf41370de4f9b116e573375192bfe44e8add30b13aa8924c097019cd0f4d60c"
+    },
+    "config/city.json": {
+      "bytes": 765,
+      "sha256": "575c37c388527721f5f0635ae606e806fc62e31920165bb77ccfd0d1983b7be2"
+    },
+    "config/element-owners.json": {
+      "bytes": 7922,
+      "sha256": "a6e58e7df064178a0f5bbd5444a90a96010fd979ff3e4d3629b19b27026f19fe"
+    },
+    "config/elements.json": {
+      "bytes": 19506,
+      "sha256": "32ed8f861ba40a27081b46c8bbff5f1dc05ed2ef5a8ef05f4b4d75eda962c065"
+    },
+    "config/game.json": {
+      "bytes": 754,
+      "sha256": "ec6a06da0fc61a7156d20cc82373df36045bc5ea9efe629577ebfff0de89ab7a"
+    },
+    "config/stories.json": {
+      "bytes": 1645,
+      "sha256": "aa354b6fbc27c0501c69687fce6bd299c3f13720714e0cc25f3620401c032e48"
+    },
+    "design/annotated-map.png": {
+      "bytes": 3762872,
+      "sha256": "26d04d43c49495517bb7480355f9030050f494b030e188eed6896f10fb817b2f"
+    },
+    "design/haigeng-character-study-v1.png": {
+      "bytes": 3095102,
+      "sha256": "1e0414897d113d91ffeaf4f56c18cca1ea460d85c446a6a6d97f251b7e915fbd"
+    },
+    "design/haigeng-sketchbook-v2.png": {
+      "bytes": 3140313,
+      "sha256": "a7a4a2960c811f59bab33b8d66411d7864ac96ceaf6123fee88ad1e089465307"
+    },
+    "design/spring-city-v3.png": {
+      "bytes": 3751672,
+      "sha256": "caff1a3e6eaf2993959c4a0d23df9974d194e061f0bc26484063c874485b0bee"
+    },
+    "design/spring-city-v4.png": {
+      "bytes": 3380789,
+      "sha256": "eeaacfb3eeeca4e711f768930ca0f5d410b1fd828b5aa3240541e4589e514119"
+    },
+    "layers/academy-visitors.png": {
+      "bytes": 20475,
+      "sha256": "a75c042dfd9144993a273590f160532b2966d81eb12b3069cad9b88cf38b49c0"
+    },
+    "layers/academy.png": {
+      "bytes": 152826,
+      "sha256": "abbfff19d6baf37471d186421710ee14db7c1a7427958fb26e24c2bf56d0532c"
+    },
+    "layers/base-1.png": {
+      "bytes": 1709585,
+      "sha256": "cc2f37895df100e78fad5b76b8ad412a1fe58549091b64704b86f4f93f1d5d37"
+    },
+    "layers/base-2.png": {
+      "bytes": 1526349,
+      "sha256": "f8e434658a45e7e45dfdc191f19d5a7df57bbde8dccfb277606e6cc8b0894bac"
+    },
+    "layers/bus-and-stop.png": {
+      "bytes": 40686,
+      "sha256": "9144b3ad76a8b50c87e414107a304825bd2ddbcc942b204f73375797f4cc8868"
+    },
+    "layers/camellia.png": {
+      "bytes": 115046,
+      "sha256": "f76700f77f2b53f63c2f6158512e894b56a9b6ea6caa64632396668ceebbf910"
+    },
+    "layers/cap-neighbor.png": {
+      "bytes": 32487,
+      "sha256": "d1560b8ad96d4ca841b662b0f14541cd52b7258ece0e1f86dfa228e98d722711"
+    },
+    "layers/corner-walkers.png": {
+      "bytes": 46795,
+      "sha256": "4387ea15e29f6b2693eef2e47a5026ee48df8c0f39d20b73648044f27ffc00e3"
+    },
+    "layers/craftsman.png": {
+      "bytes": 208906,
+      "sha256": "dd0e681d25b1dffc8c1d65503cfe42ddc25c5d06447fa05f851fe15c50c37ba3"
+    },
+    "layers/cuihu-listener.png": {
+      "bytes": 20438,
+      "sha256": "aaef61f8f7769e1de84d2e287060887f1514543e66e92de427a9ee5196773815"
+    },
+    "layers/cuihu-musicians.png": {
+      "bytes": 53108,
+      "sha256": "7c9b7125f8931943893217aeeae4bc46d596c4967fc4a82223158209bc51084f"
+    },
+    "layers/flower-bicycle.png": {
+      "bytes": 162970,
+      "sha256": "d3fd1ff3601e958d9ba400caab9c0ab99c06bff7ee33fbffbb1a6395d63b6ebc"
+    },
+    "layers/haigeng-watchers.png": {
+      "bytes": 17753,
+      "sha256": "040974d6dfabd0ba23dbd1b028fba0261e8406fc1ad5cdb9bf5208c18b611d6b"
+    },
+    "layers/ink-box.png": {
+      "bytes": 31734,
+      "sha256": "f712410c6df153602c5e0d611b16e9016dd04aeb35bdf461898c8432162002b4"
+    },
+    "layers/lane-crowd.png": {
+      "bytes": 82830,
+      "sha256": "dece62f6d411aee46b4710ec57eba0d95c239bc2b9cb8b1afea4d78fca3ca814"
+    },
+    "layers/manifest.json": {
+      "bytes": 10368,
+      "sha256": "b2710a32137d1f4cde8044d01b073fb43b444046ed44d97f041f41b29cf4e6d2"
+    },
+    "layers/morning-couple.png": {
+      "bytes": 51144,
+      "sha256": "4690821a65ba1912196286cdec5c6a60fd6d1891fea31e75b97636af80057c98"
+    },
+    "layers/museum-walkers.png": {
+      "bytes": 22558,
+      "sha256": "0b62d3e3ed234c1329ad633ca83198011cbf6046fac5b038dfcf29b5872178f1"
+    },
+    "layers/noodle-cook.png": {
+      "bytes": 257946,
+      "sha256": "b7e6ef37d480c9d941cd0784f18c820cddab354c05c5b05d17e60a04349cb72e"
+    },
+    "layers/noodle-lamp.png": {
+      "bytes": 24031,
+      "sha256": "b31bea3f174d047bfd6656503e2a49598cb3f1d26601c9829b336f7f2d1a68a2"
+    },
+    "layers/noodle-stools.png": {
+      "bytes": 53671,
+      "sha256": "2d146ed04c0ec6d8a9782f9a95d30011f398f29d7c9cbb6da7b7baff4f8713c2"
+    },
+    "layers/pavilion-promenade.png": {
+      "bytes": 48105,
+      "sha256": "084624560fb42c1ade799fd38d03f94530999981f8fd27e7db06cdddbf17eecb"
+    },
+    "layers/rail-family.png": {
+      "bytes": 48111,
+      "sha256": "9f575dbebf8fe222e6345bb8d32e67b49d05b9ed62305105f5ca3f14c5f1a737"
+    },
+    "layers/railcar.png": {
+      "bytes": 46345,
+      "sha256": "3cf78444a8acb07d6c025b39e65fbefc5dc19d0f2451fb2be4dcf4cf40a4d4e2"
+    },
+    "layers/seated-diner.png": {
+      "bytes": 115185,
+      "sha256": "7e04292d24a921b0d35167a6b85e7f60e21e1d6abca4177cd5a843aa2ff1ffee"
+    },
+    "layers/silver-vase.png": {
+      "bytes": 46092,
+      "sha256": "de5be9ff3dbe1f238378a6e1ce61023de88c0498a0a75846e99964c7ea96b4df"
+    },
+    "layers/spring-city-66.png": {
+      "bytes": 10474,
+      "sha256": "5c9cedcacbe15efcb471348ef4c9bfafc3a61c5cd947b384116ee91b3740395a"
+    },
+    "layers/station-clock.png": {
+      "bytes": 7512,
+      "sha256": "685f77b88c87c827ace725ca43de1af0f58f81535e2326e828fff428f70b87e2"
+    },
+    "layers/uphill-walkers.png": {
+      "bytes": 22221,
+      "sha256": "8ef56485a30b9ba51b4395c5eac6883ddd155ed2ad0d6aba39f1b2c1ee5516fd"
+    },
+    "layers/waiting-guest.png": {
+      "bytes": 174756,
+      "sha256": "9d4e9b4896a2c4e379c53a232af3c183edfac501556083f6283497c0360f6430"
+    },
+    "layers/wanda-twins.png": {
+      "bytes": 12251,
+      "sha256": "9c91f01fc11f811f66ef51fffa5394e7503daee44bd730e4a4b5c2c62160ca3f"
+    },
+    "layers/waterside-pavilion.png": {
+      "bytes": 51796,
+      "sha256": "c9844828e9ddfd354fef761ce2fc5437ce7bc2b0016e29f9232450e2d02f9c35"
+    },
+    "layers/winter-gulls.png": {
+      "bytes": 11058,
+      "sha256": "3ef5e462fae8d09b5149ee25237d9ada81cb3c5a315563705f4c327e4014e981"
+    },
+    "layers/workbench-tools.png": {
+      "bytes": 65859,
+      "sha256": "59785ae5664b45cb1b0fcbab1e2b6a0b954e0f5a55d5dbdc7e7cb4a46628acdd"
+    },
+    "layers/workshop-lamp.png": {
+      "bytes": 20498,
+      "sha256": "f049f80db5dae91dcdb3ebc29068e536a870d8ac423ded07e16b16794ad2eb4e"
+    },
+    "master/scene.png": {
+      "bytes": 3451346,
+      "sha256": "653e29325ff245bee296d29323f02e989e9218fdb267238c3689733df6035e0a"
+    },
+    "notes/design.md": {
+      "bytes": 7200,
+      "sha256": "5093c65d52daa23f0769a301c60fd1c4c7bbcc61e71f845360167b528f57d8d1"
+    },
+    "notes/haigeng-study.md": {
+      "bytes": 6238,
+      "sha256": "227be62bbab8ec13e596585b1a63ee42657c47d104ab6cb58b0f5c9fc2bb9028"
+    },
+    "notes/morning-prompt.md": {
+      "bytes": 8584,
+      "sha256": "dc9017c3b5e7563ecaf4cd132f2fed789545e3580de7446640b85bf2015de842"
+    },
+    "notes/scene-prompt.md": {
+      "bytes": 7158,
+      "sha256": "4ca40fb386b5fc89d783881376e9366b47e7ed9beaffd362cb46c163acef3138"
+    },
+    "originals/haigeng-promenade.png": {
+      "bytes": 3205851,
+      "sha256": "7d8c3c10709c7beb06522a3e3586049ebefdda4816f9b2d702e69a5c5ea34f61"
+    },
+    "originals/index.json": {
+      "bytes": 3334,
+      "sha256": "6b76fe6aadf210a2d33864677bfaa9ca43fe1ae7ef5aa4e00fa31ad9e205e119"
+    },
+    "originals/modern-skyline.png": {
+      "bytes": 2693943,
+      "sha256": "a292170cf3e38bf278a74935d15bed9f2357d19fbe4b9f1b6a84f029e5baef94"
+    },
+    "originals/old-street.png": {
+      "bytes": 3156862,
+      "sha256": "acad6b16c0970158eb196d625f64e70d986a3aec4405faf5130dfd585b7838d8"
+    },
+    "originals/park-and-station.png": {
+      "bytes": 3664691,
+      "sha256": "7b237f76e07ef70f16c1c89718b0455aa88b63b2411d132b13587a5c8873b413"
+    },
+    "originals/park-before-monuments.png": {
+      "bytes": 3256200,
+      "sha256": "e24df0bd0d106bc487e14157d1245483b4129dad12b4f87e0f95fbb354ea0209"
+    },
+    "originals/railway-exhibition-hall.png": {
+      "bytes": 3241539,
+      "sha256": "4e4fddfa6ebb64060d061e0d08cb38463e4069a125dc2b180a0aa153db42ce38"
+    },
+    "originals/seated-diner.png": {
+      "bytes": 2965510,
+      "sha256": "472e225f7e162eac798e765c668cfa5b99994918c7ef7945d60d0ee48869eadc"
+    },
+    "originals/shop-interiors.png": {
+      "bytes": 3206492,
+      "sha256": "9f9973049f27d0b9a58dbdd896208ea774ca58042e746847721b5790dd719210"
+    },
+    "originals/workshop-table.png": {
+      "bytes": 2960925,
+      "sha256": "56e976314cb463dd21fc5c4926b1a86d009d8ada72cf0818db421ba72beaa677"
+    },
+    "review/cocos-check.json": {
+      "bytes": 3987,
+      "sha256": "d033a8065df091945ac629cf4f98622c1454506bf0e21cd6e63b3133d0d069b7"
+    },
+    "review/cocos-frames.jpg": {
+      "bytes": 225945,
+      "sha256": "17223f5c3beb994720863cbe3be67855a6fc1760d97e0833e10a90a38dc43553"
+    },
+    "review/cocos-motion.jpg": {
+      "bytes": 161365,
+      "sha256": "03aa5fd2d2bd2362ea151cca95ee73277190e3a78130a1f1f919c1f5677d554f"
+    },
+    "review/pixel-check.json": {
+      "bytes": 452,
+      "sha256": "815507a297d2a0a09ffcbd89f091fa588b5b70584b03c2fb26c170f896c7398d"
+    },
+    "review/progression.jpg": {
+      "bytes": 509684,
+      "sha256": "3aa8e4073699fae651e404714ce46db0988c2e605cc3b2a295c3eeef2a7a6816"
+    }
+  }
+}

@@ -1,0 +1,1892 @@
+{
+  "cityId": "hongkong",
+  "revision": "star-ferry-breeze-r06",
+  "title": "海风吹过相纸",
+  "image": "../master/scene.png",
+  "imageSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "approval": {
+    "date": "2026-12-11",
+    "version": "round-06",
+    "stage": "A 精修母图已确认，解锁与定价待审"
+  },
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "usage": "同一母图上的六段导览。anchor 指向画中细节，labelPosition 为编号位置，owner 指向底景或独立解锁项。维港为艺术合景，楼距和视角有压缩。",
+  "zones": [
+    {
+      "id": "deck",
+      "name": "船上晨光"
+    },
+    {
+      "id": "shore",
+      "name": "港岛天际线"
+    },
+    {
+      "id": "water",
+      "name": "海边与航道"
+    },
+    {
+      "id": "crossing",
+      "name": "擦肩的小轮"
+    },
+    {
+      "id": "people",
+      "name": "同船的人"
+    },
+    {
+      "id": "bench",
+      "name": "靠海的长椅"
+    }
+  ],
+  "sources": {
+    "ferry": {
+      "title": "天星小轮 · 船队与历史",
+      "url": "https://www.starferry.com.hk/tc/theCompany"
+    },
+    "route": {
+      "title": "天星小轮 · 渡轮服务",
+      "url": "https://www.starferry.com.hk/tc/service"
+    },
+    "wood": {
+      "title": "香港旅游发展局 · 天星小轮的柚木座椅",
+      "url": "https://www.discoverhongkong.com/content/dam/dhk/intl/plan/traveller-info/e-guidebooks/2024-famlily-tour-guide-book-tc.pdf#page=7"
+    },
+    "birds": {
+      "title": "渔农自然护理署 · 香港的黑鸢",
+      "url": "https://www.afcd.gov.hk/tc_chi/publications/publications_con/files/hkbonewsletter4.pdf#page=11"
+    },
+    "hkcec": {
+      "title": "香港旅游发展局 · 香港会议展览中心",
+      "url": "https://www.discoverhongkong.com/tc/place-to-go/travel.guide-hong-kong-convention-and-exhibition-centre.html"
+    },
+    "boc": {
+      "title": "贝考弗建筑事务所 · 中银大厦",
+      "url": "https://www.pcf-p.com/projects/bank-of-china-tower/"
+    },
+    "hsbc": {
+      "title": "香港汇丰 · 第四代总行大厦",
+      "url": "https://www.about.hsbc.com.hk/zh-hk/news-and-media/the-fourth-generation-hsbc-main-building-marks-40th-anniversary"
+    },
+    "ifc": {
+      "title": "国际金融中心 · 一期与二期",
+      "url": "https://ifc.com.hk/en/office/one-two-ifc/"
+    },
+    "wheel": {
+      "title": "香港摩天轮 · 中环海滨",
+      "url": "https://www.hkow.hk/zh-hk"
+    },
+    "tea": {
+      "title": "香港非物质文化遗产清单 · 港式奶茶制作技艺，第 5.36 项",
+      "url": "https://www.hkichdb.gov.hk/download/6b614fd1-b768-47f2-909d-d2fab9b764dd#page=52"
+    },
+    "bun": {
+      "title": "香港非物质文化遗产清单 · 菠萝包制作技艺，第 5.34 项",
+      "url": "https://www.hkichdb.gov.hk/download/6b614fd1-b768-47f2-909d-d2fab9b764dd#page=51"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "roof",
+      "zone": "deck",
+      "name": "墨绿的船梁",
+      "anchor": [
+        489,
+        115
+      ],
+      "labelPosition": [
+        466,
+        63
+      ],
+      "bounds": [
+        286,
+        0,
+        760,
+        285
+      ],
+      "owner": "base",
+      "includes": "墨绿的船梁",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着横梁看向舱外",
+        "copy": "一根绿梁斜过天空，把远处的山和海框了起来。坐在长椅这一头，连视野也跟着船身微微倾斜。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "blue-water",
+        "rail"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "lantern",
+      "zone": "deck",
+      "name": "天亮了，灯还亮着",
+      "anchor": [
+        846,
+        170
+      ],
+      "labelPosition": [
+        764,
+        124
+      ],
+      "bounds": [
+        756,
+        73,
+        919,
+        235
+      ],
+      "owner": "star-ferry-deck-lamp",
+      "includes": "天亮了，灯还亮着",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看灯罩上的交叉细线",
+        "copy": "晨光已经照上船顶，灯罩里还留着一小团暖黄。隔着铁丝格看，灯泡像切成了几瓣。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 3,
+      "id": "bell-body",
+      "zone": "deck",
+      "name": "铜钟映出海色",
+      "anchor": [
+        68,
+        230
+      ],
+      "labelPosition": [
+        110,
+        170
+      ],
+      "bounds": [
+        7,
+        137,
+        119,
+        278
+      ],
+      "owner": "star-ferry-bell",
+      "includes": "铜钟映出海色",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿钟沿找一圈金色",
+        "copy": "钟口朝下，边缘亮起一圈金光。天星小轮的内装常见黄铜与柚木，画里的钟和长椅把这两种质感放到了一起。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "wood"
+      ],
+      "related": [
+        "bell-cord",
+        "hinge",
+        "seat-bracket"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "bell-cord",
+      "zone": "deck",
+      "name": "绳末的一撮流苏",
+      "anchor": [
+        65,
+        324
+      ],
+      "labelPosition": [
+        131,
+        318
+      ],
+      "bounds": [
+        34,
+        250,
+        99,
+        370
+      ],
+      "owner": "star-ferry-bell",
+      "includes": "绳末的一撮流苏",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从绳结看向绳穗",
+        "copy": "看一看绳子在哪儿散开。上面两股绳拧得很紧，到了末端，细线就一根根分出来了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "bell-body",
+        "hinge",
+        "seat-bracket"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "summer-cloud",
+      "zone": "deck",
+      "name": "一朵云的高度",
+      "anchor": [
+        212,
+        237
+      ],
+      "labelPosition": [
+        232,
+        152
+      ],
+      "bounds": [
+        118,
+        188,
+        312,
+        302
+      ],
+      "owner": "base",
+      "includes": "一朵云的高度",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿云边找到双天线",
+        "copy": "两根细天线探进了白云里。手指遮住山顶的楼群试试，海港上方还剩下好大一片天。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "boc-spires"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "near-kite",
+      "zone": "deck",
+      "name": "麻鹰掠过山顶",
+      "anchor": [
+        361,
+        239
+      ],
+      "labelPosition": [
+        354,
+        169
+      ],
+      "bounds": [
+        332,
+        204,
+        404,
+        271
+      ],
+      "owner": "star-ferry-kites",
+      "includes": "麻鹰掠过山顶",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "找出两只鸟的远近",
+        "copy": "黑鸢在香港也叫麻鹰。画里这只借着气流舒展双翼，尾巴微微分叉。顺着它的飞向，还能找到一位同伴。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "birds"
+      ],
+      "related": [
+        "far-kite",
+        "peak"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "far-kite",
+      "zone": "deck",
+      "name": "第二双翅膀",
+      "anchor": [
+        453,
+        279
+      ],
+      "labelPosition": [
+        472,
+        223
+      ],
+      "bounds": [
+        427,
+        255,
+        483,
+        302
+      ],
+      "owner": "star-ferry-kites",
+      "includes": "第二双翅膀",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较两只鸟的翼展",
+        "copy": "第二只鸟的位置稍低，个头也小了一圈。它恰好从半山薄雾上方掠过。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "near-kite",
+        "peak"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "peak",
+      "zone": "deck",
+      "name": "楼群背后的山脊",
+      "anchor": [
+        373,
+        311
+      ],
+      "labelPosition": [
+        407,
+        342
+      ],
+      "bounds": [
+        249,
+        280,
+        544,
+        393
+      ],
+      "owner": "base",
+      "includes": "楼群背后的山脊",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从山顶往海边看",
+        "copy": "山顶上有几根很细的天线。往下是翠绿山坡，再下面才轮到玻璃窗，三层景色一直叠到水边。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "near-kite",
+        "far-kite"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "wing",
+      "zone": "shore",
+      "name": "湾仔的屋顶像双翼",
+      "anchor": [
+        113,
+        501
+      ],
+      "labelPosition": [
+        71,
+        433
+      ],
+      "bounds": [
+        25,
+        455,
+        232,
+        540
+      ],
+      "owner": "star-ferry-convention-centre",
+      "includes": "湾仔的屋顶像双翼",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿屋脊看向两翼",
+        "copy": "左边这道银弧来自湾仔的香港会议展览中心。铝制屋面向两边展开，船离岸越远，越容易看出飞鸟的形状。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "hkcec"
+      ],
+      "related": [
+        "glass-wall",
+        "boc-diagonals"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "glass-wall",
+      "zone": "shore",
+      "name": "屋檐下面的蓝",
+      "anchor": [
+        153,
+        550
+      ],
+      "labelPosition": [
+        63,
+        551
+      ],
+      "bounds": [
+        33,
+        504,
+        212,
+        581
+      ],
+      "owner": "star-ferry-convention-centre",
+      "includes": "屋檐下面的蓝",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大玻璃幕墙",
+        "copy": "弧形屋檐下面是一大片玻璃。山的绿色、海的蓝色，到这里都变成了深浅不同的小方格。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "wing",
+        "boc-diagonals"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "boc-spires",
+      "zone": "shore",
+      "name": "中银大厦的两根天线",
+      "anchor": [
+        223,
+        288
+      ],
+      "labelPosition": [
+        268,
+        253
+      ],
+      "bounds": [
+        177,
+        241,
+        263,
+        364
+      ],
+      "owner": "star-ferry-bank-of-china",
+      "includes": "中银大厦的两根天线",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从天线向下追踪楼顶",
+        "copy": "先找两根并排的天线，再往下看。中银大厦越往上越收窄，最后只留下一截三角柱，远远也能认出。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "boc"
+      ],
+      "related": [
+        "boc-diagonals",
+        "ifc-crown",
+        "summer-cloud"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "boc-diagonals",
+      "zone": "shore",
+      "name": "玻璃上的折线",
+      "anchor": [
+        220,
+        406
+      ],
+      "labelPosition": [
+        252,
+        425
+      ],
+      "bounds": [
+        168,
+        302,
+        266,
+        538
+      ],
+      "owner": "star-ferry-bank-of-china",
+      "includes": "玻璃上的折线",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿斜线找下一处交点",
+        "copy": "白色斜线在棱角处相遇，朝向不同的玻璃映出深浅两种天色。左下角那一截，被会展中心的屋檐挡住了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "wing",
+        "glass-wall",
+        "boc-spires",
+        "ifc-crown"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "hsbc-frame",
+      "zone": "shore",
+      "name": "把楼层吊起来",
+      "anchor": [
+        390,
+        457
+      ],
+      "labelPosition": [
+        369,
+        411
+      ],
+      "bounds": [
+        337,
+        395,
+        436,
+        583
+      ],
+      "owner": "star-ferry-hsbc",
+      "includes": "把楼层吊起来",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "数一数画中横向桁架",
+        "copy": "汇丰总行大厦把支撑楼层的钢结构露在外面。隔着海，先看见几排白色三角形，再看见后面的窗。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "hsbc"
+      ],
+      "related": [
+        "ifc-glass",
+        "wheel-rim"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "ifc-crown",
+      "zone": "shore",
+      "name": "国金二期的银冠",
+      "anchor": [
+        577,
+        310
+      ],
+      "labelPosition": [
+        520,
+        272
+      ],
+      "bounds": [
+        532,
+        268,
+        618,
+        371
+      ],
+      "owner": "star-ferry-two-ifc",
+      "includes": "国金二期的银冠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大塔冠的细缝",
+        "copy": "国际金融中心二期的顶端有一圈向上伸出的金属构件。画里留了几道蓝天，正好从它们中间透出来。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "ifc"
+      ],
+      "related": [
+        "boc-spires",
+        "boc-diagonals"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "ifc-glass",
+      "zone": "shore",
+      "name": "一道竖着的天光",
+      "anchor": [
+        573,
+        466
+      ],
+      "labelPosition": [
+        614,
+        440
+      ],
+      "bounds": [
+        535,
+        327,
+        610,
+        577
+      ],
+      "owner": "star-ferry-two-ifc",
+      "includes": "一道竖着的天光",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "找到楼身最亮的边",
+        "copy": "顺着竖线往下，楼身一点点变宽。最亮的一条边朝着海，直到码头背后才消失。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "hsbc-frame",
+        "wheel-rim"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "wheel-rim",
+      "zone": "shore",
+      "name": "中环的红色小圆圈",
+      "anchor": [
+        477,
+        515
+      ],
+      "labelPosition": [
+        488,
+        445
+      ],
+      "bounds": [
+        433,
+        495,
+        526,
+        597
+      ],
+      "owner": "star-ferry-wheel",
+      "includes": "中环的红色小圆圈",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着轮缘寻找红色吊舱",
+        "copy": "香港摩天轮高约六十米，坐落在中环海滨。站在岸上要抬头看，到了画里，整座轮子刚好落在两栋楼之间。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "wheel"
+      ],
+      "related": [
+        "ifc-glass",
+        "hsbc-frame",
+        "wheel-feet",
+        "central-pier"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "wheel-feet",
+      "zone": "shore",
+      "name": "圆心下的白三角",
+      "anchor": [
+        479,
+        567
+      ],
+      "labelPosition": [
+        522,
+        593
+      ],
+      "bounds": [
+        436,
+        539,
+        523,
+        605
+      ],
+      "owner": "star-ferry-wheel",
+      "includes": "圆心下的白三角",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从轮心移向底座",
+        "copy": "细细的辐条都朝向同一点，两条支脚却向外分开。如果只看支脚，像不像一把张开的圆规？"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "wheel-rim",
+        "central-pier"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "flowers",
+      "zone": "water",
+      "name": "树丛里的一抹粉",
+      "anchor": [
+        119,
+        588
+      ],
+      "labelPosition": [
+        56,
+        624
+      ],
+      "bounds": [
+        69,
+        562,
+        183,
+        609
+      ],
+      "owner": "star-ferry-shore-bus",
+      "includes": "树丛里的一抹粉",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从花树找到巴士",
+        "copy": "海旁一排绿树里，粉花只露出短短一截。找到它，沿着树荫往右看，下一点红正在路上。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "red-bus",
+        "pier-posts"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "red-bus",
+      "zone": "water",
+      "name": "一辆巴士经过海旁",
+      "anchor": [
+        228,
+        596
+      ],
+      "labelPosition": [
+        193,
+        546
+      ],
+      "bounds": [
+        189,
+        566,
+        262,
+        617
+      ],
+      "owner": "star-ferry-shore-bus",
+      "includes": "一辆巴士经过海旁",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大车窗和车轮",
+        "copy": "这辆车小得像一枚邮票，放大还能看见上下两排窗。坐在上层靠海的那一边，也许正好能看到这艘船。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "flowers",
+        "pier-posts"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "central-pier",
+      "zone": "water",
+      "name": "去中环的这一程",
+      "anchor": [
+        403,
+        599
+      ],
+      "labelPosition": [
+        367,
+        545
+      ],
+      "bounds": [
+        335,
+        573,
+        474,
+        621
+      ],
+      "owner": "star-ferry-piers",
+      "includes": "去中环的这一程",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿绿色屋顶找泊位",
+        "copy": "天星小轮有尖沙咀往返中环、尖沙咀往返湾仔两条航线。这一程把中环放在前方，湾仔的屋顶也收进了画面。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "route"
+      ],
+      "related": [
+        "wheel-rim",
+        "wheel-feet"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "pier-posts",
+      "zone": "water",
+      "name": "码头下面还有一层",
+      "anchor": [
+        564,
+        608
+      ],
+      "labelPosition": [
+        567,
+        506
+      ],
+      "bounds": [
+        494,
+        574,
+        633,
+        630
+      ],
+      "owner": "star-ferry-piers",
+      "includes": "码头下面还有一层",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看看栈桥与水面的接缝",
+        "copy": "浅绿色屋顶下，深色短柱一根根落到水里。柱脚的倒影被波纹切开，像一排参差的琴键。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "flowers",
+        "red-bus"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "liner",
+      "zone": "water",
+      "name": "白色邮轮靠近画边",
+      "anchor": [
+        684,
+        589
+      ],
+      "labelPosition": [
+        701,
+        520
+      ],
+      "bounds": [
+        630,
+        549,
+        756,
+        622
+      ],
+      "owner": "star-ferry-liner",
+      "includes": "白色邮轮靠近画边",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较邮轮与小轮的甲板",
+        "copy": "船楼一层压着一层，一排橙色小艇藏在白色船舷旁边。再往右，船头的一小截已经被船员的帽檐挡住。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "launch",
+        "tug"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "launch",
+      "zone": "water",
+      "name": "水面上一道短横线",
+      "anchor": [
+        649,
+        627
+      ],
+      "labelPosition": [
+        604,
+        621
+      ],
+      "bounds": [
+        610,
+        610,
+        722,
+        644
+      ],
+      "owner": "star-ferry-launch",
+      "includes": "水面上一道短横线",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "在邮轮下方找小艇",
+        "copy": "邮轮下面还有一艘白色小艇。深色舷窗贴着白色船身，船尾拖出的水痕比铅笔线还细。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "liner",
+        "tug"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "tug",
+      "zone": "water",
+      "name": "蓝白相间的小拖轮",
+      "anchor": [
+        514,
+        644
+      ],
+      "labelPosition": [
+        494,
+        713
+      ],
+      "bounds": [
+        461,
+        612,
+        575,
+        670
+      ],
+      "owner": "star-ferry-tug",
+      "includes": "蓝白相间的小拖轮",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照两只小船的轮廓",
+        "copy": "拖轮的船楼向上叠得很紧。拿它和旁边的小艇比，光看两条船的轮廓，就能分清哪一条更敦实。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "liner",
+        "launch"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "tug-wake",
+      "zone": "water",
+      "name": "两道浪的交界",
+      "anchor": [
+        435,
+        663
+      ],
+      "labelPosition": [
+        380,
+        704
+      ],
+      "bounds": [
+        359,
+        646,
+        512,
+        685
+      ],
+      "owner": "star-ferry-tug",
+      "includes": "两道浪的交界",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着水痕读出前后",
+        "copy": "沿着蓝船尾巴的白线往左追，它会在绿白小轮后面消失。近处的船把远处的浪挡住了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "bow-wave",
+        "spray"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "twin-ended",
+      "zone": "crossing",
+      "name": "哪头是船头",
+      "anchor": [
+        118,
+        707
+      ],
+      "labelPosition": [
+        58,
+        694
+      ],
+      "bounds": [
+        87,
+        628,
+        365,
+        741
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "哪头是船头",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照船身两端",
+        "copy": "天星小轮的传统船型两头都能领航。两端的轮廓很相似，猜它正往哪边走，不妨再看看水花。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "ferry"
+      ],
+      "related": [
+        "funnel-star",
+        "ferry-rails"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "funnel-star",
+      "zone": "crossing",
+      "name": "烟囱上的一颗星",
+      "anchor": [
+        229,
+        631
+      ],
+      "labelPosition": [
+        276,
+        564
+      ],
+      "bounds": [
+        204,
+        612,
+        256,
+        658
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "烟囱上的一颗星",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "在黑色小方块里找星星",
+        "copy": "白色烟囱戴着一圈黑帽子，正面藏着一颗白星。传统船队把星星装饰在烟囱上，从这一侧刚好看见一颗。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "ferry"
+      ],
+      "related": [
+        "twin-ended",
+        "ferry-rails"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "ferry-rails",
+      "zone": "crossing",
+      "name": "上白下绿的分界",
+      "anchor": [
+        175,
+        673
+      ],
+      "labelPosition": [
+        151,
+        618
+      ],
+      "bounds": [
+        96,
+        639,
+        360,
+        689
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "上白下绿的分界",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿着绿色船边看窗格",
+        "copy": "天星小轮把白色放在上层、绿色留给下层。分界线沿着甲板稍稍抬起，一列小救生圈就挂在白栏边。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "ferry"
+      ],
+      "related": [
+        "twin-ended",
+        "funnel-star",
+        "fenders",
+        "ring"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "ferry-people",
+      "zone": "crossing",
+      "name": "对面也有人靠窗",
+      "anchor": [
+        216,
+        695
+      ],
+      "labelPosition": [
+        224,
+        768
+      ],
+      "bounds": [
+        125,
+        675,
+        345,
+        710
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "对面也有人靠窗",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看下层甲板的乘客",
+        "copy": "有人在低头看东西，也有人面对面说话。两艘船相遇的几秒钟里，彼此都成了对方窗外的风景。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "window-smile",
+        "window-listener"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "fenders",
+      "zone": "crossing",
+      "name": "绿色船身上的黑圆点",
+      "anchor": [
+        288,
+        706
+      ],
+      "labelPosition": [
+        336,
+        754
+      ],
+      "bounds": [
+        164,
+        694,
+        342,
+        727
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "绿色船身上的黑圆点",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较高低两排圆圈",
+        "copy": "把目光从上层的白色救生圈移到水线附近。几个深色的防撞轮胎挂得更低，颜色几乎和船下的影子融在一起。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ring",
+        "ferry-rails"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "bow-wave",
+      "zone": "crossing",
+      "name": "一条白边跟着船走",
+      "anchor": [
+        117,
+        733
+      ],
+      "labelPosition": [
+        65,
+        825
+      ],
+      "bounds": [
+        26,
+        698,
+        400,
+        774
+      ],
+      "owner": "star-ferry-crossing-ferry",
+      "includes": "一条白边跟着船走",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "追着船底的白浪看",
+        "copy": "深绿船底压着一条白边，浪花在左边铺开，向右渐渐收细。再往下的那片碎光，来自我们坐的这艘船。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "tug-wake",
+        "spray"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "blue-water",
+      "zone": "crossing",
+      "name": "维港留了一片蓝",
+      "anchor": [
+        331,
+        824
+      ],
+      "labelPosition": [
+        337,
+        885
+      ],
+      "bounds": [
+        147,
+        756,
+        435,
+        873
+      ],
+      "owner": "base",
+      "includes": "维港留了一片蓝",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "在水纹里停一会儿",
+        "copy": "上面是密密的楼窗，下面是木椅的细纹，中间留了一小片蓝。海风吹过来，水面就换了一幅花纹。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "rail",
+        "roof"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "green-pane",
+      "zone": "people",
+      "name": "朝外撑开的玻璃窗",
+      "anchor": [
+        752,
+        515
+      ],
+      "labelPosition": [
+        656,
+        372
+      ],
+      "bounds": [
+        696,
+        424,
+        818,
+        574
+      ],
+      "owner": "star-ferry-hinged-window",
+      "includes": "朝外撑开的玻璃窗",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较两扇窗的角度",
+        "copy": "左边一道绿框向外斜出去，旁边的舱窗却直直立着。玻璃上映着浅蓝色的天，几乎能和远楼接上。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "hinge",
+        "deckhand",
+        "cleat"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "hinge",
+      "zone": "people",
+      "name": "一枚黄铜窗扣",
+      "anchor": [
+        790,
+        468
+      ],
+      "labelPosition": [
+        845,
+        333
+      ],
+      "bounds": [
+        758,
+        425,
+        828,
+        518
+      ],
+      "owner": "star-ferry-hinged-window",
+      "includes": "一枚黄铜窗扣",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "找一处藏在绿漆边的暖光",
+        "copy": "撑住窗扇的是一小段金属件。外面海光很亮，窗扣上那一点暖色，和另一头的铜钟正好相配。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "bell-body",
+        "bell-cord",
+        "seat-bracket",
+        "green-pane",
+        "deckhand",
+        "cleat"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "window-smile",
+      "zone": "people",
+      "name": "她笑到一半",
+      "anchor": [
+        859,
+        557
+      ],
+      "labelPosition": [
+        775,
+        489
+      ],
+      "bounds": [
+        825,
+        507,
+        938,
+        602
+      ],
+      "owner": "star-ferry-cabin-pair",
+      "includes": "她笑到一半",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "把视线从笑脸移向同伴",
+        "copy": "女孩朝右转过脸，嘴角已经扬起来了。隔着一扇窗，听不见她讲什么，倒想跟着她笑一下。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ferry-people",
+        "window-listener"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "window-listener",
+      "zone": "people",
+      "name": "等她说完",
+      "anchor": [
+        908,
+        544
+      ],
+      "labelPosition": [
+        879,
+        444
+      ],
+      "bounds": [
+        839,
+        510,
+        938,
+        597
+      ],
+      "owner": "star-ferry-cabin-pair",
+      "includes": "等她说完",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看两人目光交会的方向",
+        "copy": "戴眼镜的同伴把肩膀转了过来。两个人之间露出背包的提手，刚好低过两张脸。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ferry-people",
+        "window-smile"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "deckhand",
+      "zone": "people",
+      "name": "白制服的背影",
+      "anchor": [
+        752,
+        655
+      ],
+      "labelPosition": [
+        684,
+        660
+      ],
+      "bounds": [
+        701,
+        566,
+        800,
+        787
+      ],
+      "owner": "star-ferry-crew",
+      "includes": "白制服的背影",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着帽檐望向岸线",
+        "copy": "帽檐朝着码头，肩膀也跟着转过去。旁边的人还在聊天，他已经把目光放到了前方。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "green-pane",
+        "hinge",
+        "cleat"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "reader",
+      "zone": "people",
+      "name": "低下头的这一页",
+      "anchor": [
+        848,
+        669
+      ],
+      "labelPosition": [
+        773,
+        602
+      ],
+      "bounds": [
+        769,
+        622,
+        898,
+        804
+      ],
+      "owner": "star-ferry-reader",
+      "includes": "低下头的这一页",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看手掌怎样托住书",
+        "copy": "隔壁有人望海，他把眼镜架得低低的，目光落在摊开的书上。书脊稳稳落在掌心。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "book",
+        "prints"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "book",
+      "zone": "people",
+      "name": "翻到中间的一本书",
+      "anchor": [
+        796,
+        733
+      ],
+      "labelPosition": [
+        793,
+        797
+      ],
+      "bounds": [
+        762,
+        702,
+        845,
+        775
+      ],
+      "owner": "star-ferry-reader",
+      "includes": "翻到中间的一本书",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从拇指寻找另一个相似动作",
+        "copy": "海风吹起身旁的红发带，他的拇指还稳稳压着书页。前面那位摄影师，也正忙着按住一张纸。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "reader",
+        "prints"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "office",
+      "zone": "people",
+      "name": "领带松了一点",
+      "anchor": [
+        916,
+        683
+      ],
+      "labelPosition": [
+        884,
+        610
+      ],
+      "bounds": [
+        857,
+        601,
+        941,
+        879
+      ],
+      "owner": "star-ferry-commuter",
+      "includes": "领带松了一点",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着镜片上的亮点抬头",
+        "copy": "领带的斜纹跟长椅的方向正好相反。他稍微抬起下巴，看向船顶外面那一片天。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "milk-tea",
+        "bun"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "milk-tea",
+      "zone": "people",
+      "name": "冻奶茶里的冰",
+      "anchor": [
+        865,
+        735
+      ],
+      "labelPosition": [
+        882,
+        866
+      ],
+      "bounds": [
+        824,
+        671,
+        906,
+        794
+      ],
+      "owner": "star-ferry-commuter",
+      "includes": "冻奶茶里的冰",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大杯口、冰块和吸管",
+        "copy": "港式奶茶又叫丝袜奶茶。做茶时会用布袋过滤，把茶往两只壶里反复冲倒，这一步叫“撞茶”。眼前这杯还加了冰。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "tea"
+      ],
+      "related": [
+        "office",
+        "bun"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "cleat",
+      "zone": "bench",
+      "name": "缆绳绕过绿铁柱",
+      "anchor": [
+        709,
+        707
+      ],
+      "labelPosition": [
+        612,
+        738
+      ],
+      "bounds": [
+        675,
+        658,
+        746,
+        763
+      ],
+      "owner": "base",
+      "includes": "缆绳绕过绿铁柱",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较缆绳和钟绳",
+        "copy": "绳子先绕过墨绿色的柱头，再从侧面垂下来。它和钟下那根绳颜色相近，粗细却差了一截。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "green-pane",
+        "hinge",
+        "deckhand"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "ribbon",
+      "zone": "bench",
+      "name": "风从哪边来",
+      "anchor": [
+        752,
+        767
+      ],
+      "labelPosition": [
+        711,
+        864
+      ],
+      "bounds": [
+        654,
+        714,
+        824,
+        865
+      ],
+      "owner": "star-ferry-photographer",
+      "includes": "风从哪边来",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿发带看向吹散的短发",
+        "copy": "红发带的两头被吹到不同的高度。远处的水纹、近处的碎发，把同一阵风画了三遍。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "portrait",
+        "camera",
+        "bag"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "portrait",
+      "zone": "bench",
+      "name": "按快门之前",
+      "anchor": [
+        524,
+        747
+      ],
+      "labelPosition": [
+        440,
+        782
+      ],
+      "bounds": [
+        433,
+        666,
+        790,
+        937
+      ],
+      "owner": "star-ferry-photographer",
+      "includes": "按快门之前",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看她的视线落到哪一艘船上",
+        "copy": "她没有把相机举到眼前。船正从一片日光里穿过去，她抬起头，先用眼睛看了一会儿。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ribbon",
+        "camera",
+        "bag"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "rail",
+      "zone": "bench",
+      "name": "白栏杆向远处收窄",
+      "anchor": [
+        320,
+        911
+      ],
+      "labelPosition": [
+        268,
+        862
+      ],
+      "bounds": [
+        95,
+        847,
+        507,
+        1096
+      ],
+      "owner": "base",
+      "includes": "白栏杆向远处收窄",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "跟着两道白线往右看",
+        "copy": "两道白栏杆到了右边，间隔慢慢变小。靠近画面边缘的那一端，却宽得足够让浪花从中间露出来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "blue-water",
+        "roof"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "ring",
+      "zone": "bench",
+      "name": "左边的半圈红",
+      "anchor": [
+        64,
+        1042
+      ],
+      "labelPosition": [
+        157,
+        1009
+      ],
+      "bounds": [
+        0,
+        865,
+        129,
+        1249
+      ],
+      "owner": "star-ferry-life-ring",
+      "includes": "左边的半圈红",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从近处红圈找远处白圈",
+        "copy": "救生圈只露出小半边。把它和对面船上那一排小白圈放在一起，就知道两条船相隔有多远。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "fenders",
+        "ferry-rails"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "spray",
+      "zone": "bench",
+      "name": "脚边的浪花",
+      "anchor": [
+        347,
+        1085
+      ],
+      "labelPosition": [
+        269,
+        1037
+      ],
+      "bounds": [
+        137,
+        968,
+        463,
+        1167
+      ],
+      "owner": "base",
+      "includes": "脚边的浪花",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从座位往船外看",
+        "copy": "透过栏杆往下看，白沫快要碰到长椅了。越靠近船边，港水的蓝色越浅。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "tug-wake",
+        "bow-wave"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "camera",
+      "zone": "bench",
+      "name": "挂在胸前的银相机",
+      "anchor": [
+        701,
+        1184
+      ],
+      "labelPosition": [
+        831,
+        1119
+      ],
+      "bounds": [
+        622,
+        1117,
+        766,
+        1237
+      ],
+      "owner": "star-ferry-photographer",
+      "includes": "挂在胸前的银相机",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿相机背带看向她的手",
+        "copy": "两条窄带绕过衣领，把相机留在胸前。手空了出来，正好够她去按住椅子上的相片。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ribbon",
+        "portrait",
+        "bag"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "bench",
+      "zone": "bench",
+      "name": "会换方向的椅背",
+      "anchor": [
+        227,
+        1213
+      ],
+      "labelPosition": [
+        159,
+        1174
+      ],
+      "bounds": [
+        35,
+        1121,
+        415,
+        1307
+      ],
+      "owner": "base",
+      "includes": "会换方向的椅背",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照木椅与下方铁支架",
+        "copy": "天星小轮的经典柚木椅背可以前后翻转。返程想换个朝向，翻过椅背，就可以坐在熟悉的位置上看另一边。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "wood"
+      ],
+      "related": [
+        "seat-bracket",
+        "prints"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "bag",
+      "zone": "bench",
+      "name": "旧皮包上的搭扣",
+      "anchor": [
+        530,
+        1349
+      ],
+      "labelPosition": [
+        624,
+        1301
+      ],
+      "bounds": [
+        397,
+        1242,
+        625,
+        1457
+      ],
+      "owner": "star-ferry-photographer",
+      "includes": "旧皮包上的搭扣",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿背带找到铜扣",
+        "copy": "斜挎包顺着长椅贴在她身边。牛皮的棕色和椅面很像，金属扣上那一小点亮光把两者分开了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ribbon",
+        "portrait",
+        "camera"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "bun",
+      "zone": "bench",
+      "name": "纸袋里的菠萝包",
+      "anchor": [
+        327,
+        1392
+      ],
+      "labelPosition": [
+        199,
+        1367
+      ],
+      "bounds": [
+        192,
+        1294,
+        408,
+        1472
+      ],
+      "owner": "star-ferry-pineapple-bun",
+      "includes": "纸袋里的菠萝包",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看酥皮的裂纹和纸袋褶子",
+        "copy": "菠萝包上面那层酥皮和下面的包身分开制作，再一起烤。撕开纸袋，最容易掉下来的就是那些金黄的小角。"
+      },
+      "contentKind": "香港见闻",
+      "sourceKeys": [
+        "bun"
+      ],
+      "related": [
+        "office",
+        "milk-tea"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "prints",
+      "zone": "bench",
+      "name": "两张相片，一只手",
+      "anchor": [
+        380,
+        1474
+      ],
+      "labelPosition": [
+        354,
+        1579
+      ],
+      "bounds": [
+        241,
+        1401,
+        552,
+        1557
+      ],
+      "owner": "star-ferry-photographer",
+      "includes": "两张相片，一只手",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看看两张白边在哪里相遇",
+        "copy": "两张照片只叠了一点，她的指尖刚好压住交界。风再大一些，也只能掀动剩下的两个纸角。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "reader",
+        "book",
+        "bench",
+        "seat-bracket"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "seat-bracket",
+      "zone": "bench",
+      "name": "椅子下面的花纹",
+      "anchor": [
+        599,
+        1610
+      ],
+      "labelPosition": [
+        723,
+        1550
+      ],
+      "bounds": [
+        508,
+        1498,
+        701,
+        1672
+      ],
+      "owner": "base",
+      "includes": "椅子下面的花纹",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "把最后一道弧线和第一道相连",
+        "copy": "别急着下船。木条底下有一枚卷起来的绿色铁花，弧度和画面上方铜钟的挂钩遥遥相应。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "bell-body",
+        "bell-cord",
+        "hinge",
+        "bench",
+        "prints"
+      ]
+    }
+  ]
+}

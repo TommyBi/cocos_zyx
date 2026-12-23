@@ -1,0 +1,309 @@
+{
+  "stage": "review-candidate",
+  "game": {
+    "id": "kunming",
+    "name": "昆明",
+    "region": "西南",
+    "caption": "趁米线热，来昆明赶个早",
+    "completionQuote": "米线吃好了，花也包好了。\n走，到翠湖边听一曲。",
+    "shareFocus": 0.5,
+    "entryCost": 100,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "elementPrices": {
+        "winter-gulls": 2,
+        "academy": 4,
+        "noodle-lamp": 2,
+        "noodle-cook": 5,
+        "waterside-pavilion": 5,
+        "morning-couple": 4,
+        "flower-bicycle": 5,
+        "bus-and-stop": 5,
+        "camellia": 2,
+        "railcar": 5,
+        "haigeng-watchers": 4,
+        "station-clock": 3,
+        "spring-city-66": 5,
+        "pavilion-promenade": 5,
+        "academy-visitors": 4,
+        "cuihu-musicians": 5,
+        "uphill-walkers": 2,
+        "seated-diner": 5,
+        "wanda-twins": 5,
+        "museum-walkers": 4,
+        "rail-family": 5,
+        "workshop-lamp": 3,
+        "craftsman": 5,
+        "cuihu-listener": 2,
+        "lane-crowd": 5,
+        "silver-vase": 5,
+        "corner-walkers": 4,
+        "cap-neighbor": 4,
+        "workbench-tools": 4,
+        "noodle-stools": 2,
+        "waiting-guest": 5,
+        "ink-box": 5
+      },
+      "videoElements": [
+        "winter-gulls",
+        "noodle-lamp",
+        "camellia",
+        "station-clock",
+        "uphill-walkers",
+        "cuihu-listener",
+        "noodle-stools"
+      ],
+      "beanIncreases": {
+        "noodle-cook": 1,
+        "flower-bicycle": 1,
+        "railcar": 1,
+        "spring-city-66": 1,
+        "cuihu-musicians": 1,
+        "wanda-twins": 1,
+        "rail-family": 1,
+        "craftsman": 1,
+        "silver-vase": 1,
+        "ink-box": 1,
+        "waterside-pavilion": 1,
+        "bus-and-stop": 1,
+        "seated-diner": 1,
+        "lane-crowd": 1,
+        "waiting-guest": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "winter-gulls",
+        "label": "飞过滇池的三只红嘴鸥",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "academy",
+        "label": "讲武堂黄楼",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "noodle-lamp",
+        "label": "米线铺的暖灯",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "noodle-cook",
+        "label": "小锅米线出餐台",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "waterside-pavilion",
+        "label": "翠湖水亭",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "morning-couple",
+        "label": "酒杯楼前迎面走来的两人",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "flower-bicycle",
+        "label": "花商、玫瑰和送花单车",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "bus-and-stop",
+        "label": "进站的公交和候车人",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "camellia",
+        "label": "柜台脚边的红山茶",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "railcar",
+        "label": "米轨客车",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "haigeng-watchers",
+        "label": "海埂堤上的观鸥人",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "station-clock",
+        "label": "站台挂钟",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "spring-city-66",
+        "label": "恒隆办公塔",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "pavilion-promenade",
+        "label": "水亭长廊与岸边的游人",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "academy-visitors",
+        "label": "走进讲武堂的参观者",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "cuihu-musicians",
+        "label": "翠湖琴友与谱架",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "uphill-walkers",
+        "label": "往翠湖走的街坊",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "seated-diner",
+        "label": "埋头吃米线的客人和桌凳",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "wanda-twins",
+        "label": "西山万达双塔",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "museum-walkers",
+        "label": "展棚下的参观者",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "rail-family",
+        "label": "指车的一家人与展牌",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "workshop-lamp",
+        "label": "作坊吊灯",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "craftsman",
+        "label": "乌铜匠人和掌中墨盒",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "cuihu-listener",
+        "label": "石凳上的听曲人",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "lane-crowd",
+        "label": "灰瓦街巷里的赶早人",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "silver-vase",
+        "label": "银花乌铜瓶",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "corner-walkers",
+        "label": "右街口的晨行人",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "cap-neighbor",
+        "label": "戴帽子的老街坊",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "workbench-tools",
+        "label": "作坊案头的手工具",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "noodle-stools",
+        "label": "柜台边的木凳",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "waiting-guest",
+        "label": "系围巾的等餐人",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "ink-box",
+        "label": "银竹圆墨盒",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      }
+    ]
+  },
+  "order": [
+    "winter-gulls",
+    "academy",
+    "noodle-lamp",
+    "noodle-cook",
+    "waterside-pavilion",
+    "morning-couple",
+    "flower-bicycle",
+    "bus-and-stop",
+    "camellia",
+    "railcar",
+    "haigeng-watchers",
+    "station-clock",
+    "spring-city-66",
+    "pavilion-promenade",
+    "academy-visitors",
+    "cuihu-musicians",
+    "uphill-walkers",
+    "seated-diner",
+    "wanda-twins",
+    "museum-walkers",
+    "rail-family",
+    "workshop-lamp",
+    "craftsman",
+    "cuihu-listener",
+    "lane-crowd",
+    "silver-vase",
+    "corner-walkers",
+    "cap-neighbor",
+    "workbench-tools",
+    "noodle-stools",
+    "waiting-guest",
+    "ink-box"
+  ],
+  "orderKind": "game"
+}

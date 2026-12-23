@@ -1,0 +1,115 @@
+{
+  "id": "kunming",
+  "name": "昆明",
+  "revision": "20261203-r02",
+  "stage": "review-candidate",
+  "master": "docs/art-sources/utopia-kunming-20261203/v5/spring-city-v5.png",
+  "layers": "docs/art-sources/utopia-kunming-20261203/v5/production/layers",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/haigeng-character-study-v1.png",
+      "path": "design/haigeng-character-study-v1.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/haigeng-sketchbook-v2.png",
+      "path": "design/haigeng-sketchbook-v2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/spring-city-v3.png",
+      "path": "design/spring-city-v3.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/spring-city-v4.png",
+      "path": "design/spring-city-v4.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/README.md",
+      "path": "notes/design.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/提示词.md",
+      "path": "notes/scene-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/春城赶早提示词.md",
+      "path": "notes/morning-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/海埂单景研究.md",
+      "path": "notes/haigeng-study.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/annotated-map.png",
+      "path": "design/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/cuts.json",
+      "path": "authoring/cuts.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/review/pixel-check.json",
+      "path": "review/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/review/progression.jpg",
+      "path": "review/progression.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/review/cocos-check.json",
+      "path": "review/cocos-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/review/cocos-frames.jpg",
+      "path": "review/cocos-frames.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/review/cocos-motion.jpg",
+      "path": "review/cocos-motion.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/guest.png",
+      "path": "authoring/underpaint/guest.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/monuments.png",
+      "path": "authoring/underpaint/monuments.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/museum.png",
+      "path": "authoring/underpaint/museum.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/park.png",
+      "path": "authoring/underpaint/park.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/props.png",
+      "path": "authoring/underpaint/props.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/quay.png",
+      "path": "authoring/underpaint/quay.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/shop.png",
+      "path": "authoring/underpaint/shop.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/sky.png",
+      "path": "authoring/underpaint/sky.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/street.png",
+      "path": "authoring/underpaint/street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-kunming-20261203/v5/production/underpaint/origins.json",
+      "path": "authoring/underpaint/origins.json"
+    }
+  ],
+  "annotations": "docs/art-sources/utopia-kunming-20261203/v5/elements.json"
+}

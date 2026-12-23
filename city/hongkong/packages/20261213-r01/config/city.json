@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cityId": "hongkong",
+  "name": "香港",
+  "title": "海风吹过相纸",
+  "revision": "20261213-r01",
+  "stage": "production",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 22,
+  "pointCount": 53,
+  "synopsis": "一班从尖沙咀去中环的小轮。相片刚铺开，海风就到了。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/published-source.json",
+    "config/stories.json"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "hongkong",
+    "name": "香港",
+    "region": "港澳台",
+    "caption": "饮杯奶茶食个包，乜都过得去",
+    "completionQuote": "做人呢，最紧要开心。\n你饿唔饿？我煮个面俾你食吖",
+    "shareFocus": 0.42,
+    "entryCost": 50,
+    "tier": "first",
+    "tierBudget": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "basePricing": {
+      "tier": "first",
+      "videoPercent": 30,
+      "elementPrices": {
+        "star-ferry-crossing-ferry": 4,
+        "star-ferry-deck-lamp": 2,
+        "star-ferry-pineapple-bun": 4,
+        "star-ferry-bank-of-china": 5,
+        "star-ferry-cabin-pair": 5,
+        "star-ferry-tug": 2,
+        "star-ferry-life-ring": 4,
+        "star-ferry-wheel": 5,
+        "star-ferry-hinged-window": 2,
+        "star-ferry-piers": 5,
+        "star-ferry-reader": 5,
+        "star-ferry-shore-bus": 2,
+        "star-ferry-two-ifc": 6,
+        "star-ferry-crew": 5,
+        "star-ferry-launch": 2,
+        "star-ferry-hsbc": 5,
+        "star-ferry-commuter": 5,
+        "star-ferry-kites": 2,
+        "star-ferry-convention-centre": 5,
+        "star-ferry-liner": 5,
+        "star-ferry-bell": 2,
+        "star-ferry-photographer": 8
+      },
+      "videoElements": [
+        "star-ferry-deck-lamp",
+        "star-ferry-tug",
+        "star-ferry-hinged-window",
+        "star-ferry-shore-bus",
+        "star-ferry-launch",
+        "star-ferry-kites",
+        "star-ferry-bell"
+      ],
+      "beanIncreases": {
+        "star-ferry-pineapple-bun": 1,
+        "star-ferry-bank-of-china": 1,
+        "star-ferry-cabin-pair": 1,
+        "star-ferry-life-ring": 1,
+        "star-ferry-wheel": 1,
+        "star-ferry-piers": 1,
+        "star-ferry-reader": 1,
+        "star-ferry-two-ifc": 1,
+        "star-ferry-crew": 1,
+        "star-ferry-hsbc": 1,
+        "star-ferry-commuter": 1,
+        "star-ferry-convention-centre": 1,
+        "star-ferry-liner": 1,
+        "star-ferry-photographer": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "star-ferry-crossing-ferry",
+        "label": "迎面来的天星小轮",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "star-ferry-deck-lamp",
+        "label": "船梁下的暖灯",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-pineapple-bun",
+        "label": "纸袋里的菠萝包",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "star-ferry-bank-of-china",
+        "label": "中银大厦",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-cabin-pair",
+        "label": "舱窗里的笑声",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-tug",
+        "label": "蓝白小拖轮",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-life-ring",
+        "label": "船边的救生圈",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "star-ferry-wheel",
+        "label": "中环海旁的摩天轮",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-hinged-window",
+        "label": "撑开的绿窗",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-piers",
+        "label": "中环码头",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-reader",
+        "label": "读到哪一页",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-shore-bus",
+        "label": "花树下的红巴士",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-two-ifc",
+        "label": "国金二期的银冠",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "star-ferry-crew",
+        "label": "看向码头的船员",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-launch",
+        "label": "贴水而过的小艇",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-hsbc",
+        "label": "汇丰总行的钢架",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-commuter",
+        "label": "手里的冻奶茶",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-kites",
+        "label": "两只盘旋的麻鹰",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-convention-centre",
+        "label": "湾仔的银色双翼",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-liner",
+        "label": "远处的白色邮轮",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "star-ferry-bell",
+        "label": "船头的铜钟",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "star-ferry-photographer",
+        "label": "海风吹过相纸",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      }
+    ]
+  },
+  "order": [
+    "star-ferry-crossing-ferry",
+    "star-ferry-deck-lamp",
+    "star-ferry-pineapple-bun",
+    "star-ferry-bank-of-china",
+    "star-ferry-cabin-pair",
+    "star-ferry-tug",
+    "star-ferry-life-ring",
+    "star-ferry-wheel",
+    "star-ferry-hinged-window",
+    "star-ferry-piers",
+    "star-ferry-reader",
+    "star-ferry-shore-bus",
+    "star-ferry-two-ifc",
+    "star-ferry-crew",
+    "star-ferry-launch",
+    "star-ferry-hsbc",
+    "star-ferry-commuter",
+    "star-ferry-kites",
+    "star-ferry-convention-centre",
+    "star-ferry-liner",
+    "star-ferry-bell",
+    "star-ferry-photographer"
+  ],
+  "orderKind": "game"
+}

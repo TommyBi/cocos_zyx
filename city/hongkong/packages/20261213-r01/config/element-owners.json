@@ -1,0 +1,325 @@
+{
+  "cityId": "hongkong",
+  "revision": "star-ferry-breeze-r06",
+  "source": "annotations.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "roof",
+      "name": "墨绿的船梁",
+      "owner": "base"
+    },
+    {
+      "number": 2,
+      "id": "lantern",
+      "name": "天亮了，灯还亮着",
+      "owner": "star-ferry-deck-lamp"
+    },
+    {
+      "number": 3,
+      "id": "bell-body",
+      "name": "铜钟映出海色",
+      "owner": "star-ferry-bell"
+    },
+    {
+      "number": 4,
+      "id": "bell-cord",
+      "name": "绳末的一撮流苏",
+      "owner": "star-ferry-bell"
+    },
+    {
+      "number": 5,
+      "id": "summer-cloud",
+      "name": "一朵云的高度",
+      "owner": "base"
+    },
+    {
+      "number": 6,
+      "id": "near-kite",
+      "name": "麻鹰掠过山顶",
+      "owner": "star-ferry-kites"
+    },
+    {
+      "number": 7,
+      "id": "far-kite",
+      "name": "第二双翅膀",
+      "owner": "star-ferry-kites"
+    },
+    {
+      "number": 8,
+      "id": "peak",
+      "name": "楼群背后的山脊",
+      "owner": "base"
+    },
+    {
+      "number": 9,
+      "id": "wing",
+      "name": "湾仔的屋顶像双翼",
+      "owner": "star-ferry-convention-centre"
+    },
+    {
+      "number": 10,
+      "id": "glass-wall",
+      "name": "屋檐下面的蓝",
+      "owner": "star-ferry-convention-centre"
+    },
+    {
+      "number": 11,
+      "id": "boc-spires",
+      "name": "中银大厦的两根天线",
+      "owner": "star-ferry-bank-of-china"
+    },
+    {
+      "number": 12,
+      "id": "boc-diagonals",
+      "name": "玻璃上的折线",
+      "owner": "star-ferry-bank-of-china"
+    },
+    {
+      "number": 13,
+      "id": "hsbc-frame",
+      "name": "把楼层吊起来",
+      "owner": "star-ferry-hsbc"
+    },
+    {
+      "number": 14,
+      "id": "ifc-crown",
+      "name": "国金二期的银冠",
+      "owner": "star-ferry-two-ifc"
+    },
+    {
+      "number": 15,
+      "id": "ifc-glass",
+      "name": "一道竖着的天光",
+      "owner": "star-ferry-two-ifc"
+    },
+    {
+      "number": 16,
+      "id": "wheel-rim",
+      "name": "中环的红色小圆圈",
+      "owner": "star-ferry-wheel"
+    },
+    {
+      "number": 17,
+      "id": "wheel-feet",
+      "name": "圆心下的白三角",
+      "owner": "star-ferry-wheel"
+    },
+    {
+      "number": 18,
+      "id": "flowers",
+      "name": "树丛里的一抹粉",
+      "owner": "star-ferry-shore-bus"
+    },
+    {
+      "number": 19,
+      "id": "red-bus",
+      "name": "一辆巴士经过海旁",
+      "owner": "star-ferry-shore-bus"
+    },
+    {
+      "number": 20,
+      "id": "central-pier",
+      "name": "去中环的这一程",
+      "owner": "star-ferry-piers"
+    },
+    {
+      "number": 21,
+      "id": "pier-posts",
+      "name": "码头下面还有一层",
+      "owner": "star-ferry-piers"
+    },
+    {
+      "number": 22,
+      "id": "liner",
+      "name": "白色邮轮靠近画边",
+      "owner": "star-ferry-liner"
+    },
+    {
+      "number": 23,
+      "id": "launch",
+      "name": "水面上一道短横线",
+      "owner": "star-ferry-launch"
+    },
+    {
+      "number": 24,
+      "id": "tug",
+      "name": "蓝白相间的小拖轮",
+      "owner": "star-ferry-tug"
+    },
+    {
+      "number": 25,
+      "id": "tug-wake",
+      "name": "两道浪的交界",
+      "owner": "star-ferry-tug"
+    },
+    {
+      "number": 26,
+      "id": "twin-ended",
+      "name": "哪头是船头",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 27,
+      "id": "funnel-star",
+      "name": "烟囱上的一颗星",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 28,
+      "id": "ferry-rails",
+      "name": "上白下绿的分界",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 29,
+      "id": "ferry-people",
+      "name": "对面也有人靠窗",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 30,
+      "id": "fenders",
+      "name": "绿色船身上的黑圆点",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 31,
+      "id": "bow-wave",
+      "name": "一条白边跟着船走",
+      "owner": "star-ferry-crossing-ferry"
+    },
+    {
+      "number": 32,
+      "id": "blue-water",
+      "name": "维港留了一片蓝",
+      "owner": "base"
+    },
+    {
+      "number": 33,
+      "id": "green-pane",
+      "name": "朝外撑开的玻璃窗",
+      "owner": "star-ferry-hinged-window"
+    },
+    {
+      "number": 34,
+      "id": "hinge",
+      "name": "一枚黄铜窗扣",
+      "owner": "star-ferry-hinged-window"
+    },
+    {
+      "number": 35,
+      "id": "window-smile",
+      "name": "她笑到一半",
+      "owner": "star-ferry-cabin-pair"
+    },
+    {
+      "number": 36,
+      "id": "window-listener",
+      "name": "等她说完",
+      "owner": "star-ferry-cabin-pair"
+    },
+    {
+      "number": 37,
+      "id": "deckhand",
+      "name": "白制服的背影",
+      "owner": "star-ferry-crew"
+    },
+    {
+      "number": 38,
+      "id": "reader",
+      "name": "低下头的这一页",
+      "owner": "star-ferry-reader"
+    },
+    {
+      "number": 39,
+      "id": "book",
+      "name": "翻到中间的一本书",
+      "owner": "star-ferry-reader"
+    },
+    {
+      "number": 40,
+      "id": "office",
+      "name": "领带松了一点",
+      "owner": "star-ferry-commuter"
+    },
+    {
+      "number": 41,
+      "id": "milk-tea",
+      "name": "冻奶茶里的冰",
+      "owner": "star-ferry-commuter"
+    },
+    {
+      "number": 42,
+      "id": "cleat",
+      "name": "缆绳绕过绿铁柱",
+      "owner": "base"
+    },
+    {
+      "number": 43,
+      "id": "ribbon",
+      "name": "风从哪边来",
+      "owner": "star-ferry-photographer"
+    },
+    {
+      "number": 44,
+      "id": "portrait",
+      "name": "按快门之前",
+      "owner": "star-ferry-photographer"
+    },
+    {
+      "number": 45,
+      "id": "rail",
+      "name": "白栏杆向远处收窄",
+      "owner": "base"
+    },
+    {
+      "number": 46,
+      "id": "ring",
+      "name": "左边的半圈红",
+      "owner": "star-ferry-life-ring"
+    },
+    {
+      "number": 47,
+      "id": "spray",
+      "name": "脚边的浪花",
+      "owner": "base"
+    },
+    {
+      "number": 48,
+      "id": "camera",
+      "name": "挂在胸前的银相机",
+      "owner": "star-ferry-photographer"
+    },
+    {
+      "number": 49,
+      "id": "bench",
+      "name": "会换方向的椅背",
+      "owner": "base"
+    },
+    {
+      "number": 50,
+      "id": "bag",
+      "name": "旧皮包上的搭扣",
+      "owner": "star-ferry-photographer"
+    },
+    {
+      "number": 51,
+      "id": "bun",
+      "name": "纸袋里的菠萝包",
+      "owner": "star-ferry-pineapple-bun"
+    },
+    {
+      "number": 52,
+      "id": "prints",
+      "name": "两张相片，一只手",
+      "owner": "star-ferry-photographer"
+    },
+    {
+      "number": 53,
+      "id": "seat-bracket",
+      "name": "椅子下面的花纹",
+      "owner": "base"
+    }
+  ]
+}

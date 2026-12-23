@@ -1,0 +1,50 @@
+{
+  "cityId": "kunming",
+  "kind": "创作提案",
+  "synopsis": "冬日清晨从一碗小锅米线出发，经过包花的摊位与翠湖琴友，远处的滇池、旧展棚和现代天际线在同一幅画里相望。",
+  "stories": [
+    {
+      "id": "first-bowl",
+      "title": "头一碗米线",
+      "elementIds": [
+        "noodle-cook",
+        "copper-pot",
+        "noodle-bowl",
+        "waiting-guest"
+      ],
+      "text": "师傅把小铜锅一倾，等餐人往碗边凑了半步。等热气散开一点，她才想起围巾还裹在下巴上。"
+    },
+    {
+      "id": "out-of-the-station",
+      "title": "站台上的钟",
+      "elementIds": [
+        "station-clock",
+        "historic-railcar",
+        "rail-family"
+      ],
+      "text": "孩子顺着车窗一扇一扇数过去，又回头看那口钟。他问身旁的大人，要是小时候来坐这趟车，会挑哪一个靠窗的位置。"
+    },
+    {
+      "id": "flowers-and-music",
+      "title": "一束花经过翠湖",
+      "elementIds": [
+        "flower-seller",
+        "flower-bicycle",
+        "music-friends",
+        "park-listener"
+      ],
+      "text": "花纸刚折好，湖边的曲子也奏到第二遍。送花人扶住车把多听了一句，才把玫瑰送进清晨的街巷。"
+    },
+    {
+      "id": "silver-and-glass",
+      "title": "两处反光",
+      "elementIds": [
+        "silversmith",
+        "silver-vase",
+        "spring-city-66",
+        "wanda-twins"
+      ],
+      "text": "师傅转了转乌铜瓶，让一片银花接住窗边的光。抬头时，远处玻璃楼上的晨光也换了一个角度。"
+    }
+  ]
+}

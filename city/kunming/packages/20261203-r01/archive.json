@@ -1,0 +1,47 @@
+{
+  "cityId": "kunming",
+  "name": "昆明",
+  "title": "春城赶早",
+  "stage": "design-approved",
+  "revision": "20261203-r01",
+  "archive": "kunming-20261203-r01.zip",
+  "assets": 77,
+  "elements": 32,
+  "points": 63,
+  "originals": 9,
+  "stories": 4,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 43600,
+      "sha256": "8bf41370de4f9b116e573375192bfe44e8add30b13aa8924c097019cd0f4d60c"
+    },
+    "config/city.json": {
+      "bytes": 765,
+      "sha256": "575c37c388527721f5f0635ae606e806fc62e31920165bb77ccfd0d1983b7be2"
+    },
+    "config/element-owners.json": {
+      "bytes": 7922,
+      "sha256": "a6e58e7df064178a0f5bbd5444a90a96010fd979ff3e4d3629b19b27026f19fe"
+    },
+    "config/elements.json": {
+      "bytes": 19506,
+      "sha256": "32ed8f861ba40a27081b46c8bbff5f1dc05ed2ef5a8ef05f4b4d75eda962c065"
+    },
+    "config/game.json": {
+      "bytes": 754,
+      "sha256": "ec6a06da0fc61a7156d20cc82373df36045bc5ea9efe629577ebfff0de89ab7a"
+    },
+    "config/stories.json": {
+      "bytes": 1645,
+      "sha256": "aa354b6fbc27c0501c69687fce6bd299c3f13720714e0cc25f3620401c032e48"
+    },
+    "inventory.json": {
+      "bytes": 11365,
+      "sha256": "d4b7d4d46dc76d31b4eab885b6b0491c7a8751a095cbfb96a5115e3aff376b90"
+    },
+    "kunming-20261203-r01.zip": {
+      "bytes": 59030919,
+      "sha256": "c29e8b7234fb7f768794a72ac9a473577e496659cc9973c856d874b66aa25fbb"
+    }
+  }
+}

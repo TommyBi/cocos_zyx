@@ -1,0 +1,55 @@
+{
+  "cityId": "harbin",
+  "kind": "情境创作",
+  "synopsis": "十二月的哈尔滨，教堂门口一群朋友正合影，小狗惊起了白鸽。街灯亮了，两支冰棍才刚从柜台前出发。",
+  "stories": [
+    {
+      "id": "one-more",
+      "title": "这张也要留着",
+      "kind": "情境创作",
+      "elementIds": [
+        "church-photos",
+        "crouching-photographer",
+        "square-selfie"
+      ],
+      "groupIds": [
+        "church-photos",
+        "square-selfie"
+      ],
+      "text": "蹲着拍照的人一连拍了三张。第一张大家都在看镜头，第二张有人笑弯了腰，第三张全糊了。回去以后，群里最先被做成表情包的，偏偏是第三张。"
+    },
+    {
+      "id": "same-line",
+      "title": "同一行字",
+      "kind": "情境创作",
+      "elementIds": [
+        "pigeon-feeding",
+        "pigeon-lift",
+        "reader",
+        "reader-puppy"
+      ],
+      "groupIds": [
+        "pigeon-feeding",
+        "reader-puppy"
+      ],
+      "text": "他读到第三行，小狗叫了一声。一只白鸽扑棱棱飞过去。他按住书页，低头跟小狗商量好再读五分钟。等抬起头来，还是第三行。"
+    },
+    {
+      "id": "two-please",
+      "title": "两支，谢谢",
+      "kind": "情境创作",
+      "elementIds": [
+        "madier-sign",
+        "madier-ice-cream",
+        "red-scarf",
+        "sophia-ice-pops",
+        "earmuffs"
+      ],
+      "groupIds": [
+        "madier-ice-cream",
+        "sophia-ice-pops"
+      ],
+      "text": "她隔着耳罩听见朋友喊了一声，以为是在问要几支，就举起两根手指。朋友跑过来，手里已经拿着两支了。她刚才问的是，咱们要不要碰个杯？"
+    }
+  ]
+}

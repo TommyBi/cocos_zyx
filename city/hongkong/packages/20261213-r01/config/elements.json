@@ -1,0 +1,583 @@
+{
+  "cityId": "hongkong",
+  "elements": [
+    {
+      "id": "star-ferry-crossing-ferry",
+      "name": "迎面来的天星小轮",
+      "art": "layers/star-ferry-crossing-ferry.png",
+      "marker": {
+        "x": 238,
+        "y": 701
+      },
+      "placement": {
+        "x": 18,
+        "y": 581,
+        "width": 403,
+        "height": 207
+      },
+      "paintOrder": 68,
+      "description": "天星小轮的传统船型两头都能领航。两端的轮廓很相似，猜它正往哪边走，不妨再看看水花。 白色烟囱戴着一圈黑帽子，正面藏着一颗白星。传统船队把星星装饰在烟囱上，从这一侧刚好看见一颗。 天星小轮把白色放在上层、绿色留给下层。分界线沿着甲板稍稍抬起，一列小救生圈就挂在白栏边。 有人在低头看东西，也有人面对面说话。两艘船相遇的几秒钟里，彼此都成了对方窗外的风景。 把目光从上层的白色救生圈移到水线附近。几个深色的防撞轮胎挂得更低，颜色几乎和船下的影子融在一起。 深绿船底压着一条白边，浪花在左边铺开，向右渐渐收细。再往下的那片碎光，来自我们坐的这艘船。",
+      "pointIds": [
+        "twin-ended",
+        "funnel-star",
+        "ferry-rails",
+        "ferry-people",
+        "fenders",
+        "bow-wave"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-passing-ferry.png"
+      ],
+      "storyIds": [
+        "last-print",
+        "another-crossing"
+      ]
+    },
+    {
+      "id": "star-ferry-deck-lamp",
+      "name": "船梁下的暖灯",
+      "art": "layers/star-ferry-deck-lamp.png",
+      "marker": {
+        "x": 815,
+        "y": 194
+      },
+      "placement": {
+        "x": 785,
+        "y": 68,
+        "width": 129,
+        "height": 157
+      },
+      "paintOrder": 89,
+      "description": "晨光已经照上船顶，灯罩里还留着一小团暖黄。隔着铁丝格看，灯泡像切成了几瓣。",
+      "pointIds": [
+        "lantern"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-pineapple-bun",
+      "name": "纸袋里的菠萝包",
+      "art": "layers/star-ferry-pineapple-bun.png",
+      "marker": {
+        "x": 316,
+        "y": 1360
+      },
+      "placement": {
+        "x": 182,
+        "y": 1297,
+        "width": 245,
+        "height": 184
+      },
+      "paintOrder": 123,
+      "description": "菠萝包上面那层酥皮和下面的包身分开制作，再一起烤。撕开纸袋，最容易掉下来的就是那些金黄的小角。",
+      "pointIds": [
+        "bun"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": [
+        "another-crossing"
+      ]
+    },
+    {
+      "id": "star-ferry-bank-of-china",
+      "name": "中银大厦",
+      "art": "layers/star-ferry-bank-of-china.png",
+      "marker": {
+        "x": 218,
+        "y": 367
+      },
+      "placement": {
+        "x": 170,
+        "y": 244,
+        "width": 97,
+        "height": 329
+      },
+      "paintOrder": 20,
+      "description": "先找两根并排的天线，再往下看。中银大厦越往上越收窄，最后只留下一截三角柱，远远也能认出。 白色斜线在棱角处相遇，朝向不同的玻璃映出深浅两种天色。左下角那一截，被会展中心的屋檐挡住了。",
+      "pointIds": [
+        "boc-spires",
+        "boc-diagonals"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-cabin-pair",
+      "name": "舱窗里的笑声",
+      "art": "layers/star-ferry-cabin-pair.png",
+      "marker": {
+        "x": 810,
+        "y": 511
+      },
+      "placement": {
+        "x": 826,
+        "y": 518,
+        "width": 109,
+        "height": 79
+      },
+      "paintOrder": 79,
+      "description": "女孩朝右转过脸，嘴角已经扬起来了。隔着一扇窗，听不见她讲什么，倒想跟着她笑一下。 戴眼镜的同伴把肩膀转了过来。两个人之间露出背包的提手，刚好低过两张脸。",
+      "pointIds": [
+        "window-smile",
+        "window-listener"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-cabin-passengers.png"
+      ],
+      "storyIds": [
+        "save-my-page"
+      ]
+    },
+    {
+      "id": "star-ferry-tug",
+      "name": "蓝白小拖轮",
+      "art": "layers/star-ferry-tug.png",
+      "marker": {
+        "x": 517,
+        "y": 670
+      },
+      "placement": {
+        "x": 364,
+        "y": 614,
+        "width": 210,
+        "height": 65
+      },
+      "paintOrder": 60,
+      "description": "拖轮的船楼向上叠得很紧。拿它和旁边的小艇比，光看两条船的轮廓，就能分清哪一条更敦实。 沿着蓝船尾巴的白线往左追，它会在绿白小轮后面消失。近处的船把远处的浪挡住了。",
+      "pointIds": [
+        "tug",
+        "tug-wake"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-life-ring",
+      "name": "船边的救生圈",
+      "art": "layers/star-ferry-life-ring.png",
+      "marker": {
+        "x": 110,
+        "y": 1030
+      },
+      "placement": {
+        "x": 0,
+        "y": 852,
+        "width": 125,
+        "height": 397
+      },
+      "paintOrder": 98,
+      "description": "救生圈只露出小半边。把它和对面船上那一排小白圈放在一起，就知道两条船相隔有多远。",
+      "pointIds": [
+        "ring"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-wheel",
+      "name": "中环海旁的摩天轮",
+      "art": "layers/star-ferry-wheel.png",
+      "marker": {
+        "x": 462,
+        "y": 484
+      },
+      "placement": {
+        "x": 435,
+        "y": 506,
+        "width": 89,
+        "height": 93
+      },
+      "paintOrder": 37,
+      "description": "香港摩天轮高约六十米，坐落在中环海滨。站在岸上要抬头看，到了画里，整座轮子刚好落在两栋楼之间。 细细的辐条都朝向同一点，两条支脚却向外分开。如果只看支脚，像不像一把张开的圆规？",
+      "pointIds": [
+        "wheel-rim",
+        "wheel-feet"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-hinged-window",
+      "name": "撑开的绿窗",
+      "art": "layers/star-ferry-hinged-window.png",
+      "marker": {
+        "x": 748,
+        "y": 432
+      },
+      "placement": {
+        "x": 696,
+        "y": 434,
+        "width": 126,
+        "height": 143
+      },
+      "paintOrder": 86,
+      "description": "左边一道绿框向外斜出去，旁边的舱窗却直直立着。玻璃上映着浅蓝色的天，几乎能和远楼接上。 撑住窗扇的是一小段金属件。外面海光很亮，窗扣上那一点暖色，和另一头的铜钟正好相配。",
+      "pointIds": [
+        "green-pane",
+        "hinge"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-piers",
+      "name": "中环码头",
+      "art": "layers/star-ferry-piers.png",
+      "marker": {
+        "x": 354,
+        "y": 615
+      },
+      "placement": {
+        "x": 332,
+        "y": 573,
+        "width": 309,
+        "height": 54
+      },
+      "paintOrder": 47,
+      "description": "天星小轮有尖沙咀往返中环、尖沙咀往返湾仔两条航线。这一程把中环放在前方，湾仔的屋顶也收进了画面。 浅绿色屋顶下，深色短柱一根根落到水里。柱脚的倒影被波纹切开，像一排参差的琴键。",
+      "pointIds": [
+        "central-pier",
+        "pier-posts"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-reader",
+      "name": "读到哪一页",
+      "art": "layers/star-ferry-reader.png",
+      "marker": {
+        "x": 794,
+        "y": 728
+      },
+      "placement": {
+        "x": 747,
+        "y": 621,
+        "width": 164,
+        "height": 344
+      },
+      "paintOrder": 106,
+      "description": "隔壁有人望海，他把眼镜架得低低的，目光落在摊开的书上。书脊稳稳落在掌心。 海风吹起身旁的红发带，他的拇指还稳稳压着书页。前面那位摄影师，也正忙着按住一张纸。",
+      "pointIds": [
+        "reader",
+        "book"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-cabin-passengers.png"
+      ],
+      "storyIds": [
+        "save-my-page"
+      ]
+    },
+    {
+      "id": "star-ferry-shore-bus",
+      "name": "花树下的红巴士",
+      "art": "layers/star-ferry-shore-bus.png",
+      "marker": {
+        "x": 190,
+        "y": 564
+      },
+      "placement": {
+        "x": 65,
+        "y": 565,
+        "width": 190,
+        "height": 46
+      },
+      "paintOrder": 44,
+      "description": "海旁一排绿树里，粉花只露出短短一截。找到它，沿着树荫往右看，下一点红正在路上。 这辆车小得像一枚邮票，放大还能看见上下两排窗。坐在上层靠海的那一边，也许正好能看到这艘船。",
+      "pointIds": [
+        "flowers",
+        "red-bus"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-passing-ferry.png"
+      ],
+      "storyIds": [
+        "another-crossing"
+      ]
+    },
+    {
+      "id": "star-ferry-two-ifc",
+      "name": "国金二期的银冠",
+      "art": "layers/star-ferry-two-ifc.png",
+      "marker": {
+        "x": 581,
+        "y": 349
+      },
+      "placement": {
+        "x": 545,
+        "y": 282,
+        "width": 62,
+        "height": 304
+      },
+      "paintOrder": 25,
+      "description": "国际金融中心二期的顶端有一圈向上伸出的金属构件。画里留了几道蓝天，正好从它们中间透出来。 顺着竖线往下，楼身一点点变宽。最亮的一条边朝着海，直到码头背后才消失。",
+      "pointIds": [
+        "ifc-crown",
+        "ifc-glass"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-crew",
+      "name": "看向码头的船员",
+      "art": "layers/star-ferry-crew.png",
+      "marker": {
+        "x": 724,
+        "y": 614
+      },
+      "placement": {
+        "x": 672,
+        "y": 559,
+        "width": 269,
+        "height": 438
+      },
+      "paintOrder": 95,
+      "description": "帽檐朝着码头，肩膀也跟着转过去。旁边的人还在聊天，他已经把目光放到了前方。",
+      "pointIds": [
+        "deckhand"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-cabin-passengers.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-launch",
+      "name": "贴水而过的小艇",
+      "art": "layers/star-ferry-launch.png",
+      "marker": {
+        "x": 594,
+        "y": 732
+      },
+      "placement": {
+        "x": 615,
+        "y": 612,
+        "width": 97,
+        "height": 28
+      },
+      "paintOrder": 58,
+      "description": "邮轮下面还有一艘白色小艇。深色舷窗贴着白色船身，船尾拖出的水痕比铅笔线还细。",
+      "pointIds": [
+        "launch"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-hsbc",
+      "name": "汇丰总行的钢架",
+      "art": "layers/star-ferry-hsbc.png",
+      "marker": {
+        "x": 380,
+        "y": 444
+      },
+      "placement": {
+        "x": 338,
+        "y": 402,
+        "width": 103,
+        "height": 180
+      },
+      "paintOrder": 29,
+      "description": "汇丰总行大厦把支撑楼层的钢结构露在外面。隔着海，先看见几排白色三角形，再看见后面的窗。",
+      "pointIds": [
+        "hsbc-frame"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-commuter",
+      "name": "手里的冻奶茶",
+      "art": "layers/star-ferry-commuter.png",
+      "marker": {
+        "x": 821,
+        "y": 808
+      },
+      "placement": {
+        "x": 700,
+        "y": 603,
+        "width": 241,
+        "height": 397
+      },
+      "paintOrder": 112,
+      "description": "领带的斜纹跟长椅的方向正好相反。他稍微抬起下巴，看向船顶外面那一片天。 港式奶茶又叫丝袜奶茶。做茶时会用布袋过滤，把茶往两只壶里反复冲倒，这一步叫“撞茶”。眼前这杯还加了冰。",
+      "pointIds": [
+        "office",
+        "milk-tea"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-cabin-passengers.png"
+      ],
+      "storyIds": [
+        "save-my-page"
+      ]
+    },
+    {
+      "id": "star-ferry-kites",
+      "name": "两只盘旋的麻鹰",
+      "art": "layers/star-ferry-kites.png",
+      "marker": {
+        "x": 404,
+        "y": 230
+      },
+      "placement": {
+        "x": 337,
+        "y": 210,
+        "width": 140,
+        "height": 85
+      },
+      "paintOrder": 6,
+      "description": "黑鸢在香港也叫麻鹰。画里这只借着气流舒展双翼，尾巴微微分叉。顺着它的飞向，还能找到一位同伴。 第二只鸟的位置稍低，个头也小了一圈。它恰好从半山薄雾上方掠过。",
+      "pointIds": [
+        "near-kite",
+        "far-kite"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-convention-centre",
+      "name": "湾仔的银色双翼",
+      "art": "layers/star-ferry-convention-centre.png",
+      "marker": {
+        "x": 109,
+        "y": 463
+      },
+      "placement": {
+        "x": 23,
+        "y": 463,
+        "width": 212,
+        "height": 121
+      },
+      "paintOrder": 33,
+      "description": "左边这道银弧来自湾仔的香港会议展览中心。铝制屋面向两边展开，船离岸越远，越容易看出飞鸟的形状。 弧形屋檐下面是一大片玻璃。山的绿色、海的蓝色，到这里都变成了深浅不同的小方格。",
+      "pointIds": [
+        "wing",
+        "glass-wall"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png",
+        "originals/star-ferry-central-skyline.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-liner",
+      "name": "远处的白色邮轮",
+      "art": "layers/star-ferry-liner.png",
+      "marker": {
+        "x": 650,
+        "y": 553
+      },
+      "placement": {
+        "x": 627,
+        "y": 557,
+        "width": 122,
+        "height": 62
+      },
+      "paintOrder": 52,
+      "description": "船楼一层压着一层，一排橙色小艇藏在白色船舷旁边。再往右，船头的一小截已经被船员的帽檐挡住。",
+      "pointIds": [
+        "liner"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-bell",
+      "name": "船头的铜钟",
+      "art": "layers/star-ferry-bell.png",
+      "marker": {
+        "x": 106,
+        "y": 245
+      },
+      "placement": {
+        "x": 4,
+        "y": 134,
+        "width": 113,
+        "height": 238
+      },
+      "paintOrder": 90,
+      "description": "钟口朝下，边缘亮起一圈金光。天星小轮的内装常见黄铜与柚木，画里的钟和长椅把这两种质感放到了一起。 看一看绳子在哪儿散开。上面两股绳拧得很紧，到了末端，细线就一根根分出来了。",
+      "pointIds": [
+        "bell-body",
+        "bell-cord"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "star-ferry-photographer",
+      "name": "海风吹过相纸",
+      "art": "layers/star-ferry-photographer.png",
+      "marker": {
+        "x": 581,
+        "y": 1045
+      },
+      "placement": {
+        "x": 245,
+        "y": 664,
+        "width": 696,
+        "height": 1008
+      },
+      "paintOrder": 140,
+      "description": "红发带的两头被吹到不同的高度。远处的水纹、近处的碎发，把同一阵风画了三遍。 她没有把相机举到眼前。船正从一片日光里穿过去，她抬起头，先用眼睛看了一会儿。 两条窄带绕过衣领，把相机留在胸前。手空了出来，正好够她去按住椅子上的相片。 斜挎包顺着长椅贴在她身边。牛皮的棕色和椅面很像，金属扣上那一小点亮光把两者分开了。 两张照片只叠了一点，她的指尖刚好压住交界。风再大一些，也只能掀动剩下的两个纸角。",
+      "pointIds": [
+        "ribbon",
+        "portrait",
+        "camera",
+        "bag",
+        "prints"
+      ],
+      "originalFiles": [
+        "originals/star-ferry-breeze.png"
+      ],
+      "storyIds": [
+        "last-print",
+        "another-crossing"
+      ]
+    }
+  ]
+}

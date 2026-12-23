@@ -1,0 +1,212 @@
+[
+  {
+    "id": "star-ferry-breeze",
+    "file": "star-ferry-breeze.png",
+    "label": "第五轮 A · 天星小轮原画",
+    "source": "docs/art-sources/utopia-hongkong-20261211/round-05/A-star-ferry-breeze.png",
+    "sourceFile": "exec-90dfd3d6-9f3f-4899-a9bd-5f038b3ee478.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "9358d67f91c092ce4777f9a0367bb2af2aff80541bfd35846123190e11206d0c",
+    "groupIds": [
+      "star-ferry-photographer",
+      "star-ferry-pineapple-bun",
+      "star-ferry-life-ring",
+      "star-ferry-bell",
+      "star-ferry-deck-lamp",
+      "star-ferry-hinged-window",
+      "star-ferry-crew",
+      "star-ferry-cabin-pair",
+      "star-ferry-reader",
+      "star-ferry-commuter",
+      "star-ferry-launch",
+      "star-ferry-crossing-ferry",
+      "star-ferry-tug",
+      "star-ferry-liner",
+      "star-ferry-kites",
+      "star-ferry-convention-centre",
+      "star-ferry-bank-of-china",
+      "star-ferry-hsbc",
+      "star-ferry-wheel",
+      "star-ferry-two-ifc",
+      "star-ferry-piers",
+      "star-ferry-shore-bus"
+    ],
+    "elementIds": [
+      "star-ferry-photographer",
+      "star-ferry-pineapple-bun",
+      "star-ferry-life-ring",
+      "star-ferry-bell",
+      "star-ferry-deck-lamp",
+      "star-ferry-hinged-window",
+      "star-ferry-crew",
+      "star-ferry-cabin-pair",
+      "star-ferry-reader",
+      "star-ferry-commuter",
+      "star-ferry-launch",
+      "star-ferry-crossing-ferry",
+      "star-ferry-tug",
+      "star-ferry-liner",
+      "star-ferry-kites",
+      "star-ferry-convention-centre",
+      "star-ferry-bank-of-china",
+      "star-ferry-hsbc",
+      "star-ferry-wheel",
+      "star-ferry-two-ifc",
+      "star-ferry-piers",
+      "star-ferry-shore-bus"
+    ],
+    "pointIds": [
+      "lantern",
+      "bell-body",
+      "bell-cord",
+      "near-kite",
+      "far-kite",
+      "wing",
+      "glass-wall",
+      "boc-spires",
+      "boc-diagonals",
+      "hsbc-frame",
+      "ifc-crown",
+      "ifc-glass",
+      "wheel-rim",
+      "wheel-feet",
+      "flowers",
+      "red-bus",
+      "central-pier",
+      "pier-posts",
+      "liner",
+      "launch",
+      "tug",
+      "tug-wake",
+      "twin-ended",
+      "funnel-star",
+      "ferry-rails",
+      "ferry-people",
+      "fenders",
+      "bow-wave",
+      "green-pane",
+      "hinge",
+      "window-smile",
+      "window-listener",
+      "deckhand",
+      "reader",
+      "book",
+      "office",
+      "milk-tea",
+      "ribbon",
+      "portrait",
+      "ring",
+      "camera",
+      "bag",
+      "bun",
+      "prints"
+    ]
+  },
+  {
+    "id": "star-ferry-cabin-passengers",
+    "file": "star-ferry-cabin-passengers.png",
+    "label": "右侧船舱与乘客",
+    "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/cabin.png",
+    "sourceFile": "exec-42971500-1241-43f2-b12f-313a37ff0558.png",
+    "size": [
+      971,
+      1619
+    ],
+    "sha256": "090778880fcfacd85be85df1d6b2cf907360f3833b4c1d849f26aa1e933eb142",
+    "groupIds": [
+      "star-ferry-cabin-pair",
+      "star-ferry-reader",
+      "star-ferry-commuter",
+      "star-ferry-crew"
+    ],
+    "elementIds": [
+      "star-ferry-cabin-pair",
+      "star-ferry-reader",
+      "star-ferry-commuter",
+      "star-ferry-crew"
+    ],
+    "pointIds": [
+      "window-smile",
+      "window-listener",
+      "deckhand",
+      "reader",
+      "book",
+      "office",
+      "milk-tea"
+    ]
+  },
+  {
+    "id": "star-ferry-passing-ferry",
+    "file": "star-ferry-passing-ferry.png",
+    "label": "对向天星小轮",
+    "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/ferry.png",
+    "sourceFile": "exec-10b90b97-2dd6-451e-af22-45f615843d20.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "c050967f31e4a4f6b19cdae1155b2c324c6f0f678ecef51b4ee1ed3f1949038a",
+    "groupIds": [
+      "star-ferry-crossing-ferry",
+      "star-ferry-shore-bus"
+    ],
+    "elementIds": [
+      "star-ferry-crossing-ferry",
+      "star-ferry-shore-bus"
+    ],
+    "pointIds": [
+      "flowers",
+      "red-bus",
+      "twin-ended",
+      "funnel-star",
+      "ferry-rails",
+      "ferry-people",
+      "fenders",
+      "bow-wave"
+    ]
+  },
+  {
+    "id": "star-ferry-central-skyline",
+    "file": "star-ferry-central-skyline.png",
+    "label": "中环天际线与码头",
+    "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/central.png",
+    "sourceFile": "exec-e723b62e-0703-4ce4-98d5-8d28e48794cc.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "6f65f3885ed5cc47ec80439ee766fd80b32d18906e1aea65ff8e06bd18bda3be",
+    "groupIds": [
+      "star-ferry-convention-centre",
+      "star-ferry-bank-of-china",
+      "star-ferry-hsbc",
+      "star-ferry-wheel",
+      "star-ferry-two-ifc",
+      "star-ferry-piers"
+    ],
+    "elementIds": [
+      "star-ferry-convention-centre",
+      "star-ferry-bank-of-china",
+      "star-ferry-hsbc",
+      "star-ferry-wheel",
+      "star-ferry-two-ifc",
+      "star-ferry-piers"
+    ],
+    "pointIds": [
+      "wing",
+      "glass-wall",
+      "boc-spires",
+      "boc-diagonals",
+      "hsbc-frame",
+      "ifc-crown",
+      "ifc-glass",
+      "wheel-rim",
+      "wheel-feet",
+      "central-pier",
+      "pier-posts"
+    ]
+  }
+]

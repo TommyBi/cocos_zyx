@@ -1,0 +1,71 @@
+[
+  {
+    "id": "sophia-ice-pops-concept",
+    "file": "sophia-ice-pops-concept.png",
+    "label": "首轮 A · 索菲亚广场与好友",
+    "source": "docs/art-sources/utopia-harbin-20261211/round-01/A-sophia-ice-pops.png",
+    "sourceFile": "exec-34761c90-d965-4547-9152-9e34601e3379.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "d40b06cffd5545449f5b1d1643139ba58021d16013710458e062192a30523164",
+    "elementIds": [
+      "sophia-ice-pops",
+      "sophia-windows"
+    ]
+  },
+  {
+    "id": "ice-swan-concept",
+    "file": "ice-swan-concept.png",
+    "label": "首轮 C · 冰天鹅造型参考",
+    "source": "docs/art-sources/utopia-harbin-20261211/round-01/C-ice-swan.png",
+    "sourceFile": "exec-5ab04876-bf78-44c8-8c1f-0a8d79524447.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "8b09b7007bacdbce8ad37522db64c584fd7d927ca5dcbb0bf9a335a7dd18a8cf",
+    "elementIds": [
+      "ice-swan",
+      "ice-festival-tower"
+    ]
+  },
+  {
+    "id": "sophia-plaza-selected",
+    "file": "sophia-plaza-selected.png",
+    "label": "用户指定的冰棍亭修改底稿",
+    "source": "docs/art-sources/utopia-harbin-20261211/round-05/originals/sophia-plaza-selected.png",
+    "sourceFile": "exec-f8711e6f-cce7-40ca-b67a-0aee2ade5a72.png",
+    "size": [
+      942,
+      1670
+    ],
+    "sha256": "b06c8e46c7012308d831772fa744e3a9f8f4c3b8aac59da9b411188cf984c3c5",
+    "elementIds": [
+      "winter-walk",
+      "reader-puppy",
+      "madier-ice-cream"
+    ]
+  },
+  {
+    "id": "sophia-ice-pops-madier",
+    "file": "sophia-ice-pops-madier.png",
+    "label": "A5 定稿 · 下着雪，吃根冰棍",
+    "source": "docs/art-sources/utopia-harbin-20261211/round-05/A5-madier-ice-cream.png",
+    "sourceFile": "exec-8cdfc618-fdfb-4e6b-877f-b328e1b21e43.png",
+    "size": [
+      942,
+      1670
+    ],
+    "sha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+    "elementIds": [
+      "sophia-ice-pops",
+      "madier-ice-cream",
+      "ice-swan",
+      "reader-puppy",
+      "green-postbox",
+      "church-photos"
+    ]
+  }
+]

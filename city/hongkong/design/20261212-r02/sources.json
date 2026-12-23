@@ -1,0 +1,617 @@
+{
+  "cityId": "hongkong",
+  "title": "海风吹过相纸",
+  "revision": "20261212-r02",
+  "stage": "approved-master-annotations",
+  "selected": "round-06/A",
+  "master": "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+  "masterInPackage": "master/scene.png",
+  "masterSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "annotations": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+  "groups": "docs/art-sources/utopia-hongkong-20261211/round-06/production/group-plan.json",
+  "ownership": "docs/art-sources/utopia-hongkong-20261211/round-06/production/element-owners.json",
+  "pointCount": 53,
+  "groupCount": 22,
+  "fixedPointCount": 9,
+  "storyCount": 3,
+  "videoCount": 7,
+  "pricingStatus": "draft",
+  "review": "design/round-06/guide.html",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/README.md",
+      "path": "design/README.md",
+      "bytes": 2282,
+      "sha256": "6f24df35ed0e30eb88bb3b83c623058564dbdba93d2f3ca8a526f6ec5a80cce3"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/A-sai-ying-pun-tram.png",
+      "path": "design/round-01/A-sai-ying-pun-tram.png",
+      "bytes": 3724986,
+      "sha256": "ff8648e9824ae91c2c7e1476c640bdf9c7dcb1787c236ff6a391f5abd4ac8073"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/B-tsim-sha-tsui-pinwheel.png",
+      "path": "design/round-01/B-tsim-sha-tsui-pinwheel.png",
+      "bytes": 3384443,
+      "sha256": "0e59b0eaf209e205d37637bdeeee3b04b773b8aaebf384055b470a21ba6d93cc"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/C-choi-hung-basketball.png",
+      "path": "design/round-01/C-choi-hung-basketball.png",
+      "bytes": 3371388,
+      "sha256": "49a6194c35d7f82d85c15c6fe0c8fb0ec747b811ad3e9c61eb9a5c16e8bd488c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/D-aberdeen-boat-noodles.png",
+      "path": "design/round-01/D-aberdeen-boat-noodles.png",
+      "bytes": 3743205,
+      "sha256": "53e6e554209773f36889e7bc032a17cb32637a79b65dd293676774f2ad1aa726"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/E-lugard-road-water-break.png",
+      "path": "design/round-01/E-lugard-road-water-break.png",
+      "bytes": 3464264,
+      "sha256": "0cf7ac9589063e667e800b4f3b710781b16196dd7adf0e1a6a0c328cda6a528b"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/README.md",
+      "path": "design/round-01/README.md",
+      "bytes": 10303,
+      "sha256": "4985f9875c27e6433466f7a47d3ed807f6ed6d947db64c7db79b3c69cc104168"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/concepts.json",
+      "path": "design/round-01/concepts.json",
+      "bytes": 13149,
+      "sha256": "032577340e62ee1c657cb600fa377db8b5dbe00a884169c74d7d6392d9f982a7"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/five-concepts.png",
+      "path": "design/round-01/five-concepts.png",
+      "bytes": 2314152,
+      "sha256": "efba4d4767d194fff937a55995b013bd7f0a378e3b763f9d00443ef7695fd090"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/index.html",
+      "path": "design/round-01/index.html",
+      "bytes": 4487,
+      "sha256": "d6551daa92cb6656ca108fa70b90bf646f144d35b89aca0b85a393d07adaa75f"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/phone-320.png",
+      "path": "design/round-01/phone-320.png",
+      "bytes": 2167789,
+      "sha256": "20511d1e6bf1710a5442e89c0096d23978528f5cd5b1bc91c0e5fd48495c54da"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-01/prompts.md",
+      "path": "design/round-01/prompts.md",
+      "bytes": 14108,
+      "sha256": "196f295634248871c724e4afae384353eae1665c2aa0a8cc76f951696e2b7054"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/A2-sai-ying-pun-bing-sutt.png",
+      "path": "design/round-02/A2-sai-ying-pun-bing-sutt.png",
+      "bytes": 3489941,
+      "sha256": "d09aaa9a8f3a4e8629fba14052a2b38c4f0ea281254a158fb6c46ca406404e74"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/B2-wan-chai-golden-bauhinia.png",
+      "path": "design/round-02/B2-wan-chai-golden-bauhinia.png",
+      "bytes": 3270619,
+      "sha256": "67c35fcd2a3fc7b459912c14372ab6407a8c3aff64da05e37c7b1a144cf5ee2c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/E2-lugard-road-pineapple-bun.png",
+      "path": "design/round-02/E2-lugard-road-pineapple-bun.png",
+      "bytes": 3484521,
+      "sha256": "fe0068c0cbd52cf85aa3e778dbf7c1ffcdda5aeda8c79652f2171ba42efb17e8"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/README.md",
+      "path": "design/round-02/README.md",
+      "bytes": 3965,
+      "sha256": "17de9611dd19f2c24833245c8a7f72cc2ccfd2d0b46e8749c477e010e9f66111"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/concepts.json",
+      "path": "design/round-02/concepts.json",
+      "bytes": 8654,
+      "sha256": "7c8c298fad0ccd90386e593b7b753f87b7094cb7b432f35f67ad3b7de1eb171b"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/hongkong-abe.png",
+      "path": "design/round-02/hongkong-abe.png",
+      "bytes": 2264995,
+      "sha256": "e07e9b2227f7de5fb9982ed04aedf8b7f5582e1b41a7580b71ace3ef28d636c0"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/index.html",
+      "path": "design/round-02/index.html",
+      "bytes": 4719,
+      "sha256": "90726167a4ddfbafc1f70e7fdb2b4524ca890a3314ca61b1a16c4de3e66a8582"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/phone-320.png",
+      "path": "design/round-02/phone-320.png",
+      "bytes": 1269908,
+      "sha256": "b1ed45104a37a0a70e332198f0ebd7aab4e674b70d25870f86aeac5e4ac2b89a"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/phone-390.png",
+      "path": "design/round-02/phone-390.png",
+      "bytes": 1839761,
+      "sha256": "3d58e42d9537049caeb5120e0e3de48dc8df6ad7f1b2280816e0c09496f9cc62"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-02/prompts.md",
+      "path": "design/round-02/prompts.md",
+      "bytes": 12937,
+      "sha256": "1fe8fef5e41d0e0f10fc2b6526bc45a798dbcbe73cf1ed27d07ea248455019f1"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/A2-A3.png",
+      "path": "design/round-03/A2-A3.png",
+      "bytes": 1740252,
+      "sha256": "2ca2e6b2f3dafac826f682694da0f79adffa2ef3093d8583734be07c91a1979e"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/A3-victoria-harbour-steps.png",
+      "path": "design/round-03/A3-victoria-harbour-steps.png",
+      "bytes": 3419608,
+      "sha256": "caad57a8c50d190561d9bb0f11aeb7f1220b38893e13a3387f367b167cc80fee"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/README.md",
+      "path": "design/round-03/README.md",
+      "bytes": 2487,
+      "sha256": "9b6239da57e0ec2d98cb32dfc9ae1e52febf03e2b55398227201193201c6c15d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/concepts.json",
+      "path": "design/round-03/concepts.json",
+      "bytes": 3623,
+      "sha256": "bc765c900f39083a9ab30aaf71a64c4e0173cd583b9e15f95cb671e01403472d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/index.html",
+      "path": "design/round-03/index.html",
+      "bytes": 2043,
+      "sha256": "0eb2743902150257c6f8ef44f76d87c87e478bec26a4fbff50a6c37359bb3e0f"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/phone-320.png",
+      "path": "design/round-03/phone-320.png",
+      "bytes": 400581,
+      "sha256": "8312d201f5c946e588d4e852328d30fdc1360645ef1044c77923ec8daf1ff73a"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/phone-390.png",
+      "path": "design/round-03/phone-390.png",
+      "bytes": 584550,
+      "sha256": "162cb615b4455069338e5af57517d93dd4c11e482b19df3e4a8856b5e9a2a0f2"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-03/prompts.md",
+      "path": "design/round-03/prompts.md",
+      "bytes": 7266,
+      "sha256": "c77acbcdb0b2e3611cdbe643eb81662da53d0f4213381d1bbbc3fdcc41cc1bc5"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/A2-A3-A4.png",
+      "path": "design/round-04/A2-A3-A4.png",
+      "bytes": 2329019,
+      "sha256": "578f95d63ad6357ce19a8442ad1854c6061e244a89a734c90a6627bb2c7e5c86"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/A4-harbour-crossing.png",
+      "path": "design/round-04/A4-harbour-crossing.png",
+      "bytes": 3049940,
+      "sha256": "3090323b5ddb20eb0b83166c142b42b4c5fb82a5e1fad358cd9255dc8ea25c42"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/README.md",
+      "path": "design/round-04/README.md",
+      "bytes": 1869,
+      "sha256": "7d1d5540f73c72498ee28fadaf1cae08579036b7ef49528860b988952f4ddc6d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/concepts.json",
+      "path": "design/round-04/concepts.json",
+      "bytes": 4382,
+      "sha256": "16415aeafe0dc44156b86aa6c498dc7c42bdfeecdad1a29485bc61c53fbe9993"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/index.html",
+      "path": "design/round-04/index.html",
+      "bytes": 2327,
+      "sha256": "0916a2ad0fe4d9ca14b10e8c60eb16b24c26dd7223bd4b1c46de3772b261cfb8"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/originals/harbour-crossing-layout.png",
+      "path": "design/round-04/originals/harbour-crossing-layout.png",
+      "bytes": 3460902,
+      "sha256": "ca512090f6b8720c33792d447fe5cc20167cb47909fa51e5912b7add813177b5"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/phone-320.png",
+      "path": "design/round-04/phone-320.png",
+      "bytes": 402063,
+      "sha256": "d83ffe0a3d693e33d7585cb3660cb53d206cf41eaf938e6e1ade659a6c4ef426"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/phone-390.png",
+      "path": "design/round-04/phone-390.png",
+      "bytes": 581243,
+      "sha256": "6ac1c9a24b33de111c91d169e3887da8898b4437cfdda3f0127a7947cd817bcc"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-04/prompts.md",
+      "path": "design/round-04/prompts.md",
+      "bytes": 10081,
+      "sha256": "7fc0a518dc653c86621cf58d0b6d3addd58977b7c09e3c32786cc4e984093b71"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/A-star-ferry-breeze.png",
+      "path": "design/round-05/A-star-ferry-breeze.png",
+      "bytes": 3219112,
+      "sha256": "9358d67f91c092ce4777f9a0367bb2af2aff80541bfd35846123190e11206d0c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/B-western-market-breakfast.png",
+      "path": "design/round-05/B-western-market-breakfast.png",
+      "bytes": 3376019,
+      "sha256": "4358ab5e0f3c00f7d39612eafdc9a1f54e2b2d9ae981c5f50f0ce11494452f37"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/C-flower-market-green.png",
+      "path": "design/round-05/C-flower-market-green.png",
+      "bytes": 3166654,
+      "sha256": "8048434f51033c0aa8836ca880d03a4f9ee40e40d00874c7277a4866d24ae373"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/D-west-kowloon-graduation.png",
+      "path": "design/round-05/D-west-kowloon-graduation.png",
+      "bytes": 3514797,
+      "sha256": "2c02957ad7959474f38fa45babfa94c860d12c920c1afd9541204b319335d674"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/E-kowloon-rooftop-dinner.png",
+      "path": "design/round-05/E-kowloon-rooftop-dinner.png",
+      "bytes": 3347215,
+      "sha256": "de6f27ee34fbf1d4532c5665af9fae7326712152b826f63412e847a53249e776"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/README.md",
+      "path": "design/round-05/README.md",
+      "bytes": 6861,
+      "sha256": "eb3ca88dc3ab7e45b9fc5d00781a6d1d948e8a63b29420ac678dff106eeb05ec"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/city.png",
+      "path": "design/round-05/city.png",
+      "bytes": 1127275,
+      "sha256": "20526ddb2cb9bab644c257f68bdb3fa65bdebdf34584fc42126a298b5d992ad0"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/concepts.json",
+      "path": "design/round-05/concepts.json",
+      "bytes": 14925,
+      "sha256": "6ed9291f6e98431623d19681a882f8b9b917d90dd23593bbf46c6134ef8b3f27"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/hongkong-five.png",
+      "path": "design/round-05/hongkong-five.png",
+      "bytes": 1975474,
+      "sha256": "eb634fb097098692416d90a3c15a271375826e3c2e1e5b5add3581a822673f8c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/index.html",
+      "path": "design/round-05/index.html",
+      "bytes": 5068,
+      "sha256": "174e55a3e038a1e01efe8732e1cefff22dfd5cce569890d4ca9d310206c96f80"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/originals/C-crossing-light.png",
+      "path": "design/round-05/originals/C-crossing-light.png",
+      "bytes": 2861372,
+      "sha256": "c67eb5acce05ea11a8852ffdcf54accc85034c699a0701b274fd0e1278c4b386"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/originals/C-flower-market-first.png",
+      "path": "design/round-05/originals/C-flower-market-first.png",
+      "bytes": 3449869,
+      "sha256": "8033cded86711243dc85076a55ce861d3eda86ceb834dd12d06100d54cb3bde8"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/people.png",
+      "path": "design/round-05/people.png",
+      "bytes": 1344891,
+      "sha256": "e4a4bdb4e942cec1d86b97abca9e84b1d6dd535580407bed1578744ffc0bd842"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/phone-390.png",
+      "path": "design/round-05/phone-390.png",
+      "bytes": 2813013,
+      "sha256": "8babe286f17a9229d6dfe805e71e8dfeb8f4b9b85d1a891bd0039f5a43f6e7be"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-05/prompts.md",
+      "path": "design/round-05/prompts.md",
+      "bytes": 18542,
+      "sha256": "2ea93f65107c42fddda008f6710951097bbffb0408c25eaa257a4d7797f38a03"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+      "path": "design/round-06/A-star-ferry-breeze-refined.png",
+      "bytes": 2993823,
+      "sha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/README.md",
+      "path": "design/round-06/README.md",
+      "bytes": 2706,
+      "sha256": "6d098530b97ef4b555bcbbd07619ead58827865ccfb9d8608698687b0f00b7a1"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/annotated-map.png",
+      "path": "design/round-06/annotated-map.png",
+      "bytes": 3044931,
+      "sha256": "ac5df63591b1af00649f8ddce3ae46cff3b936b2d0d016e3ab53cb4e4edfd27d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/compare-390.png",
+      "path": "design/round-06/compare-390.png",
+      "bytes": 670803,
+      "sha256": "040d6cf19172aa5544daebee003857af4e2c788b168a7cb5a4fa6b098d18f3f7"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/details.png",
+      "path": "design/round-06/details.png",
+      "bytes": 1973747,
+      "sha256": "57c8a3901b0f0cc53a93bd38a72decf9aa8bd9eb050741e6d0ae8ff8f1a83883"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+      "path": "design/round-06/elements.json",
+      "bytes": 44215,
+      "sha256": "f173927ecaab729f94f99e6ea9993202b724e3a245556faf15fca2a49ebd6f25"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/guide.html",
+      "path": "design/round-06/guide.html",
+      "bytes": 55157,
+      "sha256": "05fea70960e0d135997db0e035a109310f98ddef95373913ec043bee9d65660b"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/index.html",
+      "path": "design/round-06/index.html",
+      "bytes": 6948,
+      "sha256": "1d3d17b77324c78b07b1984f96991e2ce6e864dbbf599cd8291a76dad2dd6c16"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/cabin.png",
+      "path": "design/round-06/originals/cabin.png",
+      "bytes": 2704681,
+      "sha256": "090778880fcfacd85be85df1d6b2cf907360f3833b4c1d849f26aa1e933eb142"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/central.png",
+      "path": "design/round-06/originals/central.png",
+      "bytes": 2768739,
+      "sha256": "6f65f3885ed5cc47ec80439ee766fd80b32d18906e1aea65ff8e06bd18bda3be"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/originals/ferry.png",
+      "path": "design/round-06/originals/ferry.png",
+      "bytes": 3076436,
+      "sha256": "c050967f31e4a4f6b19cdae1155b2c324c6f0f678ecef51b4ee1ed3f1949038a"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/phone-320.png",
+      "path": "design/round-06/phone-320.png",
+      "bytes": 503499,
+      "sha256": "75078300f3e0f9f68e72118b1c8930120173a1f9286e8eff9ccc7cb3a34670b4"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/phone-390.png",
+      "path": "design/round-06/phone-390.png",
+      "bytes": 745047,
+      "sha256": "2751f744bb8e5e706afe5d8a2be01227ebab728281f323325d768b000a949c89"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/README.md",
+      "path": "design/round-06/production/README.md",
+      "bytes": 5399,
+      "sha256": "0421f5f46d326b8b4ec86cec72d51e798d32662ba5258b44c3ed5d2ae34d42c8"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/element-owners.json",
+      "path": "design/round-06/production/element-owners.json",
+      "bytes": 7030,
+      "sha256": "da0a46882dc915d42d13744c88b5cd391fb8eed32637ab2be91420a1f68fa710"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/group-plan.json",
+      "path": "design/round-06/production/group-plan.json",
+      "bytes": 10849,
+      "sha256": "2eb7c4bf6e6f91685e0d9c347fa9a79278a9973cc00af7c05e211af4a405bf6c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/pricing-draft.json",
+      "path": "design/round-06/production/pricing-draft.json",
+      "bytes": 2368,
+      "sha256": "89bcbc2dea8193fbf092be94944c69700c0ba6c3d61cd1a923f518a72aed305d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/prompts.md",
+      "path": "design/round-06/prompts.md",
+      "bytes": 8300,
+      "sha256": "e752672bc71b826c90887579467ea27e9e435a610010da7b5db28acf3f57a433"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/refinement.json",
+      "path": "design/round-06/refinement.json",
+      "bytes": 3179,
+      "sha256": "0f56243465236294bcea015f017e9a904c97ab98cef55806fd9b554fa6fda1e3"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/registered/cabin.png",
+      "path": "design/round-06/registered/cabin.png",
+      "bytes": 138695,
+      "sha256": "a455061ba20133b04d3d284c85876382d1b32c001b81f8cd4cc9ebf65a293c5c"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/registered/central.png",
+      "path": "design/round-06/registered/central.png",
+      "bytes": 455631,
+      "sha256": "91324b69b68fb3b88bbf9e9758452687b47e3cfc5b36e0a925d6966e50226125"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/registered/ferry.png",
+      "path": "design/round-06/registered/ferry.png",
+      "bytes": 126259,
+      "sha256": "eda87ef2adb7a4813847740b2a1cca3eb855947f9c8515bd76eae9dcedccc923"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/group-desktop.png",
+      "path": "design/round-06/review/group-desktop.png",
+      "bytes": 1055292,
+      "sha256": "5f4ca57554056ef8757280b75b276a7c229925d74c15a6e646000512502cf2ef"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/guide-1250.png",
+      "path": "design/round-06/review/guide-1250.png",
+      "bytes": 1039848,
+      "sha256": "3a292f62bcab3d277da1ab017103388f3d4dbee9fd99201a914966e74f0425e1"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/guide-320.png",
+      "path": "design/round-06/review/guide-320.png",
+      "bytes": 289245,
+      "sha256": "9b0a0d9a9971c504384c2563e06a90d5943e9d614ef0d81e4c6db8aab7aa643b"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/guide-390.png",
+      "path": "design/round-06/review/guide-390.png",
+      "bytes": 393497,
+      "sha256": "1657c9c230297afe43c1a47c3026ac040314e88a682467f68d6da1a5795c37e1"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/guide-check.json",
+      "path": "design/round-06/review/guide-check.json",
+      "bytes": 322,
+      "sha256": "4897757dfdb796be1534ae810050fa4a861ca29fb4dff2b8da20c03df7ae0207"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/plan-check.json",
+      "path": "design/round-06/review/plan-check.json",
+      "bytes": 469,
+      "sha256": "4384ff7c258075bff21620e05a2e221c160b5b3494032a337bb783028098c50b"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/story-390.png",
+      "path": "design/round-06/review/story-390.png",
+      "bytes": 385755,
+      "sha256": "3ddffb38dd5293f761ac90d5a06517869d8ec7211830cde01b16f1c99e7c5270"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/review/window-390.png",
+      "path": "design/round-06/review/window-390.png",
+      "bytes": 381754,
+      "sha256": "8264c639f02e93e810ed3917b57f9866d549b9b8b8fec7de282b3a78ec1007a5"
+    },
+    {
+      "source": "city/hongkong/originals/index.json",
+      "path": "originals/index.json",
+      "bytes": 4139,
+      "sha256": "d98832fa8b69e3a8bf08f4581d138c8850425dbe9d608aa4132501a0137cd6cd"
+    },
+    {
+      "source": "city/hongkong/originals/star-ferry-breeze.png",
+      "path": "originals/star-ferry-breeze.png",
+      "bytes": 3219112,
+      "sha256": "9358d67f91c092ce4777f9a0367bb2af2aff80541bfd35846123190e11206d0c"
+    },
+    {
+      "source": "city/hongkong/originals/star-ferry-cabin-passengers.png",
+      "path": "originals/star-ferry-cabin-passengers.png",
+      "bytes": 2704681,
+      "sha256": "090778880fcfacd85be85df1d6b2cf907360f3833b4c1d849f26aa1e933eb142"
+    },
+    {
+      "source": "city/hongkong/originals/star-ferry-central-skyline.png",
+      "path": "originals/star-ferry-central-skyline.png",
+      "bytes": 2768739,
+      "sha256": "6f65f3885ed5cc47ec80439ee766fd80b32d18906e1aea65ff8e06bd18bda3be"
+    },
+    {
+      "source": "city/hongkong/originals/star-ferry-passing-ferry.png",
+      "path": "originals/star-ferry-passing-ferry.png",
+      "bytes": 3076436,
+      "sha256": "c050967f31e4a4f6b19cdae1155b2c324c6f0f678ecef51b4ee1ed3f1949038a"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+      "path": "master/scene.png",
+      "bytes": 2993823,
+      "sha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+      "path": "config/annotations.json",
+      "bytes": 44203,
+      "sha256": "c675ff889b011f985eaefd8315767184b63f23d9c0670d2e481476419929737f"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/group-plan.json",
+      "path": "config/group-plan.json",
+      "bytes": 10849,
+      "sha256": "1502a63e1d7b3cc14937d55d643ca3318f8676d51d0422d0df41dead79bed5b6"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/pricing-draft.json",
+      "path": "config/pricing-draft.json",
+      "bytes": 2368,
+      "sha256": "89bcbc2dea8193fbf092be94944c69700c0ba6c3d61cd1a923f518a72aed305d"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/production/element-owners.json",
+      "path": "config/element-owners.json",
+      "bytes": 7030,
+      "sha256": "e5acdbed222ef72663830791fd80279bf53e2ea058f2d1814484d7300a13d7dc"
+    },
+    {
+      "source": "city/hongkong/stories.json",
+      "path": "config/stories.json",
+      "bytes": 2038,
+      "sha256": "e83ae304bfbd59ec1b13c28129bb5ea508ce59bfee62ffdfacb7585599ad8260"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/elements.json",
+      "path": "config/elements.json",
+      "bytes": 46518,
+      "sha256": "a088ba18c9e9a5cd4a4f34392bd45890442637da2992d05b80714f1a4951a9e9"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/round-06/refinement.json",
+      "path": "config/city.json",
+      "bytes": 431,
+      "sha256": "4434b735db75f6bb45274b105fb7c236a53ae5e7aff86fe2d5fad203edc65daf"
+    },
+    {
+      "source": "docs/art-sources/utopia-hongkong-20261211/README.md",
+      "path": "README.md",
+      "bytes": 580,
+      "sha256": "800914ac01d986b260948ff4632e0ca8133dcfc5c20ab7d9b0d6b97aa19b10a9"
+    }
+  ]
+}

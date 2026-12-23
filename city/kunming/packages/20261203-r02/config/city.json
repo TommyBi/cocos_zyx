@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "cityId": "kunming",
+  "name": "昆明",
+  "title": "春城赶早",
+  "revision": "20261203-r02",
+  "stage": "review-candidate",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 32,
+  "pointCount": 63,
+  "synopsis": "冬日清晨从一碗小锅米线出发，经过包花的摊位与翠湖琴友，远处的滇池、旧展棚和现代天际线在同一幅画里相望。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/stories.json"
+  ]
+}
