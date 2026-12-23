@@ -1,0 +1,14 @@
+
+> check:production-release
+> node scripts/verify-production-release.js 2026.12.15.01 --approved-by-user
+
+{
+  "clientVersion": "2026.12.15.01",
+  "artifactDirectory": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261215-staging-mood-shop-01/wechatgame-v2026.12.15.01",
+  "gameJsSha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+  "mainModuleSha256": "ba5864a6bf0aa49b2cf9a5cdecfb1232515178a0783a7e198baa5591e47171d0",
+  "routingVerified": true,
+  "status": "backend-pending",
+  "productionVersion": "2026.12.14.01"
+}
+正式发布检查未完成：冻结产物 2026.12.15.01 路由正确，但正式服记录仍是 2026.12.14.01。先晋升本次提审已验收的同一 Staging 镜像，更新正式发布记录后重新执行本检查。现在不能在微信后台发布。

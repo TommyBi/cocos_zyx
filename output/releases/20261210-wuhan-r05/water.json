@@ -1,0 +1,142 @@
+{
+  "switches": [
+    "yangtze-bridge",
+    "river-barge",
+    "river-ferry",
+    "river-light",
+    "father-son-kite"
+  ],
+  "combinations": 64,
+  "probes": [
+    {
+      "name": "west-pier",
+      "owner": "yangtze-bridge",
+      "x": 413,
+      "y": 574,
+      "w": 33,
+      "h": 32,
+      "maxError": 0,
+      "checked": 67584
+    },
+    {
+      "name": "second-pier",
+      "owner": "yangtze-bridge",
+      "x": 560,
+      "y": 563,
+      "w": 25,
+      "h": 27,
+      "maxError": 0,
+      "checked": 43200
+    },
+    {
+      "name": "third-pier",
+      "owner": "yangtze-bridge",
+      "x": 686,
+      "y": 553,
+      "w": 24,
+      "h": 31,
+      "maxError": 0,
+      "checked": 47616
+    },
+    {
+      "name": "diagonal-shadow",
+      "owner": "yangtze-bridge",
+      "x": 463,
+      "y": 570,
+      "w": 48,
+      "h": 12,
+      "maxError": 0,
+      "checked": 36864
+    },
+    {
+      "name": "east-pier",
+      "owner": "yangtze-bridge",
+      "x": 797,
+      "y": 540,
+      "w": 16,
+      "h": 21,
+      "maxError": 0,
+      "checked": 21504
+    },
+    {
+      "name": "far-vessel",
+      "owner": "river-barge",
+      "x": 859,
+      "y": 556,
+      "w": 50,
+      "h": 16,
+      "maxError": 0,
+      "checked": 51200
+    },
+    {
+      "name": "far-reflection",
+      "owner": "river-barge",
+      "x": 867,
+      "y": 571,
+      "w": 34,
+      "h": 6,
+      "maxError": 0,
+      "checked": 13056
+    },
+    {
+      "name": "freighter",
+      "owner": "river-barge",
+      "x": 650,
+      "y": 616,
+      "w": 47,
+      "h": 24,
+      "maxError": 0,
+      "checked": 72192
+    },
+    {
+      "name": "freighter-reflection",
+      "owner": "river-barge",
+      "x": 649,
+      "y": 642,
+      "w": 93,
+      "h": 15,
+      "maxError": 0,
+      "checked": 89280
+    },
+    {
+      "name": "freighter-wake",
+      "owner": "river-barge",
+      "x": 596,
+      "y": 615,
+      "w": 38,
+      "h": 6,
+      "maxError": 0,
+      "checked": 14592
+    },
+    {
+      "name": "ferry",
+      "owner": "river-ferry",
+      "x": 217,
+      "y": 919,
+      "w": 59,
+      "h": 30,
+      "maxError": 0,
+      "checked": 113280
+    },
+    {
+      "name": "ferry-reflection",
+      "owner": "river-ferry",
+      "x": 227,
+      "y": 953,
+      "w": 37,
+      "h": 11,
+      "maxError": 0,
+      "checked": 26048
+    },
+    {
+      "name": "ferry-wake",
+      "owner": "river-ferry",
+      "x": 119,
+      "y": 980,
+      "w": 20,
+      "h": 7,
+      "maxError": 0,
+      "checked": 8960
+    }
+  ]
+}

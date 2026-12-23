@@ -1,0 +1,35 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 106B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/cocos-zyx-staging:20261217-staging-tasks-01
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 35.99kB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/2] FROM docker.io/library/cocos-zyx-staging:20261217-staging-tasks-01@sha256:a309716e675b94417ebd74b9e3822519449d7eb64a29e487fc98c9a92c341d18
+#5 resolve docker.io/library/cocos-zyx-staging:20261217-staging-tasks-01@sha256:a309716e675b94417ebd74b9e3822519449d7eb64a29e487fc98c9a92c341d18 0.1s done
+#5 CACHED
+
+#6 [2/2] COPY src/ /app/src/
+#6 DONE 0.0s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 0.2s done
+#7 exporting manifest sha256:c8d9fecd0a922a23f2aa06cbb8d8829c18d3d7368b6492e59e0937bc992b23f7 0.0s done
+#7 exporting config sha256:13b5ca6e8ee492410b1db328c7cbc71f93117549d8d39cb86ae09ee04f904dad 0.0s done
+#7 exporting attestation manifest sha256:2cd2a36e161ea72aeaf29d0c87b0a9bc9f787a083da6fa74fccc9e9f71cc20bf 0.0s done
+#7 exporting manifest list sha256:56213e52038f3e0c196b831c32d0454918ef7d2df82d9befea3671eb8471707b 0.0s done
+#7 naming to docker.io/library/cocos-zyx-staging:20261217-staging-tasks-02b
+#7 naming to docker.io/library/cocos-zyx-staging:20261217-staging-tasks-02b done
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261217-staging-tasks-02b 0.1s done
+#7 DONE 0.5s

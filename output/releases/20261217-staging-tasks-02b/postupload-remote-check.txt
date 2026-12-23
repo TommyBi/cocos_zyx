@@ -1,0 +1,5 @@
+production-current-release.json: OK
+Verified Staging runtime, city snapshot, GM isolation and Production/gateway identity
+staging-api 44 20 2026-12-17T05:11:51.833Z
+api 44 20 2026-12-17T05:11:51.953Z
+shared health 200

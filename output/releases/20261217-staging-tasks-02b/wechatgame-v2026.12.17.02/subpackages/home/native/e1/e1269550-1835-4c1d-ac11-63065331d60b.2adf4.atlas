@@ -1,0 +1,47 @@
+activity_entry.png
+size: 512,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+console
+  rotate: false
+  xy: 3,3
+  size: 312,300
+  orig: 312,300
+  offset: 0,0
+  index: -1
+actionKey
+  rotate: false
+  xy: 321,3
+  size: 54,54
+  orig: 54,54
+  offset: 0,0
+  index: -1
+smallKey
+  rotate: false
+  xy: 381,3
+  size: 48,48
+  orig: 48,48
+  offset: 0,0
+  index: -1
+leaves
+  rotate: false
+  xy: 3,309
+  size: 126,78
+  orig: 126,78
+  offset: 0,0
+  index: -1
+mood
+  rotate: false
+  xy: 135,309
+  size: 102,96
+  orig: 102,96
+  offset: 0,0
+  index: -1
+eyes
+  rotate: false
+  xy: 243,309
+  size: 66,30
+  orig: 66,30
+  offset: 0,0
+  index: -1

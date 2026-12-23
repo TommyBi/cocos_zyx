@@ -1,0 +1,21 @@
+{
+  "cityId": "hongkong",
+  "name": "香港",
+  "title": "海风吹过相纸",
+  "stage": "production",
+  "revision": "20261213-r01",
+  "elements": 22,
+  "points": 53,
+  "originals": 4,
+  "stories": 3,
+  "local": "hongkong/packages/20261213-r01/hongkong-20261213-r01.zip",
+  "objectKey": "cocos-zyx/city/hongkong/20261213-r01/hongkong-20261213-r01.zip",
+  "archiveSha256": "507884047d97cd7eb78d083ab0fc80f69a1800b39d0bec1fa5da66dc0d01a3db",
+  "bytes": 52437275,
+  "manifestKey": "cocos-zyx/city/hongkong/20261213-r01/archive.json",
+  "manifestSha256": "ddbb8d8e96a256ec1b17b8d1ce3d8a5c91dc955937db1d213818fc89ba000198",
+  "bucket": "tcjstory-cocos-zyx",
+  "verification": "authenticated OSS GET and SHA-256",
+  "catalogKey": "cocos-zyx/city/catalogs/20261213-r01-f4b6c311f886f40b.json",
+  "catalogSha256": "f4b6c311f886f40b534c415cdb8425e07585e894ef976e5e106b122673e6db01"
+}

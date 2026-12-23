@@ -1,0 +1,8 @@
+d83e1e4dc6a2d20707b9d86dab91bbf74c39d42f6e5ba41cc5754f7a574b6201
+sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee cocos-zyx-staging:20261215-staging-mood-shop-01 /opt/tcjstory/apps/cocos-zyx/server/docker-compose.staging.yml,/opt/tcjstory/apps/cocos-zyx/releases/20261215-staging-mood-shop-01/staging-image.override.yml
+sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee cocos-zyx-production:20261215-production-mood-shop-01 /opt/tcjstory/apps/cocos-zyx/server/docker-compose.yml,/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01/production-image.override.yml
+b05211711715b0551945ce1f58e7c16475044fc179858b84ffc623604e0e6d90  production-current-release.json
+7ded2abd02460de3e0657cc1e550be8ea58b3988be29169ca089ce7cafcd1630  staging-current-release.json
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2  -
+/dev/vda3        40G   22G   16G  59% /
+v20.20.2

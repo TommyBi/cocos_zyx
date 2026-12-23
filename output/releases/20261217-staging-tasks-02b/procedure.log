@@ -1,0 +1,6 @@
+
+> check:release-procedure
+> node scripts/verify-release-procedure.js
+
+{"procedure":"review-and-production","sourceRouting":"runtime-wechat-envVersion"}
+发布流程回归通过：提审与正式发布仍使用唯一入口，客户端源码按微信环境分流。

@@ -1,0 +1,41 @@
+Preview OK [
+  {
+    viewport: [ 320, 568 ],
+    checkedItems: 48,
+    zoom: true,
+    filter: true,
+    download: true,
+    noPageOverflow: true
+  },
+  {
+    viewport: [ 390, 844 ],
+    checkedItems: 48,
+    zoom: true,
+    filter: true,
+    download: true,
+    noPageOverflow: true
+  },
+  {
+    viewport: [ 1200, 860 ],
+    checkedItems: 48,
+    zoom: true,
+    filter: true,
+    download: true,
+    noPageOverflow: true
+  }
+] [
+  {
+    i: 23,
+    changes: 322,
+    price: '看视频点亮　·　装饰 87/130 豆　·　视频 8/9',
+    label: '远望黄鹤楼',
+    count: '23 / 30'
+  },
+  {
+    i: 22,
+    changes: 444,
+    price: '5 豆点亮　·　装饰 87/130 豆　·　视频 7/9',
+    label: '越过江城的客机',
+    count: '22 / 30'
+  }
+]

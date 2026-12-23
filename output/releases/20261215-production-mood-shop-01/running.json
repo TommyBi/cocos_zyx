@@ -1,0 +1,1 @@
+{"startedAt":"2026-12-15T15:07:37.774904933Z","running":true,"restarts":0,"oom":false,"compose":"/opt/tcjstory/apps/cocos-zyx/server/docker-compose.yml,/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01/production-image.override.yml","health":"running","image":"sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee"}

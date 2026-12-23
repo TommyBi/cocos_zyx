@@ -1,0 +1,15 @@
+/tcjstory-cocos-zyx-cocos_zyx_api-1 f1a2fb318480958c75f58ab124c47d5985420069dd79131c53a92d45d70ad6e7 sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb running
+d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936 /app/data/footprints-content
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  /app/src/footprints-cities.js
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  /app/src/footprints-release.js
+1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b  /app/src/footprints.js
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  /app/package-lock.json
+/tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 eee30fac5ae4293637823659ec2d41956c18fb11138381fc7e8d5197d02199eb sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb running
+d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936 /app/data/footprints-content
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  /app/src/footprints-cities.js
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  /app/src/footprints-release.js
+1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b  /app/src/footprints.js
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  /app/package-lock.json
+/dev/vda3        40G   37G  566M  99% /
+server
+[('production', 'd3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936'), ('staging', 'd3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936')]

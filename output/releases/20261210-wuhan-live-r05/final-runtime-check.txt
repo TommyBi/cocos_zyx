@@ -1,0 +1,23 @@
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+record.py: OK
+final-public-check.json: OK
+production-readback.json: OK
+cities.json: OK
+previous-cities.json: OK
+activate.sh: OK
+source.json: OK
+production-readback.cjs: OK
+staging-client.cjs: OK
+staging-live.cjs: OK
+staging-accepted.json: OK
+staging-wallet.json: OK
+staging-live.json: OK
+staging-caption.json: OK
+staging-public-client.json: OK
+staging-funded-client.json: OK
+staging-caption.cjs: OK
+accept.cjs: OK
+staging 97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73 378146960445f9f25260e93dbc06af449849771a28ce4e23479fb18c84c500a7
+production 97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73 e3f11be48476677037ccc688a51a345221881e7d6257db0fc307a0e473558a32

@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>武汉 · 足迹游戏试玩</title><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#f3ecd9;color:#514431;font:16px/1.65 "PingFang SC",sans-serif}
+body{display:grid;place-items:center}iframe{display:block;width:min(100vw,54dvh);height:100dvh;border:none;box-shadow:0 0 24px #50423420}
+main{position:fixed;inset:0;display:grid;place-content:center;background:#f8f1e2;text-align:center;padding:22px}
+h1{font:600 32px "Songti SC",serif;letter-spacing:.15em;margin:0}p{margin:12px 0}a{color:#285e5a}
+</style></head><body><iframe id="game" title="武汉 · 华中路线"></iframe>
+<main><h1>江城武汉</h1><p role="status">正在准备独立试玩存档…</p><a href="" hidden>重新打开</a></main>
+<script>
+const frame=document.querySelector('iframe'), message=document.querySelector('p');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function request(route, data, token) {
+    const response=await fetch('/v1/cocos-zyx'+route,{method:data===undefined?'GET':'POST',body:JSON.stringify(data),
+        headers:{'content-type':'application/json','X-Footprints-Video':'1',...(token?{authorization:'Bearer '+token}:{})}});
+    const result=await response.json();
+    if(!response.ok||result.code!==0)throw new Error(result.message||'本地服务还未就绪');
+    return result.data;
+}
+async function enter(){
+    if(location.hostname!=='127.0.0.1'||location.port!=='7685')throw new Error('请使用本地试玩入口');
+    const target=new URLSearchParams(location.search).get('start')==='0'?0:25;
+    const deviceId='device_footprints_v4_'+crypto.randomUUID();
+    const {token}=await request('/players/bootstrap',{deviceId});
+    await request('/debug/profile',{moodBeanBalance:180,totalMoodBeans:180},token);
+    const route='/footprints/cities/wuhan';
+    let city=await request(route,undefined,token);
+    const videos=new Set(city.scene.unlocks.filter(e=>e.unlockMethod==='video').map(e=>e.id));
+    if(city.scene.unlocks.length!==30||videos.size!==9||city.owned)throw new Error('试玩存档校验未通过');
+    city=await request(route+'/pass',{expectedBeanCost:50},token);
+    await request(route+'/visits',{},token);
+    for(let i=0;i<target;i++){
+        const elementId=city.available[0],expectedBeanCost=city.prices[elementId];
+        let intentId;
+        if(videos.has(elementId)){
+            const intent=await request(route+'/video-intents',{elementId},token);
+            await sleep(Math.max(0,intent.minClaimAt-Date.now()+10));
+            intentId=intent.intentId;
+            await request('/games/reward-intents/complete',{intentId},token);
+        }
+        city=await request(route+'/unlocks',{elementId,expectedBeanCost,intentId},token);
+        message.textContent='正在准备试玩存档 · '+city.unlocked.length+' / 30';
+    }
+    localStorage.setItem('zyx_data_generation','mood_bean_v5_20261112');
+    localStorage.setItem('zyx_cloud_device_id',deviceId);
+    localStorage.setItem('zyx_cloud_token',token);
+    message.textContent='正在打开游戏 · '+target+' / 30';
+    frame.src='/?localApi=1&home=1';
+    const w=frame.contentWindow;
+    function find(name,root=w.cc?.director?.getScene()){
+        if(!root||(!(root instanceof w.cc.Scene)&&!root.activeInHierarchy))return null;
+        if(root.name===name)return root;
+        for(const c of root.children){const hit=find(name,c);if(hit)return hit;}
+        return null;
+    }
+    const panel=()=>find('footprintsOverlay')?._components.find(c=>Array.isArray(c.cities));
+    async function wait(test,label){
+        const deadline=Date.now()+45000;
+        while(!test()){if(Date.now()>deadline)throw new Error(label+'加载超时');await sleep(90);}
+    }
+    async function tap(name){
+        await wait(()=>find(name)&&find(name).getComponent(w.cc.Button)?.interactable!==false,name);
+        find(name).emit(w.cc.Node.EventType.TOUCH_END,{getLocation:()=>w.cc.v2(),stopPropagation(){}});
+    }
+    await tap('footprintsEntry');
+    await wait(()=>panel()?.city&&!panel().loading,'足迹');
+    if(panel().city.id!=='wuhan')await tap('footprintsRouteTab-华中');
+    await wait(()=>panel()?.city?.id==='wuhan'&&panel().city.owned&&!panel().loading&&!panel().busy,'武汉');
+    await tap('footprintsCityAction');
+    await wait(()=>find('footprintsExploreHud')?.opacity===255&&find(target?'footprintLock-river-barge':'footprintsExploreHud'),'江景');
+    document.querySelector('main').remove();
+}
+enter().catch(e=>{console.error(e);message.textContent=e.message;document.querySelector('a').hidden=false});
+</script></body></html>

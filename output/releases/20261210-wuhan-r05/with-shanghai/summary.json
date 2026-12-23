@@ -1,0 +1,16 @@
+{
+  "stage": "local candidate only",
+  "base": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+  "revision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "priorCitiesIdentical": true,
+  "cities": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan"
+  ],
+  "art": "582611a94e92f02e25fb4fe6866ff3ece960535be72146b4227ddbbb63739f9b"
+}

@@ -1,0 +1,13 @@
+eee30fac5ae4293637823659ec2d41956c18fb11138381fc7e8d5197d02199eb
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2.json
+services:
+    image: cocos-zyx-staging:20261210-shanghai-live-r05
+    build:
+      context: /opt/tcjstory/apps/cocos-zyx/releases/20261204-staging-footprints-review-01/source
+      dockerfile: ../Dockerfile.release
+    environment:
+      ENABLE_GM_ROUTES: "0"
+34127e3bb9a2ff6e5c08a5e1a288e93ce8dbfc5738a43273a2dc5fdb95613dba  production-current-release.json
+ffbff7ca955670582cfa96c71c287ad3bf63d49dc3ac6da5b0e2a265b744cd40  staging-current-release.json
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2  -
+/dev/vda3        40G   20G   18G  54% /

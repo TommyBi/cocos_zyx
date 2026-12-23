@@ -1,0 +1,503 @@
+{
+  "assets/bundles/home/ActivityDrawer.ts": [
+    {
+      "sha256": "e2ae58c2941bcef2c4ae296e50197e598caf70a32f23410074d9f90dc51cab41",
+      "bytes": 7596
+    },
+    {
+      "sha256": "142bdad1ed71b2fff2576889da805593cb7a35e669c684b82f0471a6096248ff",
+      "bytes": 8004
+    }
+  ],
+  "assets/bundles/home/BeginnerStrip.ts": [
+    null,
+    {
+      "sha256": "d55479a75ee01d52136c9969811ee27e7dd7e3d81d142ddeb24bd15dd22df4ef",
+      "bytes": 5821
+    }
+  ],
+  "assets/bundles/home/BeginnerStrip.ts.meta": [
+    null,
+    {
+      "sha256": "5e50c9002649cf9195dfa6138c267865e6656865a2e08720890ab80c2eacdf13",
+      "bytes": 225
+    }
+  ],
+  "assets/bundles/home/FootprintsEntry.ts": [
+    {
+      "sha256": "8758725c22d07e80cfa6274892c13f1bf448a55e58c3bbfa77ab83e10beca1e0",
+      "bytes": 10152
+    },
+    {
+      "sha256": "856a41acefa552b7aa33eab2f220002d6dcf6fc6624cec44407200d0e6d41a5d",
+      "bytes": 10115
+    }
+  ],
+  "assets/bundles/home/FootprintsPanel.ts": [
+    {
+      "sha256": "4c249fa21f3b7b552a09ef5c6735415e9a5d938370c842913a4e106273f669de",
+      "bytes": 78436
+    },
+    {
+      "sha256": "9f673bbdd4ce0b60295302123a9058f49b7a7fcd482192a541ba0f55484351c5",
+      "bytes": 78907
+    }
+  ],
+  "assets/bundles/home/NightGame.ts": [
+    {
+      "sha256": "967c0d477a86c3e91d842538a47eb806cb11fefe29f1cda1e127149ff003731e",
+      "bytes": 47430
+    },
+    {
+      "sha256": "c2df42242e8035b6b84182cee8c0bcccce281bc2edda92155c95d7b657104830",
+      "bytes": 47533
+    }
+  ],
+  "assets/bundles/home/TaskPanel.ts": [
+    null,
+    {
+      "sha256": "af2890010546161ab2edc540a32dbcd9aaab45b11c1bd98776271d4e1e959275",
+      "bytes": 20842
+    }
+  ],
+  "assets/bundles/home/TaskPanel.ts.meta": [
+    null,
+    {
+      "sha256": "655d195adf87a96a93e841e9ca9ac52154704e304d7b4eafe25ec419aa061550",
+      "bytes": 225
+    }
+  ],
+  "assets/bundles/home/TaskState.ts": [
+    null,
+    {
+      "sha256": "e147e311971a21cc0cafbe1af253847b561f24eb0689b941e7bfcd8195ae18b5",
+      "bytes": 4064
+    }
+  ],
+  "assets/bundles/home/TaskState.ts.meta": [
+    null,
+    {
+      "sha256": "1a928aa1b3eb865d40011c800538bf4f555d8399c39dba12a2130ce5d93b78b8",
+      "bytes": 225
+    }
+  ],
+  "assets/bundles/home/TaskWidgets.ts": [
+    null,
+    {
+      "sha256": "b3aa98a219c49c2623b35c8887ad271b82fab183761396bffd46de10614d4897",
+      "bytes": 4561
+    }
+  ],
+  "assets/bundles/home/TaskWidgets.ts.meta": [
+    null,
+    {
+      "sha256": "99788456b2fe23a849bff53b36829a920f289d4895e35458f014d190975c2b72",
+      "bytes": 225
+    }
+  ],
+  "assets/bundles/home/images/task_basket.png": [
+    null,
+    {
+      "sha256": "64ed57f99fd0699a43349895cfedbdb2c9d95532a1b54e64b088499cb3e35250",
+      "bytes": 142100
+    }
+  ],
+  "assets/bundles/home/images/task_basket.png.meta": [
+    null,
+    {
+      "sha256": "266a7b703aeb2f3f7a55f97ba75f7ebf3efee4915bff57a6ae2eaf5849c77aa9",
+      "bytes": 876
+    }
+  ],
+  "assets/bundles/home/images/task_bean.png": [
+    null,
+    {
+      "sha256": "2a2ec85f9abf4801847761646cc57d07f8a654cc264db1abd4bce4dd43344370",
+      "bytes": 50278
+    }
+  ],
+  "assets/bundles/home/images/task_bean.png.meta": [
+    null,
+    {
+      "sha256": "b7498f5a420a563293fed19dc0d4a4f4ac631d12b3ac9ad95c4529f366c30d64",
+      "bytes": 877
+    }
+  ],
+  "assets/bundles/home/images/task_calendar.png": [
+    null,
+    {
+      "sha256": "594bee2da951fa1e33a6ee777a6badecd6985b455eab6176865460c9a34f362e",
+      "bytes": 40667
+    }
+  ],
+  "assets/bundles/home/images/task_calendar.png.meta": [
+    null,
+    {
+      "sha256": "0f540748a080f998ee203ee8c2c7b8d91ee741c5cfc2c6499e73b4525d956e6a",
+      "bytes": 879
+    }
+  ],
+  "assets/bundles/home/images/task_list.png": [
+    null,
+    {
+      "sha256": "ffcdfcf8be8f23a4e378da6c523c9e80e4f531d580059a3923ab0e27c6662c5d",
+      "bytes": 41544
+    }
+  ],
+  "assets/bundles/home/images/task_list.png.meta": [
+    null,
+    {
+      "sha256": "381d149934c2c0ce14729a2259f4da736170d56fda7ecf47fa075450f19ce623",
+      "bytes": 877
+    }
+  ],
+  "assets/script/GameMainScene.ts": [
+    {
+      "sha256": "d7e1d0cb7149669034ce3e0b6c6f2da2aa54562d2e979236e4528b00909c3984",
+      "bytes": 109373
+    },
+    {
+      "sha256": "14187470b679c0bba65fed6f3c4949a3a406d45a63a99e49a7296431936d5569",
+      "bytes": 111139
+    }
+  ],
+  "assets/script/dataModule/BoardEngine.ts": [
+    {
+      "sha256": "c08177e42b01efdcf9290b3ea8ec25efc614ba26a747bed7a625360c5d933884",
+      "bytes": 82572
+    },
+    {
+      "sha256": "41c46646e969817021b3f013233969d35a9c7f6e3aefe9641a9cbfc945f853e7",
+      "bytes": 82866
+    }
+  ],
+  "assets/script/dataModule/RankChase.ts": [
+    {
+      "sha256": "6d0429d78cd1ac28587ff91b9112063145442bf362228ced24aa41474878a631",
+      "bytes": 2245
+    },
+    {
+      "sha256": "1f18bc4d3de44eda227ba3599abed0e9ac21e176cb6833a46447e5cfbb4aefa7",
+      "bytes": 1272
+    }
+  ],
+  "assets/script/manager/AssetLoader.ts": [
+    {
+      "sha256": "263807f823f9e05d94cde76f0b98472eb48f0d9aafce7ce44312cdcff02233c7",
+      "bytes": 17615
+    },
+    {
+      "sha256": "9967734cd7317d8f2801420eabc629ab48a2b562e185b46bc9bea1bc03fa3bab",
+      "bytes": 18069
+    }
+  ],
+  "assets/script/manager/CloudService.ts": [
+    {
+      "sha256": "7ba6fb7af43c59855da29f1b107bed59b24ae2d51d05f0aff9d051a937905d4a",
+      "bytes": 25090
+    },
+    {
+      "sha256": "a142458df3d85bcfc1856724d4925a93c6beb524ca8a6693fe0dfeb15d243343",
+      "bytes": 26006
+    }
+  ],
+  "assets/script/manager/TaskProtocol.d.ts": [
+    null,
+    {
+      "sha256": "a78207d74d1f9986150a631d2298c93f401c899620c774d5b16f8db9b6a1139e",
+      "bytes": 605
+    }
+  ],
+  "assets/script/manager/TaskProtocol.d.ts.meta": [
+    null,
+    {
+      "sha256": "aed7bf7ebe67e11315738959709cafe60565fef927194e9da538af8673e298de",
+      "bytes": 110
+    }
+  ],
+  "assets/script/manager/UIManager.ts": [
+    {
+      "sha256": "77ff386c06ac64c164f5416940564d4bb889631b0876060ebe87b99b7109a8cb",
+      "bytes": 33221
+    },
+    {
+      "sha256": "5815b569243743e78a372903633e6cb5b740cd74142a1c18e43acae66104d19f",
+      "bytes": 35717
+    }
+  ],
+  "assets/script/zyxGame/GlyphFactory.ts": [
+    {
+      "sha256": "5902848e46dd25c1cbbce3e483f929f33368b412d8aeb7202c5d41c7157ebb7a",
+      "bytes": 11022
+    },
+    {
+      "sha256": "21126d38fc49bdacec58a3c4a1ec2c57e2aeb078b1b8f76a8e354bf463d2c92c",
+      "bytes": 11095
+    }
+  ],
+  "assets/script/zyxGame/ShopPanel.ts": [
+    {
+      "sha256": "4e25d60daa290ee265715db5c2d7be538755e83c3e6c503ab11a316fa68c8aee",
+      "bytes": 14506
+    },
+    {
+      "sha256": "aad381e3e612bad90eccf50c5e92c19090640aaa3526c1dc0ea3dc2eab53baa7",
+      "bytes": 14508
+    }
+  ],
+  "assets/script/zyxGame/ZyxGame.ts": [
+    {
+      "sha256": "757407e19933df2965f83e9cd8637aeafb69a407271c4c9bbf568b2b66483234",
+      "bytes": 205114
+    },
+    {
+      "sha256": "eb511490036afdfea3bb119a2207270b81353c2af4e792130d9ba5bcaee34247",
+      "bytes": 204194
+    }
+  ],
+  "scripts/preview/tool-visuals.js": [
+    {
+      "sha256": "4eea909afcc69c6c98dff7c9ec61df21e4c5b84329bcbf251f97c1e124e17a8b",
+      "bytes": 7043
+    },
+    {
+      "sha256": "2341c93f02be3d904c8fe1d588918eadfbd82ffa83d2c5031912cd9953c408f5",
+      "bytes": 7586
+    }
+  ],
+  "scripts/tests/board-engine.test.js": [
+    {
+      "sha256": "0de8af7d9d50b799c96e813e31570d531f1c6e75823bf1cdda5e43a692161ed2",
+      "bytes": 48095
+    },
+    {
+      "sha256": "727601cffae4d905a8e71d33e49219a8b8a277037f9201664bc112a895cbe70e",
+      "bytes": 50949
+    }
+  ],
+  "scripts/tests/cloud-service.test.js": [
+    {
+      "sha256": "72252962935d3f0b04fce56b8becf1a74ce3b0e9e4c63abc5a513e46d7b4a036",
+      "bytes": 24967
+    },
+    {
+      "sha256": "9c32fef50b9d86eb76e5efa7106c255ac6961c9734ac526b0cf54969d28d8e20",
+      "bytes": 26660
+    }
+  ],
+  "scripts/tests/rank-chase.test.js": [
+    {
+      "sha256": "60319f3e5f35681c754c99fe467bb0928901fb88d3c9d1dd351b7d99f28e846a",
+      "bytes": 12523
+    },
+    {
+      "sha256": "b93f218a360b9379c67864f2d62d13bb6f731878e3e4570fc2b369d8487a5933",
+      "bytes": 11579
+    }
+  ],
+  "scripts/tests/rescue-transition.test.js": [
+    {
+      "sha256": "615ea3aaae8eae9248af25cc8abeca2e092f2b7b92386064b2aa379b16dac135",
+      "bytes": 33445
+    },
+    {
+      "sha256": "5492b18423c459c04fefd4bb49b2cad555e60115714242d6908348c74783089f",
+      "bytes": 34500
+    }
+  ],
+  "scripts/tests/task-state.test.js": [
+    null,
+    {
+      "sha256": "f46c62ec545b550d44a33e9959877cd5d7090a12f4fb26440c5ddef99eb2b495",
+      "bytes": 9356
+    }
+  ],
+  "scripts/validate-assets.js": [
+    {
+      "sha256": "8b579687ff1ff7c25b32cbf40d824d969f89a80972ae2e47defef63594f09bf8",
+      "bytes": 11842
+    },
+    {
+      "sha256": "02013c28d15c527e3ee82ebc83d0a68ee200f4d63359c1c96bd87d13ab25ad02",
+      "bytes": 11980
+    }
+  ],
+  "scripts/verify-lightning-v13.cjs": [
+    {
+      "sha256": "009542f9f4a04dc868c98b917eb4a9cefee4fb866ea0c03966e6a429a38334d5",
+      "bytes": 10865
+    },
+    {
+      "sha256": "6f9fe787df71e3dc1f2b9d450bc1fa8df549599a927bbc3174552b21204d8664",
+      "bytes": 10867
+    }
+  ],
+  "scripts/verify-modal-audio.cjs": [
+    {
+      "sha256": "d63a7a595083a749b0440fc39b75c00b2463e8065aaa979607c7e167c97b888e",
+      "bytes": 7999
+    },
+    {
+      "sha256": "eb69e0cb9abe2160c5af5da0bd9ce97fe43a4f4c3e7a6542d89aa463ccc715f9",
+      "bytes": 12925
+    }
+  ],
+  "scripts/verify-revive-card.cjs": [
+    {
+      "sha256": "987582ff1d0a7e624c1b4a517bbf67aca5a19d83b43218e0f92c9f53b4ec7b8e",
+      "bytes": 16006
+    },
+    {
+      "sha256": "232d0a5bc53f6fcda673c0224c2902f97b6e5069b41d412fcdf57a0f83305450",
+      "bytes": 16078
+    }
+  ],
+  "scripts/verify-shop-price.cjs": [
+    null,
+    {
+      "sha256": "ccb236c3e79316b0a0158375d9a84dcb697994e3f660c8abefeddf7874c9b74e",
+      "bytes": 9484
+    }
+  ],
+  "scripts/verify-tasks.cjs": [
+    null,
+    {
+      "sha256": "3d6da84e307bacc965c8c0b1c655329dfdf83f05d74cd56868d28435fd2a14d4",
+      "bytes": 41646
+    }
+  ],
+  "server/src/boardEngine.js": [
+    {
+      "sha256": "c876481ce9c88e0413f70f38d73d093b3a7b92ff52a0fed877c3a84d791358d5",
+      "bytes": 82076
+    },
+    {
+      "sha256": "cec5fc88e5762762b750a25cc88f49d4a548d7e76798ff016a53963d126f5674",
+      "bytes": 82400
+    }
+  ],
+  "server/src/databaseAudit.js": [
+    {
+      "sha256": "043ad7d372f6156ec4f7c425ebe9a2dfa66a15c34cc9aca323f97d5dc5c95b1b",
+      "bytes": 6484
+    },
+    {
+      "sha256": "fd4eac48e47c1fb55d0355207153b4065c44d0e481c40f65b66456e94d0fdf35",
+      "bytes": 6966
+    }
+  ],
+  "server/src/footprints.js": [
+    {
+      "sha256": "1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b",
+      "bytes": 18223
+    },
+    {
+      "sha256": "517879308dc1bc14f7f8b3a7bdbb13cc904d0ecbb9d49cd9ec2fe23786cc3b1a",
+      "bytes": 19511
+    }
+  ],
+  "server/src/index.js": [
+    {
+      "sha256": "0a3f08c5886cfb7368a708ee6fa44b11dd637d0ba88dc62f54e5418fc486f839",
+      "bytes": 55467
+    },
+    {
+      "sha256": "a5b1f90352a6d618ecc1fce2c3bff6eb8b5f43caaed0dc8dd92630f7ac7ae4b0",
+      "bytes": 56965
+    }
+  ],
+  "server/src/nightActivity.js": [
+    {
+      "sha256": "97c3a15b17840bb3c9b40ff7d22d9c591964d9994bc2ae06339d60bf3ccd2512",
+      "bytes": 9294
+    },
+    {
+      "sha256": "0d2233d2d9bde576f42a17d79c5b46e03294a3fbcc117f987ba8d600d855d780",
+      "bytes": 9518
+    }
+  ],
+  "server/src/replayBoardEngine.js": [
+    {
+      "sha256": "0118074386fdc81d66089d658f810aa03109d87b8b4fd7fef0f91ef801ce0d77",
+      "bytes": 8314
+    },
+    {
+      "sha256": "1a9bf7d7e2a4636f65f4fe9a7b79ae2f9afbc2aa9c5035fa4a9cdf13226ffe64",
+      "bytes": 8402
+    }
+  ],
+  "server/src/resetProgress.js": [
+    {
+      "sha256": "50974f175b5c304efa315b4633b181f619a1a87d41ea30253161532eb19e890b",
+      "bytes": 2923
+    },
+    {
+      "sha256": "dfb29c8ec911e25888cb3552a59bfe9bae0061c52db0ced3f052248e8d4363b1",
+      "bytes": 2967
+    }
+  ],
+  "server/src/schema.js": [
+    {
+      "sha256": "338753aa546e7d97e5b860eeb5802853588e09c96862600d17fa97f2d596df96",
+      "bytes": 15671
+    },
+    {
+      "sha256": "3a8550ef797be9208c025181f22f56b5205d2c49398189c4ffaf05b0096fcbcb",
+      "bytes": 16537
+    }
+  ],
+  "server/src/tasks.js": [
+    null,
+    {
+      "sha256": "4fd89746a17f8bd92afdc89ba7c12ea263052f4cc8102ae8721918191d6ae7a9",
+      "bytes": 9797
+    }
+  ],
+  "server/test/migration.test.js": [
+    {
+      "sha256": "9094f355309d233cad3f5895b15cfea3faabb009fece179212ae6c2169dd91b5",
+      "bytes": 15300
+    },
+    {
+      "sha256": "e557184eb1e0791c697063f796bfc923439e07ca22f0c86e077e269a2a8a1b63",
+      "bytes": 15545
+    }
+  ],
+  "server/test/reset-progress.test.js": [
+    {
+      "sha256": "125951e05b85c84d2832585ef31ae44b7a31565b1c171f9cf7f0b47c9f93e24f",
+      "bytes": 3921
+    },
+    {
+      "sha256": "f6e507693bbed0e9829ac309bb5b90f32b63061b98ea5bb40a6f21b26fe7e4e5",
+      "bytes": 4103
+    }
+  ],
+  "server/test/revive-card.test.js": [
+    {
+      "sha256": "b298b15a02aeb2819d96a2a5a89bd7d2852433cd4fd2113ea3bf93405be2c6ee",
+      "bytes": 13293
+    },
+    {
+      "sha256": "549736d531b7d3ff1b498fc697444af2bcc95fc5f8271afc98110847fe1e3176",
+      "bytes": 14922
+    }
+  ],
+  "server/test/shop.test.js": [
+    {
+      "sha256": "25047ca7d73fdac77dc50898894079f3f05381ed7917f6cf9eedaa9fbc156552",
+      "bytes": 24717
+    },
+    {
+      "sha256": "de5cd116eab59c14ffe37fac4d737f5ad5f18f50e9bcd97267d3c0d1b22c0c7c",
+      "bytes": 24777
+    }
+  ],
+  "server/test/tasks.test.js": [
+    null,
+    {
+      "sha256": "cb4fc75b21d4cd1a5bd01efe491c1940e28d516c3e0ad14452e01c563d281f78",
+      "bytes": 27112
+    }
+  ]
+}

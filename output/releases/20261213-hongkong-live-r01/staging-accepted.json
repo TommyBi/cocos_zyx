@@ -1,0 +1,74 @@
+{
+  "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "previous": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+  "image": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "acceptedAt": "2026-12-13T01:13:32.623Z",
+  "sourceTree": "3b8a5226214c731de3ebb302ff2ade7158d0209b04cd35fb3b89febfbcb76e01",
+  "priorCitiesIdentical": true,
+  "publicEndpoint": {
+    "checkedAt": "2026-12-13T01:08:40.000Z",
+    "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+    "environment": "staging",
+    "caption": "饮杯奶茶食个包，乜都过得去",
+    "completionQuote": "做人呢，最紧要开心。\n你饿唔饿？我煮个面俾你食吖",
+    "entry": 50,
+    "groups": 22,
+    "video": [
+      "star-ferry-deck-lamp",
+      "star-ferry-tug",
+      "star-ferry-hinged-window",
+      "star-ferry-shore-bus",
+      "star-ferry-launch",
+      "star-ferry-kites",
+      "star-ferry-bell"
+    ],
+    "cdnVerified": 48
+  },
+  "fundedIsolatedWallet": {
+    "checkedAt": "2026-12-13T01:09:25.780Z",
+    "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+    "environment": "staging-image-isolated-wallet",
+    "caption": "饮杯奶茶食个包，乜都过得去",
+    "completionQuote": "做人呢，最紧要开心。\n你饿唔饿？我煮个面俾你食吖",
+    "entry": 50,
+    "groups": 22,
+    "video": [
+      "star-ferry-deck-lamp",
+      "star-ferry-tug",
+      "star-ferry-hinged-window",
+      "star-ferry-shore-bus",
+      "star-ferry-launch",
+      "star-ferry-kites",
+      "star-ferry-bell"
+    ],
+    "paid": 140,
+    "stars": 22,
+    "duplicateReceipts": true,
+    "reentry": true
+  },
+  "publicClient": {
+    "endpoint": "staging",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 1,
+    "paidPassAndFirstUnlock": false,
+    "reentry": false,
+    "completionAndShare": false
+  },
+  "fundedClient": {
+    "endpoint": "staging-image-isolated-wallet",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 2,
+    "paidPassAndFirstUnlock": true,
+    "reentry": true,
+    "completionAndShare": true
+  },
+  "mobileSizes": [
+    320,
+    390
+  ],
+  "compositingSamples": 9,
+  "homeSamples": 4,
+  "clientUpdate": false
+}

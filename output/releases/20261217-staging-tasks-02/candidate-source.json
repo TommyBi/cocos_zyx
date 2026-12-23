@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-17T05:00:07.535437+00:00",
+  "includes": [
+    "image",
+    "previous.sha256",
+    "runtime.sha256"
+  ],
+  "files": {
+    "image/Dockerfile": {
+      "sha256": "73a03ae11c49e4eb1e015e24e37237114fe937f21119b79c1f375d0dcedf1ae9",
+      "bytes": 69
+    },
+    "image/src/nightActivity.js": {
+      "sha256": "bd616ac163cb50fb83cc4c7e630caf96307973b5ecb6f7860ec9a52f1caa4b3d",
+      "bytes": 9878
+    },
+    "image/src/nightLevels.js": {
+      "sha256": "b931d5012c426fb7bcc259b1743c9fd13757ab026dd80561872c37756aa6147e",
+      "bytes": 14619
+    },
+    "image/src/tasks.js": {
+      "sha256": "0d68dc7c1445b9d0569fe478f316a45b9b9d6b02fb01695c0de602447af2e2ee",
+      "bytes": 11321
+    },
+    "previous.sha256": {
+      "sha256": "d8b0009786d97d7f69676fc21b8f2c535e1f56b528de2589f458586209c5c281",
+      "bytes": 36101
+    },
+    "runtime.sha256": {
+      "sha256": "ffcae4e7ac2832db09c4721f286a4232e22a780fa0062c55beaad2a5b1616290",
+      "bytes": 36101
+    }
+  },
+  "treeSha256": "4a72bd82c8acb4fa8ca4fc6fc00c3f31e1454f4a8ddd9cacb97e8fef7d94bd68",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-12T01:43:36.314674+00:00",
+  "includes": [
+    "docs/art-sources/utopia-xian-20261211/round-07/B7-noodle-lane.png",
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers",
+    "package-lock.json",
+    "scripts/prepare-footprints-art.js",
+    "scripts/publish-remote.js",
+    "server/package-lock.json",
+    "server/src/footprints-art/v4/xian",
+    "server/src/footprints-cities.js",
+    "server/src/footprints-content/catalog.json",
+    "server/src/footprints-content/xian.json",
+    "server/src/footprints-pricing.json",
+    "server/src/footprints-release.js",
+    "server/src/footprints.js"
+  ],
+  "files": {
+    "docs/art-sources/utopia-xian-20261211/round-07/B7-noodle-lane.png": {
+      "sha256": "20d9f7ae775370853dbe3033997ee1da95f394852e00ee6a5e806dc428db5628",
+      "bytes": 9243824
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/base-1.png": {
+      "sha256": "c29d45a92cb5ed837b255ac5e0ce2430c5d47e792f4232e235a2890caef84be9",
+      "bytes": 8878474
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/base-2.png": {
+      "sha256": "9db6caaffa246ba815a6f45a110299c55d9678a3510047db5a016ac799195e08",
+      "bytes": 8467714
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/belt-noodles.png": {
+      "sha256": "f0b9c5a56290cb1a26a20f896073ddcc8c26ebf6487070688b7bca2f2f63784f",
+      "bytes": 430264
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/bench-friends.png": {
+      "sha256": "3e9ea804ad4c1b8ab72a80d7e1851ded97b47d8083173d3709acb080bb64a6a8",
+      "bytes": 151700
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/biang-sign.png": {
+      "sha256": "400090f961e366ab29b94e8e58cdd00d7173011e87f9f525d3055bdda97d9255",
+      "bytes": 855105
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/blue-bus.png": {
+      "sha256": "d5d20fb64790fe5b11cc63ec3897f3104779480dbb0062cd968a565a4133a6c1",
+      "bytes": 110838
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/chili-chopsticks.png": {
+      "sha256": "14d77c63373315ca815efd56746264d60b2587a49eaaa52a39f95eb8afbb7815",
+      "bytes": 351080
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/drum-noodle-counter.png": {
+      "sha256": "aca6fa1f2accfc0ba52021685e604906ee58ed7f0d8170bb8458e3c734ef5cd7",
+      "bytes": 1866037
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/drum-tower.png": {
+      "sha256": "0dd8a36b40007d4c84e92e47782bc55aa5d9e5caddc15c82d484dd2962d2bc8e",
+      "bytes": 682568
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/evening-walk.png": {
+      "sha256": "1c083b488f9c9e32fe1aea303ecc58156ae6205ee93e2d17e1c47436a74aa4d4",
+      "bytes": 748483
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/flower-sill.png": {
+      "sha256": "b04e00c4b3f5d6d2d77c1895b7ef6eea233a26c8e5fa2af1cea214e0c3110dc3",
+      "bytes": 463232
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/flower-stall.png": {
+      "sha256": "1ca62efbbd645b90f36e39d2861c2ae3de52d610191ab1015d0335eec1023c86",
+      "bytes": 485282
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/garlic.png": {
+      "sha256": "d6030ef719c18d5cff66b089a03f73c6fb3733dc74a30a3cdba6e440ee5d8feb",
+      "bytes": 165516
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/green-taxi.png": {
+      "sha256": "6f1c0d4fc00ddaf9a955b53350ae94204c1fcf60a639a1037a6d865376325ec4",
+      "bytes": 68508
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/kitchen-shelf.png": {
+      "sha256": "43a56e78c0a8b595579dd45974d3934b9a4ed54d10a02619cf2f8a5cd0a54ec9",
+      "bytes": 262880
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/manifest.json": {
+      "sha256": "abfb3ca89fa6e9ac4286750c260c8a19602489d2ea459de55a5dd20ecf81f0f7",
+      "bytes": 8869
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/noodle-maker.png": {
+      "sha256": "21d9d14f91f9db38b2c3a0a90583011f5b2840705e4cd35747a56efdd3370818",
+      "bytes": 1495214
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/parked-bikes.png": {
+      "sha256": "2dd89d49bdb1bec4563d08c8ec4963e162fcddff9c9293751edef0792bd81387",
+      "bytes": 264754
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/pomegranates.png": {
+      "sha256": "b538f31b667f9a9923be7eac3fc6c719ad49921d8a337a98311c296478687a95",
+      "bytes": 446854
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/rabbit-walk.png": {
+      "sha256": "508183373679be3d92be49875e6c794b9381baa2b60b99d60cb3c2f53131bcc9",
+      "bytes": 717690
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/roujiamo.png": {
+      "sha256": "405b29a7b3106fdbcfb69f4e1d61d7136a8b3c17eba64eaedba9b7e687a00292",
+      "bytes": 252363
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/satchel.png": {
+      "sha256": "8cb4df30920d06583df79b7fea7a088b5ea1812b8a72389b3217ad218e0bd0e0",
+      "bytes": 934066
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/sleepy-cat.png": {
+      "sha256": "c63c7a6b3fc976e4503dc02e3aa7c96f3363c395cf89cc8e07ec861a62717c31",
+      "bytes": 523393
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/soup-stove.png": {
+      "sha256": "4a311910593fc1b1d23a68e0d69404f735219dedf411ac6d91b66f1d5078f48c",
+      "bytes": 466961
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/spring-onions.png": {
+      "sha256": "5376a7ba231b4b48e80e2072c2f69496167fb7a56600fe731402695974611d6c",
+      "bytes": 233211
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/tang-portrait.png": {
+      "sha256": "c9f4f2da6bc5d6a40e3cb0a669658b9ce6845ec546efbb3b1e7ec7700b786435",
+      "bytes": 687569
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/twin-lamps.png": {
+      "sha256": "b99a6f869b898d642cfd44ed47eb8f1400b5113c412789aca547b5aafeb6c5c6",
+      "bytes": 224864
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/white-dog.png": {
+      "sha256": "0646afcfa3213fedc68008ed6d423ae75614473f441774444a7134147f648083",
+      "bytes": 119589
+    },
+    "docs/art-sources/utopia-xian-20261211/round-07/production/layers/window-dinner.png": {
+      "sha256": "72c64ce0559f31f618a3d5676b7d16ce1db31bed123233486b904b69add472bf",
+      "bytes": 592298
+    },
+    "package-lock.json": {
+      "sha256": "aad38078c412d0da95feff96fb4eab8a743f37224f00c67d30e4ba56baec05fc",
+      "bytes": 550292
+    },
+    "scripts/prepare-footprints-art.js": {
+      "sha256": "615ef7cc11cdfd7d324b9f744532f553017bfb956068da8ab7ad5b84e84c6a03",
+      "bytes": 6039
+    },
+    "scripts/publish-remote.js": {
+      "sha256": "f10cdecdff53127ec6e1823b2ba8af443743e861b746336f01d929f2db5574ab",
+      "bytes": 13438
+    },
+    "server/package-lock.json": {
+      "sha256": "97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868",
+      "bytes": 31452
+    },
+    "server/src/footprints-art/v4/xian/base-1.542e4eb328a5afb3.jpg": {
+      "sha256": "542e4eb328a5afb3b986553c3705fe055b8b34c5871c1b57dfd789ce8d813890",
+      "bytes": 490774
+    },
+    "server/src/footprints-art/v4/xian/base-2.35eebd02f4f8b135.jpg": {
+      "sha256": "35eebd02f4f8b1350eb2687b2e03e4bad7d0c775fa9eec696195c7be9a15daa1",
+      "bytes": 376739
+    },
+    "server/src/footprints-art/v4/xian/belt-noodles.f0b9c5a56290cb1a.png": {
+      "sha256": "f0b9c5a56290cb1a26a20f896073ddcc8c26ebf6487070688b7bca2f2f63784f",
+      "bytes": 430264
+    },
+    "server/src/footprints-art/v4/xian/bench-friends.3e9ea804ad4c1b8a.png": {
+      "sha256": "3e9ea804ad4c1b8ab72a80d7e1851ded97b47d8083173d3709acb080bb64a6a8",
+      "bytes": 151700
+    },
+    "server/src/footprints-art/v4/xian/biang-sign.400090f961e366ab.png": {
+      "sha256": "400090f961e366ab29b94e8e58cdd00d7173011e87f9f525d3055bdda97d9255",
+      "bytes": 855105
+    },
+    "server/src/footprints-art/v4/xian/blue-bus.d5d20fb64790fe5b.png": {
+      "sha256": "d5d20fb64790fe5b11cc63ec3897f3104779480dbb0062cd968a565a4133a6c1",
+      "bytes": 110838
+    },
+    "server/src/footprints-art/v4/xian/chili-chopsticks.14d77c63373315ca.png": {
+      "sha256": "14d77c63373315ca815efd56746264d60b2587a49eaaa52a39f95eb8afbb7815",
+      "bytes": 351080
+    },
+    "server/src/footprints-art/v4/xian/drum-noodle-counter.19a96e2917fbfebd.png": {
+      "sha256": "19a96e2917fbfebd5f1dd2ea6cc3b6fa4539ef7d45818bd69cab7fed9f09d234",
+      "bytes": 1063930
+    },
+    "server/src/footprints-art/v4/xian/drum-noodle-counter.e9b006595c31d163.png": {
+      "sha256": "e9b006595c31d16316528bc729cfc6ebb26b335660e63a3298e207ebe3f8aef4",
+      "bytes": 1180277
+    },
+    "server/src/footprints-art/v4/xian/drum-tower.0dd8a36b40007d4c.png": {
+      "sha256": "0dd8a36b40007d4c84e92e47782bc55aa5d9e5caddc15c82d484dd2962d2bc8e",
+      "bytes": 682568
+    },
+    "server/src/footprints-art/v4/xian/evening-walk.1c083b488f9c9e32.png": {
+      "sha256": "1c083b488f9c9e32fe1aea303ecc58156ae6205ee93e2d17e1c47436a74aa4d4",
+      "bytes": 748483
+    },
+    "server/src/footprints-art/v4/xian/flower-sill.b04e00c4b3f5d6d2.png": {
+      "sha256": "b04e00c4b3f5d6d2d77c1895b7ef6eea233a26c8e5fa2af1cea214e0c3110dc3",
+      "bytes": 463232
+    },
+    "server/src/footprints-art/v4/xian/flower-stall.1ca62efbbd645b90.png": {
+      "sha256": "1ca62efbbd645b90f36e39d2861c2ae3de52d610191ab1015d0335eec1023c86",
+      "bytes": 485282
+    },
+    "server/src/footprints-art/v4/xian/garlic.d6030ef719c18d5c.png": {
+      "sha256": "d6030ef719c18d5cff66b089a03f73c6fb3733dc74a30a3cdba6e440ee5d8feb",
+      "bytes": 165516
+    },
+    "server/src/footprints-art/v4/xian/glass.47e97a4fcf387e56.jpg": {
+      "sha256": "47e97a4fcf387e56554ab88bd4595f564bbf0f9b89de1097d752af9da0b8ee2e",
+      "bytes": 5233
+    },
+    "server/src/footprints-art/v4/xian/green-taxi.6f1c0d4fc00ddaf9.png": {
+      "sha256": "6f1c0d4fc00ddaf9a955b53350ae94204c1fcf60a639a1037a6d865376325ec4",
+      "bytes": 68508
+    },
+    "server/src/footprints-art/v4/xian/kitchen-shelf.43a56e78c0a8b595.png": {
+      "sha256": "43a56e78c0a8b595579dd45974d3934b9a4ed54d10a02619cf2f8a5cd0a54ec9",
+      "bytes": 262880
+    },
+    "server/src/footprints-art/v4/xian/manifest.json": {
+      "sha256": "49ed66333aca93b0767280412889d650159bf06369c76291c315a04a23758116",
+      "bytes": 20556
+    },
+    "server/src/footprints-art/v4/xian/noodle-maker.21d9d14f91f9db38.png": {
+      "sha256": "21d9d14f91f9db38b2c3a0a90583011f5b2840705e4cd35747a56efdd3370818",
+      "bytes": 1495214
+    },
+    "server/src/footprints-art/v4/xian/parked-bikes.2dd89d49bdb1bec4.png": {
+      "sha256": "2dd89d49bdb1bec4563d08c8ec4963e162fcddff9c9293751edef0792bd81387",
+      "bytes": 264754
+    },
+    "server/src/footprints-art/v4/xian/pomegranates.b538f31b667f9a99.png": {
+      "sha256": "b538f31b667f9a9923be7eac3fc6c719ad49921d8a337a98311c296478687a95",
+      "bytes": 446854
+    },
+    "server/src/footprints-art/v4/xian/rabbit-walk.508183373679be3d.png": {
+      "sha256": "508183373679be3d92be49875e6c794b9381baa2b60b99d60cb3c2f53131bcc9",
+      "bytes": 717690
+    },
+    "server/src/footprints-art/v4/xian/rim-bottom.af00a6b353ca3d77.png": {
+      "sha256": "af00a6b353ca3d77d44b0f2c8974b910804e5e9c2daf4b3dc70ee597d85513b0",
+      "bytes": 114665
+    },
+    "server/src/footprints-art/v4/xian/rim-top.d2fc2b50ab4b9572.png": {
+      "sha256": "d2fc2b50ab4b95722bed4592d15488cf1b45b09cbbca798d11690d5006f73430",
+      "bytes": 142063
+    },
+    "server/src/footprints-art/v4/xian/roujiamo.405b29a7b3106fdb.png": {
+      "sha256": "405b29a7b3106fdbcfb69f4e1d61d7136a8b3c17eba64eaedba9b7e687a00292",
+      "bytes": 252363
+    },
+    "server/src/footprints-art/v4/xian/satchel.6ed2310583481d6d.png": {
+      "sha256": "6ed2310583481d6d5aaec12786fc4c683f028adf6e950f012559bf5bdeeac227",
+      "bytes": 543101
+    },
+    "server/src/footprints-art/v4/xian/satchel.815d6d7db36af8ea.png": {
+      "sha256": "815d6d7db36af8ea7603d43320f5d2b0b414924f6f9c92461cc2bbef15a5f58c",
+      "bytes": 585184
+    },
+    "server/src/footprints-art/v4/xian/sleepy-cat.931fc58b4c71d7a9.png": {
+      "sha256": "931fc58b4c71d7a9624973705ecd69c4a3f70e1c491e5fde98489f9fa81cbc4d",
+      "bytes": 317993
+    },
+    "server/src/footprints-art/v4/xian/soup-stove.4a311910593fc1b1.png": {
+      "sha256": "4a311910593fc1b1d23a68e0d69404f735219dedf411ac6d91b66f1d5078f48c",
+      "bytes": 466961
+    },
+    "server/src/footprints-art/v4/xian/spring-onions.5376a7ba231b4b48.png": {
+      "sha256": "5376a7ba231b4b48e80e2072c2f69496167fb7a56600fe731402695974611d6c",
+      "bytes": 233211
+    },
+    "server/src/footprints-art/v4/xian/tang-portrait.c9f4f2da6bc5d6a4.png": {
+      "sha256": "c9f4f2da6bc5d6a40e3cb0a669658b9ce6845ec546efbb3b1e7ec7700b786435",
+      "bytes": 687569
+    },
+    "server/src/footprints-art/v4/xian/twin-lamps.b99a6f869b898d64.png": {
+      "sha256": "b99a6f869b898d642cfd44ed47eb8f1400b5113c412789aca547b5aafeb6c5c6",
+      "bytes": 224864
+    },
+    "server/src/footprints-art/v4/xian/white-dog.0646afcfa3213fed.png": {
+      "sha256": "0646afcfa3213fedc68008ed6d423ae75614473f441774444a7134147f648083",
+      "bytes": 119589
+    },
+    "server/src/footprints-art/v4/xian/window-bench-friends.70daf008007e3fae.png": {
+      "sha256": "70daf008007e3fae101b3b1d906a17c425da1af8b6aa6dc61305351f50ca9c3a",
+      "bytes": 9892
+    },
+    "server/src/footprints-art/v4/xian/window-biang-sign.6f549b341e6a9788.png": {
+      "sha256": "6f549b341e6a9788e7a27d75c4f9edc959d1102a33b38b0c0d07884509bf8932",
+      "bytes": 53976
+    },
+    "server/src/footprints-art/v4/xian/window-blue-bus.2bb4f35415d7736a.png": {
+      "sha256": "2bb4f35415d7736ab4ce759939faff0054e0084cbd6f73113bb481e462ea23f2",
+      "bytes": 6499
+    },
+    "server/src/footprints-art/v4/xian/window-dinner.72c64ce0559f31f6.png": {
+      "sha256": "72c64ce0559f31f618a3d5676b7d16ce1db31bed123233486b904b69add472bf",
+      "bytes": 592298
+    },
+    "server/src/footprints-art/v4/xian/window-drum-noodle-counter.54de2e39d0e46520.png": {
+      "sha256": "54de2e39d0e4652061017e22093258824c2c38ce2ca21c00cca98ef08aa6f43b",
+      "bytes": 2614
+    },
+    "server/src/footprints-art/v4/xian/window-drum-noodle-counter.ee41b1d61a104744.png": {
+      "sha256": "ee41b1d61a104744ad6874169da2e63fd6366838e7627e0d5d48efc7d5d361cc",
+      "bytes": 2636
+    },
+    "server/src/footprints-art/v4/xian/window-drum-tower.a8d7f7cddcd9dd7a.png": {
+      "sha256": "a8d7f7cddcd9dd7a0e563632e4ba78f91c4e47c180ebdad4fc1039c440fd2e26",
+      "bytes": 36377
+    },
+    "server/src/footprints-art/v4/xian/window-evening-walk.518c59b83773e20a.png": {
+      "sha256": "518c59b83773e20ae7b5b429d380b25d2a252304c84a3bf64313ba232f3b087f",
+      "bytes": 42079
+    },
+    "server/src/footprints-art/v4/xian/window-flower-sill.7b6d8975f4937dac.png": {
+      "sha256": "7b6d8975f4937dacb7a30c1855aef44a9a831e058a0e2f0a217b902fbf758e0d",
+      "bytes": 9502
+    },
+    "server/src/footprints-art/v4/xian/window-flower-stall.c507f55bd2525360.png": {
+      "sha256": "c507f55bd2525360d27ec9e03e9171e17590954c1b50d4ad6e0aed008a11258b",
+      "bytes": 12764
+    },
+    "server/src/footprints-art/v4/xian/window-garlic.2dd18ff12cd85418.png": {
+      "sha256": "2dd18ff12cd854184374f097ffd155d33742cb3d97a4e07b3497741a2bac23bc",
+      "bytes": 9365
+    },
+    "server/src/footprints-art/v4/xian/window-green-taxi.c0aa3b4a0a1830f2.png": {
+      "sha256": "c0aa3b4a0a1830f2c0a95f4d488c2b6ffe36849eee1be13ac6d596dc050757f3",
+      "bytes": 4907
+    },
+    "server/src/footprints-art/v4/xian/window-kitchen-shelf.f61aab4c7c3211ed.png": {
+      "sha256": "f61aab4c7c3211edf3bd40ddd2045165a2a45e3414ee4f5cab06c1160677bfa4",
+      "bytes": 14922
+    },
+    "server/src/footprints-art/v4/xian/window-noodle-maker.8e094463f654332b.png": {
+      "sha256": "8e094463f654332b7f32df1d16d758a160e2f9eaf046f2f522fb7d31dcdf0ace",
+      "bytes": 15743
+    },
+    "server/src/footprints-art/v4/xian/window-parked-bikes.ff8576e9cb8fa064.png": {
+      "sha256": "ff8576e9cb8fa064f067b39de6787ac570447f574163f469ec9ba418cf875cca",
+      "bytes": 17310
+    },
+    "server/src/footprints-art/v4/xian/window-rabbit-walk.2e505735b84c2051.png": {
+      "sha256": "2e505735b84c2051c607a9ce519eabe5edea7a0f90d1aa90e102dee918a997d9",
+      "bytes": 22176
+    },
+    "server/src/footprints-art/v4/xian/window-soup-stove.126453b27fe9834a.png": {
+      "sha256": "126453b27fe9834a7cb75b75d9bad0ed451e9ca2c6a05bcf5a7cde1c7f3f39a8",
+      "bytes": 17502
+    },
+    "server/src/footprints-art/v4/xian/window-tang-portrait.21b0d60d1e7ae06e.png": {
+      "sha256": "21b0d60d1e7ae06e544ec69242564ad0b94e73a3eef3da96ff05de3d9271c71f",
+      "bytes": 32324
+    },
+    "server/src/footprints-art/v4/xian/window-twin-lamps.f6b7f1be626466b9.png": {
+      "sha256": "f6b7f1be626466b9f80d6490ba35008f5d0ddb244d850958ccff2f2e68be06fe",
+      "bytes": 917
+    },
+    "server/src/footprints-art/v4/xian/window-window-dinner.d9c72051c99743bd.png": {
+      "sha256": "d9c72051c99743bd1fb3f2c0f1f657bbd48dca8c22e82ed091e3309d7c20fca9",
+      "bytes": 11724
+    },
+    "server/src/footprints-art/v4/xian/window.aaa3b00281f9fbef.jpg": {
+      "sha256": "aaa3b00281f9fbef27d74fd0e7e0a8f90211045e2157b4d6e3a701a666da22e1",
+      "bytes": 58193
+    },
+    "server/src/footprints-cities.js": {
+      "sha256": "f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc",
+      "bytes": 10611
+    },
+    "server/src/footprints-content/catalog.json": {
+      "sha256": "893ddf93db7b20c20bfc423f4f9093db6eaf093a05cbc65977179b86f2286c67",
+      "bytes": 1094
+    },
+    "server/src/footprints-content/xian.json": {
+      "sha256": "645c1c7fc659c8b356057346138fcb6ae89d23a83370097c3e4d002ca5e8e40d",
+      "bytes": 2200
+    },
+    "server/src/footprints-pricing.json": {
+      "sha256": "ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203",
+      "bytes": 227
+    },
+    "server/src/footprints-release.js": {
+      "sha256": "e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94",
+      "bytes": 6479
+    },
+    "server/src/footprints.js": {
+      "sha256": "1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b",
+      "bytes": 18223
+    }
+  },
+  "treeSha256": "153531bd311d29fd8762bf98d6f8f240613aefd0b63e84e3fe53004a4e33c839",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

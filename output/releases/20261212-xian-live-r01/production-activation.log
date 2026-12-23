@@ -1,0 +1,23 @@
+staging-accepted.json: OK
+staging-live.json: OK
+staging-wallet.json: OK
+staging-public-client.json: OK
+staging-funded-client.json: OK
+preswitch-source-verified.json: OK
+cities.json: OK
+d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936  -
+cities.json: OK
+previous-cities.json: OK
+freeze.json: OK
+activate.sh: OK
+staging-live.cjs: OK
+staging-client.cjs: OK
+staging-caption.cjs: OK
+production-readback.cjs: OK
+public-check.cjs: OK
+record.py: OK
+/opt/tcjstory/apps/cocos-zyx/releases/20261212-xian-live-r01/backup-production/d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936.json: OK
+已启用 9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67 /app/data/footprints-content
+9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67 /app/data/footprints-content
+HTTP API 43 / schema 17
+HTTPS production: active revision verified; anonymous request rejected.

@@ -1,0 +1,6 @@
+v20.20.2
+v20.20.2
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2  -
+bec286d712089f441700f32b79c8bf92018cdd246c7b71bf942fa1b479fc2d64  /opt/tcjstory/backups/cocos-zyx-20261217-staging-tasks-02b/staging/image.tar.gz
+/opt/tcjstory/backups/cocos-zyx-20261217-staging-tasks-02b/staging/image.tar.gz: OK
+/dev/vda3        40G   22G   16G  59% /

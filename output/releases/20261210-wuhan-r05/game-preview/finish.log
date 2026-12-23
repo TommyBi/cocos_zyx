@@ -1,0 +1,22 @@
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73 {
+  count: 25,
+  available: [ 'river-barge', 'umbrella-table', 'hillside-tea-table' ],
+  balance: 30
+}
+river-barge {
+  count: 26,
+  available: [ 'umbrella-table', 'hillside-tea-table', 'yangtze-bridge' ],
+  balance: 25
+}
+yangtze-bridge {
+  count: 27,
+  available: [ 'umbrella-table', 'hillside-tea-table', 'father-son-kite' ],
+  balance: 17
+}
+umbrella-table {
+  count: 28,
+  available: [ 'hillside-tea-table', 'father-son-kite' ],
+  balance: 17
+}
+hillside-tea-table { count: 29, available: [ 'father-son-kite' ], balance: 9 }
+father-son-kite { count: 30, available: [], balance: 0 }

@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city xian --manifest-sha256 49ed66333aca93b0767280412889d650159bf06369c76291c315a04a23758116
+
+足迹资源 xian校验通过：50 个文件，13826476 字节

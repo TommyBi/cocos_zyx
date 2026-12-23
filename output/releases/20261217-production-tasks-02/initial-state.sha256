@@ -1,0 +1,4 @@
+fb8b0be02125ddaeb7301613d01a964ea47b609440d62c30a42a4823d62922a4  production-current-release.json
+78b53d286ad20b1764d805be73aac119a1cc85fd8ddf856bff016a68025e599d  staging-current-release.json
+cc6874ebf5e6fb500ed4a6f13291fdbc95dab08aa922e1e63a07d4f3d017e396  server/docker-compose.yml
+c119c548c1ce3494c9f899f720c36b939920f30ce2076f075a7e8aa83b218d92  releases/20261217-production-tasks-01/production-image.override.yml

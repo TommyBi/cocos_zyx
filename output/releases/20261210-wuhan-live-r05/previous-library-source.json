@@ -1,0 +1,516 @@
+{
+  "id": "wuhan",
+  "name": "武汉",
+  "title": "龟山把风筝托起来",
+  "route": "华中",
+  "station": 1,
+  "revision": "20261210-r05",
+  "stage": "review-candidate",
+  "scope": "武汉 E3 候选版，修复桥影、两条货船的水面倒影和客船尾浪，保留 30 处点亮、9 个视频点及 48 处讲解。含江面显隐对照和 Cocos 验收。",
+  "master": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+  "masterSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "annotations": "docs/art-sources/utopia-wuhan-20261209/round-05/elements.json",
+  "ownership": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+  "elementGroups": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan.json",
+  "originals": "city/wuhan/originals/index.json",
+  "stories": "city/wuhan/stories.json",
+  "files": [
+    {
+      "source": "city/wuhan/review/20261210-r05/README.md",
+      "path": "notes/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/A-wuchang-breakfast.png",
+      "path": "design/round-01/A-wuchang-breakfast.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/B-yangtze-ferry.png",
+      "path": "design/round-01/B-yangtze-ferry.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/C-donghu-greenway.png",
+      "path": "design/round-01/C-donghu-greenway.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/D-hankou-rain.png",
+      "path": "design/round-01/D-hankou-rain.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/E-hanyang-kite.png",
+      "path": "design/round-01/E-hanyang-kite.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/README.md",
+      "path": "design/round-01/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/wuhan-five-concepts.jpg",
+      "path": "design/round-01/wuhan-five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/D2-phone.png",
+      "path": "design/round-02/D2-phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/D2-wuhan-after-rain.png",
+      "path": "design/round-02/D2-wuhan-after-rain.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/prompt.md",
+      "path": "design/round-02/prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/D3-phone.png",
+      "path": "design/round-03/D3-phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/D3-wuhan-after-rain.png",
+      "path": "design/round-03/D3-wuhan-after-rain.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/README.md",
+      "path": "design/round-03/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/blue-dress-stride.png",
+      "path": "design/round-03/details/blue-dress-stride.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/father-shoes-step.png",
+      "path": "design/round-03/details/father-shoes-step.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/noodle-shop-walkway.png",
+      "path": "design/round-03/details/noodle-shop-walkway.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/walking-detail.png",
+      "path": "design/round-03/walking-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/D4-wuhan-after-rain.png",
+      "path": "design/round-04/D4-wuhan-after-rain.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/E2-hanyang-family-kite.png",
+      "path": "design/round-04/E2-hanyang-family-kite.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/README.md",
+      "path": "design/round-04/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/details/riverside-friends.png",
+      "path": "design/round-04/details/riverside-friends.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/wuhan-D4-E2.png",
+      "path": "design/round-04/wuhan-D4-E2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+      "path": "design/round-05/E3-hanyang-family-crayfish.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-phone.png",
+      "path": "design/round-05/E3-phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/README.md",
+      "path": "design/round-05/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/annotated-map.png",
+      "path": "design/round-05/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/details/wuhan-crayfish-pot.png",
+      "path": "design/round-05/details/wuhan-crayfish-pot.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/elements.json",
+      "path": "design/round-05/elements.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/index.html",
+      "path": "design/round-05/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/pot-detail.png",
+      "path": "design/round-05/pot-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/README.md",
+      "path": "design/round-05/production/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+      "path": "design/round-05/production/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan.json",
+      "path": "design/round-05/production/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/README.md",
+      "path": "design/round-05/production/progression/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/assemble.cjs",
+      "path": "design/round-05/production/progression/assemble.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/index.html",
+      "path": "design/round-05/production/progression/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/autumn-canopy.png",
+      "path": "design/round-05/production/progression/layers/autumn-canopy.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/base-1.png",
+      "path": "design/round-05/production/progression/layers/base-1.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/base-2.png",
+      "path": "design/round-05/production/progression/layers/base-2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/father-son-kite.png",
+      "path": "design/round-05/production/progression/layers/father-son-kite.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/hill-pavilion.png",
+      "path": "design/round-05/production/progression/layers/hill-pavilion.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/hillside-tea-table.png",
+      "path": "design/round-05/production/progression/layers/hillside-tea-table.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/manifest.json",
+      "path": "design/round-05/production/progression/layers/manifest.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/mother-daughter-puddle.png",
+      "path": "design/round-05/production/progression/layers/mother-daughter-puddle.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/plane-trail.png",
+      "path": "design/round-05/production/progression/layers/plane-trail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/river-barge.png",
+      "path": "design/round-05/production/progression/layers/river-barge.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/river-ferry.png",
+      "path": "design/round-05/production/progression/layers/river-ferry.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/stair-walker.png",
+      "path": "design/round-05/production/progression/layers/stair-walker.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/tea-without-family.png",
+      "path": "design/round-05/production/progression/layers/tea-without-family.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/umbrella-table.png",
+      "path": "design/round-05/production/progression/layers/umbrella-table.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/yangtze-bridge.png",
+      "path": "design/round-05/production/progression/layers/yangtze-bridge.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/layers/yellow-crane-tower.png",
+      "path": "design/round-05/production/progression/layers/yellow-crane-tower.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/manifest.js",
+      "path": "design/round-05/production/progression/manifest.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/pixel-check.json",
+      "path": "design/round-05/production/progression/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/empty-foreground.png",
+      "path": "design/round-05/production/progression/plates/empty-foreground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/mother-daughter-matte.png",
+      "path": "design/round-05/production/progression/plates/mother-daughter-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/upper.png",
+      "path": "design/round-05/production/progression/plates/upper.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/without-family.png",
+      "path": "design/round-05/production/progression/plates/without-family.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/player.js",
+      "path": "design/round-05/production/progression/player.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/preview-check.json",
+      "path": "design/round-05/production/progression/preview-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/export.cjs",
+      "path": "design/round-05/production/runtime/export.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/pixel-check.json",
+      "path": "design/round-05/production/runtime/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/annotations-320.png",
+      "path": "design/round-05/review/annotations-320.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/annotations-390.png",
+      "path": "design/round-05/review/annotations-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/browser-check.json",
+      "path": "design/round-05/review/browser-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/check-layout.cjs",
+      "path": "design/round-05/review/check-layout.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/layout-check.json",
+      "path": "design/round-05/review/layout-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/group-plan.json",
+      "path": "config/group-plan.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/family-first-share.jpg",
+      "path": "notes/family-first-share.jpg"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/family-first.json",
+      "path": "notes/family-first.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/table-first.json",
+      "path": "notes/table-first.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/continuity.json",
+      "path": "notes/continuity.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/source-verified.json",
+      "path": "notes/source-verified.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/cocos/results.json",
+      "path": "notes/cocos/results.json"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/opening-table-first.png",
+      "path": "notes/opening-table-first.png"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/family-first-quote.png",
+      "path": "notes/family-first-quote.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan-12.json",
+      "path": "design/round-05/production/group-plan-12.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/expand.cjs",
+      "path": "design/round-05/production/runtime/expand.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/manifest.js",
+      "path": "design/round-05/production/runtime/manifest.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/original-check.json",
+      "path": "design/round-05/production/runtime/original-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/regions.json",
+      "path": "design/round-05/production/runtime/regions.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/river-quiet.png",
+      "path": "design/round-05/production/progression/plates/river-quiet.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/slope-quiet.png",
+      "path": "design/round-05/production/progression/plates/slope-quiet.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/autumn-canopy.png",
+      "path": "design/round-05/production/runtime/layers/autumn-canopy.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/bank-skyline.png",
+      "path": "design/round-05/production/runtime/layers/bank-skyline.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/base-1.png",
+      "path": "design/round-05/production/runtime/layers/base-1.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/base-2.png",
+      "path": "design/round-05/production/runtime/layers/base-2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/bund-clock.png",
+      "path": "design/round-05/production/runtime/layers/bund-clock.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/bund-houses.png",
+      "path": "design/round-05/production/runtime/layers/bund-houses.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/evening-cloud.png",
+      "path": "design/round-05/production/runtime/layers/evening-cloud.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/father-son-kite.png",
+      "path": "design/round-05/production/runtime/layers/father-son-kite.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/flower-border.png",
+      "path": "design/round-05/production/runtime/layers/flower-border.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/gold-tree.png",
+      "path": "design/round-05/production/runtime/layers/gold-tree.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/grass-leaves.png",
+      "path": "design/round-05/production/runtime/layers/grass-leaves.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/hill-homes.png",
+      "path": "design/round-05/production/runtime/layers/hill-homes.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/hill-pavilion.png",
+      "path": "design/round-05/production/runtime/layers/hill-pavilion.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/hillside-tea-table.png",
+      "path": "design/round-05/production/runtime/layers/hillside-tea-table.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/island-street.png",
+      "path": "design/round-05/production/runtime/layers/island-street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/left-bush.png",
+      "path": "design/round-05/production/runtime/layers/left-bush.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/manifest.json",
+      "path": "design/round-05/production/runtime/layers/manifest.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/mother-daughter-puddle.png",
+      "path": "design/round-05/production/runtime/layers/mother-daughter-puddle.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/plane-trail.png",
+      "path": "design/round-05/production/runtime/layers/plane-trail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/red-roofs.png",
+      "path": "design/round-05/production/runtime/layers/red-roofs.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/river-barge.png",
+      "path": "design/round-05/production/runtime/layers/river-barge.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/river-ferry.png",
+      "path": "design/round-05/production/runtime/layers/river-ferry.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/river-foam.png",
+      "path": "design/round-05/production/runtime/layers/river-foam.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/river-light.png",
+      "path": "design/round-05/production/runtime/layers/river-light.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/slope-homes.png",
+      "path": "design/round-05/production/runtime/layers/slope-homes.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/stair-walker.png",
+      "path": "design/round-05/production/runtime/layers/stair-walker.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/terrace-awning.png",
+      "path": "design/round-05/production/runtime/layers/terrace-awning.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/umbrella-table.png",
+      "path": "design/round-05/production/runtime/layers/umbrella-table.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/west-cloud.png",
+      "path": "design/round-05/production/runtime/layers/west-cloud.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/west-towers.png",
+      "path": "design/round-05/production/runtime/layers/west-towers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/wildflowers.png",
+      "path": "design/round-05/production/runtime/layers/wildflowers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/yangtze-bridge.png",
+      "path": "design/round-05/production/runtime/layers/yangtze-bridge.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers/yellow-crane-tower.png",
+      "path": "design/round-05/production/runtime/layers/yellow-crane-tower.png"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/river-review.html",
+      "path": "notes/river-review.html"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/bridge-comparison.png",
+      "path": "notes/bridge-comparison.png"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/barge-comparison.png",
+      "path": "notes/barge-comparison.png"
+    },
+    {
+      "source": "city/wuhan/review/20261210-r05/ferry-comparison.png",
+      "path": "notes/ferry-comparison.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/river-check.json",
+      "path": "design/round-05/review/river-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/check-river.cjs",
+      "path": "design/round-05/review/check-river.cjs"
+    }
+  ],
+  "layers": "docs/art-sources/utopia-wuhan-20261209/round-05/production/runtime/layers"
+}

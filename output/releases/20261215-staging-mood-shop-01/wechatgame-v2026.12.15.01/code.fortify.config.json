@@ -1,0 +1,8 @@
+{
+  "obfuscation": {
+    "name": "代码混淆",
+    "tasks": [
+      { "level": 1, "files": ["subpackages/home/game.js"] }
+    ]
+  }
+}

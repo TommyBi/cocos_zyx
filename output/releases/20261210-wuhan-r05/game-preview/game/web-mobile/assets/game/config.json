@@ -1,0 +1,158 @@
+{
+    "paths": {
+        "5aYhJC5ZtSuLVxufelcBIY": [
+            "fonts/font-licenses",
+            "cc.TextAsset"
+        ],
+        "59eLR7gjxWhowGDPxo8dP/": [
+            "fonts/zyx_happy_round_ui_bitmap_v1",
+            "cc.BitmapFont"
+        ],
+        "71EH7XgHVXLKOVftBHF3O0": [
+            "fonts/zyx_happy_round_ui_bitmap_v1",
+            "cc.Texture2D"
+        ],
+        "c6jlRfIgdXIa8Yi/Y8CrrT": [
+            "fonts/zyx_happy_round_ui_bitmap_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "64UoSMgRheVrfnr//U2q2Z": [
+            "images/formal/bean_hud_mascot_v1",
+            "cc.Texture2D"
+        ],
+        "f0rh24slhdF6WZfkJ5vk+4": [
+            "images/formal/bean_hud_mascot_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "11uKuWgIJJNKwu6vfHeNo4": [
+            "images/formal/footprint_star",
+            "cc.SpriteFrame",
+            1
+        ],
+        "63I+7StDhNfrDgznOBPqJv": [
+            "images/formal/footprint_star",
+            "cc.Texture2D"
+        ],
+        "224tZNJU5FwqmQljnCl8Lh": [
+            "images/formal/game_room_bg_v3",
+            "cc.SpriteFrame",
+            1
+        ],
+        "2e+8ssbCdCQ6jOdsl9StXa": [
+            "images/formal/game_room_bg_v3",
+            "cc.Texture2D"
+        ],
+        "060yJn+/daI5XaRXCFTwbt": [
+            "images/formal/hud_glyphs_v1",
+            "cc.Texture2D"
+        ],
+        "07KFSpe1tdNYfXhOQnOOys": [
+            "images/formal/hud_glyphs_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "91Y5TvWYRfWLv8cV7wP/MV": [
+            "images/formal/hud_round_v1",
+            "cc.BitmapFont"
+        ],
+        "3dNHhWBK1E6IznrAdPI1S/": [
+            "images/formal/magic_wand_v1",
+            "cc.Texture2D"
+        ],
+        "caXlEkpkdDBanltj299J+p": [
+            "images/formal/magic_wand_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "73BW8JyzRHkJWqIGde7n8H": [
+            "images/formal/relief_hammer_v2",
+            "cc.Texture2D"
+        ],
+        "d76a79BFlE27vw+q+LQoE6": [
+            "images/formal/relief_hammer_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "33tzeOCB5C1Ic6CLVBdQYe": [
+            "images/formal/travel_portrait",
+            "cc.SpriteFrame",
+            1
+        ],
+        "dbNpqL4LJMfZbq1myZoWIH": [
+            "images/formal/travel_portrait",
+            "cc.Texture2D"
+        ],
+        "0e3Pp6jeVItKqqp2q1lDlc": [
+            "sound/sound_break",
+            "cc.AudioClip"
+        ],
+        "67esiztJZBqIWPI1CEdR2D": [
+            "sound/sound_move",
+            "cc.AudioClip"
+        ],
+        "852FhXjfVMp6ow1x43FQSn": [
+            "sound/sound_tool1",
+            "cc.AudioClip"
+        ],
+        "adlRqr6BNCUKLW/R7KqzNZ": [
+            "sound/sound_tool2",
+            "cc.AudioClip"
+        ]
+    },
+    "uuids": [
+        "060yJn+/daI5XaRXCFTwbt",
+        "07KFSpe1tdNYfXhOQnOOys",
+        "0e3Pp6jeVItKqqp2q1lDlc",
+        "11uKuWgIJJNKwu6vfHeNo4",
+        "224tZNJU5FwqmQljnCl8Lh",
+        "2e+8ssbCdCQ6jOdsl9StXa",
+        "33tzeOCB5C1Ic6CLVBdQYe",
+        "3dNHhWBK1E6IznrAdPI1S/",
+        "59eLR7gjxWhowGDPxo8dP/",
+        "5aYhJC5ZtSuLVxufelcBIY",
+        "63I+7StDhNfrDgznOBPqJv",
+        "64UoSMgRheVrfnr//U2q2Z",
+        "67esiztJZBqIWPI1CEdR2D",
+        "71EH7XgHVXLKOVftBHF3O0",
+        "73BW8JyzRHkJWqIGde7n8H",
+        "852FhXjfVMp6ow1x43FQSn",
+        "91Y5TvWYRfWLv8cV7wP/MV",
+        "adlRqr6BNCUKLW/R7KqzNZ",
+        "c6jlRfIgdXIa8Yi/Y8CrrT",
+        "caXlEkpkdDBanltj299J+p",
+        "d76a79BFlE27vw+q+LQoE6",
+        "dbNpqL4LJMfZbq1myZoWIH",
+        "f0rh24slhdF6WZfkJ5vk+4"
+    ],
+    "scenes": {},
+    "redirect": [],
+    "deps": [],
+    "packs": {
+        "08557d0c6": [
+            "060yJn+/daI5XaRXCFTwbt",
+            "2e+8ssbCdCQ6jOdsl9StXa",
+            "3dNHhWBK1E6IznrAdPI1S/",
+            "63I+7StDhNfrDgznOBPqJv",
+            "64UoSMgRheVrfnr//U2q2Z",
+            "71EH7XgHVXLKOVftBHF3O0",
+            "73BW8JyzRHkJWqIGde7n8H",
+            "dbNpqL4LJMfZbq1myZoWIH"
+        ],
+        "088e27562": [
+            "07KFSpe1tdNYfXhOQnOOys",
+            "91Y5TvWYRfWLv8cV7wP/MV"
+        ],
+        "0c2134eba": [
+            "59eLR7gjxWhowGDPxo8dP/",
+            "c6jlRfIgdXIa8Yi/Y8CrrT"
+        ]
+    },
+    "name": "game",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

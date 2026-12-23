@@ -1,0 +1,193 @@
+{
+  "releaseId": "20261217-staging-tasks-02b",
+  "environment": "staging",
+  "deploymentType": "checkin-tasks",
+  "previousReleaseId": "20261217-staging-tasks-01",
+  "service": "tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1",
+  "container": "7d4aaa1cd5b1fd70ed4e8f9788de4cb512d229cdc54ee098ac3373254aafbb80",
+  "image": "sha256:56213e52038f3e0c196b831c32d0454918ef7d2df82d9befea3671eb8471707b",
+  "imageRef": "cocos-zyx-staging:20261217-staging-tasks-02b",
+  "apiVersion": 44,
+  "rulesVersion": 34,
+  "schemaVersion": 20,
+  "runtimeNode": "v20.20.2",
+  "verifiedAt": "2026-12-17T05:08:10.706048+00:00",
+  "cityContentRevision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "cityContentReleaseId": "20261213-hongkong-live-r01",
+  "clientVersion": "2026.12.17.02",
+  "runtimeManifestSha256": "ffcae4e7ac2832db09c4721f286a4232e22a780fa0062c55beaad2a5b1616290",
+  "serverSourceTreeSha256": "4a72bd82c8acb4fa8ca4fc6fc00c3f31e1454f4a8ddd9cacb97e8fef7d94bd68",
+  "testedVersions": [
+    5,
+    15,
+    22,
+    31,
+    34,
+    34,
+    32,
+    33
+  ],
+  "night": {
+    "passed": true,
+    "authentication": true,
+    "gmDisabled": true,
+    "level": 1,
+    "total": 9,
+    "nightRank": true,
+    "malformedActionDenied": true,
+    "unverifiedRewardDenied": true,
+    "confirmationRetry": true,
+    "rewardAppliedOnce": true,
+    "pickAppliedOnce": true,
+    "rankingEntryCreated": false,
+    "video": "server protocol only"
+  },
+  "tasks": {
+    "passed": true,
+    "day": "2026-12-17",
+    "apiVersion": 44,
+    "authenticated": true,
+    "beginner": "beginner-clear-1",
+    "checkin": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "duplicateSafe": true,
+    "notReadyDenied": true,
+    "expiredDenied": true,
+    "daily": [
+      {
+        "id": "daily-score",
+        "target": 3000,
+        "reward": 1
+      },
+      {
+        "id": "daily-collect",
+        "target": 300,
+        "reward": 1
+      },
+      {
+        "id": "daily-clear",
+        "target": 500,
+        "reward": 2
+      },
+      {
+        "id": "daily-bomb",
+        "target": 100,
+        "reward": 2
+      },
+      {
+        "id": "daily-element",
+        "target": 5,
+        "reward": 2
+      },
+      {
+        "id": "daily-night",
+        "target": 5,
+        "reward": 2
+      }
+    ]
+  },
+  "legacyReplay": {
+    "passed": true,
+    "localOnly": true,
+    "source": "read-only copy",
+    "schemaBefore": 20,
+    "schemaAfter": 20,
+    "apiVersion": 44,
+    "originalTables": 25,
+    "originalRowsPreserved": true,
+    "inputPlayers": 147,
+    "inputActiveRounds": 265,
+    "inputCheckpoints": 203,
+    "oldClient": "2026.12.17.01",
+    "optionalEngineChecked": true,
+    "checkpointScore": 180,
+    "resumedScore": 570,
+    "rows": 6,
+    "bombs": 3,
+    "settlementDuplicateSafe": true,
+    "staleSessionRejected": true,
+    "reloaded": true,
+    "firstCheckin": 1,
+    "beginnerClaims": 4,
+    "dailyElementAward": 2,
+    "rewardRetriesSafe": true,
+    "priorReviveOrderPreserved": true,
+    "reviveCardPrice": 5,
+    "inventoryAfter": 2,
+    "freshRoundIdempotent": true
+  },
+  "previousImage": "sha256:a309716e675b94417ebd74b9e3822519449d7eb64a29e487fc98c9a92c341d18",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-20261217-staging-tasks-02b/staging",
+  "productionChanged": false,
+  "intro": {
+    "passed": true,
+    "isolated": true,
+    "results": [
+      {
+        "level": 1,
+        "layers": 2,
+        "total": 9,
+        "beans": 2,
+        "duplicateSafe": true,
+        "ads": 0
+      },
+      {
+        "level": 2,
+        "layers": 3,
+        "total": 18,
+        "beans": 2,
+        "duplicateSafe": true,
+        "ads": 0
+      }
+    ],
+    "thirdLevelPreview": true
+  },
+  "legacyTasks": {
+    "passed": true,
+    "day": "2026-12-17",
+    "apiVersion": 44,
+    "authenticated": true,
+    "beginner": "beginner-clear-1",
+    "checkin": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "duplicateSafe": true,
+    "notReadyDenied": true,
+    "expiredDenied": true,
+    "daily": [
+      {
+        "id": "daily-clear",
+        "target": 500,
+        "reward": 2
+      },
+      {
+        "id": "daily-bomb",
+        "target": 100,
+        "reward": 2
+      },
+      {
+        "id": "daily-element",
+        "target": 5,
+        "reward": 2
+      },
+      {
+        "id": "daily-night",
+        "target": 5,
+        "reward": 2
+      }
+    ]
+  }
+}

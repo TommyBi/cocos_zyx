@@ -1,0 +1,43 @@
+{
+  "version": "2026.12.17.01",
+  "webVersion": "2026.12.17.01",
+  "sha256": "f4bacdc07b10f98cace4ac6b838761be01dbd742c7656475d51b0a606b6e9e94",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "loads": 2,
+      "sha256": "f4bacdc07b10f98cace4ac6b838761be01dbd742c7656475d51b0a606b6e9e94",
+      "via": "beginnerAction",
+      "signed": true,
+      "clears": 2,
+      "settled": true,
+      "claims": [
+        "checkin",
+        "beginner-clear-1"
+      ],
+      "balance": 2,
+      "restored": true,
+      "blocked": 0,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "loads": 2,
+      "sha256": "f4bacdc07b10f98cace4ac6b838761be01dbd742c7656475d51b0a606b6e9e94",
+      "via": "dailyAction_bomb",
+      "signed": true,
+      "clears": 2,
+      "settled": true,
+      "claims": [
+        "checkin",
+        "beginner-clear-1"
+      ],
+      "balance": 2,
+      "restored": true,
+      "blocked": 0,
+      "errors": []
+    }
+  ]
+}

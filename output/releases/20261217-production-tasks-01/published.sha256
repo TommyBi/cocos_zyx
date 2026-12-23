@@ -1,0 +1,4 @@
+production-release-record.json: OK
+ops/publish-pointer.sh: OK
+fb8b0be02125ddaeb7301613d01a964ea47b609440d62c30a42a4823d62922a4  /opt/tcjstory/apps/cocos-zyx/production-current-release.json
+615502657db485e42c827bc6a8522a29c27a5e124c28b2a81d20f5c1c7a0d743  /opt/tcjstory/apps/cocos-zyx/staging-current-release.json

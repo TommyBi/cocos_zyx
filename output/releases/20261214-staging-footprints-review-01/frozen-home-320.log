@@ -1,0 +1,159 @@
+Frozen WeChat home loaded 1
+home {
+  city: undefined,
+  loading: undefined,
+  postcards: [],
+  print: false,
+  new: true,
+  dots: [],
+  region: []
+}
+before {
+  city: 'chongqing',
+  loading: false,
+  postcards: [],
+  print: false,
+  new: false,
+  dots: [
+    '重庆', '成都',
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [
+    '西南',   '华东',
+    '华南',   '华北',
+    '华中',   '西北',
+    '港澳台'
+  ]
+}
+read {
+  city: 'chongqing',
+  loading: false,
+  postcards: [],
+  print: false,
+  new: false,
+  dots: [
+    '成都', '昆明',
+    '贵阳', '上海',
+    '广州', '北京',
+    '武汉', '西安',
+    '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+slide {
+  city: 'chengdu',
+  loading: false,
+  postcards: [],
+  print: true,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+locked {
+  city: 'chengdu',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: false,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+after {
+  city: 'chongqing',
+  loading: false,
+  postcards: [ 'chengdu' ],
+  print: true,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+unlocked {
+  city: 'chengdu',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: false,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+printed {
+  city: 'chengdu',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: true,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+explore {
+  city: 'chengdu',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: false,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+east {
+  city: 'shanghai',
+  loading: false,
+  postcards: [ 'chongqing', 'chengdu' ],
+  print: false,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华南', '华北', '华中', '西北', '港澳台' ]
+}
+Frozen WeChat home loaded 2
+reopen {
+  city: 'chengdu',
+  loading: false,
+  postcards: [],
+  print: false,
+  new: false,
+  dots: [
+    '昆明', '贵阳',
+    '广州', '北京',
+    '武汉', '西安',
+    '香港'
+  ],
+  region: [ '华南', '华北', '华中', '西北', '港澳台' ]
+}
+art+city requests 36

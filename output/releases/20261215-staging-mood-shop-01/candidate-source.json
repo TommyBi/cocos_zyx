@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-15T12:16:20.125418+00:00",
+  "includes": [
+    "image",
+    "previous.sha256",
+    "runtime.sha256"
+  ],
+  "files": {
+    "image/Dockerfile": {
+      "sha256": "bb66c651c182f748bca2b4d1f41616b808b6b927549150153298f8af200527ac",
+      "bytes": 70
+    },
+    "image/src/index.js": {
+      "sha256": "0a3f08c5886cfb7368a708ee6fa44b11dd637d0ba88dc62f54e5418fc486f839",
+      "bytes": 55467
+    },
+    "image/src/nightActivity.js": {
+      "sha256": "97c3a15b17840bb3c9b40ff7d22d9c591964d9994bc2ae06339d60bf3ccd2512",
+      "bytes": 9294
+    },
+    "image/src/nightGuard.js": {
+      "sha256": "66bbed935fbb4fdf7e762d99c2f3a8d250bbbdd59a006825a00dd81d2bd8f2bf",
+      "bytes": 3630
+    },
+    "image/src/nightLeaderboard.js": {
+      "sha256": "67c30ae355fc19591e36fe27d5836ad740dcd979f051077c107366108c21b197",
+      "bytes": 2035
+    },
+    "image/src/nightLevels.js": {
+      "sha256": "0ceffafde6d8dc8fa23a9124f7d4bdcf2c859e8023d1651c00e4058cab37a19b",
+      "bytes": 14667
+    },
+    "image/src/nightPuzzle.js": {
+      "sha256": "f2afacb1ae34fd2d35e716c35c99ed8f324ccefcda2a03664ccce827c2b676ce",
+      "bytes": 6023
+    },
+    "image/src/nightShapes.js": {
+      "sha256": "d1993273fc759d61ea7662d2ac04ea84ada78f68c551f6acb95bd1c4f12d3507",
+      "bytes": 13399
+    },
+    "image/src/rewardSecurity.js": {
+      "sha256": "ff0d3e62dc242a7bec0555288ff947e2e48584f3ad4629226b67890447055f11",
+      "bytes": 12161
+    },
+    "image/src/riskControl.js": {
+      "sha256": "f19a565ce30aabad53ce9468d0072fab6ca24a23a8599005b21a1dcb4280991f",
+      "bytes": 9239
+    },
+    "image/src/schema.js": {
+      "sha256": "338753aa546e7d97e5b860eeb5802853588e09c96862600d17fa97f2d596df96",
+      "bytes": 15671
+    },
+    "previous.sha256": {
+      "sha256": "9b5f02ef32c6289f04f50f7f49346ea4c3474494c38dcad2aaef3b9af7060786",
+      "bytes": 35506
+    },
+    "runtime.sha256": {
+      "sha256": "1ac4ff4ed3c494fe785d9386192a9af013f96b0662cd9d66ab6d6594dd14e94b",
+      "bytes": 36022
+    }
+  },
+  "treeSha256": "7d863dd63529a56090f3f7d37ef02b06884c49d6782b53fc1ab22bc19b23ab51",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

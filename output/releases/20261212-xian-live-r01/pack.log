@@ -1,0 +1,5 @@
+
+> footprints:content
+> node server/src/footprints-release.js pack /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261212-xian-live-r01/workspace-catalog.json
+
+302d19bb2cb6e81c57d5383de8bdb7d6a90b793b1dbb262ee1737137901568ae /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261212-xian-live-r01/workspace-catalog.json

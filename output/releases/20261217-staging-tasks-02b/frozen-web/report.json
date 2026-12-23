@@ -1,0 +1,111 @@
+{
+  "version": "2026.12.17.02",
+  "webVersion": "2026.12.17.02",
+  "sha256": "5ac3fd9bef9358dc60b316ad872b855fbad92cef486e6d4d638be0f64db1467e",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "loads": 2,
+      "sha256": "5ac3fd9bef9358dc60b316ad872b855fbad92cef486e6d4d638be0f64db1467e",
+      "via": "beginnerAction",
+      "target": "checkinDay7",
+      "dailyCount": 6,
+      "badges": [
+        [
+          0,
+          0,
+          "×1"
+        ],
+        [
+          0,
+          0,
+          "×1"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ]
+      ],
+      "signed": true,
+      "clears": 2,
+      "settled": true,
+      "claims": [
+        "checkin",
+        "beginner-clear-1"
+      ],
+      "balance": 2,
+      "restored": true,
+      "blocked": 0,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "loads": 2,
+      "sha256": "5ac3fd9bef9358dc60b316ad872b855fbad92cef486e6d4d638be0f64db1467e",
+      "via": "dailyAction_bomb",
+      "target": "checkinAction",
+      "dailyCount": 6,
+      "badges": [
+        [
+          0,
+          0,
+          "×1"
+        ],
+        [
+          0,
+          0,
+          "×1"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ],
+        [
+          0,
+          0,
+          "×2"
+        ]
+      ],
+      "signed": true,
+      "clears": 2,
+      "settled": true,
+      "claims": [
+        "checkin",
+        "beginner-clear-1"
+      ],
+      "balance": 2,
+      "restored": true,
+      "blocked": 0,
+      "errors": []
+    }
+  ]
+}

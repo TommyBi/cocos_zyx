@@ -1,0 +1,22 @@
+name: tcjstory-cocos-zyx-wuhan-qa
+services:
+  wuhan_qa:
+    image: cocos-zyx-staging:20261210-shanghai-live-r05
+    pull_policy: never
+    network_mode: bridge
+    read_only: true
+    tmpfs:
+      - /app/data:size=48m
+      - /tmp:size=12m
+    volumes:
+      - ./qa/content:/qa-content:ro
+    environment:
+      NODE_ENV: development
+      ENABLE_GM_ROUTES: '1'
+      FOOTPRINTS_CDN: '1'
+      FOOTPRINTS_CONTENT_DIR: /qa-content
+      DB_PATH: /app/data/wuhan-qa.sqlite
+      DIFFICULTY_PROFILE_V33_PATH: /app/review-config/difficulty-v33.json
+    ports:
+      - '127.0.0.1::8080'
+    mem_limit: 192m

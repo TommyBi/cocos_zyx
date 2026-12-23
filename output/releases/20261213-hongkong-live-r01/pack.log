@@ -1,0 +1,5 @@
+
+> footprints:content
+> node server/src/footprints-release.js pack output/releases/20261213-hongkong-live-r01/workspace-catalog.json
+
+415b4b5d6b9d4b101aee00a02153c5ae16847675d468073fd6ac314aa2638123 /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261213-hongkong-live-r01/workspace-catalog.json

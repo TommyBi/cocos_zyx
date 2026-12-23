@@ -1,0 +1,102 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city hongkong --manifest-sha256 50d3537742c271d63125d2f87473df6faf4ea96c724b0152eb80137a655d0317
+
+uploaded cocos-zyx/footprints/v4/hongkong/window.dd5f8865cf22ff5a.jpg
+uploaded cocos-zyx/footprints/v4/hongkong/glass.587d2e0267348676.jpg
+uploaded cocos-zyx/footprints/v4/hongkong/base-1.1b80f9d5027aed52.jpg
+uploaded cocos-zyx/footprints/v4/hongkong/rim-top.5d2416cf8568575e.png
+uploaded cocos-zyx/footprints/v4/hongkong/base-2.4865a1d138afa2f4.jpg
+uploaded cocos-zyx/footprints/v4/hongkong/rim-bottom.9e6e8c67770b11ec.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-crossing-ferry.64987534292e9e7e.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-crossing-ferry.229b4195e0b0f457.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-deck-lamp.918d410620df2446.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-pineapple-bun.9eed004e91b2966f.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-bank-of-china.6bae302af2f68ce0.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-bank-of-china.70fedfc161d844ad.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-cabin-pair.893dfde81504eb6f.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-cabin-pair.20e988cfb6928481.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-tug.850d823505397dd1.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-tug.730f357fce5ed803.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-life-ring.d1d415030cd493c8.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-life-ring.532e5738867ac47e.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-wheel.d2c2fa6c1a424f65.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-wheel.1b6ec5d322cda10f.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-hinged-window.302680bbacceccdb.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-hinged-window.e7fa0c06b3acd447.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-piers.55932e38754186af.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-piers.a768b998d6c34efc.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-reader.99d5636510e13876.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-reader.afc17b11093c111f.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-shore-bus.2fda238784de3d92.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-shore-bus.aa8659a6ae536895.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-two-ifc.4ad2db4f54c40cd6.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-two-ifc.ad96b486a99718b8.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-crew.2084f832075db0de.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-crew.054ac815b74221f7.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-launch.3d2ece81eef09056.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-launch.e5109f7c7f5e99ed.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-hsbc.123295146c82364f.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-hsbc.c77d281a25028226.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-commuter.02b5ddac371007e7.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-commuter.439820837d8e78b1.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-kites.f2f8c5339262b2c8.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-kites.73f6bf4bd4ab1ee5.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-convention-centre.28da41ff23d97bb2.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-convention-centre.eba97965ac86320f.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-liner.25a14b32b41692f0.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-liner.fd473059d45cc9ca.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-bell.e860bd8aad608e48.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-bell.8878879a8f3e1d1d.png
+uploaded cocos-zyx/footprints/v4/hongkong/star-ferry-photographer.9a1d184ee09d7640.png
+uploaded cocos-zyx/footprints/v4/hongkong/window-star-ferry-photographer.493e0f9fa33d9695.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window.dd5f8865cf22ff5a.jpg (54038 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/glass.587d2e0267348676.jpg (5928 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/base-1.1b80f9d5027aed52.jpg (171991 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/rim-top.5d2416cf8568575e.png (63667 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/base-2.4865a1d138afa2f4.jpg (200096 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/rim-bottom.9e6e8c67770b11ec.png (71241 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-crossing-ferry.64987534292e9e7e.png (123326 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-crossing-ferry.229b4195e0b0f457.png (37239 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-deck-lamp.918d410620df2446.png (35072 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-pineapple-bun.9eed004e91b2966f.png (78461 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-bank-of-china.6bae302af2f68ce0.png (52042 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-bank-of-china.70fedfc161d844ad.png (15757 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-cabin-pair.893dfde81504eb6f.png (16737 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-cabin-pair.20e988cfb6928481.png (5436 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-tug.850d823505397dd1.png (15785 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-tug.730f357fce5ed803.png (6247 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-life-ring.d1d415030cd493c8.png (96300 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-life-ring.532e5738867ac47e.png (297 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-wheel.d2c2fa6c1a424f65.png (20625 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-wheel.1b6ec5d322cda10f.png (6885 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-hinged-window.302680bbacceccdb.png (31238 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-hinged-window.e7fa0c06b3acd447.png (10718 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-piers.55932e38754186af.png (35311 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-piers.a768b998d6c34efc.png (12186 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-reader.99d5636510e13876.png (72435 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-reader.afc17b11093c111f.png (19229 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-shore-bus.2fda238784de3d92.png (12156 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-shore-bus.aa8659a6ae536895.png (5121 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-two-ifc.4ad2db4f54c40cd6.png (40576 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-two-ifc.ad96b486a99718b8.png (12376 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-crew.2084f832075db0de.png (210016 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-crew.054ac815b74221f7.png (37764 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-launch.3d2ece81eef09056.png (4609 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-launch.e5109f7c7f5e99ed.png (2330 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-hsbc.123295146c82364f.png (45345 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-hsbc.c77d281a25028226.png (13687 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-commuter.02b5ddac371007e7.png (99458 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-commuter.439820837d8e78b1.png (16247 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-kites.f2f8c5339262b2c8.png (6417 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-kites.73f6bf4bd4ab1ee5.png (837 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-convention-centre.28da41ff23d97bb2.png (48854 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-convention-centre.eba97965ac86320f.png (15652 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-liner.25a14b32b41692f0.png (13874 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-liner.fd473059d45cc9ca.png (5270 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-bell.e860bd8aad608e48.png (40266 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-bell.8878879a8f3e1d1d.png (3751 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/star-ferry-photographer.9a1d184ee09d7640.png (871476 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/hongkong/window-star-ferry-photographer.493e0f9fa33d9695.png (41491 bytes, WeChat Referer)
+完成：48 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/hongkong/
+旧文件未删除。

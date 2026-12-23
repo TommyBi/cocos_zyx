@@ -1,0 +1,101 @@
+{
+  "integrity": "ok",
+  "schemaVersion": 18,
+  "counts": {
+    "footprint_chongqing_refunds": [
+      0,
+      0
+    ],
+    "footprint_city_passes": [
+      362,
+      362
+    ],
+    "footprint_journeys": [
+      8,
+      8
+    ],
+    "footprint_legacy_benefits": [
+      5,
+      5
+    ],
+    "footprint_policy_migrations": [
+      2,
+      2
+    ],
+    "footprint_stars": [
+      53,
+      53
+    ],
+    "footprint_ticket_refunds": [
+      0,
+      0
+    ],
+    "footprint_unlocks": [
+      53,
+      53
+    ],
+    "game_rounds": [
+      1580,
+      1580
+    ],
+    "players": [
+      362,
+      362
+    ],
+    "release_resets": [
+      2,
+      2
+    ],
+    "reward_intents": [
+      465,
+      465
+    ],
+    "risk_admin_events": [
+      0,
+      0
+    ],
+    "risk_events": [
+      58,
+      58
+    ],
+    "risk_reviews": [
+      0,
+      0
+    ],
+    "round_checkpoints": [
+      1029,
+      1029
+    ],
+    "round_settlements": [
+      1403,
+      1403
+    ],
+    "sqlite_sequence": [
+      2,
+      2
+    ],
+    "stamina_share_claims": [
+      8,
+      8
+    ],
+    "tool_inventory_refunds": [
+      154,
+      154
+    ],
+    "tool_transactions": [
+      186,
+      186
+    ]
+  },
+  "priorRowsChanged": {},
+  "active": [
+    167,
+    167
+  ],
+  "activeAndCheckpointsPreservedOrSettled": true,
+  "previousTables": 21,
+  "newTables": [
+    "night_rounds",
+    "night_wins"
+  ]
+}

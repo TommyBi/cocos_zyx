@@ -1,0 +1,18 @@
+acceptance.sha256
+candidate
+candidate-source.json
+candidate.sha256
+evidence
+ops
+ops.sha256
+production-image.override.yml
+production-readback.cjs
+production-release-record.json
+qa
+record.py
+record.sha256
+staging-accepted.json
+staging-image.override.yml
+staging-release-record.json
+7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6  ./candidate/cities.json
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  ./candidate/image/footprints-cities.js

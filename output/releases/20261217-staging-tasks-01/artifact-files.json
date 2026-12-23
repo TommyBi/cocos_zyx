@@ -1,0 +1,698 @@
+{
+  "adapter-min.js": {
+    "sha256": "44c0e1c1311cb51262a8e3d714b3ab5b6c901cad7461ebcff69ce3bc91ccf5bc",
+    "bytes": 106418
+  },
+  "assets/game/config.fb780.json": {
+    "sha256": "9441ddf0e8a58f38d2a602c39730742422e07b5e77d2a2736107dd3e283378a0",
+    "bytes": 2135
+  },
+  "assets/game/import/06/06d32267-fbf7-5a23-95da-4570854f06ed.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/07/072854a9-7b5b-5d35-87d7-84e42738ecac.1c616.json": {
+    "sha256": "e8d92b5dbda9ef3a72f4fdaafe5ab86857ed88c8b6be40902e9548c02772ff54",
+    "bytes": 200
+  },
+  "assets/game/import/0e/0edcfa7a-8de5-48b4-aaaa-a76ab594395c.183ba.json": {
+    "sha256": "8de2ab5fba30b1557ef40f8806e57678696c6f76f57be58ba54803f0d4a1690d",
+    "bytes": 125
+  },
+  "assets/game/import/11/11b8ab96-8082-4934-ac2e-eaf7c778da38.7a6ff.json": {
+    "sha256": "4972c838d56fd3d6d8ea90ab28ff54298a43146e965af1895241f588d5c20169",
+    "bytes": 195
+  },
+  "assets/game/import/22/22e2d64d-254e-45c2-a990-9639c297c2e1.72e8c.json": {
+    "sha256": "5d5a7fac9c9efb0af0c0d793f5d0d7edde9a9477ee2248c619efb9ddb0bbba77",
+    "bytes": 200
+  },
+  "assets/game/import/2e/2efbcb2c-6c27-4243-a8ce-76c97d4ad5da.4b7e7.json": {
+    "sha256": "570875660023b6a30e927f6fc8a024f5ce329552de5d5ce11c2ae2a3c231bf95",
+    "bytes": 78
+  },
+  "assets/game/import/33/33b7378e-081e-42d4-873a-08b54175061e.4fb1c.json": {
+    "sha256": "48480332d06ef0239a79ac415891ed68c16ce80554afddcd21e9e4f00932894d",
+    "bytes": 200
+  },
+  "assets/game/import/3d/3d347856-04ad-44e8-8ce7-ac074f2354bf.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/59/5978b47b-823c-5686-8c06-0cfc68f1d3ff.6d35c.json": {
+    "sha256": "b9ae620fe9e815c2334fbf032bbca0bb713d9b8a0d431a8617582e0f3ee22e96",
+    "bytes": 61117
+  },
+  "assets/game/import/5a/5a621242-e59b-52b8-b571-b9f7a5701218.8fa0b.json": {
+    "sha256": "e98d491adda73e8d8f2c7e6efdd246b11ddd2c862b45a2714018c394f11a992f",
+    "bytes": 9069
+  },
+  "assets/game/import/63/6323eed2-b438-4d7e-b0e0-ce73813ea26f.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/64/6452848c-8118-5e56-b7e7-afffd4daad99.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/67/677ac8b3-b496-41a8-858f-235084751d83.c4231.json": {
+    "sha256": "7316447360feee0938d2be44608bd9203f8b1cd0c0be91374f017f2c5dc5c4eb",
+    "bytes": 124
+  },
+  "assets/game/import/71/71107ed7-8075-572c-a395-7ed0471773b4.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/73/73056f09-cb34-4790-95aa-20675eee7f07.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/85/85d85857-8df5-4ca7-aa30-d71e371504a7.9681a.json": {
+    "sha256": "7fc64038469e10f8dff559ee5bda6c2e131890b56cfea6ae5269fbc9e33d86aa",
+    "bytes": 125
+  },
+  "assets/game/import/91/916394ef-5984-5f58-bbfc-715ef03ff315.ce3a3.json": {
+    "sha256": "1c51ad68f294f3e872ef11ad1f20d6f2d734f1f13970b4375f9165b6c430a4f1",
+    "bytes": 3782
+  },
+  "assets/game/import/ad/ad951aab-e813-4250-a2d6-fd1ecaab3359.c03d4.json": {
+    "sha256": "a5e74c1addd94a35fda67c6d8648b1958cce10634ffb2290ddfda9834a268980",
+    "bytes": 124
+  },
+  "assets/game/import/c6/c68e545f-2207-5721-af18-8bf63c0abad3.b99f7.json": {
+    "sha256": "37c03350422a0181c00d112e7b7486101842c704505b16e4d6f5575fd8198ae1",
+    "bytes": 217
+  },
+  "assets/game/import/ca/ca5e5124-a647-4305-a9e5-b63dbdf49fa9.a94ac.json": {
+    "sha256": "8072e31e3cef6fbf0f3f6de9815b9456f865eb98335ea75729c3de47afda6fe2",
+    "bytes": 198
+  },
+  "assets/game/import/d7/d7e9aefd-0459-44db-bbf0-faaf8b42813a.17612.json": {
+    "sha256": "921dc75b12dc67ff11248ec1662f55db4096bb16790c8c4e36141dfc668b6bf6",
+    "bytes": 203
+  },
+  "assets/game/import/db/db369a8b-e0b2-4c7d-96ea-d66c99a16207.91de0.json": {
+    "sha256": "a6724345199f5ccfe3976679cb518a208dec3449b8d88b57ff8e4a6194fec881",
+    "bytes": 78
+  },
+  "assets/game/import/f0/f0ae1db8-b258-5d17-a599-7e4279be4fb8.7be59.json": {
+    "sha256": "3b73f713981355558d70ccf920708f8e7df974ea0e545385da8f0a733ad2acfb",
+    "bytes": 203
+  },
+  "assets/game/index.js": {
+    "sha256": "91e9970eba5f76af1a8585527b6e80352978ac231908ea9e6ec3e139e8f326a5",
+    "bytes": 463
+  },
+  "assets/game/native/06/06d32267-fbf7-5a23-95da-4570854f06ed.27ec9.png": {
+    "sha256": "e78b532d304e87ab1d47f9f6364105bab5e1acca2abaa8534a0ae25293f7aed8",
+    "bytes": 34151
+  },
+  "assets/game/native/0e/0edcfa7a-8de5-48b4-aaaa-a76ab594395c.5e7d5.mp3": {
+    "sha256": "70093f1c94b8f5596c2cac6103ab75c8995bc13f40ee42e3b4cdc6fddd3ba252",
+    "bytes": 10079
+  },
+  "assets/game/native/2e/2efbcb2c-6c27-4243-a8ce-76c97d4ad5da.54533.jpg": {
+    "sha256": "07da9271614aebb72fce538a62c39d0696127c489a81e1a5cf5b03d3b67b81da",
+    "bytes": 53756
+  },
+  "assets/game/native/3d/3d347856-04ad-44e8-8ce7-ac074f2354bf.1a344.png": {
+    "sha256": "23eb7a11f78f7d0f06d978822554b42914e56f6d6e06987df09d58f79908850a",
+    "bytes": 61698
+  },
+  "assets/game/native/63/6323eed2-b438-4d7e-b0e0-ce73813ea26f.34011.png": {
+    "sha256": "e4def5799ce358ba9d93a361c511a4203869f0349cd5fe045ee0c8c445be51ff",
+    "bytes": 13861
+  },
+  "assets/game/native/64/6452848c-8118-5e56-b7e7-afffd4daad99.dce65.png": {
+    "sha256": "20f857f81028b5b944e830db06415d778b608d5dae925a24e78ce5f2accde3c8",
+    "bytes": 43446
+  },
+  "assets/game/native/67/677ac8b3-b496-41a8-858f-235084751d83.a4df7.mp3": {
+    "sha256": "1e5d76248bebb1a890df88b06b62f28cba1bd9502cf8b1f1f01ddbf8a0a12c11",
+    "bytes": 5785
+  },
+  "assets/game/native/71/71107ed7-8075-572c-a395-7ed0471773b4.76f90.png": {
+    "sha256": "a1e038da0f36b5c5434dd9ebf21de5f3a8e53f0f641f4f663a49c280c56878cd",
+    "bytes": 284269
+  },
+  "assets/game/native/73/73056f09-cb34-4790-95aa-20675eee7f07.656f6.png": {
+    "sha256": "508f9e8620452a3e445bf5826c56261d89735a000e9793fe757da05cbeeba6d9",
+    "bytes": 70522
+  },
+  "assets/game/native/85/85d85857-8df5-4ca7-aa30-d71e371504a7.609eb.mp3": {
+    "sha256": "1b5f046a53cb57313b8bb2281d4659fc8e27ecfe86bfbd5d30132280cff18b22",
+    "bytes": 8920
+  },
+  "assets/game/native/ad/ad951aab-e813-4250-a2d6-fd1ecaab3359.1e306.mp3": {
+    "sha256": "4f69ce91c513a89a53ebd9ca0434b9472cfe3c8b260ba06b09028a8ea3fdc2c7",
+    "bytes": 41086
+  },
+  "assets/game/native/db/db369a8b-e0b2-4c7d-96ea-d66c99a16207.fc31d.png": {
+    "sha256": "2dd62afebaa2ac967598f4ab01a0c0170305d390c668557d79190e2462cd9eaf",
+    "bytes": 12851
+  },
+  "assets/internal/config.e6604.json": {
+    "sha256": "86dfb3c26162158dff4bb0848254151631b88ef0ad94b6e737f7435cb148f04c",
+    "bytes": 1433
+  },
+  "assets/internal/import/09/0967b326a.1f618.json": {
+    "sha256": "b89124ed6ab4421c3e644b4c2f106119d00f287ef4c1e895a510b1c6ea446cd7",
+    "bytes": 57712
+  },
+  "assets/internal/index.js": {
+    "sha256": "91e9970eba5f76af1a8585527b6e80352978ac231908ea9e6ec3e139e8f326a5",
+    "bytes": 463
+  },
+  "assets/internal/native/02/0275e94c-56a7-410f-bd1a-fc7483f7d14a.cea68.png": {
+    "sha256": "83c9b8ce1937570a40bcedde29457a4ab7865ca1db23a46d2d68e6b1949f3c28",
+    "bytes": 82
+  },
+  "assets/main/config.14ace.json": {
+    "sha256": "18c6b5d956cfa7fd20ccd5f5f7934413243a33cba9dd408a55f61c9aef9aa590",
+    "bytes": 286
+  },
+  "assets/main/import/68/6864309e-a883-4fbb-af0b-296d2279eef3.ffd1f.json": {
+    "sha256": "05272a8b2464d74fb0477e6b1ed5591d4938b5b4ab44503b3382c1e926e41ce2",
+    "bytes": 860
+  },
+  "assets/main/index.js": {
+    "sha256": "6eea51e60b259f5bbdccbad82d89bc77e6c33d5d18e04bfc03b012dbf9f7b431",
+    "bytes": 442147
+  },
+  "ccRequire.js": {
+    "sha256": "e10e10796aeb9fcf76100257bfb55dfc8cbe0b52bc266180955792f691d76c29",
+    "bytes": 622
+  },
+  "cocos/cocos2d-js-min.js": {
+    "sha256": "c3ebdcf98ab119fd90b28bf3bb985e5b4ba9ff028aa97f2ba3db96d8b6acd092",
+    "bytes": 1508295
+  },
+  "code.fortify.config.json": {
+    "sha256": "9cbb8d5de5ce80112aabc33b3f2659d6c487ca5ee6ac5a21ed23ffae45c6fae3",
+    "bytes": 136
+  },
+  "game.js": {
+    "sha256": "a3bcd243e64180a95c8ac7b3a4ad663ce468e50a4b5879bccdf764921af87bec",
+    "bytes": 483
+  },
+  "game.json": {
+    "sha256": "6cd86eb7ad19e682820f86564a3c86c62cc1fef6f79d316d507ba6156c2d7b42",
+    "bytes": 269
+  },
+  "main.js": {
+    "sha256": "6d178a72f50789a5ef48ffe402ff9ebbfba37dc8b2ada7e4e1c915693985376e",
+    "bytes": 1295
+  },
+  "openDataContext/footprint_star.png": {
+    "sha256": "65c4e8b20dbc5c22f93f274d98d2d008e9e1b7936a596ef8f06f9206b3354d36",
+    "bytes": 14109
+  },
+  "openDataContext/index.js": {
+    "sha256": "8b757dfcc391b48a9b543a85bbc7c952fece697a96f6635b1593b0cb375a642e",
+    "bytes": 6739
+  },
+  "openDataContext/ranking.js": {
+    "sha256": "4a9b7da83b69c69422dc8e65fca6b3e0efc7db202ee527ccd2d354b397c69ee1",
+    "bytes": 1535
+  },
+  "openDataContext/travel_portrait.png": {
+    "sha256": "2dd62afebaa2ac967598f4ab01a0c0170305d390c668557d79190e2462cd9eaf",
+    "bytes": 12851
+  },
+  "project.config.json": {
+    "sha256": "b5e2c5fd5450a4bd4a883452b67a28b06261d1b74dfdd3731fbccc77a7e8a636",
+    "bytes": 573
+  },
+  "src/assets/plugin/RenderQuality.js": {
+    "sha256": "d6d2ed82a3aafec398e845dcb3f8ac6f30dcd7a638b055e03d6000c93f0c4737",
+    "bytes": 71
+  },
+  "src/scripts/music/index.js": {
+    "sha256": "91e9970eba5f76af1a8585527b6e80352978ac231908ea9e6ec3e139e8f326a5",
+    "bytes": 463
+  },
+  "src/settings.js": {
+    "sha256": "0bc77319485f86ae10c30c5fec16fbd7168572e022d6b6563ceb1fd3568ae99f",
+    "bytes": 474
+  },
+  "subpackages/effects/config.7feac.json": {
+    "sha256": "30195f0f32d5702d2e25791b5e75847e48621ae7825637e4011733834f04bfef",
+    "bytes": 2203
+  },
+  "subpackages/effects/game.js": {
+    "sha256": "91e9970eba5f76af1a8585527b6e80352978ac231908ea9e6ec3e139e8f326a5",
+    "bytes": 463
+  },
+  "subpackages/effects/import/08/08f57e03-da75-4e84-ad94-32b28314c28b.0c45d.json": {
+    "sha256": "dcbd0f1706cedf168518679f17c2e4d91e7842797b24e7b47e0a07cc10897351",
+    "bytes": 127
+  },
+  "subpackages/effects/import/0c/0c04547a8.8a04d.json": {
+    "sha256": "0d819bf5d43cb6a1643b7310498ad066c1380edc4b7da37399750e600e7ea0ab",
+    "bytes": 242
+  },
+  "subpackages/effects/import/14/14b16954-df6e-4e00-a6b2-0b0504a08a04.e15f2.json": {
+    "sha256": "adcd0b91888bc0d5252295c9afd8d4bdc704dcd71b366af9a0ec9244e7043869",
+    "bytes": 121
+  },
+  "subpackages/effects/import/23/234186ae-cfdc-4b15-897b-e2718beb79a7.81f8e.json": {
+    "sha256": "48ac06f00fe96dff05bb7be176b45f2a0a1b732fac433cb7565ab74356be13cb",
+    "bytes": 126
+  },
+  "subpackages/effects/import/53/538900bb-5712-47d8-9898-3834d02be178.70d6d.json": {
+    "sha256": "9a5c3bab686f3ebe05b401c37f0840c6d0bf33ed90fcacc20c32da7944f76d01",
+    "bytes": 128
+  },
+  "subpackages/effects/import/5d/5dd9849d-fe95-44f5-9a5d-ac60a1aa1666.dbb41.json": {
+    "sha256": "23ffd043c67f93fd8756d3a0ee3903a00b4674441a8ce6af7d1eb0ea2a510f13",
+    "bytes": 201
+  },
+  "subpackages/effects/import/64/64af7770-d869-4474-8d26-58fbe40c3fd2.4fe8b.json": {
+    "sha256": "2afcba2e532bdee21e125344f98d04eee540a2ea077c74cdf73ac61b4322bb8c",
+    "bytes": 199
+  },
+  "subpackages/effects/import/76/76b39802-1ddf-4ea1-a68d-27ea74d91453.3ab0d.json": {
+    "sha256": "ded718748c3dd81d3faace5b7f182ebc348e544cd21e77b650c560aebaa964e5",
+    "bytes": 95
+  },
+  "subpackages/effects/import/7e/7e5a27cc-7dc7-4814-8b73-1e713382a5e4.fb0c0.json": {
+    "sha256": "98184b15c203ba1b07f17670f6ec24f4ce6f15d26d6d9f6cd36893c705ba9db1",
+    "bytes": 124
+  },
+  "subpackages/effects/import/80/80dc8926-1305-4fbc-8d84-e59b1603d395.f5e34.json": {
+    "sha256": "573e3d5255eee1ee4c043d195a2cd31c0555d2901fa0d9ebd993c70ff67421bf",
+    "bytes": 126
+  },
+  "subpackages/effects/import/88/88116968-f5bf-4228-a01c-6621951871cf.37883.json": {
+    "sha256": "0f688939299448082d429c5fd34469dd4b9141e2eef9b091d717975519d08d44",
+    "bytes": 197
+  },
+  "subpackages/effects/import/89/8999487d-2729-4ae8-855d-06c015108620.c73bb.json": {
+    "sha256": "8b66c573b3b4b27870a03562a98b41c1746df4991def687b736ebc844f38fd9f",
+    "bytes": 198
+  },
+  "subpackages/effects/import/9b/9bed914a-d6a9-45a6-99a7-e44a0bdf395c.20b83.json": {
+    "sha256": "f19e1b02b0cadc75aa8dd8d050968963fd556dde755b03a0257edba7356768bb",
+    "bytes": 41565
+  },
+  "subpackages/effects/import/9c/9c4ceeb4-0adf-4d47-9790-b016ad513399.f1757.json": {
+    "sha256": "798ace98dffde5f80e4d6ec1818da4a9062a483fe905faec72e015dd25bbda07",
+    "bytes": 130
+  },
+  "subpackages/effects/import/b5/b55f9091-4037-43f3-908b-27968a1a466d.6e467.json": {
+    "sha256": "6c61c600b5446259533d7a4e036430832a0ab37307318eb944019a65a4a95888",
+    "bytes": 128
+  },
+  "subpackages/effects/import/bc/bc4aa7fd-4659-42cc-b1ca-a24aa017355f.2b9b0.json": {
+    "sha256": "1478ebd962f331073bbf9ff715c835f65914900afdde6be9f5b32e852fcb12d8",
+    "bytes": 191
+  },
+  "subpackages/effects/import/cb/cb728672-e3a6-494d-a094-c1ee14fcecf8.d167c.json": {
+    "sha256": "fc7c49196daf382da27685d0b14d117fe0ffdaec434a154ba102c9fb656d9f80",
+    "bytes": 199
+  },
+  "subpackages/effects/import/e3/e3c979b3-b593-444a-894f-bb3e81cdb28d.3445d.json": {
+    "sha256": "c087996d98a4a54fc142b1c65ea9ac4ee6d945a71542819c25363e0a2d774600",
+    "bytes": 206
+  },
+  "subpackages/effects/import/f2/f28fd540-d808-4928-a4bf-00123c8c1056.dd520.json": {
+    "sha256": "2a4bafbfb91ea7fda8315a0032cc3391fdeeca6bb86febe049a33c6ef681f7bd",
+    "bytes": 124
+  },
+  "subpackages/effects/native/08/08f57e03-da75-4e84-ad94-32b28314c28b.0d974.mp3": {
+    "sha256": "582c2a9cf57510ddd5ece01a4515e7121891636a5abf2eefd25a233161961f07",
+    "bytes": 7148
+  },
+  "subpackages/effects/native/14/14b16954-df6e-4e00-a6b2-0b0504a08a04.6527f.mp3": {
+    "sha256": "6788d27a30d364c6ab3342d304974014bbade7d1a0855ffbcf4dc5b9653f0e6e",
+    "bytes": 36571
+  },
+  "subpackages/effects/native/23/234186ae-cfdc-4b15-897b-e2718beb79a7.d1562.mp3": {
+    "sha256": "0bbf6c7b70c1d64999ef6708722efd145829eec5e30d796df385b1ba515e0d9b",
+    "bytes": 7984
+  },
+  "subpackages/effects/native/2d/2de2fcb9-ec66-40de-b667-84ed876a9dfb.bc429.png": {
+    "sha256": "70034ee759ab1fc01d756e058983848bc5c1e6dae9bb8c9d84f421b715ea6dd3",
+    "bytes": 382370
+  },
+  "subpackages/effects/native/53/538900bb-5712-47d8-9898-3834d02be178.32b70.mp3": {
+    "sha256": "6b6b9b9ad3c930da2acaf79fbdf75b2904406238a2fbceeb77d09255979ca5b2",
+    "bytes": 7148
+  },
+  "subpackages/effects/native/6d/6d22635c-5785-49df-af90-373edce495b5.c7607.png": {
+    "sha256": "dffc33fbfd21873c4107a23b6b4fbc52744999935fe0d893ccc6085c7c56a65a",
+    "bytes": 190922
+  },
+  "subpackages/effects/native/75/75eae9a9-2c15-400f-981c-1f370ccd5108.46b69.png": {
+    "sha256": "449735dce9c40bc507516ec4e0dd4bfd45087174b6d5fb240bdf2ece84604051",
+    "bytes": 203073
+  },
+  "subpackages/effects/native/76/76b39802-1ddf-4ea1-a68d-27ea74d91453.b7f93.atlas": {
+    "sha256": "8ff7c314f53a412ed15461ade2ce9ce5514acd0d68f92ab190f7833b1837c3bd",
+    "bytes": 1220
+  },
+  "subpackages/effects/native/7e/7e5a27cc-7dc7-4814-8b73-1e713382a5e4.43a97.mp3": {
+    "sha256": "f5b42f552676ff1413364ffc06943531571328b8be60be56f240580d4ad68db1",
+    "bytes": 20733
+  },
+  "subpackages/effects/native/80/80dc8926-1305-4fbc-8d84-e59b1603d395.98c1c.mp3": {
+    "sha256": "411c969c0f1b7ed6da5342f2d620620f6bf26d329e70a48e4c3161f725a8bff3",
+    "bytes": 23240
+  },
+  "subpackages/effects/native/93/93359b75-2e2d-454d-9177-d0ae976dd12b.618e2.png": {
+    "sha256": "b77efa7e7a9b74ebf00378dd1fa5c8635111a4d89faca2684ef2ac3dcfa1a55f",
+    "bytes": 172133
+  },
+  "subpackages/effects/native/95/95780963-ac07-460c-b0ef-75affbb5730a.05bdc.png": {
+    "sha256": "182e923614575c3c728371a0f70e3cc0946cadc29b901bc606e960ecebc5af6b",
+    "bytes": 245857
+  },
+  "subpackages/effects/native/9c/9c4ceeb4-0adf-4d47-9790-b016ad513399.fb099.mp3": {
+    "sha256": "17e8f046270b1b4efbdbb4bf66ccdd1470921ddc0bad11717209316308e713f9",
+    "bytes": 12581
+  },
+  "subpackages/effects/native/a3/a32d74af-bbb2-4b54-9cf7-3924220c9e8c.ed9bb.png": {
+    "sha256": "37334452b3818ed89e6ec2ddafc854b77e3781956d1da1865386dfc0faae27b2",
+    "bytes": 219771
+  },
+  "subpackages/effects/native/b5/b55f9091-4037-43f3-908b-27968a1a466d.0611a.mp3": {
+    "sha256": "f8336a671aaf0145fa4e528e52d42731fe946030fdd3daaf8e2d9c1a05ef0346",
+    "bytes": 72724
+  },
+  "subpackages/effects/native/dc/dcb4d678-c401-4b4e-9ac3-62dcb5a5637d.f4bce.png": {
+    "sha256": "151647b3cc18128af1955090c173c583db42c3058afa2b14f741be3605f1cd14",
+    "bytes": 25258
+  },
+  "subpackages/effects/native/f2/f28fd540-d808-4928-a4bf-00123c8c1056.2ea61.mp3": {
+    "sha256": "844b6b80edf6b100a0f83ec50e860f26fb14d3ab64cd136337cb9ff74d42686a",
+    "bytes": 63908
+  },
+  "subpackages/home/config.9b313.json": {
+    "sha256": "744ead3adcfab945355f19848c6df1e41c638eb6fe943ffcb649816a5c552c67",
+    "bytes": 4968
+  },
+  "subpackages/home/game.js": {
+    "sha256": "f4bacdc07b10f98cace4ac6b838761be01dbd742c7656475d51b0a606b6e9e94",
+    "bytes": 187461
+  },
+  "subpackages/home/game.js.map": {
+    "sha256": "00ad74d7775a2ceff6668f708026d0a1c3b3860ccba90cf74b0537cb82840562",
+    "bytes": 480094
+  },
+  "subpackages/home/import/0c/0cd2b7c7-79fb-4b0b-a0da-1ddaf67b12a2.219aa.json": {
+    "sha256": "f8f84f37fad0d0201df2a9cc6af51b90a521ff6135dc4858607041e94b6fdf55",
+    "bytes": 125
+  },
+  "subpackages/home/import/0f/0f7ee6fff.99cf5.json": {
+    "sha256": "7c23f55d171aace8790b9a5924b26079430d49e73ae91ca45f5f50b85782ea6a",
+    "bytes": 6716
+  },
+  "subpackages/home/import/0f/0fa0af300.56a1e.json": {
+    "sha256": "9d381d73366993b9d700fb0d87f981746c4abf7b02484de084eeec734a64fe6d",
+    "bytes": 722
+  },
+  "subpackages/home/import/11/11606520-b55c-45b6-8bdd-cd7e18e0951a.34661.json": {
+    "sha256": "9f77da8407bee5d3669e72563b5051891c732468598445bcf5d3497b6b641bad",
+    "bytes": 200
+  },
+  "subpackages/home/import/15/150f96e4-8c92-423f-b9b9-d8a59780ba0e.8fc4f.json": {
+    "sha256": "afa4827d5b57bbd155cdc05ea9f57abc6d19987673761fc962374b472708eea3",
+    "bytes": 124
+  },
+  "subpackages/home/import/15/15f5f6cf-83c4-4d6b-a151-74c708caccbc.1d038.json": {
+    "sha256": "becf7dd71c8de07292ddcfdec094c142b3e2eeaec9685c72b4ff94584e9c2549",
+    "bytes": 123
+  },
+  "subpackages/home/import/19/1932afd6-fa1b-44fb-bd02-725044997fcc.42c83.json": {
+    "sha256": "0970686444ffea4d30a71a615cfb6b7671cb5c7abc6991ecbc31d6d700069ded",
+    "bytes": 208
+  },
+  "subpackages/home/import/1c/1cf74fc0-f3ba-43ee-a460-2c39ffd655fd.2acd0.json": {
+    "sha256": "e9d54485e2bd9278263d9d937afd1fe11c1c0d3942b4e5de36cd3a55d3f6458c",
+    "bytes": 197
+  },
+  "subpackages/home/import/1e/1e0d3839-f51b-49d0-96c2-0167e95c9cd2.d5b02.json": {
+    "sha256": "1c910d5572e1b599f347f8d3503121caaf3906cfcf330b453da9b7ee769758cb",
+    "bytes": 7207
+  },
+  "subpackages/home/import/31/31ba85d7-d565-4c03-9ead-1ea1cc3994d6.37620.json": {
+    "sha256": "53406f4757fa12d6673f5ed55ff0d04207e5f86c91e0416507a8b9b1d38c0e9a",
+    "bytes": 193
+  },
+  "subpackages/home/import/43/43b95c81-43e5-592a-85f9-fcdf105b9c57.fa01d.json": {
+    "sha256": "7e3420effe1fa6441c7286f896ebcb4c6a812c747ee2578a3c99321f559df7e6",
+    "bytes": 136
+  },
+  "subpackages/home/import/51/519f444b-736c-4de3-95dd-1f61ae6feeb5.3340e.json": {
+    "sha256": "2f71345b5d3b04a94bf99b13a46daefb0eea9550b64619ac1ea9020a09468665",
+    "bytes": 199
+  },
+  "subpackages/home/import/6f/6f10b462-abd5-4fdf-a26e-2c306b036afc.66404.json": {
+    "sha256": "94d214ff9aa0590bc56c303ce5e16fb637730aab7f24cd8cd954cd2f83d97f12",
+    "bytes": 202
+  },
+  "subpackages/home/import/7d/7df64f4f-721e-439c-94b2-ca983fadb5f8.3b4e2.json": {
+    "sha256": "8d1d2dcec32a2a5880ba86d89baf873413dd19ae17ae0cc0a8d07fc6dd8c3397",
+    "bytes": 124
+  },
+  "subpackages/home/import/7e/7e0f5005-4170-5d21-a17c-114e746b75fa.8fa0b.json": {
+    "sha256": "e98d491adda73e8d8f2c7e6efdd246b11ddd2c862b45a2714018c394f11a992f",
+    "bytes": 9069
+  },
+  "subpackages/home/import/7f/7fe033f1-9674-432d-9fdb-187481c6677c.f710d.json": {
+    "sha256": "9e63abbae66fe9b1908511df353bbf3b07d088fb3e51361ea48416e34a167ac8",
+    "bytes": 191
+  },
+  "subpackages/home/import/85/8545d2bf-18be-4874-8dcf-dd0c9d4c2be8.1bc04.json": {
+    "sha256": "5584781ca7292f5985acdd8fc9fc67477b578703bf1d618384f3190522c82896",
+    "bytes": 193
+  },
+  "subpackages/home/import/85/85eedcb6-6cd9-4fe5-8f66-9756156d4435.59a89.json": {
+    "sha256": "c9a6b9bee56ecd6beb999a2ce3d76d3730413086bcb07f82b468294214c22787",
+    "bytes": 206
+  },
+  "subpackages/home/import/8a/8a0a51df-cb64-4ee4-b964-26654f0b8641.fbfd6.json": {
+    "sha256": "6dd9dfec598cb314a976b4b34280b9f6e36057bbcf74240a4fc1bf7bf95b6862",
+    "bytes": 124
+  },
+  "subpackages/home/import/8b/8bd2e521-e01a-4ff9-92ff-4d1a70c5a4ec.429d8.json": {
+    "sha256": "857d4ab010257fa607b1aec60913d1f4076faeb8fdbb40d9a503ce93d2954a0e",
+    "bytes": 16377
+  },
+  "subpackages/home/import/98/9837df2e-c562-449f-b159-3ec5dc13a6e9.94774.json": {
+    "sha256": "dc1e7ca77050f75c6668b19ce78602d0b028b03d411ea76fe2d3c7631d92c5e9",
+    "bytes": 125
+  },
+  "subpackages/home/import/99/99d9b10f-033d-4663-b81d-d9a5ca591c90.fe6f2.json": {
+    "sha256": "7d972d6aeb04dca2d46ab2535e3d26b89dd3f743e3a7c4b80bdc01df1a43155f",
+    "bytes": 125
+  },
+  "subpackages/home/import/a2/a29d673e-8af2-45a5-b75f-509576247b95.8538b.json": {
+    "sha256": "f844c484cf1ae53e3af79e094a85d15aed87d7a6302d53cd2183d0a7c2087bfc",
+    "bytes": 202
+  },
+  "subpackages/home/import/a6/a6dd33d4-764d-4aa5-81de-c32bcb99f011.05a5c.json": {
+    "sha256": "e5ebddc0c264dbad6253fd4aff63795c09ac95992df73e8d4693245c46fd8121",
+    "bytes": 207
+  },
+  "subpackages/home/import/a7/a750c92e-2b89-4bca-904d-a592ed00b9b5.c64f2.json": {
+    "sha256": "57c3d395cb5f051c15bd9ff529fbfb0a8037b0ccf8a54154ec5aa6af7b904f5c",
+    "bytes": 198
+  },
+  "subpackages/home/import/c1/c170ca51-328f-4222-bd44-21251a13975d.07736.json": {
+    "sha256": "cc7806caff2ba4fc35cdc35dead619a39bea638a75da7b149c5f252672099d35",
+    "bytes": 203
+  },
+  "subpackages/home/import/c3/c3dd4a49-d997-4bb6-8e26-452b700a3eca.b3464.json": {
+    "sha256": "a4e94e4be9b656e80b50d0e39f0f2d6e9f985a9be6174e3fc53a51972aa1bf1b",
+    "bytes": 193
+  },
+  "subpackages/home/import/c6/c6ba2936-8a78-49a1-8d6c-390602f60c39.9be0f.json": {
+    "sha256": "5f44a518e41c6bcd613ab79047884f509cec213537a8cf128a311db67d51c113",
+    "bytes": 134
+  },
+  "subpackages/home/import/c7/c7c550d4-a80b-41b3-8683-26d5763746db.d69dc.json": {
+    "sha256": "33fa43fd8a8ca5ae1010bd795eac502918516920adc8dd0ab84fe9109be33c9f",
+    "bytes": 202
+  },
+  "subpackages/home/import/d1/d1ea8eb4-ad0c-4363-907e-ee9ac9b3e89a.7c38d.json": {
+    "sha256": "9a34d986a5f4bf820350b84a613da3f2482907681e8376a3b398805372f4ffa4",
+    "bytes": 197
+  },
+  "subpackages/home/import/db/dbfcf995-e259-42a5-a0bf-9e273b2c7a6d.ac5b0.json": {
+    "sha256": "96547345018fc289e64cd05f14d0d781f74bc55bb401af623b3d4496cfa51626",
+    "bytes": 198
+  },
+  "subpackages/home/import/e1/e1269550-1835-4c1d-ac11-63065331d60b.2e193.json": {
+    "sha256": "1e56c87d9a34b18d070079714602a65efb70cde9475b75a69c7c183565f3e89e",
+    "bytes": 104
+  },
+  "subpackages/home/import/e3/e3c42a6e-2eed-4792-a108-a8f83e852a25.d15f6.json": {
+    "sha256": "f6474d3a247bbc4ec67812b4bbbc68dcd90c4679c9be9957e2b442e6a6c3de52",
+    "bytes": 123
+  },
+  "subpackages/home/import/e6/e6689ec1-6534-4453-a561-519037604ec0.1e06b.json": {
+    "sha256": "208017e642312b4bb6aa0904ceae57349b632685988748a3094759a98b8dfa59",
+    "bytes": 123
+  },
+  "subpackages/home/import/f0/f0c97a3b-a5af-4e3e-8cda-093b4ececd5e.02369.json": {
+    "sha256": "85be7a6a3fbc92f02030ac5cf3cb41390eb9e4e073414831751aef556bc63593",
+    "bytes": 204
+  },
+  "subpackages/home/import/f3/f3fdf837-d715-494b-a36e-d87d2d4de433.66b18.json": {
+    "sha256": "f7ff9899d4475fe1324973bc7e85099f6845d821b835bbc741763848dd9db34c",
+    "bytes": 197
+  },
+  "subpackages/home/import/f5/f5582adf-02c8-454b-9055-0eac29a61311.acd0c.json": {
+    "sha256": "4e2b18a59219899ea8f13034f137457ca313f9b43f0402902aaa6b807e101c06",
+    "bytes": 195
+  },
+  "subpackages/home/import/f9/f9546e2b-41be-4a0c-894b-a487c2bdacbb.b6d6e.json": {
+    "sha256": "a6b29e7513aa55f89df543f22eb3b7508bea9dca368a40aeb95f220f7bd868d7",
+    "bytes": 104
+  },
+  "subpackages/home/native/00/0064b922-d73e-4e48-966c-bcf854c74cda.674b3.png": {
+    "sha256": "b2be4a40ab347cfca80e631eaecd6786c046f1ea9d82392c27596577253e9602",
+    "bytes": 36405
+  },
+  "subpackages/home/native/02/02eed359-e6d0-4637-80de-92092c2e4a75.fbcf2.png": {
+    "sha256": "ac31840b729a853b574805f216b2c34528d74cf2116a01417ca69d1c891b3b7c",
+    "bytes": 127062
+  },
+  "subpackages/home/native/04/045f65ef-4daa-4d69-bcff-c30c301225e0.61719.png": {
+    "sha256": "3e158f2ce95d114d1b51cb75efa1f50bb7797992a2eb18ab0149415dda31a205",
+    "bytes": 45003
+  },
+  "subpackages/home/native/07/07c577fa-6bd9-48dc-93cd-1744400c230f.57026.png": {
+    "sha256": "bb80dabbe71c32710a59aeaa15e1c6ebff574cce4d345e908717ab658d0684fd",
+    "bytes": 129544
+  },
+  "subpackages/home/native/0c/0cd2b7c7-79fb-4b0b-a0da-1ddaf67b12a2.4337d.mp3": {
+    "sha256": "41cda3df699bf2cab514934fc421c46bd0a5c65c9ff9645ca2d8ab6ed1d4fbda",
+    "bytes": 23239
+  },
+  "subpackages/home/native/10/1056d9bc-da38-461c-9e1b-9a3674536ad4.03e5f.jpg": {
+    "sha256": "e109a39f59b4e0434fb6c0d8dab5b04c76af94d824d7725467e67ecb3c3a1c1b",
+    "bytes": 42327
+  },
+  "subpackages/home/native/15/150f96e4-8c92-423f-b9b9-d8a59780ba0e.6fa97.mp3": {
+    "sha256": "ebc7e8074d520d0d6cc3e04e07b3a993c1ba2bf2e502b9281e94a5b47ea32b32",
+    "bytes": 7566
+  },
+  "subpackages/home/native/15/15f5f6cf-83c4-4d6b-a151-74c708caccbc.7528d.wav": {
+    "sha256": "2ca19bb4161541dbcc1e2b2a8ae277483c895cc22ddfbca9d5335781817b8eac",
+    "bytes": 8070
+  },
+  "subpackages/home/native/1d/1d137032-52a2-4d84-b458-7a62b7e0dce8.276ac.png": {
+    "sha256": "163a7a842817e95c8c48093d12a4a6ac26d68af14f10834482455bace0f29e52",
+    "bytes": 40042
+  },
+  "subpackages/home/native/43/43b95c81-43e5-592a-85f9-fcdf105b9c57.f4545/zyx_happy_round_body_v1.ttf": {
+    "sha256": "46a772c96daa8a7e78e20eb4e6978aa0419001fd5c2fcc13d9ddc727175c1469",
+    "bytes": 2688660
+  },
+  "subpackages/home/native/4c/4c06924a-6b3e-47e0-affc-9877e6ca8ff1.9a05c.png": {
+    "sha256": "e058de07cdddd583706fe79285253a3633c52bd91ea64f069c44011135ad6bd7",
+    "bytes": 126051
+  },
+  "subpackages/home/native/4f/4fe1745b-f0a8-4a70-a26b-44f48fbd7273.6a1c1.png": {
+    "sha256": "6914cccf05cc48241fe6546377b8cd03a61b5f5829d477368e0ff659457ab315",
+    "bytes": 80842
+  },
+  "subpackages/home/native/5a/5a8d8c29-395e-49f6-a882-09abf13f9ffa.f240b.png": {
+    "sha256": "2b18bd8e8641140f1a1f8d92a6840175ef65f34cd3a12ea1042cbadcc1098a08",
+    "bytes": 157875
+  },
+  "subpackages/home/native/7d/7df64f4f-721e-439c-94b2-ca983fadb5f8.00251.mp3": {
+    "sha256": "da9e282012c9408d4fb3d6f339659a6b20d7b4011cbc121caaf3d2dd721dbe4d",
+    "bytes": 7566
+  },
+  "subpackages/home/native/8a/8a0a51df-cb64-4ee4-b964-26654f0b8641.9693f.mp3": {
+    "sha256": "a438b04350b2b23bc684896445d72ef9042f4c3137b1617b0110ec47bdf2776d",
+    "bytes": 7566
+  },
+  "subpackages/home/native/93/93d9b1da-6479-4f09-8f5b-fcd057b48f32.a0565.png": {
+    "sha256": "07b41303439653689a1e8e740d238735a2aa55c03ffb6777b5049b1971dc75a6",
+    "bytes": 86857
+  },
+  "subpackages/home/native/98/9837df2e-c562-449f-b159-3ec5dc13a6e9.fdbce.mp3": {
+    "sha256": "222357c4a5f045dd2bdb6b0f3657a95d15b7a363bd3466163075e2d419ac26fd",
+    "bytes": 25120
+  },
+  "subpackages/home/native/99/99d9b10f-033d-4663-b81d-d9a5ca591c90.a46a6.mp3": {
+    "sha256": "035845e3369bbbc9b1c1b300c6ad34a13279d36965a8287c38c98320f03f8ce0",
+    "bytes": 20732
+  },
+  "subpackages/home/native/9a/9ab90e06-7b34-495f-b261-ebc2df934f91.4c4f2.jpg": {
+    "sha256": "0bc05bac3356e21a30847ced99ae2733971eb91861b4c86c9f7f8c52a384eca5",
+    "bytes": 309036
+  },
+  "subpackages/home/native/9c/9c19d03c-0aee-5654-ac41-d0f649584d2f.875fb.png": {
+    "sha256": "f32b01e71b68eeccad395519bd7634e7ee9f5b5f4564c43d3af1b79c06b65972",
+    "bytes": 57359
+  },
+  "subpackages/home/native/a3/a30ea891-ac02-4bdb-805e-d73d65cfb5b3.11436.png": {
+    "sha256": "c6a3b433f55c09f4d8a97f89d697d2dc22bf16c602d9ce7f9bb5d439682028a4",
+    "bytes": 35528
+  },
+  "subpackages/home/native/a5/a5788f5e-8373-4eda-96f7-f7023e6a91b1.58e46.png": {
+    "sha256": "f5d565c8dc409dea283d9e38a3e2879ef38af3996f94182910edbd3b37d63279",
+    "bytes": 24080
+  },
+  "subpackages/home/native/af/af04b5bf-b6c7-4f0f-b9c5-0cd1a8bb92ae.6e6ed.png": {
+    "sha256": "6cd14c66941b39cf63937ffc8eaff903f39449f1e179a1c9164cb59cc78376c8",
+    "bytes": 14990
+  },
+  "subpackages/home/native/b7/b7a11c80-b202-44ab-8c53-4e299401700d.f23c4.png": {
+    "sha256": "c194df60569920e1b610c5e93181bcbc6564646751e828f945f02d3feef244a3",
+    "bytes": 14805
+  },
+  "subpackages/home/native/b9/b9c7ea96-0fed-4749-98f3-550ce724d744.4fd22.png": {
+    "sha256": "4d8edf4d0e66d07ff120b972d38839d48186e19d589f6ec0283bd723767192cb",
+    "bytes": 139103
+  },
+  "subpackages/home/native/c6/c6ba2936-8a78-49a1-8d6c-390602f60c39.1b543.mp3": {
+    "sha256": "1fb18344f7277cdafca0cf79f34eab4ea20326f0a0fb10f7cbb2f29bf2b6beef",
+    "bytes": 2603
+  },
+  "subpackages/home/native/df/df075135-c700-420c-9525-57aca48c525f.079cd.jpg": {
+    "sha256": "692d9e49b1ba83284c2aef4ae53179b7c63823691f6f1b0e03ef31ebef3621bc",
+    "bytes": 147237
+  },
+  "subpackages/home/native/e0/e092ec65-b283-4b2f-a399-189a443b368a.b22a8.png": {
+    "sha256": "f8370275daa32cc576b4fe55a87bfcc1bc4f28258cd7b29be7c1928c0e1bf671",
+    "bytes": 186109
+  },
+  "subpackages/home/native/e1/e1269550-1835-4c1d-ac11-63065331d60b.2adf4.atlas": {
+    "sha256": "f10a09eac68eeeafa13292050073ac13394ce2e121ba765bd21a4b7b8c9d37ef",
+    "bytes": 631
+  },
+  "subpackages/home/native/e1/e1635e8a-937e-4325-8530-75a09fb0a62e.09434.png": {
+    "sha256": "81017a06849f0e9dc0a9b83df312ade5aa741db159751ebc926368e0d7969007",
+    "bytes": 127031
+  },
+  "subpackages/home/native/e3/e3c42a6e-2eed-4792-a108-a8f83e852a25.011f9.mp3": {
+    "sha256": "621075fda9bb4f062176b9e7c16d3d6f8a7ac4d2962f0d4a90cc34078eee116b",
+    "bytes": 18224
+  },
+  "subpackages/home/native/e6/e6689ec1-6534-4453-a561-519037604ec0.a7753.mp3": {
+    "sha256": "36ef225bc201abcead49ad369eaf75b730bbec0fa98530f41ac6d7a7abb0e484",
+    "bytes": 23239
+  },
+  "subpackages/home/native/ef/ef54509c-bc3e-4a64-b0e0-a3fec592b0a4.8ace1.png": {
+    "sha256": "bc4b00cea4654a733d1ce8ee0438597bff2d8992ec422e49cb27263c224314c0",
+    "bytes": 14996
+  },
+  "subpackages/home/native/f3/f38da05b-5deb-4003-9bca-24b2b38cc44d.f6d2a.png": {
+    "sha256": "cbe67cadc7a86068fbbf994dd33cf833dd2d6d1f28955a98f345fa2f56baed22",
+    "bytes": 43627
+  },
+  "subpackages/home/native/f9/f9546e2b-41be-4a0c-894b-a487c2bdacbb.f83db.atlas": {
+    "sha256": "c2d5f72e573e709446654dea5a3415a0e9fc9c652935438e1c9dbd57abb2a16d",
+    "bytes": 1748
+  },
+  "subpackages/home/native/fc/fcb58775-841f-4a87-af72-af043a2036e8.012cd.png": {
+    "sha256": "26968720037440e5e341bf79ab172f5a66999cd44ec77b27c6832be71e0b145f",
+    "bytes": 127990
+  }
+}

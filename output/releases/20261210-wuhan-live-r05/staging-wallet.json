@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-10T12:07:25.001Z",
+  "revision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "environment": "staging-image-isolated-wallet",
+  "caption": "过早了冇？走，我请客！",
+  "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+  "entry": 50,
+  "groups": 30,
+  "video": [
+    "evening-cloud",
+    "grass-leaves",
+    "west-cloud",
+    "autumn-canopy",
+    "bund-clock",
+    "river-foam",
+    "stair-walker",
+    "yellow-crane-tower",
+    "umbrella-table"
+  ],
+  "paid": 180,
+  "stars": 30,
+  "duplicateReceipts": true,
+  "reentry": true
+}

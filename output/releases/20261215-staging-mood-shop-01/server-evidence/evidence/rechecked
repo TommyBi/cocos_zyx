@@ -1,0 +1,17 @@
+candidate/image/Dockerfile: OK
+candidate/image/src/index.js: OK
+candidate/image/src/nightActivity.js: OK
+candidate/image/src/nightGuard.js: OK
+candidate/image/src/nightLeaderboard.js: OK
+candidate/image/src/nightLevels.js: OK
+candidate/image/src/nightPuzzle.js: OK
+candidate/image/src/nightShapes.js: OK
+candidate/image/src/rewardSecurity.js: OK
+candidate/image/src/riskControl.js: OK
+candidate/image/src/schema.js: OK
+candidate/previous.sha256: OK
+candidate/runtime.sha256: OK
+cities.json: OK
+ops/audit.py: OK
+ops/stage.sh: OK
+preflight.txt: OK

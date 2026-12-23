@@ -1,0 +1,17 @@
+cities.json: OK
+9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67  -
+cities.json: OK
+previous-cities.json: OK
+freeze.json: OK
+activate.sh: OK
+staging-live.cjs: OK
+staging-client.cjs: OK
+production-readback.cjs: OK
+public-check.cjs: OK
+record.py: OK
+verify-transition.cjs: OK
+/opt/tcjstory/apps/cocos-zyx/releases/20261213-hongkong-live-r01/backup-staging/9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67.json: OK
+已启用 c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2 /app/data/footprints-content
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2 /app/data/footprints-content
+HTTP API 43 / schema 17
+HTTPS staging: active revision verified; anonymous request rejected.

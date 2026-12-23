@@ -1,0 +1,9 @@
+{
+  "endpoint": "staging",
+  "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+  "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+  "frozenLoads": 1,
+  "paidPassAndFirstUnlock": false,
+  "reentry": false,
+  "completionAndShare": false
+}

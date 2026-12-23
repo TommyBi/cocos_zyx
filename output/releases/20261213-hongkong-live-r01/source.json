@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-13T01:03:46.579200+00:00",
+  "includes": [
+    "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png",
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers",
+    "package-lock.json",
+    "scripts/prepare-footprints-art.js",
+    "scripts/publish-remote.js",
+    "server/package-lock.json",
+    "server/src/footprints-art/v4/hongkong",
+    "server/src/footprints-cities.js",
+    "server/src/footprints-content/catalog.json",
+    "server/src/footprints-content/hongkong.json",
+    "server/src/footprints-pricing.json",
+    "server/src/footprints-release.js",
+    "server/src/footprints.js"
+  ],
+  "files": {
+    "docs/art-sources/utopia-hongkong-20261211/round-06/A-star-ferry-breeze-refined.png": {
+      "sha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+      "bytes": 2993823
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/base-1.png": {
+      "sha256": "67980455abc553900f766fc824180c8396fac010e60f120aa0f3222c7dfb1f7d",
+      "bytes": 1594515
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/base-2.png": {
+      "sha256": "c8afa12c002fe163f6038c89c1d02098402e212279f2383fad75c124f530ee1b",
+      "bytes": 1775475
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/manifest.json": {
+      "sha256": "e999dd36896ca97f70cbfb7db3db5a023fd226cf8c223d2a08aab3d7255d4193",
+      "bytes": 7921
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-bank-of-china.png": {
+      "sha256": "6bae302af2f68ce0b671d71a906c3d4a7f6bf77672f0eb364075708e764d3d59",
+      "bytes": 52042
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-bell.png": {
+      "sha256": "e860bd8aad608e4843c7e67bd66326f9e399547701ed9560d82ba464bd2aff83",
+      "bytes": 40266
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-cabin-pair.png": {
+      "sha256": "893dfde81504eb6fa6f4efe3f6c2c0a8949461c874f72836e4c116600fc62236",
+      "bytes": 16737
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-commuter.png": {
+      "sha256": "02b5ddac371007e78a26bd7d9d5121def0e656d4592d14316180a2b183a51c5f",
+      "bytes": 99458
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-convention-centre.png": {
+      "sha256": "28da41ff23d97bb2fa5ae6e93f3aca9246187e687f3a179e54b5671fbd30b8d8",
+      "bytes": 48854
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-crew.png": {
+      "sha256": "2084f832075db0de37c2a574e704eb88a16fb19686ba55c00d95d1c190aa9d84",
+      "bytes": 210016
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-crossing-ferry.png": {
+      "sha256": "64987534292e9e7e6e621416451cfe055924ad73186facd0c0d345668b58c971",
+      "bytes": 123326
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-deck-lamp.png": {
+      "sha256": "d71377c14922086ec6f549a3b822bb371fddd68a61b6133d862e862212fe270f",
+      "bytes": 33265
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-hinged-window.png": {
+      "sha256": "302680bbacceccdb9a9782a64abbd905a71c43250514f653a8d6411a183ae3cf",
+      "bytes": 31238
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-hsbc.png": {
+      "sha256": "123295146c82364f69fb1aadcf04884806ccf65fbdf671ea16920e5115f3b60a",
+      "bytes": 45345
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-kites.png": {
+      "sha256": "f2f8c5339262b2c82c3574db6829847bce06931e4ca4d8555496bb7664cfbb06",
+      "bytes": 6417
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-launch.png": {
+      "sha256": "3d2ece81eef09056283e6096ef035cfd735353e57a187f494a5a24330869f96b",
+      "bytes": 4609
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-life-ring.png": {
+      "sha256": "d1d415030cd493c8b29f23dbdb2643ca3e664f2ae2e6f14ce36b0f43c9ed32f0",
+      "bytes": 96300
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-liner.png": {
+      "sha256": "25a14b32b41692f09255000044aea598094eb45e9b4437bb9e6b4fbb7f4a768c",
+      "bytes": 13874
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-photographer.png": {
+      "sha256": "866cbdf6e5cd9003a44ff4f7d4468f114022d84877a85b6e8539e68de4c91b78",
+      "bytes": 855523
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-piers.png": {
+      "sha256": "55932e38754186af1db305440ada4ae80ced2547684e287a401b5ddcbd539fb7",
+      "bytes": 35311
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-pineapple-bun.png": {
+      "sha256": "9eed004e91b2966ff26c226dfd19e1ede0a785399e179d5e2e8717d654709866",
+      "bytes": 78461
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-reader.png": {
+      "sha256": "99d5636510e13876e9cb4f6f941028b16ca8ac55ca2a7a78a1589e41af88e2e5",
+      "bytes": 72435
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-shore-bus.png": {
+      "sha256": "2fda238784de3d9207ff22420c65f8c3d8a9ec16924b04c446f490104aec83ca",
+      "bytes": 12156
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-tug.png": {
+      "sha256": "850d823505397dd10ba347f95683621776f8196dacfa12bfe98474caf0d3776f",
+      "bytes": 15785
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-two-ifc.png": {
+      "sha256": "4ad2db4f54c40cd6549c052a86590e549c367eef5a450586719882d2659459d1",
+      "bytes": 40576
+    },
+    "docs/art-sources/utopia-hongkong-20261211/round-06/production/runtime/layers/star-ferry-wheel.png": {
+      "sha256": "d2c2fa6c1a424f6578b4a12a51d929fd753101e750f5e5a0114fa31b5e0e2ea7",
+      "bytes": 20625
+    },
+    "package-lock.json": {
+      "sha256": "aad38078c412d0da95feff96fb4eab8a743f37224f00c67d30e4ba56baec05fc",
+      "bytes": 550292
+    },
+    "scripts/prepare-footprints-art.js": {
+      "sha256": "615ef7cc11cdfd7d324b9f744532f553017bfb956068da8ab7ad5b84e84c6a03",
+      "bytes": 6039
+    },
+    "scripts/publish-remote.js": {
+      "sha256": "f10cdecdff53127ec6e1823b2ba8af443743e861b746336f01d929f2db5574ab",
+      "bytes": 13438
+    },
+    "server/package-lock.json": {
+      "sha256": "97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868",
+      "bytes": 31452
+    },
+    "server/src/footprints-art/v4/hongkong/base-1.1b80f9d5027aed52.jpg": {
+      "sha256": "1b80f9d5027aed52f8227fca0def57488796860575d1415cb87db26116553427",
+      "bytes": 171991
+    },
+    "server/src/footprints-art/v4/hongkong/base-2.4865a1d138afa2f4.jpg": {
+      "sha256": "4865a1d138afa2f4cf1a5793f02c18c3fa24e13f3f301d75f7a4a05ae9f85a80",
+      "bytes": 200096
+    },
+    "server/src/footprints-art/v4/hongkong/glass.587d2e0267348676.jpg": {
+      "sha256": "587d2e0267348676442f0ef07908da5bb6da7cf9d686c7a1137ad26c419ca419",
+      "bytes": 5928
+    },
+    "server/src/footprints-art/v4/hongkong/manifest.json": {
+      "sha256": "50d3537742c271d63125d2f87473df6faf4ea96c724b0152eb80137a655d0317",
+      "bytes": 20016
+    },
+    "server/src/footprints-art/v4/hongkong/rim-bottom.9e6e8c67770b11ec.png": {
+      "sha256": "9e6e8c67770b11ec310e4fe078d4cb537f42ecdd7f01e071c8548863e127919f",
+      "bytes": 71241
+    },
+    "server/src/footprints-art/v4/hongkong/rim-top.5d2416cf8568575e.png": {
+      "sha256": "5d2416cf8568575ed694493e1499071ba9ce592c4b4a31f6a4c9452eff374656",
+      "bytes": 63667
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-bank-of-china.6bae302af2f68ce0.png": {
+      "sha256": "6bae302af2f68ce0b671d71a906c3d4a7f6bf77672f0eb364075708e764d3d59",
+      "bytes": 52042
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-bell.e860bd8aad608e48.png": {
+      "sha256": "e860bd8aad608e4843c7e67bd66326f9e399547701ed9560d82ba464bd2aff83",
+      "bytes": 40266
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-cabin-pair.893dfde81504eb6f.png": {
+      "sha256": "893dfde81504eb6fa6f4efe3f6c2c0a8949461c874f72836e4c116600fc62236",
+      "bytes": 16737
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-commuter.02b5ddac371007e7.png": {
+      "sha256": "02b5ddac371007e78a26bd7d9d5121def0e656d4592d14316180a2b183a51c5f",
+      "bytes": 99458
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-convention-centre.28da41ff23d97bb2.png": {
+      "sha256": "28da41ff23d97bb2fa5ae6e93f3aca9246187e687f3a179e54b5671fbd30b8d8",
+      "bytes": 48854
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-crew.2084f832075db0de.png": {
+      "sha256": "2084f832075db0de37c2a574e704eb88a16fb19686ba55c00d95d1c190aa9d84",
+      "bytes": 210016
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-crossing-ferry.64987534292e9e7e.png": {
+      "sha256": "64987534292e9e7e6e621416451cfe055924ad73186facd0c0d345668b58c971",
+      "bytes": 123326
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-deck-lamp.918d410620df2446.png": {
+      "sha256": "918d410620df24464cb1ca4cfcbc0738f89af81a43e1dfb346e446e7ca241f05",
+      "bytes": 35072
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-hinged-window.302680bbacceccdb.png": {
+      "sha256": "302680bbacceccdb9a9782a64abbd905a71c43250514f653a8d6411a183ae3cf",
+      "bytes": 31238
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-hsbc.123295146c82364f.png": {
+      "sha256": "123295146c82364f69fb1aadcf04884806ccf65fbdf671ea16920e5115f3b60a",
+      "bytes": 45345
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-kites.f2f8c5339262b2c8.png": {
+      "sha256": "f2f8c5339262b2c82c3574db6829847bce06931e4ca4d8555496bb7664cfbb06",
+      "bytes": 6417
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-launch.3d2ece81eef09056.png": {
+      "sha256": "3d2ece81eef09056283e6096ef035cfd735353e57a187f494a5a24330869f96b",
+      "bytes": 4609
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-life-ring.d1d415030cd493c8.png": {
+      "sha256": "d1d415030cd493c8b29f23dbdb2643ca3e664f2ae2e6f14ce36b0f43c9ed32f0",
+      "bytes": 96300
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-liner.25a14b32b41692f0.png": {
+      "sha256": "25a14b32b41692f09255000044aea598094eb45e9b4437bb9e6b4fbb7f4a768c",
+      "bytes": 13874
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-photographer.9a1d184ee09d7640.png": {
+      "sha256": "9a1d184ee09d7640c7749067d87aa33d3f5cab5d2c2f5c9641926de90ad3eac4",
+      "bytes": 871476
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-piers.55932e38754186af.png": {
+      "sha256": "55932e38754186af1db305440ada4ae80ced2547684e287a401b5ddcbd539fb7",
+      "bytes": 35311
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-pineapple-bun.9eed004e91b2966f.png": {
+      "sha256": "9eed004e91b2966ff26c226dfd19e1ede0a785399e179d5e2e8717d654709866",
+      "bytes": 78461
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-reader.99d5636510e13876.png": {
+      "sha256": "99d5636510e13876e9cb4f6f941028b16ca8ac55ca2a7a78a1589e41af88e2e5",
+      "bytes": 72435
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-shore-bus.2fda238784de3d92.png": {
+      "sha256": "2fda238784de3d9207ff22420c65f8c3d8a9ec16924b04c446f490104aec83ca",
+      "bytes": 12156
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-tug.850d823505397dd1.png": {
+      "sha256": "850d823505397dd10ba347f95683621776f8196dacfa12bfe98474caf0d3776f",
+      "bytes": 15785
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-two-ifc.4ad2db4f54c40cd6.png": {
+      "sha256": "4ad2db4f54c40cd6549c052a86590e549c367eef5a450586719882d2659459d1",
+      "bytes": 40576
+    },
+    "server/src/footprints-art/v4/hongkong/star-ferry-wheel.d2c2fa6c1a424f65.png": {
+      "sha256": "d2c2fa6c1a424f6578b4a12a51d929fd753101e750f5e5a0114fa31b5e0e2ea7",
+      "bytes": 20625
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-bank-of-china.70fedfc161d844ad.png": {
+      "sha256": "70fedfc161d844ada79d01cc40a88105db22f436f6745da3f5f3485547ae52c9",
+      "bytes": 15757
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-bell.8878879a8f3e1d1d.png": {
+      "sha256": "8878879a8f3e1d1dac9f03f4431acf6bbc3be5f0f5d813745663eefe24deaafb",
+      "bytes": 3751
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-cabin-pair.20e988cfb6928481.png": {
+      "sha256": "20e988cfb6928481bc26aa2d8d1dca2ae1396cc7690f2ea6f3aa6556df82eb7c",
+      "bytes": 5436
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-commuter.439820837d8e78b1.png": {
+      "sha256": "439820837d8e78b12c12aae0a573dee6908657c4c0f3a63c33d9d4f5515c59b3",
+      "bytes": 16247
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-convention-centre.eba97965ac86320f.png": {
+      "sha256": "eba97965ac86320fa309c265762e5970ad5b95c41d2778e58c162855fbfd62a4",
+      "bytes": 15652
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-crew.054ac815b74221f7.png": {
+      "sha256": "054ac815b74221f7ac167c7dd3d214cc1840b720f3c278362e191f0c85a2828a",
+      "bytes": 37764
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-crossing-ferry.229b4195e0b0f457.png": {
+      "sha256": "229b4195e0b0f4579f01616a660b64629bbff78b06e967e726009d18ef6a48f2",
+      "bytes": 37239
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-hinged-window.e7fa0c06b3acd447.png": {
+      "sha256": "e7fa0c06b3acd44737d5bb266892f0cc772962af0ffa011104312afff6375db8",
+      "bytes": 10718
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-hsbc.c77d281a25028226.png": {
+      "sha256": "c77d281a2502822600e9f212c47274b356e0ad8e5d75fb00efcc3a01a07a07ba",
+      "bytes": 13687
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-kites.73f6bf4bd4ab1ee5.png": {
+      "sha256": "73f6bf4bd4ab1ee57aaa6fd965164d366d6334446331d73b763e1616d71dc89a",
+      "bytes": 837
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-launch.e5109f7c7f5e99ed.png": {
+      "sha256": "e5109f7c7f5e99ed0addc28303027441ac7385a2c41472285d9e754013dee736",
+      "bytes": 2330
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-life-ring.532e5738867ac47e.png": {
+      "sha256": "532e5738867ac47ebf5cf2d1b3025fd8eb29106dea050295f7badc217e6f53af",
+      "bytes": 297
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-liner.fd473059d45cc9ca.png": {
+      "sha256": "fd473059d45cc9cae6a951f1a1f1e6854533240ccef61f3343fc50da0daee6a2",
+      "bytes": 5270
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-photographer.493e0f9fa33d9695.png": {
+      "sha256": "493e0f9fa33d9695526f58609362b18461f3884981a545d2faeaf25ab5068868",
+      "bytes": 41491
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-piers.a768b998d6c34efc.png": {
+      "sha256": "a768b998d6c34efc79c6785200f264f63b1d68b092a131345f103f22f55d6103",
+      "bytes": 12186
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-reader.afc17b11093c111f.png": {
+      "sha256": "afc17b11093c111f8d55e98068da849aa4c4cd1108acecea0b53b3039eea4867",
+      "bytes": 19229
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-shore-bus.aa8659a6ae536895.png": {
+      "sha256": "aa8659a6ae53689585db898c0bfc9a5f7a87c7039d34e5ad607461291f5b1505",
+      "bytes": 5121
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-tug.730f357fce5ed803.png": {
+      "sha256": "730f357fce5ed8032dbfc09c4284ca11ac3f18db37f4dea3edafa56953ae46d1",
+      "bytes": 6247
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-two-ifc.ad96b486a99718b8.png": {
+      "sha256": "ad96b486a99718b8558879c0ffc48b26743de39618da7c35f14dc5e96d136f99",
+      "bytes": 12376
+    },
+    "server/src/footprints-art/v4/hongkong/window-star-ferry-wheel.1b6ec5d322cda10f.png": {
+      "sha256": "1b6ec5d322cda10f0973d7f718aae6a91d0b530618bfd6e7a982438a1653f621",
+      "bytes": 6885
+    },
+    "server/src/footprints-art/v4/hongkong/window.dd5f8865cf22ff5a.jpg": {
+      "sha256": "dd5f8865cf22ff5a32857c38615a6d9c60ff3bc685730a731fd1e2af541f343d",
+      "bytes": 54038
+    },
+    "server/src/footprints-cities.js": {
+      "sha256": "f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc",
+      "bytes": 10611
+    },
+    "server/src/footprints-content/catalog.json": {
+      "sha256": "55d9cf0ac79cdf9384d704d9d99b60603a9909d84cca4a64abc56d7f121a683b",
+      "bytes": 1110
+    },
+    "server/src/footprints-content/hongkong.json": {
+      "sha256": "89bcbc2dea8193fbf092be94944c69700c0ba6c3d61cd1a923f518a72aed305d",
+      "bytes": 2368
+    },
+    "server/src/footprints-pricing.json": {
+      "sha256": "ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203",
+      "bytes": 227
+    },
+    "server/src/footprints-release.js": {
+      "sha256": "e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94",
+      "bytes": 6479
+    },
+    "server/src/footprints.js": {
+      "sha256": "1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b",
+      "bytes": 18223
+    }
+  },
+  "treeSha256": "3b8a5226214c731de3ebb302ff2ade7158d0209b04cd35fb3b89febfbcb76e01",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

@@ -1,0 +1,119 @@
+{
+  "releaseId": "20261217-staging-tasks-01",
+  "environment": "staging",
+  "deploymentType": "checkin-tasks",
+  "previousReleaseId": "20261215-staging-mood-shop-01",
+  "service": "tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1",
+  "container": "2f2c2cca95ce2fd92c398b6c6eb6f54d46002488bf56d70afaeddaea1d2c5ce5",
+  "image": "sha256:a309716e675b94417ebd74b9e3822519449d7eb64a29e487fc98c9a92c341d18",
+  "imageRef": "cocos-zyx-staging:20261217-staging-tasks-01",
+  "apiVersion": 44,
+  "rulesVersion": 34,
+  "schemaVersion": 20,
+  "runtimeNode": "v20.20.2",
+  "verifiedAt": "2026-12-17T02:49:18.507448+00:00",
+  "cityContentRevision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "cityContentReleaseId": "20261213-hongkong-live-r01",
+  "clientVersion": "2026.12.17.01",
+  "runtimeManifestSha256": "d8b0009786d97d7f69676fc21b8f2c535e1f56b528de2589f458586209c5c281",
+  "serverSourceTreeSha256": "b867356f67adc4493346b0b88563dc93d58a96c9f0c7e29deb9015178ceda4fa",
+  "testedVersions": [
+    5,
+    15,
+    22,
+    31,
+    34,
+    34,
+    32,
+    33
+  ],
+  "night": {
+    "passed": true,
+    "authentication": true,
+    "gmDisabled": true,
+    "level": 1,
+    "total": 9,
+    "nightRank": true,
+    "malformedActionDenied": true,
+    "unverifiedRewardDenied": true,
+    "confirmationRetry": true,
+    "rewardAppliedOnce": true,
+    "pickAppliedOnce": true,
+    "rankingEntryCreated": false,
+    "video": "server protocol only"
+  },
+  "tasks": {
+    "passed": true,
+    "day": "2026-12-17",
+    "apiVersion": 44,
+    "authenticated": true,
+    "beginner": "beginner-clear-1",
+    "checkin": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "duplicateSafe": true,
+    "notReadyDenied": true,
+    "expiredDenied": true,
+    "daily": [
+      {
+        "id": "daily-clear",
+        "target": 500,
+        "reward": 2
+      },
+      {
+        "id": "daily-bomb",
+        "target": 100,
+        "reward": 2
+      },
+      {
+        "id": "daily-element",
+        "target": 5,
+        "reward": 2
+      },
+      {
+        "id": "daily-night",
+        "target": 5,
+        "reward": 2
+      }
+    ]
+  },
+  "legacyReplay": {
+    "passed": true,
+    "localOnly": true,
+    "source": "read-only copy",
+    "schemaBefore": 18,
+    "schemaAfter": 20,
+    "apiVersion": 44,
+    "originalTables": 22,
+    "originalRowsPreserved": true,
+    "inputPlayers": 143,
+    "inputActiveRounds": 264,
+    "inputCheckpoints": 193,
+    "oldClient": "2026.12.15.01",
+    "optionalEngineChecked": true,
+    "checkpointScore": 180,
+    "resumedScore": 570,
+    "rows": 6,
+    "bombs": 3,
+    "settlementDuplicateSafe": true,
+    "staleSessionRejected": true,
+    "reloaded": true,
+    "firstCheckin": 1,
+    "beginnerClaims": 4,
+    "dailyElementAward": 2,
+    "rewardRetriesSafe": true,
+    "priorReviveOrderPreserved": true,
+    "reviveCardPrice": 5,
+    "inventoryAfter": 2,
+    "freshRoundIdempotent": true
+  },
+  "previousImage": "sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-20261217-staging-tasks-01/staging",
+  "productionChanged": false
+}

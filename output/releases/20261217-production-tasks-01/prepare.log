@@ -1,0 +1,21 @@
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+API 43, staging 44, previous and candidate images, persistent content and gateway verified
+Dry migration and reverse compatibility verified
+{"passed":true,"localOnly":true,"source":"read-only copy","schemaBefore":18,"schemaAfter":20,"apiVersion":44,"originalTables":22,"originalRowsPreserved":true,"inputPlayers":364,"inputActiveRounds":170,"inputCheckpoints":1052,"oldClient":"2026.12.15.01","optionalEngineChecked":true,"checkpointScore":180,"resumedScore":570,"rows":6,"bombs":3,"settlementDuplicateSafe":true,"staleSessionRejected":true,"reloaded":true,"firstCheckin":1,"beginnerClaims":4,"dailyElementAward":2,"rewardRetriesSafe":true,"priorReviveOrderPreserved":true,"reviveCardPrice":5,"inventoryAfter":2,"freshRoundIdempotent":true}

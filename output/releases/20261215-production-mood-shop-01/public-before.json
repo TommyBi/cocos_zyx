@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-15T15:03:17.247889+00:00",
+  "dawn": 200,
+  "servers": [
+    {
+      "host": "api",
+      "api": 43,
+      "schema": 17,
+      "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+      "routes": {
+        "footprints": 401,
+        "games/active": 401,
+        "night/leaderboard": 404,
+        "night/start": 404,
+        "night/step": 404,
+        "night/video": 404,
+        "debug/night/start": 404,
+        "debug/reset": 404,
+        "debug/profile": 404
+      }
+    },
+    {
+      "host": "staging-api",
+      "api": 43,
+      "schema": 18,
+      "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+      "routes": {
+        "footprints": 401,
+        "games/active": 401,
+        "night/leaderboard": 401,
+        "night/start": 401,
+        "night/step": 401,
+        "night/video": 401,
+        "debug/night/start": 404,
+        "debug/reset": 404,
+        "debug/profile": 404
+      }
+    }
+  ]
+}

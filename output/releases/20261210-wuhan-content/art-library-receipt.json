@@ -1,0 +1,19 @@
+{
+  "bucket": "tcjstory-cocos-zyx",
+  "catalogKey": "cocos-zyx/city/catalogs/20261210-r03-a3c3cbb874e98da8.json",
+  "catalogSha256": "a3c3cbb874e98da8a75bf148fc88ba7798b9656cf4e646dbc6b34ec56b2c0bf5",
+  "verification": "authenticated OSS GET and SHA-256",
+  "verified": [
+    "cocos-zyx/city/wuhan/20261210-r03/config/annotations.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/city.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/element-owners.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/elements.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/game.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/group-plan.json",
+    "cocos-zyx/city/wuhan/20261210-r03/config/stories.json",
+    "cocos-zyx/city/wuhan/20261210-r03/inventory.json",
+    "cocos-zyx/city/wuhan/20261210-r03/wuhan-20261210-r03.zip",
+    "cocos-zyx/city/wuhan/20261210-r03/archive.json",
+    "cocos-zyx/city/catalogs/20261210-r03-a3c3cbb874e98da8.json"
+  ]
+}

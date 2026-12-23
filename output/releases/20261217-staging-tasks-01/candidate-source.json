@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-17T02:45:53.860519+00:00",
+  "includes": [
+    "image",
+    "previous.sha256",
+    "runtime.sha256"
+  ],
+  "files": {
+    "image/Dockerfile": {
+      "sha256": "8f73a73e3293fdb7653208b24b2b0ca6e67a0ff85382fd41c0df712b7ac98feb",
+      "bytes": 73
+    },
+    "image/src/boardEngine.js": {
+      "sha256": "cec5fc88e5762762b750a25cc88f49d4a548d7e76798ff016a53963d126f5674",
+      "bytes": 82400
+    },
+    "image/src/databaseAudit.js": {
+      "sha256": "fd4eac48e47c1fb55d0355207153b4065c44d0e481c40f65b66456e94d0fdf35",
+      "bytes": 6966
+    },
+    "image/src/footprints.js": {
+      "sha256": "517879308dc1bc14f7f8b3a7bdbb13cc904d0ecbb9d49cd9ec2fe23786cc3b1a",
+      "bytes": 19511
+    },
+    "image/src/index.js": {
+      "sha256": "a5b1f90352a6d618ecc1fce2c3bff6eb8b5f43caaed0dc8dd92630f7ac7ae4b0",
+      "bytes": 56965
+    },
+    "image/src/nightActivity.js": {
+      "sha256": "0d2233d2d9bde576f42a17d79c5b46e03294a3fbcc117f987ba8d600d855d780",
+      "bytes": 9518
+    },
+    "image/src/replayBoardEngine.js": {
+      "sha256": "1a9bf7d7e2a4636f65f4fe9a7b79ae2f9afbc2aa9c5035fa4a9cdf13226ffe64",
+      "bytes": 8402
+    },
+    "image/src/resetProgress.js": {
+      "sha256": "dfb29c8ec911e25888cb3552a59bfe9bae0061c52db0ced3f052248e8d4363b1",
+      "bytes": 2967
+    },
+    "image/src/schema.js": {
+      "sha256": "3a8550ef797be9208c025181f22f56b5205d2c49398189c4ffaf05b0096fcbcb",
+      "bytes": 16537
+    },
+    "image/src/tasks.js": {
+      "sha256": "4fd89746a17f8bd92afdc89ba7c12ea263052f4cc8102ae8721918191d6ae7a9",
+      "bytes": 9797
+    },
+    "previous.sha256": {
+      "sha256": "1ac4ff4ed3c494fe785d9386192a9af013f96b0662cd9d66ab6d6594dd14e94b",
+      "bytes": 36022
+    },
+    "runtime.sha256": {
+      "sha256": "d8b0009786d97d7f69676fc21b8f2c535e1f56b528de2589f458586209c5c281",
+      "bytes": 36101
+    }
+  },
+  "treeSha256": "b867356f67adc4493346b0b88563dc93d58a96c9f0c7e29deb9015178ceda4fa",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

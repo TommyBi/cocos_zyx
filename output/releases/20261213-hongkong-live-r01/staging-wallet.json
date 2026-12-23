@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-13T01:09:25.780Z",
+  "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "environment": "staging-image-isolated-wallet",
+  "caption": "饮杯奶茶食个包，乜都过得去",
+  "completionQuote": "做人呢，最紧要开心。\n你饿唔饿？我煮个面俾你食吖",
+  "entry": 50,
+  "groups": 22,
+  "video": [
+    "star-ferry-deck-lamp",
+    "star-ferry-tug",
+    "star-ferry-hinged-window",
+    "star-ferry-shore-bus",
+    "star-ferry-launch",
+    "star-ferry-kites",
+    "star-ferry-bell"
+  ],
+  "paid": 140,
+  "stars": 22,
+  "duplicateReceipts": true,
+  "reentry": true
+}

@@ -1,0 +1,74 @@
+{
+  "revision": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+  "previous": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+  "image": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "acceptedAt": "2026-12-12T01:53:06.780Z",
+  "sourceTree": "153531bd311d29fd8762bf98d6f8f240613aefd0b63e84e3fe53004a4e33c839",
+  "priorCitiesIdentical": true,
+  "publicEndpoint": {
+    "checkedAt": "2026-12-12T01:48:21.804Z",
+    "revision": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+    "environment": "staging",
+    "caption": "大唐三百年，没认错，额就是长安！",
+    "completionQuote": "再过千百年，咱都藏到脚底下这片土里咧。\n还愁个啥嘛？眼下最要紧的，就是好好咥碗面！",
+    "entry": 50,
+    "groups": 26,
+    "video": [
+      "garlic",
+      "green-taxi",
+      "kitchen-shelf",
+      "spring-onions",
+      "parked-bikes",
+      "white-dog",
+      "roujiamo",
+      "satchel"
+    ],
+    "cdnVerified": 50
+  },
+  "fundedIsolatedWallet": {
+    "checkedAt": "2026-12-12T01:50:57.975Z",
+    "revision": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+    "environment": "staging-image-isolated-wallet",
+    "caption": "大唐三百年，没认错，额就是长安！",
+    "completionQuote": "再过千百年，咱都藏到脚底下这片土里咧。\n还愁个啥嘛？眼下最要紧的，就是好好咥碗面！",
+    "entry": 50,
+    "groups": 26,
+    "video": [
+      "garlic",
+      "green-taxi",
+      "kitchen-shelf",
+      "spring-onions",
+      "parked-bikes",
+      "white-dog",
+      "roujiamo",
+      "satchel"
+    ],
+    "paid": 180,
+    "stars": 26,
+    "duplicateReceipts": true,
+    "reentry": true
+  },
+  "publicClient": {
+    "endpoint": "staging",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 1,
+    "paidPassAndFirstUnlock": false,
+    "reentry": false
+  },
+  "fundedClient": {
+    "endpoint": "staging-image-isolated-wallet",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 2,
+    "paidPassAndFirstUnlock": true,
+    "reentry": true
+  },
+  "mobileSizes": [
+    320,
+    390
+  ],
+  "compositingSamples": 9,
+  "homeSamples": 4,
+  "clientUpdate": false
+}

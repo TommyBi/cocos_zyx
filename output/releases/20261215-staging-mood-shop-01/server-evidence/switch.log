@@ -1,0 +1,11 @@
+production-current-release.json: OK
+staging-current-release.json: OK
+Staging checks complete, switching
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopping 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopped 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreate 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreated 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Starting 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Started 
+d83e1e4dc6a2d20707b9d86dab91bbf74c39d42f6e5ba41cc5754f7a574b6201 sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee cocos-zyx-staging:20261215-staging-mood-shop-01
+Staging verified

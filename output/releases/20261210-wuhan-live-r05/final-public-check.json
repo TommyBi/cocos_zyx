@@ -1,0 +1,20 @@
+[
+  {
+    "host": "api",
+    "health": 200,
+    "api": 43,
+    "schema": 17,
+    "anonymous": 401,
+    "revision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+    "checkedAt": "2026-12-10T12:09:34.171Z"
+  },
+  {
+    "host": "staging-api",
+    "health": 200,
+    "api": 43,
+    "schema": 17,
+    "anonymous": 401,
+    "revision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+    "checkedAt": "2026-12-10T12:09:34.176Z"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "integrity": "ok",
+  "schemaVersion": 20,
+  "counts": {
+    "footprint_chongqing_refunds": [
+      0,
+      0
+    ],
+    "footprint_city_passes": [
+      364,
+      364
+    ],
+    "footprint_journeys": [
+      8,
+      8
+    ],
+    "footprint_legacy_benefits": [
+      5,
+      5
+    ],
+    "footprint_policy_migrations": [
+      2,
+      2
+    ],
+    "footprint_stars": [
+      58,
+      58
+    ],
+    "footprint_ticket_refunds": [
+      0,
+      0
+    ],
+    "footprint_unlocks": [
+      58,
+      58
+    ],
+    "game_rounds": [
+      1603,
+      1603
+    ],
+    "night_rounds": [
+      1,
+      1
+    ],
+    "night_wins": [
+      3,
+      3
+    ],
+    "players": [
+      364,
+      364
+    ],
+    "release_resets": [
+      2,
+      2
+    ],
+    "reward_intents": [
+      473,
+      473
+    ],
+    "risk_admin_events": [
+      0,
+      0
+    ],
+    "risk_events": [
+      58,
+      58
+    ],
+    "risk_reviews": [
+      0,
+      0
+    ],
+    "round_checkpoints": [
+      1052,
+      1052
+    ],
+    "round_settlements": [
+      1423,
+      1423
+    ],
+    "sqlite_sequence": [
+      2,
+      2
+    ],
+    "stamina_share_claims": [
+      8,
+      8
+    ],
+    "tool_inventory_refunds": [
+      154,
+      154
+    ],
+    "tool_transactions": [
+      186,
+      186
+    ]
+  },
+  "priorRowsChanged": {},
+  "active": [
+    170,
+    170
+  ],
+  "activeAndCheckpointsPreservedOrSettled": true,
+  "previousTables": 23,
+  "newTables": [
+    "task_bombs",
+    "task_claims",
+    "task_clears"
+  ]
+}

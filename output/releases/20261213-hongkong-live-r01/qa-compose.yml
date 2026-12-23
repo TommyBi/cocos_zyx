@@ -1,0 +1,17 @@
+services:
+  hongkong-qa:
+    image: sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb
+    pull_policy: never
+    ports:
+      - "127.0.0.1:19283:8080"
+    environment:
+      NODE_ENV: development
+      ENABLE_GM_ROUTES: "1"
+      REWARD_MIN_VIDEO_MS: "0"
+      FOOTPRINTS_CDN: "1"
+      FOOTPRINTS_CONTENT_DIR: /qa-catalog
+      DB_PATH: /app/data/isolated.sqlite
+    tmpfs:
+      - /app/data
+    volumes:
+      - ./qa-content:/qa-catalog:ro

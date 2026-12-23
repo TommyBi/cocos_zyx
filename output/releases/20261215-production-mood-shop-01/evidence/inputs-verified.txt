@@ -1,0 +1,11 @@
+ops/audit.py: OK
+ops/night-smoke.cjs: OK
+ops/recipient.pub: OK
+ops/rehearsal-compatibility.cjs: OK
+ops/rehearsal.cjs: OK
+runtime.sha256: OK
+previous.sha256: OK
+cities.json: OK
+approved-backend-source.json: OK
+staging-release-record.json: OK
+candidate-delta.json: OK

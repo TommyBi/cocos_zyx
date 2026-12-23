@@ -1,0 +1,23 @@
+{
+  "candidate": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "unchanged": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai"
+  ],
+  "published": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan"
+  ],
+  "wuhanExactSource": true,
+  "points": 30,
+  "videos": 9
+}

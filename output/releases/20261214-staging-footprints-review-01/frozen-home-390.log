@@ -1,0 +1,75 @@
+Frozen WeChat home loaded 1
+home {
+  city: undefined,
+  loading: undefined,
+  postcards: [],
+  print: false,
+  new: true,
+  dots: [],
+  region: []
+}
+slow {
+  city: 'chongqing',
+  loading: true,
+  postcards: [],
+  print: false,
+  new: false,
+  dots: [
+    '成都', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华东', '华南', '华北', '华中', '西北', '港澳台' ]
+}
+error Failed to load resource: the server responded with a status of 503 (Service Unavailable)
+retry {
+  city: 'shanghai',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: false,
+  new: false,
+  dots: [
+    '成都', '贵阳',
+    '上海', '广州',
+    '北京', '武汉',
+    '西安', '香港'
+  ],
+  region: [ '华北', '华中', '西北', '港澳台' ]
+}
+last {
+  city: 'hongkong',
+  loading: false,
+  postcards: [
+    'chongqing', 'chengdu',
+    'kunming',   'guiyang',
+    'shanghai',  'guangzhou',
+    'beijing',   'wuhan',
+    'xian'
+  ],
+  print: false,
+  new: false,
+  dots: [ '香港' ],
+  region: []
+}
+clear {
+  city: 'hongkong',
+  loading: false,
+  postcards: [ 'chongqing' ],
+  print: false,
+  new: false,
+  dots: [],
+  region: []
+}
+cleared-home {
+  city: undefined,
+  loading: undefined,
+  postcards: [],
+  print: false,
+  new: false,
+  dots: [],
+  region: []
+}
+Frozen WeChat home loaded 2
+Frozen WeChat home loaded 3
+stress OK

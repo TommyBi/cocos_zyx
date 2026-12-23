@@ -1,0 +1,35 @@
+// A line cut from a flattened painting carries the truss behind it. Separate
+// the pale thread at bridge crossings so lighting the kite first reveals no steel.
+function separateThread(){
+    const group=id=>unlocks.find(g=>g.id===id).layer;
+    const bridge=group('yangtze-bridge'), kite=group('father-son-kite');
+    const b=read(path.join(dest,bridge.file)), k=read(path.join(dest,kite.file));
+    const guide=[[479,576],[494,570],[511,564],[526,554],[540,549],[565,541],[598,530],[628,521]];
+    for(let row=0;row<bridge.height;row++){
+        const y=bridge.y+row;
+        const segment=guide.findIndex(([v])=>v>=y);
+        if(segment<=0)continue;
+        const [y0,x0]=guide[segment-1], [y1,x1]=guide[segment];
+        const center=x0+(x1-x0)*(y-y0)/(y1-y0);
+        for(let x=507;x<=593;x++){
+            const i=((y-kite.y)*kite.width+x-kite.x)*4, j=(row*bridge.width+x-bridge.x)*4;
+            if(k[i+3]!==255||b[j+3]!==255)continue;
+            // Retain only the narrow, warm highlight. Solve its backing colour so
+            // the same rounded source-over operation still reproduces every pixel.
+            const profile=Math.max(0,Math.min(1,1.65-Math.abs(x-center)));
+            const strength=(k[i]-b[j])/Math.max(1,242-b[j]);
+            const alpha=Math.round(255*profile*Math.max(0,Math.min(.54,strength)));
+            for(let c=0;c<3;c++){
+                const ink=[245,225,202][c],target=k[i+c];
+                const lo=alpha?Math.ceil((255*target-255*(255-alpha))/alpha):0;
+                const hi=alpha?Math.floor(255*target/alpha):255;
+                k[i+c]=alpha?Math.max(lo,Math.min(hi,ink)):0;
+                b[j+c]=Math.round((255*target-k[i+c]*alpha)/(255-alpha));
+            }
+            k[i+3]=alpha;
+        }
+    }
+    save(bridge,b);
+    save(kite,k);
+}
+separateThread();

@@ -1,0 +1,211 @@
+{
+    "paths": {
+        "7eD1AFQXBdIaF8EU50a3X6": [
+            "fonts/font-licenses",
+            "cc.TextAsset"
+        ],
+        "43uVyBQ+VZKoX5/N8QW5xX": [
+            "fonts/zyx_happy_round_body_v1",
+            "cc.TTFFont"
+        ],
+        "5ff0hw/mdXO43ubMibORJV": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "66tX4FL3VTPINxS1m3z8cL": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.BitmapFont"
+        ],
+        "9cGdA8Cu5WVKxB0PZJWE0v": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.Texture2D"
+        ],
+        "1dE3AyUqJNhLRYemK34Nzo": [
+            "images/footprint_rosette",
+            "cc.Texture2D"
+        ],
+        "a2nWc+ivJFpbdfUJV2JHuV": [
+            "images/footprint_rosette",
+            "cc.SpriteFrame",
+            1
+        ],
+        "10Vtm82jhGHJ4bmjZ0U2rU": [
+            "images/home_studio_bg_v3",
+            "cc.Texture2D"
+        ],
+        "6fELRiq9VP36JuLDBrA2r8": [
+            "images/home_studio_bg_v3",
+            "cc.SpriteFrame",
+            1
+        ],
+        "857ty2bNlP5Y9ml1YVbUQ1": [
+            "images/home_title_logo_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "932bHaZHlPCY9b/NBXtI8y": [
+            "images/home_title_logo_v1",
+            "cc.Texture2D"
+        ],
+        "d16o60rQxDY5B+7prJs+ia": [
+            "images/leaderboard/award_bronze",
+            "cc.SpriteFrame",
+            1
+        ],
+        "fctYd1hB9Kh69yrwQ6IDbo": [
+            "images/leaderboard/award_bronze",
+            "cc.Texture2D"
+        ],
+        "e1Y16Kk35DJYUwdaCfsKYu": [
+            "images/leaderboard/award_gold",
+            "cc.Texture2D"
+        ],
+        "f5WCrfAshFS5BVDqwpphMR": [
+            "images/leaderboard/award_gold",
+            "cc.SpriteFrame",
+            1
+        ],
+        "4cBpJKaz5H4K/8mHfmyo/x": [
+            "images/leaderboard/award_silver",
+            "cc.Texture2D"
+        ],
+        "f3/fg31xVJS6Nu2H0tTeQz": [
+            "images/leaderboard/award_silver",
+            "cc.SpriteFrame",
+            1
+        ],
+        "b7oRyAsgJEq4xTTimUAXAN": [
+            "images/leaderboard/medal_bronze",
+            "cc.Texture2D"
+        ],
+        "c33UpJ2ZdLto4mRStwCj7K": [
+            "images/leaderboard/medal_bronze",
+            "cc.SpriteFrame",
+            1
+        ],
+        "7f4DPxlnRDLZ/bGHSBxmd8": [
+            "images/leaderboard/medal_gold",
+            "cc.SpriteFrame",
+            1
+        ],
+        "efVFCcvD5KZLDgo/7FkrCk": [
+            "images/leaderboard/medal_gold",
+            "cc.Texture2D"
+        ],
+        "85RdK/GL5IdI3P3QydTCvo": [
+            "images/leaderboard/medal_silver",
+            "cc.SpriteFrame",
+            1
+        ],
+        "afBLW/tsdPD7nFDNGou5Ku": [
+            "images/leaderboard/medal_silver",
+            "cc.Texture2D"
+        ],
+        "31uoXX1WVMA56tHqHMOZTW": [
+            "images/leaderboard/title_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "e0kuxlsoNLL6OZGJpEOzaK": [
+            "images/leaderboard/title_v2",
+            "cc.Texture2D"
+        ],
+        "04X2XvTapNabz/wwwwEiXg": [
+            "images/rank_entry_trophy_v2",
+            "cc.Texture2D"
+        ],
+        "a63TPUdk1KpYHewyvLmfAR": [
+            "images/rank_entry_trophy_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "19Mq/W+htE+70CclBEmX/M": [
+            "images/start_guide_hand_v3",
+            "cc.SpriteFrame",
+            1
+        ],
+        "5ajYwpOV5J9qiCCavxP5/6": [
+            "images/start_guide_hand_v3",
+            "cc.Texture2D"
+        ],
+        "07xXf6a9lI3JPNF0RADCMP": [
+            "images/start_wordmark_v2",
+            "cc.Texture2D"
+        ],
+        "c7xVDUqAtBs4aDJtV2N0bb": [
+            "images/start_wordmark_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "c6uik2inhJoY1sOQYC9gw5": [
+            "sound/footprints_unlock_v1",
+            "cc.AudioClip"
+        ]
+    },
+    "uuids": [
+        "04X2XvTapNabz/wwwwEiXg",
+        "07xXf6a9lI3JPNF0RADCMP",
+        "10Vtm82jhGHJ4bmjZ0U2rU",
+        "19Mq/W+htE+70CclBEmX/M",
+        "1dE3AyUqJNhLRYemK34Nzo",
+        "31uoXX1WVMA56tHqHMOZTW",
+        "43uVyBQ+VZKoX5/N8QW5xX",
+        "4cBpJKaz5H4K/8mHfmyo/x",
+        "5ajYwpOV5J9qiCCavxP5/6",
+        "5ff0hw/mdXO43ubMibORJV",
+        "66tX4FL3VTPINxS1m3z8cL",
+        "6fELRiq9VP36JuLDBrA2r8",
+        "7eD1AFQXBdIaF8EU50a3X6",
+        "7f4DPxlnRDLZ/bGHSBxmd8",
+        "85RdK/GL5IdI3P3QydTCvo",
+        "857ty2bNlP5Y9ml1YVbUQ1",
+        "932bHaZHlPCY9b/NBXtI8y",
+        "9cGdA8Cu5WVKxB0PZJWE0v",
+        "a2nWc+ivJFpbdfUJV2JHuV",
+        "a63TPUdk1KpYHewyvLmfAR",
+        "afBLW/tsdPD7nFDNGou5Ku",
+        "b7oRyAsgJEq4xTTimUAXAN",
+        "c33UpJ2ZdLto4mRStwCj7K",
+        "c6uik2inhJoY1sOQYC9gw5",
+        "c7xVDUqAtBs4aDJtV2N0bb",
+        "d16o60rQxDY5B+7prJs+ia",
+        "e0kuxlsoNLL6OZGJpEOzaK",
+        "e1Y16Kk35DJYUwdaCfsKYu",
+        "efVFCcvD5KZLDgo/7FkrCk",
+        "f3/fg31xVJS6Nu2H0tTeQz",
+        "f5WCrfAshFS5BVDqwpphMR",
+        "fctYd1hB9Kh69yrwQ6IDbo"
+    ],
+    "scenes": {},
+    "redirect": [],
+    "deps": [],
+    "packs": {
+        "0603f4ab7": [
+            "04X2XvTapNabz/wwwwEiXg",
+            "07xXf6a9lI3JPNF0RADCMP",
+            "10Vtm82jhGHJ4bmjZ0U2rU",
+            "1dE3AyUqJNhLRYemK34Nzo",
+            "4cBpJKaz5H4K/8mHfmyo/x",
+            "5ajYwpOV5J9qiCCavxP5/6",
+            "932bHaZHlPCY9b/NBXtI8y",
+            "9cGdA8Cu5WVKxB0PZJWE0v",
+            "afBLW/tsdPD7nFDNGou5Ku",
+            "b7oRyAsgJEq4xTTimUAXAN",
+            "e0kuxlsoNLL6OZGJpEOzaK",
+            "e1Y16Kk35DJYUwdaCfsKYu",
+            "efVFCcvD5KZLDgo/7FkrCk",
+            "fctYd1hB9Kh69yrwQ6IDbo"
+        ],
+        "0f7ee6fff": [
+            "5ff0hw/mdXO43ubMibORJV",
+            "66tX4FL3VTPINxS1m3z8cL"
+        ]
+    },
+    "name": "home",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

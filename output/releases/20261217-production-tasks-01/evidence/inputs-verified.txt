@@ -1,0 +1,16 @@
+initial-ids: OK
+initial-state.sha256: OK
+cities.json: OK
+previous.sha256: OK
+runtime.sha256: OK
+staging-release-record.json: OK
+cdn-verified.json: OK
+ops/accept-tasks.cjs: OK
+ops/audit.py: OK
+ops/check-cdn.py: OK
+ops/legacy-engine.js: OK
+ops/prepare.sh: OK
+ops/production-readback.cjs: OK
+ops/public.py: OK
+ops/recipient.pub: OK
+ops/verify-data.py: OK

@@ -1,0 +1,32 @@
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const crypto=require('node:crypto');
+const path = require('node:path');
+const read = name => JSON.parse(fs.readFileSync(path.join(__dirname,name)));
+const write = (name,value) => fs.writeFileSync(path.join(__dirname,name),JSON.stringify(value,null,2)+'\n');
+const {revision,previous,image} = read('revision.json');
+const publicEndpoint = read('staging-live.json'), wallet = read('staging-wallet.json');
+const publicClient = read('staging-public-client.json'), fundedClient = read('staging-funded-client.json');
+const sources = read('preswitch-source-verified.json'), transition = read('transition.json');
+const cocos=read('../../hongkong-trial/cocos/results.json');
+assert.ok(sources.ok && transition.rollbackAndReactivation && transition.legacyPaidVideoPointRestored);
+assert.deepEqual(cocos.failures,[]);assert.equal(cocos.cityId,'hongkong');
+const freeze=read('cities.json'), baseline=read('previous-cities.json');
+assert.deepEqual({...freeze,cities:freeze.cities.filter(c=>c.id!=='hongkong')},baseline);
+assert.equal(baseline.cities.length,9);
+const expected=freeze.cities.find(c=>c.id==='hongkong');
+for(const result of [publicEndpoint,wallet]){
+  assert.equal(result.revision,revision); assert.equal(result.entry,50);assert.equal(result.groups,22);
+  assert.equal(result.caption,expected.caption);assert.equal(result.completionQuote,expected.completionQuote);
+  assert.deepEqual(result.video,expected.pricing.videoElements);
+}
+assert.equal(publicEndpoint.cdnVerified,48);
+assert.ok(wallet.duplicateReceipts && wallet.reentry && wallet.stars===22 && wallet.paid===140);
+assert.ok(publicClient.frozenLoads>0 && fundedClient.frozenLoads>0 && fundedClient.paidPassAndFirstUnlock && fundedClient.reentry && fundedClient.completionAndShare);
+assert.equal(publicClient.bundleSha256,fundedClient.bundleSha256);
+const catalog=read('../../../city/index.json'), receipt=read('../../../city/oss-receipt.json'), city=catalog.cities.find(c=>c.cityId==='hongkong');
+assert.ok(receipt.verified.includes(city.objectKey));
+const archived=fs.readFileSync(path.resolve(__dirname,'../../../city',city.local));
+assert.equal(crypto.createHash('sha256').update(archived).digest('hex'),city.archiveSha256);
+write('art-library-receipt.json',{...city,bucket:receipt.bucket,verification:receipt.verification,catalogKey:receipt.catalogKey,catalogSha256:receipt.catalogSha256});
+write('staging-accepted.json',{revision,previous,image,acceptedAt:new Date().toISOString(),sourceTree:sources.treeSha256,priorCitiesIdentical:true,publicEndpoint,fundedIsolatedWallet:wallet,publicClient,fundedClient,mobileSizes:[320,390],compositingSamples:cocos.results.length,homeSamples:cocos.homeResults.length,clientUpdate:false});

@@ -1,0 +1,27 @@
+candidate/runtime.sha256: OK
+candidate/previous.sha256: OK
+candidate/image/Dockerfile: OK
+candidate/image/src/nightActivity.js: OK
+candidate/image/src/nightLevels.js: OK
+candidate/image/src/tasks.js: OK
+ops/accept-tasks.cjs: OK
+ops/audit.py: OK
+ops/stage.sh: OK
+preflight.txt: OK
+cities.json: OK
+Staging process 1296804
+production-current-release.json: OK
+staging-current-release.json: OK
+Staging checks complete, switching
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopping 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Stopped 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreate 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreated 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Starting 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Started 
+- candidate/runtime.sha256 differ: byte 364, line 5
+Staging rollback, preserve data
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreate 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Recreated 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Starting 
+ Container tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 Started 

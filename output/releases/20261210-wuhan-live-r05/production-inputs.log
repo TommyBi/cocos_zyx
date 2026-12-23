@@ -1,0 +1,15 @@
+staging-accepted.json: OK
+staging-wallet.json: OK
+staging-live.json: OK
+staging-caption.json: OK
+staging-public-client.json: OK
+staging-funded-client.json: OK
+staging-caption.cjs: OK
+accept.cjs: OK
+cities.json: OK
+previous-cities.json: OK
+activate.sh: OK
+source.json: OK
+production-readback.cjs: OK
+staging-client.cjs: OK
+staging-live.cjs: OK

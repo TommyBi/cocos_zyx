@@ -1,0 +1,7 @@
+inputs.sha256: OK
+e2972c9887d5042c0384d8bb599e72b8b2a4834c27349aa2fb21c7328b57474e  /opt/tcjstory/backups/cocos-zyx-20261217-production-tasks-02/production/rollback.tar.gz.age
+API 44, staging 44, previous and candidate images, persistent content and gateway verified
+Prior image backup checked
+Dry migration and reverse compatibility verified
+{"passed":true,"localOnly":true,"source":"read-only copy","schemaBefore":20,"schemaAfter":20,"apiVersion":44,"originalTables":25,"originalRowsPreserved":true,"inputPlayers":364,"inputActiveRounds":170,"inputCheckpoints":1058,"oldClient":"2026.12.17.01","optionalEngineChecked":true,"checkpointScore":180,"resumedScore":570,"rows":6,"bombs":3,"settlementDuplicateSafe":true,"staleSessionRejected":true,"reloaded":true,"firstCheckin":1,"beginnerClaims":4,"dailyElementAward":2,"rewardRetriesSafe":true,"priorReviveOrderPreserved":true,"reviveCardPrice":5,"inventoryAfter":2,"freshRoundIdempotent":true}
+{"passed":true,"isolated":true,"results":[{"level":1,"layers":2,"total":9,"beans":2,"duplicateSafe":true,"ads":0},{"level":2,"layers":3,"total":18,"beans":2,"duplicateSafe":true,"ads":0}],"thirdLevelPreview":true}

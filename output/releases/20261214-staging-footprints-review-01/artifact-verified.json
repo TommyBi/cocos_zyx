@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "kind": "artifact",
+  "treeSha256": "6ce0c833f7064cf8b3ab11639b534ac378ee880f34526df9f57e6b16d929d9a3",
+  "files": 134,
+  "skippedCount": 0,
+  "changed": [],
+  "missing": [],
+  "added": []
+}

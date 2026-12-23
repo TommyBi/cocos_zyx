@@ -1,0 +1,17 @@
+{
+  "stage": "review-candidate",
+  "revision": "20261210-r03",
+  "archiveSha256": "081d035bb5b62c0c3daa60ca85c54cbbb0ac27dcef938575f38dad78a1722c2e",
+  "archiveBytes": 99791224,
+  "candidateSha256": "67bd79c9afa8c5d29652d821ffd7104ae8f0b417f27d0dd0187cf9442e36d2ac",
+  "files": 133,
+  "originals": 7,
+  "stories": 3,
+  "points": 37,
+  "groups": 12,
+  "runtimeFiles": 24,
+  "gameMatchesCandidate": true,
+  "offlineAnnotations": true,
+  "offlineProgression": true,
+  "offlineTableAndFamily": true
+}

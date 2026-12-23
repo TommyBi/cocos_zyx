@@ -1,0 +1,158 @@
+{
+    "paths": {
+        "6dImNcV4VJ36+QNz7c5JW1": [
+            "images/formal/combo_good_v1",
+            "cc.Texture2D"
+        ],
+        "89mUh9JylK6IVdBsAVEIYg": [
+            "images/formal/combo_good_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "756umpLBVAD5gcHzcMzVEI": [
+            "images/formal/combo_great_v1",
+            "cc.Texture2D"
+        ],
+        "cbcoZy46ZJTaCUwe4U/Oz4": [
+            "images/formal/combo_great_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "5d2YSd/pVE9ZpdrGChqhZm": [
+            "images/formal/combo_perfect_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "a3LXSvu7JLVJz3OSQiDJ6M": [
+            "images/formal/combo_perfect_v1",
+            "cc.Texture2D"
+        ],
+        "88EWlo9b9CKKAcZiGVGHHP": [
+            "images/formal/combo_wow_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "93NZt1Li1FTZF30K6XbdEr": [
+            "images/formal/combo_wow_v1",
+            "cc.Texture2D"
+        ],
+        "2d4vy57GZA3rZnhO2Hap37": [
+            "images/formal/revive_card_v2",
+            "cc.Texture2D"
+        ],
+        "64r3dw2GlEdI0mWPvkDD/S": [
+            "images/formal/revive_card_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "95eAljrAdGDLDvda/7tXMK": [
+            "images/formal/score_digits_green_v1",
+            "cc.Texture2D"
+        ],
+        "e3yXmztZNESolPuz6BzbKN": [
+            "images/formal/score_digits_green_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "089X4D2nVOhK2UMrKDFMKL": [
+            "sound/combo_good_v4",
+            "cc.AudioClip"
+        ],
+        "53iQC7VxJH2JiYODTQK+F4": [
+            "sound/combo_great_v4",
+            "cc.AudioClip"
+        ],
+        "9cTO60Ct9NR5eQsBatUTOZ": [
+            "sound/combo_perfect_v4",
+            "cc.AudioClip"
+        ],
+        "23QYauz9xLFYl74nGL63mn": [
+            "sound/combo_wow_v4",
+            "cc.AudioClip"
+        ],
+        "f2j9VA2AhJKKS/ABI8jBBW": [
+            "sound/sound_bomb",
+            "cc.AudioClip"
+        ],
+        "b5X5CRQDdD85CLJ5aKGkZt": [
+            "sound/sound_gameover",
+            "cc.AudioClip"
+        ],
+        "803IkmEwVPvI2E5ZsWA9OV": [
+            "sound/sound_huanhu",
+            "cc.AudioClip"
+        ],
+        "14sWlU325OAKayCwUEoIoE": [
+            "sound/sound_sd",
+            "cc.AudioClip"
+        ],
+        "7eWifMfcdIFItzHnEzgqXk": [
+            "sound/sound_shandian",
+            "cc.AudioClip"
+        ],
+        "76s5gCHd9OoaaNJ+p02RRT": [
+            "spine/get_1",
+            "cc.Asset"
+        ],
+        "9b7ZFK1qlFppmn5EoL3zlc": [
+            "spine/get_1",
+            "sp.SkeletonData"
+        ],
+        "bcSqf9RllCzLHKokqgFzVf": [
+            "spine/get_1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "dctNZ4xAFLTprDYty1pWN9": [
+            "spine/get_1",
+            "cc.Texture2D"
+        ]
+    },
+    "uuids": [
+        "089X4D2nVOhK2UMrKDFMKL",
+        "14sWlU325OAKayCwUEoIoE",
+        "23QYauz9xLFYl74nGL63mn",
+        "2d4vy57GZA3rZnhO2Hap37",
+        "53iQC7VxJH2JiYODTQK+F4",
+        "5d2YSd/pVE9ZpdrGChqhZm",
+        "64r3dw2GlEdI0mWPvkDD/S",
+        "6dImNcV4VJ36+QNz7c5JW1",
+        "756umpLBVAD5gcHzcMzVEI",
+        "76s5gCHd9OoaaNJ+p02RRT",
+        "7eWifMfcdIFItzHnEzgqXk",
+        "803IkmEwVPvI2E5ZsWA9OV",
+        "88EWlo9b9CKKAcZiGVGHHP",
+        "89mUh9JylK6IVdBsAVEIYg",
+        "93NZt1Li1FTZF30K6XbdEr",
+        "95eAljrAdGDLDvda/7tXMK",
+        "9b7ZFK1qlFppmn5EoL3zlc",
+        "9cTO60Ct9NR5eQsBatUTOZ",
+        "a3LXSvu7JLVJz3OSQiDJ6M",
+        "b5X5CRQDdD85CLJ5aKGkZt",
+        "bcSqf9RllCzLHKokqgFzVf",
+        "cbcoZy46ZJTaCUwe4U/Oz4",
+        "dctNZ4xAFLTprDYty1pWN9",
+        "e3yXmztZNESolPuz6BzbKN",
+        "f2j9VA2AhJKKS/ABI8jBBW"
+    ],
+    "scenes": {},
+    "redirect": [],
+    "deps": [],
+    "packs": {
+        "0c04547a8": [
+            "2d4vy57GZA3rZnhO2Hap37",
+            "6dImNcV4VJ36+QNz7c5JW1",
+            "756umpLBVAD5gcHzcMzVEI",
+            "93NZt1Li1FTZF30K6XbdEr",
+            "95eAljrAdGDLDvda/7tXMK",
+            "a3LXSvu7JLVJz3OSQiDJ6M",
+            "dctNZ4xAFLTprDYty1pWN9"
+        ]
+    },
+    "name": "effects",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

@@ -1,0 +1,118 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city wuhan --manifest-sha256 582611a94e92f02e25fb4fe6866ff3ece960535be72146b4227ddbbb63739f9b
+
+uploaded cocos-zyx/footprints/v4/wuhan/window.f9c78594d358df93.jpg
+uploaded cocos-zyx/footprints/v4/wuhan/glass.690f8b283b732dcb.jpg
+uploaded cocos-zyx/footprints/v4/wuhan/base-1.c9a799709df3e545.jpg
+uploaded cocos-zyx/footprints/v4/wuhan/rim-top.f757145988b69aa1.png
+uploaded cocos-zyx/footprints/v4/wuhan/base-2.5a1c0dce2f0b7f46.jpg
+uploaded cocos-zyx/footprints/v4/wuhan/rim-bottom.d5fa4a4f82d59b65.png
+uploaded cocos-zyx/footprints/v4/wuhan/river-ferry.3f2f726b38101cdd.png
+uploaded cocos-zyx/footprints/v4/wuhan/evening-cloud.069d0cbc08210a25.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-evening-cloud.28b7f5d00811b9d9.png
+uploaded cocos-zyx/footprints/v4/wuhan/flower-border.a5213299da832195.png
+uploaded cocos-zyx/footprints/v4/wuhan/west-towers.493981759ce65144.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-west-towers.3b079446be432c98.png
+uploaded cocos-zyx/footprints/v4/wuhan/grass-leaves.984026f1b5557677.png
+uploaded cocos-zyx/footprints/v4/wuhan/mother-daughter-puddle.8be7edd5f738c9df.png
+uploaded cocos-zyx/footprints/v4/wuhan/river-light.2f0bd81eb0ea3185.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-river-light.4913e98c2ca0a555.png
+uploaded cocos-zyx/footprints/v4/wuhan/west-cloud.9f95b991f1029afd.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-west-cloud.110ce0abd0b18996.png
+uploaded cocos-zyx/footprints/v4/wuhan/island-street.460822dfecd2b413.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-island-street.d5d7db34dec44e89.png
+uploaded cocos-zyx/footprints/v4/wuhan/slope-homes.81971d04c3d1fcb0.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-slope-homes.6c7d85044dc92c04.png
+uploaded cocos-zyx/footprints/v4/wuhan/autumn-canopy.be83d4a853bf1664.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-autumn-canopy.bafa342bddd7ea49.png
+uploaded cocos-zyx/footprints/v4/wuhan/left-bush.0d2bdf3a1b008a79.png
+uploaded cocos-zyx/footprints/v4/wuhan/hill-homes.0b8b360624501a38.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-hill-homes.05e28ba10a6090ba.png
+uploaded cocos-zyx/footprints/v4/wuhan/bund-clock.c61983e39f18ca2d.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-bund-clock.d14a21a6a3da6019.png
+uploaded cocos-zyx/footprints/v4/wuhan/gold-tree.6a6ce0eedb13d411.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-gold-tree.55eea1f4f17aa88e.png
+uploaded cocos-zyx/footprints/v4/wuhan/bank-skyline.46a7aadcfbaa8b7c.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-bank-skyline.95937cadde519aa3.png
+uploaded cocos-zyx/footprints/v4/wuhan/river-foam.b092b9060af5ecb9.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-river-foam.fdeda2e18bad1d41.png
+uploaded cocos-zyx/footprints/v4/wuhan/terrace-awning.f9cf0247d6d43d84.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-terrace-awning.02a25cd3312dab79.png
+uploaded cocos-zyx/footprints/v4/wuhan/red-roofs.2b4cada3d461a4d0.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-red-roofs.9eaad72979b92b5a.png
+uploaded cocos-zyx/footprints/v4/wuhan/stair-walker.d0e6cf944e068ff1.png
+uploaded cocos-zyx/footprints/v4/wuhan/wildflowers.5c64442901bd9145.png
+uploaded cocos-zyx/footprints/v4/wuhan/plane-trail.f22e6810f7e45352.png
+uploaded cocos-zyx/footprints/v4/wuhan/yellow-crane-tower.72a1028f04941321.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-yellow-crane-tower.255d90823a9fe964.png
+uploaded cocos-zyx/footprints/v4/wuhan/bund-houses.e06c7d0f7ef45e27.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-bund-houses.ea29d152784cb7be.png
+uploaded cocos-zyx/footprints/v4/wuhan/hill-pavilion.ba93418a7014e901.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-hill-pavilion.2d2fe1d11d763f9d.png
+uploaded cocos-zyx/footprints/v4/wuhan/river-barge.4fb44f2e15cea1aa.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-river-barge.e08c4f6cda7e7ed8.png
+uploaded cocos-zyx/footprints/v4/wuhan/umbrella-table.28fb73f012ded74f.png
+uploaded cocos-zyx/footprints/v4/wuhan/hillside-tea-table.0a66ff92a8c6fa01.png
+uploaded cocos-zyx/footprints/v4/wuhan/yangtze-bridge.09b1b4edba562883.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-yangtze-bridge.03336913dbda62bc.png
+uploaded cocos-zyx/footprints/v4/wuhan/father-son-kite.97a682f5bf8efba0.png
+uploaded cocos-zyx/footprints/v4/wuhan/window-father-son-kite.b569e475f8617b64.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window.f9c78594d358df93.jpg (57159 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/glass.690f8b283b732dcb.jpg (4878 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/base-1.c9a799709df3e545.jpg (148959 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/rim-top.f757145988b69aa1.png (41443 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/base-2.5a1c0dce2f0b7f46.jpg (239153 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/rim-bottom.d5fa4a4f82d59b65.png (76041 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/river-ferry.3f2f726b38101cdd.png (34801 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/evening-cloud.069d0cbc08210a25.png (128954 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-evening-cloud.28b7f5d00811b9d9.png (8641 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/flower-border.a5213299da832195.png (181918 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/west-towers.493981759ce65144.png (23904 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-west-towers.3b079446be432c98.png (8445 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/grass-leaves.984026f1b5557677.png (213195 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/mother-daughter-puddle.8be7edd5f738c9df.png (288312 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/river-light.2f0bd81eb0ea3185.png (40369 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-river-light.4913e98c2ca0a555.png (13646 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/west-cloud.9f95b991f1029afd.png (73626 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-west-cloud.110ce0abd0b18996.png (10977 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/island-street.460822dfecd2b413.png (97721 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-island-street.d5d7db34dec44e89.png (30461 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/slope-homes.81971d04c3d1fcb0.png (90415 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-slope-homes.6c7d85044dc92c04.png (24658 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/autumn-canopy.be83d4a853bf1664.png (228212 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-autumn-canopy.bafa342bddd7ea49.png (3185 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/left-bush.0d2bdf3a1b008a79.png (205151 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/hill-homes.0b8b360624501a38.png (93287 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-hill-homes.05e28ba10a6090ba.png (29446 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/bund-clock.c61983e39f18ca2d.png (19215 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-bund-clock.d14a21a6a3da6019.png (7898 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/gold-tree.6a6ce0eedb13d411.png (246363 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-gold-tree.55eea1f4f17aa88e.png (12213 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/bank-skyline.46a7aadcfbaa8b7c.png (74656 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-bank-skyline.95937cadde519aa3.png (25975 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/river-foam.b092b9060af5ecb9.png (56283 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-river-foam.fdeda2e18bad1d41.png (20125 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/terrace-awning.f9cf0247d6d43d84.png (167364 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-terrace-awning.02a25cd3312dab79.png (3476 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/red-roofs.2b4cada3d461a4d0.png (52840 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-red-roofs.9eaad72979b92b5a.png (17200 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/stair-walker.d0e6cf944e068ff1.png (17574 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/wildflowers.5c64442901bd9145.png (104880 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/plane-trail.f22e6810f7e45352.png (13556 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/yellow-crane-tower.72a1028f04941321.png (10080 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-yellow-crane-tower.255d90823a9fe964.png (4371 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/bund-houses.e06c7d0f7ef45e27.png (31786 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-bund-houses.ea29d152784cb7be.png (10558 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/hill-pavilion.ba93418a7014e901.png (34564 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-hill-pavilion.2d2fe1d11d763f9d.png (11732 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/river-barge.4fb44f2e15cea1aa.png (36229 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-river-barge.e08c4f6cda7e7ed8.png (15025 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/umbrella-table.28fb73f012ded74f.png (43054 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/hillside-tea-table.0a66ff92a8c6fa01.png (496282 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/yangtze-bridge.09b1b4edba562883.png (202325 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-yangtze-bridge.03336913dbda62bc.png (61621 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/father-son-kite.97a682f5bf8efba0.png (723685 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/wuhan/window-father-son-kite.b569e475f8617b64.png (15107 bytes, WeChat Referer)
+完成：56 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/wuhan/
+旧文件未删除。

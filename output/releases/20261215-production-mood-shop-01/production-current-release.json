@@ -1,0 +1,225 @@
+{
+  "service": "tcjstory-cocos-zyx-cocos_zyx_api-1",
+  "cityContentRevision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "previousCityContentRevision": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+  "cityContentSnapshot": "/opt/tcjstory/apps/cocos-zyx/releases/20261213-hongkong-live-r01/cities.json",
+  "cityContentPersistent": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan",
+    "beijing",
+    "xian",
+    "hongkong"
+  ],
+  "cityArtFilesVerified": 48,
+  "footprintsCdnEnabled": true,
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx",
+  "cityContentReleaseId": "20261213-hongkong-live-r01",
+  "cityContentBackup": "/opt/tcjstory/apps/cocos-zyx/releases/20261213-hongkong-live-r01/backup-production/9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67.json",
+  "cityContentAcceptedAt": "2026-12-13T01:13:32.623Z",
+  "cityContentVerifiedAt": "2026-12-15T15:11:35.742Z",
+  "cityContentSourceTreeSha256": "3b8a5226214c731de3ebb302ff2ade7158d0209b04cd35fb3b89febfbcb76e01",
+  "cityContentReadback": "/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01/production-readback.json",
+  "apiVersion": 43,
+  "rulesVersion": 34,
+  "schemaVersion": 18,
+  "runtimeNode": "v20.20.2",
+  "runtimeManifestSha256": "1ac4ff4ed3c494fe785d9386192a9af013f96b0662cd9d66ab6d6594dd14e94b",
+  "serverSourceTreeSha256": "7d863dd63529a56090f3f7d37ef02b06884c49d6782b53fc1ab22bc19b23ab51",
+  "releaseId": "20261215-production-mood-shop-01",
+  "environment": "production",
+  "deploymentType": "mood-shop",
+  "backendReleaseId": "20261215-production-mood-shop-01",
+  "previousReleaseId": "20261210-shanghai-live-r05",
+  "previousClientPromotionReleaseId": "20261214-production-footprints-01",
+  "container": "aad391f8c451522d3a03e993c31f3ef1c4be35f7c23cc1ecdb36f12df3eafdcd",
+  "image": "sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee",
+  "imageRef": "cocos-zyx-production:20261215-production-mood-shop-01",
+  "previousImage": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "rollbackImage": "cocos-zyx-production:20261210-shanghai-live-r05",
+  "rollbackComposeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261210-shanghai-live-r05/production-image.override.yml",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01/production-image.override.yml",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01",
+  "promotedFrom": "20261215-staging-mood-shop-01",
+  "approvedReviewReleaseId": "20261215-staging-mood-shop-01",
+  "approvedClientVersion": "2026.12.15.01",
+  "approvedArtifactSha256": "2aa48a8d0c3e63a582eaab1b8d6da12f62015b9ed57211b3e509ac863eb982a5",
+  "approvedUploadTaskId": "4827566297330892802",
+  "approvedClientVersionSource": "User reported WeChat approval and publication. Frozen artifact and production runtime verified.",
+  "frontendPublicationReportedByUser": true,
+  "reviewApprovedReportedByUser": true,
+  "wechatArtifactChanged": false,
+  "wechatPublicationPerformed": false,
+  "requiresClientUpdate": false,
+  "requiresWeChatPublication": false,
+  "productionBackendMatchesApprovedReview": true,
+  "verifiedAt": "2026-12-15T15:12:36.507102+00:00",
+  "productionBackendReleasedAt": "2026-12-15T15:07:37.774904933Z",
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "clientPromotionReleaseId": "20261215-production-mood-shop-01",
+  "clientPromotionRecord": "/opt/tcjstory/apps/cocos-zyx/releases/20261215-production-mood-shop-01/production-release-record.json",
+  "clientPromotionVerifiedAt": "2026-12-15T15:12:36.507102+00:00",
+  "clientPromotionImageRef": "cocos-zyx-production:20261215-production-mood-shop-01",
+  "gmRoutesDisabled": true,
+  "gatewayContainerUnchanged": true,
+  "stagingContainerUnchanged": true,
+  "switchSeconds": 7.84189,
+  "runtimeChanges": [
+    "src/index.js",
+    "src/rewardSecurity.js",
+    "src/riskControl.js",
+    "src/schema.js",
+    "src/nightLeaderboard.js",
+    "src/nightLevels.js",
+    "src/nightActivity.js",
+    "src/nightShapes.js",
+    "src/nightGuard.js",
+    "src/nightPuzzle.js"
+  ],
+  "candidateSourceTreeSha256": "7d863dd63529a56090f3f7d37ef02b06884c49d6782b53fc1ab22bc19b23ab51",
+  "runtimeFilesVerified": 286,
+  "musicFilesVerified": 14,
+  "backup": "oss://tcjstory-cocos-zyx/internal/cocos-zyx/production/20261215-production-mood-shop-01/rollback.tar.gz.age",
+  "backupSha256": "579a129b61e0694f27d8e7ff3fd8e1054dc5bd67a2f52b0a262d12382fa0bb78",
+  "backupDatabaseSha256": "bb01d24bb9348cdaf34e64d1c0df80615200937a396b1c94a7ed0b1482ddda47",
+  "cutoverBackup": "oss://tcjstory-cocos-zyx/internal/cocos-zyx/production/20261215-production-mood-shop-01/cutover.sqlite.gz.age",
+  "cutoverBackupSha256": "ea4d0cab948e0001146f02cc2af1012daa5fa82a9f4b27d35c5a6464b54418da",
+  "cutoverDatabaseSha256": "b36e1bbb64491f73794d07a8f9bfa8cb09423bce4f7dd19483772dd044213f39",
+  "backupImage": "/opt/tcjstory/backups/cocos-zyx-20261214-production-footprints-01/runtime.tar.gz",
+  "backupImageSha256": "b4e9b05adb2a6f4841075713a2956c996157aa6d004699758424be2546282225",
+  "databaseIntegrity": "ok",
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "dataAudit": {
+    "integrity": "ok",
+    "schemaVersion": 18,
+    "counts": {
+      "footprint_chongqing_refunds": [
+        0,
+        0
+      ],
+      "footprint_city_passes": [
+        362,
+        362
+      ],
+      "footprint_journeys": [
+        8,
+        8
+      ],
+      "footprint_legacy_benefits": [
+        5,
+        5
+      ],
+      "footprint_policy_migrations": [
+        2,
+        2
+      ],
+      "footprint_stars": [
+        53,
+        53
+      ],
+      "footprint_ticket_refunds": [
+        0,
+        0
+      ],
+      "footprint_unlocks": [
+        53,
+        53
+      ],
+      "game_rounds": [
+        1580,
+        1580
+      ],
+      "players": [
+        362,
+        362
+      ],
+      "release_resets": [
+        2,
+        2
+      ],
+      "reward_intents": [
+        465,
+        465
+      ],
+      "risk_admin_events": [
+        0,
+        0
+      ],
+      "risk_events": [
+        58,
+        58
+      ],
+      "risk_reviews": [
+        0,
+        0
+      ],
+      "round_checkpoints": [
+        1029,
+        1029
+      ],
+      "round_settlements": [
+        1403,
+        1403
+      ],
+      "sqlite_sequence": [
+        2,
+        2
+      ],
+      "stamina_share_claims": [
+        8,
+        8
+      ],
+      "tool_inventory_refunds": [
+        154,
+        154
+      ],
+      "tool_transactions": [
+        186,
+        186
+      ]
+    },
+    "priorRowsChanged": {},
+    "active": [
+      167,
+      167
+    ],
+    "activeAndCheckpointsPreservedOrSettled": true,
+    "previousTables": 21,
+    "newTables": [
+      "night_rounds",
+      "night_wins"
+    ]
+  },
+  "testedVersions": [
+    5,
+    15,
+    22,
+    31,
+    32,
+    33,
+    34
+  ],
+  "night": {
+    "passed": true,
+    "authentication": true,
+    "gmDisabled": true,
+    "level": 1,
+    "total": 9,
+    "nightRank": true,
+    "malformedActionDenied": true,
+    "unverifiedRewardDenied": true,
+    "confirmationRetry": true,
+    "rewardAppliedOnce": true,
+    "pickAppliedOnce": true,
+    "rankingEntryCreated": false,
+    "video": "server protocol only"
+  },
+  "phoneVerifiedThisRelease": false
+}

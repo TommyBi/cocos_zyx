@@ -1,0 +1,22 @@
+{
+  "reviewId": "20261214-staging-footprints-review-01",
+  "clientVersion": "2026.12.14.01",
+  "approvedByUser": true,
+  "publishedByUser": true,
+  "approvalRecordedAt": "2026-12-14T07:49:01.189Z",
+  "uploadTaskId": "4825755899426390028",
+  "frozenZipSha256": "7a16de4e5ad54d3277197c7738481510bb8d073ea6b6deb2254a78eaf9fdd426",
+  "frozenTreeSha256": "6ce0c833f7064cf8b3ab11639b534ac378ee880f34526df9f57e6b16d929d9a3",
+  "mainModuleSha256": "fabec74f2e91025b2388b96abd1db212f97091623ae34e4782c18e31d5f13a0d",
+  "approvedImage": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "approvedBackendReleaseId": "20261210-shanghai-live-r05",
+  "backendSourceSha256": "3633876f0d233e3bd8dd323d04d75d95f8be73e7f0ef584da1462ac848e6be1b",
+  "cityContentRevision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "cityContentReleaseId": "20261213-hongkong-live-r01",
+  "apiVersion": 43,
+  "schemaVersion": 17,
+  "rulesVersion": 34,
+  "stagingContainer": "eee30fac5ae4293637823659ec2d41956c18fb11138381fc7e8d5197d02199eb",
+  "clientSourceTreeSha256": "19d95416561b1e9610a7466bb9d6673dff57113525e85e51cec122ba697a33b5",
+  "gateBefore": 2
+}

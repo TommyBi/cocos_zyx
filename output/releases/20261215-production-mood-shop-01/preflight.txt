@@ -1,0 +1,46 @@
+f1a2fb318480958c75f58ab124c47d5985420069dd79131c53a92d45d70ad6e7 sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb cocos-zyx-production:20261210-shanghai-live-r05
+d83e1e4dc6a2d20707b9d86dab91bbf74c39d42f6e5ba41cc5754f7a574b6201 sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee cocos-zyx-staging:20261215-staging-mood-shop-01
+543926df457e8f554209645374d80ead5dc8eeb9dba72789dc7f946486545e32 sha256:af32e97399febea808609119bb21544d0265c58a02836576e32a2d082c262c17 caddy:2.8-alpine
+34127e3bb9a2ff6e5c08a5e1a288e93ce8dbfc5738a43273a2dc5fdb95613dba  production-current-release.json
+7ded2abd02460de3e0657cc1e550be8ea58b3988be29169ca089ce7cafcd1630  staging-current-release.json
+cc6874ebf5e6fb500ed4a6f13291fdbc95dab08aa922e1e63a07d4f3d017e396  server/docker-compose.yml
+candidate/image/Dockerfile: OK
+candidate/image/src/index.js: OK
+candidate/image/src/nightActivity.js: OK
+candidate/image/src/nightGuard.js: OK
+candidate/image/src/nightLeaderboard.js: OK
+candidate/image/src/nightLevels.js: OK
+candidate/image/src/nightPuzzle.js: OK
+candidate/image/src/nightShapes.js: OK
+candidate/image/src/rewardSecurity.js: OK
+candidate/image/src/riskControl.js: OK
+candidate/image/src/schema.js: OK
+candidate/previous.sha256: OK
+candidate/runtime.sha256: OK
+cities.json: OK
+ops/audit.py: OK
+ops/stage.sh: OK
+preflight.txt: OK
+9b5f02ef32c6289f04f50f7f49346ea4c3474494c38dcad2aaef3b9af7060786  candidate/previous.sha256
+1ac4ff4ed3c494fe785d9386192a9af013f96b0662cd9d66ab6d6594dd14e94b  candidate/runtime.sha256
+1ac4ff4ed3c494fe785d9386192a9af013f96b0662cd9d66ab6d6594dd14e94b  -
+v20.20.2
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2  -
+9b5f02ef32c6289f04f50f7f49346ea4c3474494c38dcad2aaef3b9af7060786  -
+v20.20.2
+c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2  -
+280
+286
+d0e9ce730a303aaf5fa28f2c6d766374f2db36baa50b2ed725ccbca2aa2e8762  Dockerfile
+5f9ac9b45a789643b69782b1e02b236c9515066040d54811e034907b2db0aaa2  docker-compose.staging.yml
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  package-lock.json
+1fab771b371199d858cf1c5025cbbdaddb31a2dc89a409a71e3d263665ac3cb9  package.json
+c27a0ead4e7eac6a17a368755a6bb0410a4fe8f536214c260d48d1ad38209ac4  src/boardEngine.js
+9c20451f74a16f3dfacc5ae795dc0431dcb576c603060f8e17edfd5606805ce9  src/databaseAudit.js
+7b751c2ba528afbd1d8bfeb706154729536d92ec75246a4c6de59e608eb365e7  src/economyConfig.js
+8b5c4c42725a97b149ae4d6b8040d4179459f145ff2b363cd7fd1c6b35032ba6  src/gameEngine.js
+4aed9a893b532d8b3db7398dd3b5cfaac16ee3e39934390281a6592fc4e078da  src/index.js
+83e079791f3f082cc7f381055f88ab23d7d88f60b920e7bfda767bfd1e580bd3  src/replayBoardEngine.js
+50974f175b5c304efa315b4633b181f619a1a87d41ea30253161532eb19e890b  src/resetProgress.js
+9b32d7699ea677a9eb380014f7f969e5797ca1e218fdda9bc5eaf601f6b65da6  src/schema.js
+1b6cf373ef2ee3ff2fad6e66e1061c4384909cf7d612427cae8f21d3929fb6ed  src/wechatAuth.js

@@ -1,0 +1,16 @@
+ops/switch.sh: OK
+ops/verify-data.py: OK
+initial-ids: OK
+initial-state.sha256: OK
+rollback.tar.gz.age: OK
+production-current-release.json: OK
+staging-current-release.json: OK
+server/docker-compose.yml: OK
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopping 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopped 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreate 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreated 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Starting 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Started 
+age: warning: the encrypted file could be decrypted by a future quantum computer, see https://age-encryption.org/pq-warning
+Production verified, switch seconds 7.84189

@@ -1,0 +1,24 @@
+const {readContentSource,validateContent,prepareCities}=require('../../../server/src/footprints-cities');
+const {activate,encode,digest,activeRevision}=require('../../../server/src/footprints-release');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+(async()=>{
+ const bytes=fs.readFileSync(path.join(__dirname,'../20261210-shanghai-live-r05/cities.json')), base=digest(bytes);
+ assert.equal(base,'7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6');
+ const content=JSON.parse(bytes),src=readContentSource(),w=src.cities.find(c=>c.id==='wuhan');
+ assert.equal(w.trialOnly,true);delete w.trialOnly;
+ assert.deepEqual(w,require('./cities.json').cities.find(c=>c.id==='wuhan'));
+ assert.deepEqual(src.cities.filter(c=>!c.trialOnly&&c.id!=='wuhan'),content.cities);
+ content.cities.push(w);validateContent(content);
+ const next=encode(content), revision=digest(next);
+ const folder=path.join(__dirname,'with-shanghai'),store=path.join(folder,'content');
+ fs.mkdirSync(store,{recursive:true});process.env.FOOTPRINTS_CDN='0';
+ if(!activeRevision(store))await activate(store,bytes,base);
+ await activate(store,next,revision);
+ assert.equal(activeRevision(store),revision);assert.deepEqual(content.cities.slice(0,6),JSON.parse(bytes).cities);
+ const wuhan=prepareCities(undefined,{content}).published.get('wuhan');
+ assert.equal(wuhan.unlocks.length,30);assert.equal(wuhan.unlocks.filter(x=>x.unlockMethod==='video').length,9);
+ fs.writeFileSync(path.join(folder,'cities.json'),next);
+ const report={stage:'local candidate only',base,revision,priorCitiesIdentical:true,cities:content.cities.map(c=>c.id),art:require('../../../city/wuhan/review/20261210-r05/source-verified.json').artSha256};
+ fs.writeFileSync(path.join(folder,'summary.json'),JSON.stringify(report,null,2)+'\n');
+ console.log(report);
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,12 @@
+{"output":"/Users/liuyang/Documents/private/cocos_zyx/build/staging-tasks-20261217/frozen/evidence-pJ7tpL","frozen":"/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261217-staging-tasks-01/wechatgame-v2026.12.17.01","version":"2026.12.17.01","sha256":"f4bacdc07b10f98cace4ac6b838761be01dbd742c7656475d51b0a606b6e9e94","web":"/Users/liuyang/Documents/private/cocos_zyx/build/staging-tasks-20261217/web-mobile","webVersion":"2026.12.17.01","scope":"冻结首页脚本 + 本地 Web 主程序 + 临时开发 API"}
+{ width: 390, loads: 1, blocked: 0, errors: [], claims: [ 'checkin' ] }
+page.waitForResponse: Timeout 25000ms exceeded while waiting for event "response"
+=========================== logs ===========================
+waiting for response "http://127.0.0.1:54892/v1/cocos-zyx/games/settlem…"
+============================================================
+    at response (/Users/liuyang/Documents/private/cocos_zyx/build/staging-tasks-20261217/frozen/frozen-check.cjs:93:45)
+    at phone (/Users/liuyang/Documents/private/cocos_zyx/build/staging-tasks-20261217/frozen/frozen-check.cjs:163:31)
+    at async /Users/liuyang/Documents/private/cocos_zyx/build/staging-tasks-20261217/frozen/frozen-check.cjs:222:69 {
+  log: [],
+  name: 'TimeoutError'
+}

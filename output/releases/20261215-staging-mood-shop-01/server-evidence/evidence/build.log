@@ -1,0 +1,44 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 107B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/cocos-zyx-staging:20261210-shanghai-live-r05
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/cocos-zyx-staging:20261210-shanghai-live-r05@sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb
+#5 resolve docker.io/library/cocos-zyx-staging:20261210-shanghai-live-r05@sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb
+#5 resolve docker.io/library/cocos-zyx-staging:20261210-shanghai-live-r05@sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb 0.1s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 142.11kB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/2] FROM docker.io/library/cocos-zyx-staging:20261210-shanghai-live-r05@sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb
+#5 DONE 1.4s
+
+#6 [2/2] COPY src/ /app/src/
+#6 DONE 0.2s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 0.4s done
+#7 exporting manifest sha256:10ff833c0228afc424098f50982a8b99e9236eade7780ad252fc6673044772e1 0.0s done
+#7 exporting config sha256:47b1c8b03cde0f375e70adddb3b6b57446f95ee1f710da0c31ae1cca1f21b183 0.0s done
+#7 exporting attestation manifest sha256:ffcc982b233e049eb614b9e4a74d8161642229dc8a0fb1c25c30599405e34706
+#7 exporting attestation manifest sha256:ffcc982b233e049eb614b9e4a74d8161642229dc8a0fb1c25c30599405e34706 0.0s done
+#7 exporting manifest list sha256:5d59ff112fde40b4e0c63c1203933d96c23d2246140fa602a778e2dd0bd731ee 0.0s done
+#7 naming to docker.io/library/cocos-zyx-staging:20261215-staging-mood-shop-01 done
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261215-staging-mood-shop-01
+#7 unpacking to docker.io/library/cocos-zyx-staging:20261215-staging-mood-shop-01 0.3s done
+#7 DONE 6.5s

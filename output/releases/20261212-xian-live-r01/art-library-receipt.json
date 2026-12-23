@@ -1,0 +1,21 @@
+{
+  "cityId": "xian",
+  "name": "西安",
+  "title": "等面的时候",
+  "stage": "production",
+  "revision": "20261212-r01",
+  "elements": 26,
+  "points": 26,
+  "originals": 9,
+  "stories": 2,
+  "local": "xian/packages/20261212-r01/xian-20261212-r01.zip",
+  "objectKey": "cocos-zyx/city/xian/20261212-r01/xian-20261212-r01.zip",
+  "archiveSha256": "2af8f48936c5bf623785559ea3f1612c214b583ad48044189dec66232c81583d",
+  "bytes": 178046143,
+  "manifestKey": "cocos-zyx/city/xian/20261212-r01/archive.json",
+  "manifestSha256": "33a9f15f0868ef55a3c8b6a836101589b3ef181c89a8d92f7a5f45bc1db6dfb4",
+  "bucket": "tcjstory-cocos-zyx",
+  "verification": "authenticated OSS GET and SHA-256",
+  "catalogKey": "cocos-zyx/city/catalogs/20261212-r01-385387357597c934.json",
+  "catalogSha256": "385387357597c9346bf41c487c218d9f0518a5be2be762093b36b04f879d3ed8"
+}

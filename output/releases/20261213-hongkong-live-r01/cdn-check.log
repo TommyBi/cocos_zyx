@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city hongkong --manifest-sha256 50d3537742c271d63125d2f87473df6faf4ea96c724b0152eb80137a655d0317
+
+足迹资源 hongkong校验通过：48 个文件，2805860 字节

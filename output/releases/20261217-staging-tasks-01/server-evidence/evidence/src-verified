@@ -1,0 +1,17 @@
+candidate/image/Dockerfile: OK
+candidate/image/src/boardEngine.js: OK
+candidate/image/src/databaseAudit.js: OK
+candidate/image/src/footprints.js: OK
+candidate/image/src/index.js: OK
+candidate/image/src/nightActivity.js: OK
+candidate/image/src/replayBoardEngine.js: OK
+candidate/image/src/resetProgress.js: OK
+candidate/image/src/schema.js: OK
+candidate/image/src/tasks.js: OK
+candidate/previous.sha256: OK
+candidate/runtime.sha256: OK
+cities.json: OK
+ops/accept-tasks.cjs: OK
+ops/audit.py: OK
+ops/stage.sh: OK
+preflight.txt: OK

@@ -1,0 +1,151 @@
+Switch process 1284177
+ops/switch.sh: OK
+ops/seal.sh: OK
+inputs.sha256: OK
+/opt/tcjstory/backups/cocos-zyx-20261217-production-tasks-01/production/rollback.tar.gz.age: OK
+production-current-release.json: OK
+staging-current-release.json: OK
+server/docker-compose.yml: OK
+releases/20261215-production-mood-shop-01/production-image.override.yml: OK
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopping 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopped 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreate 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreated 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Starting 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Started 
+age: warning: the encrypted file could be decrypted by a future quantum computer, see https://age-encryption.org/pq-warning
+Production verified, switch seconds 10.1553
+{
+  "integrity": "ok",
+  "schemaVersion": 20,
+  "counts": {
+    "footprint_chongqing_refunds": [
+      0,
+      0
+    ],
+    "footprint_city_passes": [
+      364,
+      364
+    ],
+    "footprint_journeys": [
+      8,
+      8
+    ],
+    "footprint_legacy_benefits": [
+      5,
+      5
+    ],
+    "footprint_policy_migrations": [
+      2,
+      2
+    ],
+    "footprint_stars": [
+      58,
+      58
+    ],
+    "footprint_ticket_refunds": [
+      0,
+      0
+    ],
+    "footprint_unlocks": [
+      58,
+      58
+    ],
+    "game_rounds": [
+      1603,
+      1603
+    ],
+    "night_rounds": [
+      1,
+      1
+    ],
+    "night_wins": [
+      3,
+      3
+    ],
+    "players": [
+      364,
+      364
+    ],
+    "release_resets": [
+      2,
+      2
+    ],
+    "reward_intents": [
+      473,
+      473
+    ],
+    "risk_admin_events": [
+      0,
+      0
+    ],
+    "risk_events": [
+      58,
+      58
+    ],
+    "risk_reviews": [
+      0,
+      0
+    ],
+    "round_checkpoints": [
+      1052,
+      1052
+    ],
+    "round_settlements": [
+      1423,
+      1423
+    ],
+    "sqlite_sequence": [
+      2,
+      2
+    ],
+    "stamina_share_claims": [
+      8,
+      8
+    ],
+    "tool_inventory_refunds": [
+      154,
+      154
+    ],
+    "tool_transactions": [
+      186,
+      186
+    ]
+  },
+  "priorRowsChanged": {},
+  "active": [
+    170,
+    170
+  ],
+  "activeAndCheckpointsPreservedOrSettled": true,
+  "previousTables": 23,
+  "newTables": [
+    "task_bombs",
+    "task_claims",
+    "task_clears"
+  ]
+}
+{
+  "checkedAt": "2026-12-17T04:31:53.670487+00:00",
+  "dawn": 200,
+  "servers": [
+    {
+      "host": "api",
+      "api": 44,
+      "schema": 20,
+      "revision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+      "routes": {
+        "footprints": 401,
+        "tasks": 401,
+        "tasks/claim": 401,
+        "games/active": 401,
+        "night/leaderboard": 401,
+        "night/start": 401,
+        "night/step": 401,
+        "night/video": 401,
+        "debug/night/start": 404,
+        "debug/reset": 404,
+        "debug/profile": 404
+      }
+    },
+    {

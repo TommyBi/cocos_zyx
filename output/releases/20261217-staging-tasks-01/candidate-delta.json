@@ -1,0 +1,11 @@
+{
+  "src/boardEngine.js": "cec5fc88e5762762b750a25cc88f49d4a548d7e76798ff016a53963d126f5674",
+  "src/databaseAudit.js": "fd4eac48e47c1fb55d0355207153b4065c44d0e481c40f65b66456e94d0fdf35",
+  "src/footprints.js": "517879308dc1bc14f7f8b3a7bdbb13cc904d0ecbb9d49cd9ec2fe23786cc3b1a",
+  "src/index.js": "a5b1f90352a6d618ecc1fce2c3bff6eb8b5f43caaed0dc8dd92630f7ac7ae4b0",
+  "src/nightActivity.js": "0d2233d2d9bde576f42a17d79c5b46e03294a3fbcc117f987ba8d600d855d780",
+  "src/replayBoardEngine.js": "1a9bf7d7e2a4636f65f4fe9a7b79ae2f9afbc2aa9c5035fa4a9cdf13226ffe64",
+  "src/resetProgress.js": "dfb29c8ec911e25888cb3552a59bfe9bae0061c52db0ced3f052248e8d4363b1",
+  "src/schema.js": "3a8550ef797be9208c025181f22f56b5205d2c49398189c4ffaf05b0096fcbcb",
+  "src/tasks.js": "4fd89746a17f8bd92afdc89ba7c12ea263052f4cc8102ae8721918191d6ae7a9"
+}

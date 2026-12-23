@@ -1,106 +1,381 @@
 {
-  "releaseId": "20261118-production-api20-135431",
-  "image": "sha256:2406aca78d8d7c67acd454af7f4d8a5a480ee6809fc99c9410b1e7d420c81f3f",
-  "imageRef": "cocos-zyx-production:20261118-production-api20-135431",
-  "promotedFrom": "20261118-staging-v15-review-025145",
-  "runtimeServerTestsPassed": 77,
-  "schemaVersion": 12,
-  "rulesVersion": 15,
-  "apiVersion": 20,
-  "allTablesMigrationUnchanged": true,
-  "candidateMatchesStagingRuntime": true,
-  "sourceTreeSha256": "b8584e61dfe047e5119b387d1b036397cda615b47eab133fa14a5978bc860077",
-  "existingZeroScoreProbeReused": true,
-  "container": "3604c503cac9481344a39fa52c827a8b228fec018cbf31681e97e9a53eab9e83",
-  "backup": "/opt/tcjstory/backups/cocos-zyx-production-20261118-production-api20-135431",
-  "source": "/opt/tcjstory/apps/cocos-zyx/releases/20261118-production-api20-135431/server",
-  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261118-production-api20-135431/production-image.override.yml",
-  "previousOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261118-production-reward-fix-0052/production-image.override.yml",
-  "rollbackImage": "cocos-zyx-production-rollback:20261118-production-api20-135431",
-  "health": {
-    "ok": true,
-    "service": "cocos-zyx-cloud",
-    "apiVersion": 20,
-    "schemaVersion": 12,
-    "capabilities": [
-      "wechat-login",
-      "stamina",
-      "round-start",
-      "settlement",
-      "power-leaderboard",
-      "bean-balance-leaderboard",
-      "daily-share",
-      "bean-collection-progress",
-      "adaptive-combo-v2",
-      "bean-collection-1pct",
-      "bean-tool-shop",
-      "difficulty-ramp-2x",
-      "difficulty-pressure-v4",
-      "rising-rows-v5",
-      "balloon-rescue-v6",
-      "balloon-blast-v7",
-      "random-rescue-v8",
-      "rescue-scoring-v9",
-      "heart-rescue-v10",
-      "round-checkpoints-v1",
-      "revive-card-v11",
-      "round-tools-lightning-v12",
-      "rising-specials-lightning-v13",
-      "reward-intents-v1",
-      "security-audit-v1",
-      "round-tool-three-video-v14",
-      "lightning-ten-rows-v15"
-    ],
-    "checkedAt": "2026-11-18T05:59:20.617Z"
-  },
-  "dataPreserved": true,
-  "dataSwitchExact": true,
-  "dataAuditPending": false,
-  "tableCounts": {
-    "game_rounds": 690,
-    "players": 157,
-    "release_resets": 1,
-    "reward_intents": 25,
-    "risk_admin_events": 0,
-    "risk_events": 5,
-    "risk_reviews": 0,
-    "round_checkpoints": 6,
-    "round_settlements": 458,
-    "sqlite_sequence": 2,
-    "stamina_share_claims": 7,
-    "tool_inventory_refunds": 154,
-    "tool_transactions": 158
-  },
-  "servedSourceVerified": true,
-  "productionEnvironmentVerified": true,
-  "gmRoutesDisabled": true,
-  "stagingGatewayAndOtherServicesUnchanged": true,
+  "service": "tcjstory-cocos-zyx-cocos_zyx_api-1",
+  "cityContentRevision": "c31d9e4ac9efa7a47849f58a383abadbdb223b7fcad4d4fdcdcd2e96bb8087c2",
+  "previousCityContentRevision": "9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67",
+  "cityContentSnapshot": "/opt/tcjstory/apps/cocos-zyx/releases/20261213-hongkong-live-r01/cities.json",
+  "cityContentPersistent": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan",
+    "beijing",
+    "xian",
+    "hongkong"
+  ],
+  "cityArtFilesVerified": 48,
+  "footprintsCdnEnabled": true,
   "url": "https://api.tcjstory.cn/v1/cocos-zyx",
-  "switchSeconds": 4.03,
-  "releasedAt": "2026-11-18T06:03:42.821362+00:00",
-  "runtimeTreeSha256": "642d9ade1653ef9ee38f4de7d98e9de38c9fde298295a5f46b41c9dd0cee3283",
-  "runtimeFilesVerified": 18,
-  "liveHttpsV5ThroughV15Verified": true,
-  "oldSessionRejected": true,
-  "bothToolVideoRewardsVerified": true,
-  "dualLeaderboardsMatchDatabase": true,
+  "cityContentReleaseId": "20261213-hongkong-live-r01",
+  "cityContentBackup": "/opt/tcjstory/apps/cocos-zyx/releases/20261213-hongkong-live-r01/backup-production/9d6c4b688586c75095daf2b2f0df8739db5a2f9fcf2ef4b84ed6acf90c8dac67.json",
+  "cityContentAcceptedAt": "2026-12-13T01:13:32.623Z",
+  "cityContentVerifiedAt": "2026-12-17T07:59:35.215Z",
+  "cityContentSourceTreeSha256": "3b8a5226214c731de3ebb302ff2ade7158d0209b04cd35fb3b89febfbcb76e01",
+  "cityContentReadback": "/opt/tcjstory/apps/cocos-zyx/releases/20261217-production-tasks-02/production-readback.json",
+  "apiVersion": 44,
+  "rulesVersion": 34,
+  "schemaVersion": 20,
+  "runtimeNode": "v20.20.2",
+  "runtimeManifestSha256": "ffcae4e7ac2832db09c4721f286a4232e22a780fa0062c55beaad2a5b1616290",
+  "serverSourceTreeSha256": "4a72bd82c8acb4fa8ca4fc6fc00c3f31e1454f4a8ddd9cacb97e8fef7d94bd68",
+  "releaseId": "20261217-production-tasks-02",
+  "environment": "production",
+  "deploymentType": "checkin-tasks",
+  "backendReleaseId": "20261217-production-tasks-02",
+  "previousReleaseId": "20261217-production-tasks-01",
+  "previousClientPromotionReleaseId": "20261217-production-tasks-01",
+  "container": "e9a1905843e324dc36954cf711d18b87d7c4ebe0ddd226b3830ff2bce0c2fc7c",
+  "image": "sha256:56213e52038f3e0c196b831c32d0454918ef7d2df82d9befea3671eb8471707b",
+  "imageRef": "cocos-zyx-production:20261217-production-tasks-02",
+  "previousImage": "sha256:a309716e675b94417ebd74b9e3822519449d7eb64a29e487fc98c9a92c341d18",
+  "rollbackImage": "cocos-zyx-production:20261217-production-tasks-01",
+  "rollbackComposeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261217-production-tasks-01/production-image.override.yml",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261217-production-tasks-02/production-image.override.yml",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261217-production-tasks-02",
+  "promotedFrom": "20261217-staging-tasks-02b",
+  "approvedReviewReleaseId": "20261217-staging-tasks-02b",
+  "approvedClientVersion": "2026.12.17.02",
+  "approvedArtifactSha256": "cfd444904508c931660e6b5091e93522a5892b2ddc7a79e984f8726363c3c35c",
+  "approvedUploadTaskId": "4830025384329101313",
+  "approvedClientVersionSource": "User reported WeChat approval and requested backend deployment only. Frozen artifact and production runtime verified.",
+  "frontendPublicationReportedByUser": false,
+  "reviewApprovedReportedByUser": true,
+  "wechatArtifactChanged": false,
+  "wechatPublicationPerformed": false,
+  "requiresClientUpdate": false,
+  "requiresWeChatPublication": true,
+  "productionBackendMatchesApprovedReview": true,
+  "verifiedAt": "2026-12-17T07:59:37.571894+00:00",
+  "productionBackendReleasedAt": "2026-12-17T07:58:49.771678204Z",
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "clientPromotionReleaseId": "20261217-production-tasks-02",
+  "clientPromotionRecord": "/opt/tcjstory/apps/cocos-zyx/releases/20261217-production-tasks-02/production-release-record.json",
+  "clientPromotionVerifiedAt": "2026-12-17T07:59:37.571894+00:00",
+  "clientPromotionImageRef": "cocos-zyx-production:20261217-production-tasks-02",
+  "gmRoutesDisabled": true,
+  "gatewayContainerUnchanged": true,
+  "stagingContainerUnchanged": true,
+  "switchSeconds": 10.9343,
+  "runtimeChanges": [
+    "src/nightActivity.js",
+    "src/nightLevels.js",
+    "src/tasks.js"
+  ],
+  "candidateSourceTreeSha256": "4a72bd82c8acb4fa8ca4fc6fc00c3f31e1454f4a8ddd9cacb97e8fef7d94bd68",
+  "runtimeFilesVerified": 287,
+  "musicFilesVerified": 13,
+  "backup": "/opt/tcjstory/backups/cocos-zyx-20261217-production-tasks-02/production/rollback.tar.gz.age",
+  "backupSha256": "e2972c9887d5042c0384d8bb599e72b8b2a4834c27349aa2fb21c7328b57474e",
+  "backupDatabaseSha256": "31eb9c722aae5400e63b69fb4ce7834e0b7739da9dd5e871965dbbc400c583d8",
+  "cutoverBackup": "/opt/tcjstory/backups/cocos-zyx-20261217-production-tasks-02/production/cutover.sqlite.gz.age",
+  "cutoverBackupSha256": "2793768a66f9cfbd5b151923ed5b9055209186499c5cbffd0fb28015ab8ea7c4",
+  "cutoverDatabaseSha256": "31eb9c722aae5400e63b69fb4ce7834e0b7739da9dd5e871965dbbc400c583d8",
+  "backupImage": "/opt/tcjstory/backups/cocos-zyx-20261217-production-tasks-02/production/image.tar.gz",
+  "backupImageSha256": "bec286d712089f441700f32b79c8bf92018cdd246c7b71bf942fa1b479fc2d64",
+  "databaseIntegrity": "ok",
+  "dataPreserved": true,
   "dataAuditPassed": true,
-  "allPreexistingNonProbeRowsUnchanged": true,
-  "noPlayerAddedOrRemoved": true,
-  "probeOnlyChangesExactlyReconciled": true,
-  "productionScore28660Preserved": true,
-  "frontendChangedThisRelease": false,
-  "frontendApprovedAndPublishedReportedByUser": true,
-  "frontendPublicationSource": "user_report",
-  "frontendVersionExpected": "2026.11.18.05",
-  "frontendVersionIndependentlyVerified": false,
-  "authorization": "User explicitly reports frontend approved/published and authorizes all backend updates to Production",
-  "productionConfigAndDataVolumePreserved": true,
-  "stagingAndOtherServicesUnchanged": true,
-  "nodeVersion": "v20.20.2",
-  "previousReleaseId": "20261118-production-reward-fix-0052",
-  "releaseNotes": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261118-production-api20-135431/发布说明.md",
-  "evidence": "/private/tmp/zyx-release-20261118-production-api20-135431",
-  "backendArchive": "/Users/liuyang/Documents/private/cocos_zyx/output/releases/20261118-production-api20-135431/candidate.tar.gz",
-  "backendArchiveSha256": "304b7363a42559a0597f4c4819658ec7a095ef560ef5b0858290d844c520fc03"
+  "dataAudit": {
+    "integrity": "ok",
+    "schemaVersion": 20,
+    "counts": {
+      "footprint_chongqing_refunds": [
+        0,
+        0
+      ],
+      "footprint_city_passes": [
+        364,
+        364
+      ],
+      "footprint_journeys": [
+        8,
+        8
+      ],
+      "footprint_legacy_benefits": [
+        5,
+        5
+      ],
+      "footprint_policy_migrations": [
+        2,
+        2
+      ],
+      "footprint_stars": [
+        58,
+        58
+      ],
+      "footprint_ticket_refunds": [
+        0,
+        0
+      ],
+      "footprint_unlocks": [
+        58,
+        58
+      ],
+      "game_rounds": [
+        1609,
+        1609
+      ],
+      "night_rounds": [
+        1,
+        1
+      ],
+      "night_wins": [
+        3,
+        3
+      ],
+      "players": [
+        364,
+        364
+      ],
+      "release_resets": [
+        2,
+        2
+      ],
+      "reward_intents": [
+        473,
+        473
+      ],
+      "risk_admin_events": [
+        0,
+        0
+      ],
+      "risk_events": [
+        58,
+        58
+      ],
+      "risk_reviews": [
+        0,
+        0
+      ],
+      "round_checkpoints": [
+        1058,
+        1058
+      ],
+      "round_settlements": [
+        1429,
+        1429
+      ],
+      "sqlite_sequence": [
+        2,
+        2
+      ],
+      "stamina_share_claims": [
+        8,
+        8
+      ],
+      "task_bombs": [
+        2,
+        2
+      ],
+      "task_claims": [
+        1,
+        1
+      ],
+      "task_clears": [
+        2,
+        2
+      ],
+      "tool_inventory_refunds": [
+        154,
+        154
+      ],
+      "tool_transactions": [
+        186,
+        186
+      ]
+    },
+    "priorRowsChanged": {},
+    "active": [
+      170,
+      170
+    ],
+    "activeAndCheckpointsPreservedOrSettled": true,
+    "previousTables": 26,
+    "newTables": []
+  },
+  "stagingTestedVersions": [
+    5,
+    15,
+    22,
+    31,
+    34,
+    34,
+    32,
+    33
+  ],
+  "stagingNight": {
+    "passed": true,
+    "authentication": true,
+    "gmDisabled": true,
+    "level": 1,
+    "total": 9,
+    "nightRank": true,
+    "malformedActionDenied": true,
+    "unverifiedRewardDenied": true,
+    "confirmationRetry": true,
+    "rewardAppliedOnce": true,
+    "pickAppliedOnce": true,
+    "rankingEntryCreated": false,
+    "video": "server protocol only"
+  },
+  "stagingTasks": {
+    "passed": true,
+    "day": "2026-12-17",
+    "apiVersion": 44,
+    "authenticated": true,
+    "beginner": "beginner-clear-1",
+    "checkin": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "duplicateSafe": true,
+    "notReadyDenied": true,
+    "expiredDenied": true,
+    "daily": [
+      {
+        "id": "daily-score",
+        "target": 3000,
+        "reward": 1
+      },
+      {
+        "id": "daily-collect",
+        "target": 300,
+        "reward": 1
+      },
+      {
+        "id": "daily-clear",
+        "target": 500,
+        "reward": 2
+      },
+      {
+        "id": "daily-bomb",
+        "target": 100,
+        "reward": 2
+      },
+      {
+        "id": "daily-element",
+        "target": 5,
+        "reward": 2
+      },
+      {
+        "id": "daily-night",
+        "target": 5,
+        "reward": 2
+      }
+    ]
+  },
+  "isolatedPostCutover": {
+    "passed": true,
+    "localOnly": true,
+    "source": "read-only copy",
+    "schemaBefore": 20,
+    "schemaAfter": 20,
+    "apiVersion": 44,
+    "originalTables": 25,
+    "originalRowsPreserved": true,
+    "inputPlayers": 364,
+    "inputActiveRounds": 170,
+    "inputCheckpoints": 1058,
+    "oldClient": "2026.12.17.01",
+    "optionalEngineChecked": true,
+    "checkpointScore": 180,
+    "resumedScore": 570,
+    "rows": 6,
+    "bombs": 3,
+    "settlementDuplicateSafe": true,
+    "staleSessionRejected": true,
+    "reloaded": true,
+    "firstCheckin": 1,
+    "beginnerClaims": 4,
+    "dailyElementAward": 2,
+    "rewardRetriesSafe": true,
+    "priorReviveOrderPreserved": true,
+    "reviveCardPrice": 5,
+    "inventoryAfter": 2,
+    "freshRoundIdempotent": true
+  },
+  "isolatedIntro": {
+    "passed": true,
+    "isolated": true,
+    "results": [
+      {
+        "level": 1,
+        "layers": 2,
+        "total": 9,
+        "beans": 2,
+        "duplicateSafe": true,
+        "ads": 0
+      },
+      {
+        "level": 2,
+        "layers": 3,
+        "total": 18,
+        "beans": 2,
+        "duplicateSafe": true,
+        "ads": 0
+      }
+    ],
+    "thirdLevelPreview": true
+  },
+  "stagingLegacyTasks": {
+    "passed": true,
+    "day": "2026-12-17",
+    "apiVersion": 44,
+    "authenticated": true,
+    "beginner": "beginner-clear-1",
+    "checkin": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "duplicateSafe": true,
+    "notReadyDenied": true,
+    "expiredDenied": true,
+    "daily": [
+      {
+        "id": "daily-clear",
+        "target": 500,
+        "reward": 2
+      },
+      {
+        "id": "daily-bomb",
+        "target": 100,
+        "reward": 2
+      },
+      {
+        "id": "daily-element",
+        "target": 5,
+        "reward": 2
+      },
+      {
+        "id": "daily-night",
+        "target": 5,
+        "reward": 2
+      }
+    ]
+  },
+  "phoneVerifiedThisRelease": false
 }
