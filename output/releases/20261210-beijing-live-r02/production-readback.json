@@ -1,0 +1,39 @@
+{
+  "environment": "production",
+  "checkedAt": "2026-12-10T12:32:48.112Z",
+  "revision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+  "previous": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "priorCitiesIdentical": true,
+  "api": 43,
+  "schema": 17,
+  "cities": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan",
+    "beijing"
+  ],
+  "caption": "北京！北京！",
+  "completionQuote": "在北京，工资一半给房东，一半给地铁\n剩下一点给‘再坚持一年’，朋友，生活要适当对自己好一点~",
+  "entryCost": 50,
+  "decorationCost": 90,
+  "unlocks": 30,
+  "video": [
+    "door-leaves",
+    "west-taxi",
+    "autumn-clouds",
+    "red-scarf",
+    "west-office",
+    "east-taxi",
+    "brick-carving",
+    "white-car",
+    "drum-stone",
+    "east-tower"
+  ],
+  "cdnVerified": 50,
+  "publicRevision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+  "publicFootprintsWithoutWechatLogin": 401
+}

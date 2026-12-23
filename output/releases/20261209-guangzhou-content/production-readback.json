@@ -1,0 +1,30 @@
+{
+  "environment": "production",
+  "checkedAt": "2026-12-09T13:34:33.807Z",
+  "revision": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "previous": "94b235b92cc6b154cee8f8892212b3f9deb6450252b502cedde6ebb5c00614f3",
+  "priorCitiesIdentical": true,
+  "api": 43,
+  "schema": 17,
+  "cities": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou"
+  ],
+  "caption": "嗰晚，我望住戏台，阿妈望住我。",
+  "completionQuote": "人一世，讲到尾，都系一个情字。\n慢慢嚟，听我讲落去。",
+  "entryCost": 50,
+  "decorationCost": 90,
+  "unlocks": 18,
+  "video": [
+    "peony-lantern",
+    "umbrella-walk",
+    "opera-case",
+    "bridge-photographer"
+  ],
+  "cdnVerified": 30,
+  "publicRevision": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "publicFootprintsWithoutWechatLogin": 401
+}

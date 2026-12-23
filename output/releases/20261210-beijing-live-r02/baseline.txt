@@ -1,0 +1,33 @@
+boardEngine.js
+databaseAudit.js
+economyConfig.js
+gameEngine.js
+index.js
+replayBoardEngine.js
+resetProgress.js
+schema.js
+wechatAuth.js
+eee30fac5ae4293637823659ec2d41956c18fb11138381fc7e8d5197d02199eb /tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 running sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb cocos-zyx-staging:20261210-shanghai-live-r05 2026-12-10T10:34:05.643714795Z /app/data=tcjstory-cocos-zyx-staging_cocos_zyx_staging_data 
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73 /app/data/footprints-content
+1
+1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b  /app/src/footprints.js
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  /app/src/footprints-cities.js
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  /app/src/footprints-release.js
+ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203  /app/src/footprints-pricing.json
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  /app/package-lock.json
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73  /app/data/footprints-content/active
+{'releaseId': '20261210-shanghai-live-r05', 'cityContentReleaseId': '20261210-wuhan-live-r05', 'cityContentRevision': '97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73', 'container': 'eee30fac5ae4293637823659ec2d41956c18fb11138381fc7e8d5197d02199eb', 'image': 'sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb', 'cityIds': ['chongqing', 'chengdu', 'kunming', 'guiyang', 'guangzhou', 'shanghai', 'wuhan'], 'cityContentSnapshot': '/opt/tcjstory/apps/cocos-zyx/releases/20261210-wuhan-live-r05/cities.json'}
+f1a2fb318480958c75f58ab124c47d5985420069dd79131c53a92d45d70ad6e7 /tcjstory-cocos-zyx-cocos_zyx_api-1 running sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb cocos-zyx-production:20261210-shanghai-live-r05 2026-12-10T10:35:26.228523091Z /app/data=tcjstory-cocos-zyx_cocos_zyx_data 
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73 /app/data/footprints-content
+1
+1de48d8026e0ad39aa63fbc3a92a3cd13590cf394171e64231d2bc63df95831b  /app/src/footprints.js
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  /app/src/footprints-cities.js
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  /app/src/footprints-release.js
+ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203  /app/src/footprints-pricing.json
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  /app/package-lock.json
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73  /app/data/footprints-content/active
+{'releaseId': '20261210-shanghai-live-r05', 'cityContentReleaseId': '20261210-wuhan-live-r05', 'cityContentRevision': '97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73', 'container': 'f1a2fb318480958c75f58ab124c47d5985420069dd79131c53a92d45d70ad6e7', 'image': 'sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb', 'cityIds': ['chongqing', 'chengdu', 'kunming', 'guiyang', 'guangzhou', 'shanghai', 'wuhan'], 'cityContentSnapshot': '/opt/tcjstory/apps/cocos-zyx/releases/20261210-wuhan-live-r05/cities.json'}
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  server/package-lock.json
+f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc  releases/20261210-shanghai-live-r05/candidate/image/footprints-cities.js
+97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73  releases/20261210-wuhan-live-r05/cities.json
+/dev/vda3        40G   36G  1.8G  96% /

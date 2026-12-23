@@ -1,0 +1,75 @@
+{
+  "revision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+  "previous": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "image": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "acceptedAt": "2026-12-10T12:26:51.058Z",
+  "publicEndpoint": {
+    "checkedAt": "2026-12-10T12:24:23.484Z",
+    "revision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+    "environment": "staging",
+    "caption": "北京！北京！",
+    "completionQuote": "在北京，工资一半给房东，一半给地铁\n剩下一点给‘再坚持一年’，朋友，生活要适当对自己好一点~",
+    "entry": 50,
+    "groups": 30,
+    "video": [
+      "door-leaves",
+      "west-taxi",
+      "autumn-clouds",
+      "red-scarf",
+      "west-office",
+      "east-taxi",
+      "brick-carving",
+      "white-car",
+      "drum-stone",
+      "east-tower"
+    ],
+    "cdnVerified": 50
+  },
+  "fundedIsolatedWallet": {
+    "checkedAt": "2026-12-10T12:24:49.400Z",
+    "revision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+    "environment": "staging-image-isolated-wallet",
+    "caption": "北京！北京！",
+    "completionQuote": "在北京，工资一半给房东，一半给地铁\n剩下一点给‘再坚持一年’，朋友，生活要适当对自己好一点~",
+    "entry": 50,
+    "groups": 30,
+    "video": [
+      "door-leaves",
+      "west-taxi",
+      "autumn-clouds",
+      "red-scarf",
+      "west-office",
+      "east-taxi",
+      "brick-carving",
+      "white-car",
+      "drum-stone",
+      "east-tower"
+    ],
+    "paid": 140,
+    "stars": 30,
+    "duplicateReceipts": true,
+    "reentry": true
+  },
+  "publicClient": {
+    "endpoint": "staging",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 1,
+    "paidPassAndFirstUnlock": false,
+    "reentry": false
+  },
+  "fundedClient": {
+    "endpoint": "staging-image-isolated-wallet",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 2,
+    "paidPassAndFirstUnlock": true,
+    "reentry": true
+  },
+  "publicCaptionVisible": true,
+  "priorCitiesIdentical": true,
+  "sourceTree": "c0e8beaa070f2948a9b45c3b23f45465a6080b47b8ef3b0e8680c3b2b9a722d1",
+  "compositingSamples": 9,
+  "homeSamples": 4,
+  "clientUpdate": false
+}

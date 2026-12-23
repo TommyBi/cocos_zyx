@@ -1,0 +1,5 @@
+
+> footprints:content
+> node server/src/footprints-release.js pack output/releases/20261210-beijing-live-r02/cities.json
+
+d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936 /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261210-beijing-live-r02/cities.json

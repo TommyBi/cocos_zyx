@@ -1,0 +1,106 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city beijing --manifest-sha256 a295e442deced35fa1cedb836127a6017be273181d8c65876768cdf43408520b
+
+uploaded cocos-zyx/footprints/v4/beijing/window.3e7b5049bd115e00.jpg
+uploaded cocos-zyx/footprints/v4/beijing/glass.c294e3910dbf0366.jpg
+uploaded cocos-zyx/footprints/v4/beijing/base-1.43f2edc4ca8b292c.jpg
+uploaded cocos-zyx/footprints/v4/beijing/rim-top.62bcd8efb0c9036d.png
+uploaded cocos-zyx/footprints/v4/beijing/base-2.ecc9560ad44ab564.jpg
+uploaded cocos-zyx/footprints/v4/beijing/rim-bottom.4a781d168ba0361b.png
+uploaded cocos-zyx/footprints/v4/beijing/canal-ferry.c492ab00699af3b4.png
+uploaded cocos-zyx/footprints/v4/beijing/door-leaves.63a43b1786943c03.png
+uploaded cocos-zyx/footprints/v4/beijing/east-glass.ad09401353f6ea03.png
+uploaded cocos-zyx/footprints/v4/beijing/window-east-glass.4bd97291e76bd125.png
+uploaded cocos-zyx/footprints/v4/beijing/canal-photo.e41b5fbc36d53707.png
+uploaded cocos-zyx/footprints/v4/beijing/west-taxi.7955ad8db4212604.png
+uploaded cocos-zyx/footprints/v4/beijing/window-west-taxi.967669d180055e8b.png
+uploaded cocos-zyx/footprints/v4/beijing/temple-of-heaven.29e791d08883b2e0.png
+uploaded cocos-zyx/footprints/v4/beijing/window-temple-of-heaven.214a28b720994991.png
+uploaded cocos-zyx/footprints/v4/beijing/shop-open.958cb7eabc121e47.png
+uploaded cocos-zyx/footprints/v4/beijing/autumn-clouds.ca975a13f316a82d.png
+uploaded cocos-zyx/footprints/v4/beijing/window-autumn-clouds.699de0c6063fe74c.png
+uploaded cocos-zyx/footprints/v4/beijing/city-bus.dc9a4dfa441d794b.png
+uploaded cocos-zyx/footprints/v4/beijing/window-city-bus.79690cbf57ebbdfc.png
+uploaded cocos-zyx/footprints/v4/beijing/painted-gate.d59eab30409726ab.png
+uploaded cocos-zyx/footprints/v4/beijing/red-scarf.ff36e48209539d43.png
+uploaded cocos-zyx/footprints/v4/beijing/ginkgo-sky.a0214ca57e0e1b29.png
+uploaded cocos-zyx/footprints/v4/beijing/window-ginkgo-sky.50d51cb66f2b59f1.png
+uploaded cocos-zyx/footprints/v4/beijing/flowerpots.700b6ee869856827.png
+uploaded cocos-zyx/footprints/v4/beijing/west-office.be863b477dd0a03b.png
+uploaded cocos-zyx/footprints/v4/beijing/window-west-office.728f36d9bb440739.png
+uploaded cocos-zyx/footprints/v4/beijing/subway.e4fc27fccb4637bc.png
+uploaded cocos-zyx/footprints/v4/beijing/window-subway.f0ed908f2fe383c9.png
+uploaded cocos-zyx/footprints/v4/beijing/promenade.88f3c235792b9fe2.png
+uploaded cocos-zyx/footprints/v4/beijing/east-taxi.0d7332eb04ea1dac.png
+uploaded cocos-zyx/footprints/v4/beijing/window-east-taxi.c4a7e31866dfb82e.png
+uploaded cocos-zyx/footprints/v4/beijing/shaobing.5bb97f6c6c7f8757.png
+uploaded cocos-zyx/footprints/v4/beijing/eaves-ginkgo.c80f6f36752cbeb8.png
+uploaded cocos-zyx/footprints/v4/beijing/window-eaves-ginkgo.d45d49182707f5a5.png
+uploaded cocos-zyx/footprints/v4/beijing/brick-carving.9b1f4a5441985046.png
+uploaded cocos-zyx/footprints/v4/beijing/cctv.ee7440af3b56d746.png
+uploaded cocos-zyx/footprints/v4/beijing/window-cctv.996792031debb00e.png
+uploaded cocos-zyx/footprints/v4/beijing/canvas-tote.eb7aff9b437bc4a0.png
+uploaded cocos-zyx/footprints/v4/beijing/white-car.41ef9ac07a27e2ab.png
+uploaded cocos-zyx/footprints/v4/beijing/window-white-car.744b95694848bd18.png
+uploaded cocos-zyx/footprints/v4/beijing/china-zun.af4adf929dc2dc96.png
+uploaded cocos-zyx/footprints/v4/beijing/window-china-zun.fb9296462fbf8d47.png
+uploaded cocos-zyx/footprints/v4/beijing/paving-leaves.b12e9d63ac21d932.png
+uploaded cocos-zyx/footprints/v4/beijing/drum-stone.67af4a36567513aa.png
+uploaded cocos-zyx/footprints/v4/beijing/hutong-rickshaw.7dbd2f24c45c7c69.png
+uploaded cocos-zyx/footprints/v4/beijing/river-date.075f4947f5933071.png
+uploaded cocos-zyx/footprints/v4/beijing/east-tower.82d7b3544f4ad5ea.png
+uploaded cocos-zyx/footprints/v4/beijing/window-east-tower.2ab03e1a8bd97319.png
+uploaded cocos-zyx/footprints/v4/beijing/photo-friends.51a0bff467b951d5.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window.3e7b5049bd115e00.jpg (81736 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/glass.c294e3910dbf0366.jpg (4418 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/base-1.43f2edc4ca8b292c.jpg (979239 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/rim-top.62bcd8efb0c9036d.png (91533 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/base-2.ecc9560ad44ab564.jpg (653519 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/rim-bottom.4a781d168ba0361b.png (119424 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/canal-ferry.c492ab00699af3b4.png (180112 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/door-leaves.63a43b1786943c03.png (88480 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/east-glass.ad09401353f6ea03.png (322926 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-east-glass.4bd97291e76bd125.png (25160 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/canal-photo.e41b5fbc36d53707.png (184200 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/west-taxi.7955ad8db4212604.png (44405 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-west-taxi.967669d180055e8b.png (4481 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/temple-of-heaven.29e791d08883b2e0.png (115686 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-temple-of-heaven.214a28b720994991.png (9661 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/shop-open.958cb7eabc121e47.png (405367 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/autumn-clouds.ca975a13f316a82d.png (312298 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-autumn-clouds.699de0c6063fe74c.png (16136 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/city-bus.dc9a4dfa441d794b.png (133912 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-city-bus.79690cbf57ebbdfc.png (11150 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/painted-gate.d59eab30409726ab.png (196938 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/red-scarf.ff36e48209539d43.png (36259 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/ginkgo-sky.a0214ca57e0e1b29.png (998470 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-ginkgo-sky.50d51cb66f2b59f1.png (26099 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/flowerpots.700b6ee869856827.png (124361 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/west-office.be863b477dd0a03b.png (45157 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-west-office.728f36d9bb440739.png (5206 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/subway.e4fc27fccb4637bc.png (557209 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-subway.f0ed908f2fe383c9.png (41461 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/promenade.88f3c235792b9fe2.png (99796 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/east-taxi.0d7332eb04ea1dac.png (45916 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-east-taxi.c4a7e31866dfb82e.png (4519 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/shaobing.5bb97f6c6c7f8757.png (312625 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/eaves-ginkgo.c80f6f36752cbeb8.png (761251 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-eaves-ginkgo.d45d49182707f5a5.png (27981 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/brick-carving.9b1f4a5441985046.png (97651 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/cctv.ee7440af3b56d746.png (254439 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-cctv.996792031debb00e.png (17873 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/canvas-tote.eb7aff9b437bc4a0.png (22942 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/white-car.41ef9ac07a27e2ab.png (62676 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-white-car.744b95694848bd18.png (5610 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/china-zun.af4adf929dc2dc96.png (198133 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-china-zun.fb9296462fbf8d47.png (9726 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/paving-leaves.b12e9d63ac21d932.png (613986 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/drum-stone.67af4a36567513aa.png (90549 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/hutong-rickshaw.7dbd2f24c45c7c69.png (1380770 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/river-date.075f4947f5933071.png (30375 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/east-tower.82d7b3544f4ad5ea.png (64704 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/window-east-tower.2ab03e1a8bd97319.png (6309 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/beijing/photo-friends.51a0bff467b951d5.png (2855989 bytes, WeChat Referer)
+完成：50 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/beijing/
+旧文件未删除。

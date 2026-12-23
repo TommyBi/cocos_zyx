@@ -1,0 +1,268 @@
+{
+  "id": "beijing",
+  "name": "北京",
+  "title": "胡同望国贸",
+  "route": "华北",
+  "station": 1,
+  "revision": "20261210-r01",
+  "stage": "review-candidate",
+  "scope": "北京第十稿本地候选。30 组点亮中 10 组看视频，另 20 组共 90 豆。含 51 处讲解、16 份原稿及补画、3 则创作故事与离线预览。",
+  "master": "docs/art-sources/utopia-beijing-20261209/v10/hutong-to-guomao.png",
+  "masterSha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074",
+  "annotations": "docs/art-sources/utopia-beijing-20261209/v10/elements.json",
+  "ownership": "docs/art-sources/utopia-beijing-20261209/v10/production/element-owners.json",
+  "elementGroups": "docs/art-sources/utopia-beijing-20261209/v10/production/group-plan.json",
+  "layers": "docs/art-sources/utopia-beijing-20261209/v10/production/runtime/layers",
+  "originals": "city/beijing/originals/index.json",
+  "stories": "city/beijing/stories.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/group-plan.json",
+      "path": "config/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/groups.json",
+      "path": "authoring/groups.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/compose.cjs",
+      "path": "authoring/compose.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/progression/manifest.js",
+      "path": "production/progression/manifest.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/annotated-map.png",
+      "path": "annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/phone.png",
+      "path": "phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/promenade.png",
+      "path": "promenade.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/review/beijing-unlock.mp4",
+      "path": "preview.mp4"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/review/pixels.json",
+      "path": "notes/pixels.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/production/review/preview-check.json",
+      "path": "notes/preview-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/index.json",
+      "path": "authoring/v10-originals.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/index.json",
+      "path": "authoring/v9-originals.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v9/hutong-to-guomao.png",
+      "path": "authoring/v9-base.png"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/portable/index.html",
+      "path": "index.html"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/portable/production-progression-index.html",
+      "path": "production/progression/index.html"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/portable/production-progression-player.js",
+      "path": "production/progression/player.js"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/portable/notes-prompts-v10.md",
+      "path": "notes/prompts-v10.md"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/portable/notes-prompts-v9.md",
+      "path": "notes/prompts-v9.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/A-jingshan-axis.png",
+      "path": "design/v1/A-jingshan-axis.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/B-shichahai-ice.png",
+      "path": "design/v1/B-shichahai-ice.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/C-gulou-breakfast.png",
+      "path": "design/v1/C-gulou-breakfast.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/D-tiantan-shuttlecock.png",
+      "path": "design/v1/D-tiantan-shuttlecock.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/E-shougang-icepop.png",
+      "path": "design/v1/E-shougang-icepop.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/README.md",
+      "path": "design/v1/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/five-concepts.jpg",
+      "path": "design/v1/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v1/prompts.md",
+      "path": "design/v1/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/A-dongbianmen-train.png",
+      "path": "design/v2/A-dongbianmen-train.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/B-qianmen-evening.png",
+      "path": "design/v2/B-qianmen-evening.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/C-chaoyangmen-kite.png",
+      "path": "design/v2/C-chaoyangmen-kite.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/D-xijiao-spring-tram.png",
+      "path": "design/v2/D-xijiao-spring-tram.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/E-tongzhou-river-library.png",
+      "path": "design/v2/E-tongzhou-river-library.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/README.md",
+      "path": "design/v2/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/five-concepts.jpg",
+      "path": "design/v2/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v2/prompts.md",
+      "path": "design/v2/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v3/A-tiananmen-changan.png",
+      "path": "design/v3/A-tiananmen-changan.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v3/README.md",
+      "path": "design/v3/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v4/README.md",
+      "path": "design/v4/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v4/hutong-to-guomao.png",
+      "path": "design/v4/hutong-to-guomao.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v4/jingshan-palace-axis.png",
+      "path": "design/v4/jingshan-palace-axis.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v4/phone-comparison.jpg",
+      "path": "design/v4/phone-comparison.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v5/README.md",
+      "path": "design/v5/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v5/comparison.jpg",
+      "path": "design/v5/comparison.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v5/hutong-to-guomao.png",
+      "path": "design/v5/hutong-to-guomao.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v6/README.md",
+      "path": "design/v6/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v6/hutong-to-guomao.png",
+      "path": "design/v6/hutong-to-guomao.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v7/README.md",
+      "path": "design/v7/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v7/hutong-to-guomao.png",
+      "path": "design/v7/hutong-to-guomao.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v8/README.md",
+      "path": "design/v8/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-beijing-20261209/v8/hutong-to-guomao.png",
+      "path": "design/v8/hutong-to-guomao.png"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/guide-check.json",
+      "path": "notes/guide-check.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/source-verified.json",
+      "path": "notes/source-verified.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/transition.json",
+      "path": "notes/transition.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/play-small.json",
+      "path": "notes/play-small.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/play-large.json",
+      "path": "notes/play-large.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/motion-320.json",
+      "path": "notes/motion-320.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/motion-390.json",
+      "path": "notes/motion-390.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/share-390.jpg",
+      "path": "notes/share-390.jpg"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/station-320.png",
+      "path": "notes/station-320.png"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/complete-390.png",
+      "path": "notes/complete-390.png"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/results.json",
+      "path": "notes/results.json"
+    },
+    {
+      "source": "city/beijing/review/20261210-r01/README.md",
+      "path": "README.md"
+    }
+  ]
+}

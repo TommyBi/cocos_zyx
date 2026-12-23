@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cityId": "beijing",
+  "name": "北京",
+  "title": "胡同望国贸",
+  "revision": "20261210-r02",
+  "stage": "production",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 30,
+  "pointCount": 51,
+  "synopsis": "北京的秋天，三位朋友停在河边等游船入镜。人力车从身边过，师傅朝前一指，车上的游客也举起了手机。胡同口，刚出炉的烧饼还冒着热气。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/group-plan.json",
+    "config/stories.json"
+  ]
+}

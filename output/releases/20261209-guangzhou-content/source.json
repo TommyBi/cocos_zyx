@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-09T13:30:54.805900+00:00",
+  "includes": [
+    "output/releases/20261209-guangzhou-content/cities.json",
+    "scripts/prepare-footprints-art.js",
+    "scripts/publish-remote.js",
+    "server/src/footprints-art/v4/guangzhou",
+    "server/src/footprints-content",
+    "server/src/footprints-release.js"
+  ],
+  "files": {
+    "output/releases/20261209-guangzhou-content/cities.json": {
+      "sha256": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+      "bytes": 84070
+    },
+    "scripts/prepare-footprints-art.js": {
+      "sha256": "615ef7cc11cdfd7d324b9f744532f553017bfb956068da8ab7ad5b84e84c6a03",
+      "bytes": 6039
+    },
+    "scripts/publish-remote.js": {
+      "sha256": "f10cdecdff53127ec6e1823b2ba8af443743e861b746336f01d929f2db5574ab",
+      "bytes": 13438
+    },
+    "server/src/footprints-art/v4/guangzhou/base-1.902962c0ad7a2a22.jpg": {
+      "sha256": "902962c0ad7a2a22f75c43d6ad9e84d5778d8b51fabf0988054149df8c308f28",
+      "bytes": 234456
+    },
+    "server/src/footprints-art/v4/guangzhou/base-2.08c5cd65c51431e6.jpg": {
+      "sha256": "08c5cd65c51431e61a01c28c32d929b6c7c75d24e7ae2fe82fbc8a53a416a6c6",
+      "bytes": 211884
+    },
+    "server/src/footprints-art/v4/guangzhou/bridge-company.6a51fe06466e9fe8.png": {
+      "sha256": "6a51fe06466e9fe850a8748e9c8eaee9e3a32653630d41b6e27ababa535064ba",
+      "bytes": 38424
+    },
+    "server/src/footprints-art/v4/guangzhou/bridge-photographer.45ee2a8bd670e3b5.png": {
+      "sha256": "45ee2a8bd670e3b5a142bb80ce3b131eea6d9ec531089b96d7672b369999447a",
+      "bytes": 20336
+    },
+    "server/src/footprints-art/v4/guangzhou/canton-tower.29e7ad706a8fbf25.png": {
+      "sha256": "29e7ad706a8fbf25e6236880e02574099e414e26ae1b3a9a01d4f74eed575cb0",
+      "bytes": 80552
+    },
+    "server/src/footprints-art/v4/guangzhou/dessert-counter.f0238a9d6d132466.png": {
+      "sha256": "f0238a9d6d132466d1267b421a7ee4db2053410b2724e982b92a650f72d2e732",
+      "bytes": 94553
+    },
+    "server/src/footprints-art/v4/guangzhou/flowers-quay.17c3ed6e415c97fb.png": {
+      "sha256": "17c3ed6e415c97fb342e54690d64761357b88d93966a5807e2f95eb193165464",
+      "bytes": 123300
+    },
+    "server/src/footprints-art/v4/guangzhou/glass.a07e3e9f062d270a.jpg": {
+      "sha256": "a07e3e9f062d270a4c73edf38b2e43dc1491af746f674af7df47329b75df4477",
+      "bytes": 5440
+    },
+    "server/src/footprints-art/v4/guangzhou/lane-bicycle.b8181123d0976065.png": {
+      "sha256": "b8181123d097606514458136b4011e38a5ab435aaee0a2c5fc774749e316c83d",
+      "bytes": 40010
+    },
+    "server/src/footprints-art/v4/guangzhou/lantern-boat.af7340a75623d7a9.png": {
+      "sha256": "af7340a75623d7a95737a5c8abf37c0691dddd4e1594f2668903ecef6612ca28",
+      "bytes": 128866
+    },
+    "server/src/footprints-art/v4/guangzhou/lit-windows.55d1d109e33f3cdb.png": {
+      "sha256": "55d1d109e33f3cdb1d480c5b941c9fefd4fa4606fa250ece1b80408358d55c2a",
+      "bytes": 81877
+    },
+    "server/src/footprints-art/v4/guangzhou/manifest.json": {
+      "sha256": "b7536d0696ee1b810ea96931137e79da63bfc9f86fa98cbaddd22139b0e31cac",
+      "bytes": 12394
+    },
+    "server/src/footprints-art/v4/guangzhou/opera-case.8303cd83bdc3d09b.png": {
+      "sha256": "8303cd83bdc3d09bcb33782cb54d6badb674d86b31063ddb2a8c0bc50da5af89",
+      "bytes": 109948
+    },
+    "server/src/footprints-art/v4/guangzhou/pastry-plates.2245834489ab1aea.png": {
+      "sha256": "2245834489ab1aeaeacca7a79e719f803da676cab0e3cc3f0dd5b244943a300e",
+      "bytes": 23751
+    },
+    "server/src/footprints-art/v4/guangzhou/peony-lantern.38f7d2a3e5dc1849.png": {
+      "sha256": "38f7d2a3e5dc1849d7f5a8b80c965de2d6639d47c9bd4331498f2255c1eca84d",
+      "bytes": 134891
+    },
+    "server/src/footprints-art/v4/guangzhou/rim-bottom.e596faac2ab71c34.png": {
+      "sha256": "e596faac2ab71c341e923d61bbc8d0813a0538b0d5bd621d2714de33372f63cb",
+      "bytes": 65357
+    },
+    "server/src/footprints-art/v4/guangzhou/rim-top.d296e95938ea69fd.png": {
+      "sha256": "d296e95938ea69fdc4d3046420d0c2854e21090b5c4ebbb3a5474ef1e3d999ac",
+      "bytes": 66693
+    },
+    "server/src/footprints-art/v4/guangzhou/round-tower-lights.8061f0b84fd0d43a.png": {
+      "sha256": "8061f0b84fd0d43a7c34a2d1160be869706dc1cef8c92feabda8edfb084fed60",
+      "bytes": 39598
+    },
+    "server/src/footprints-art/v4/guangzhou/sesame-and-pudding.376ff944ab3ec702.png": {
+      "sha256": "376ff944ab3ec702d9df13c2cce4c308fb0fa9740fdf1a26eb9855ae1ffd4567",
+      "bytes": 33387
+    },
+    "server/src/footprints-art/v4/guangzhou/stained-glass-light.e349a214b6eb83c9.png": {
+      "sha256": "e349a214b6eb83c9f83c7d97834e37f44ef7d4091da6427f2be3876e0805142f",
+      "bytes": 38281
+    },
+    "server/src/footprints-art/v4/guangzhou/tea-and-opera.f7085f0f7145f3ad.png": {
+      "sha256": "f7085f0f7145f3adda8e2bf6412ee6c328fd6b64f726a3f774540fadb9b42af5",
+      "bytes": 2008055
+    },
+    "server/src/footprints-art/v4/guangzhou/tea-cups.e7df411d4d4d517c.png": {
+      "sha256": "e7df411d4d4d517c47f97ea4eae5d961f5c76ad064ce2ecb23eb6e0f98796ba2",
+      "bytes": 16680
+    },
+    "server/src/footprints-art/v4/guangzhou/tea-service.51a8247f1cdcd09e.png": {
+      "sha256": "51a8247f1cdcd09ee84f8a49d3679bd6a62563dc0c4659d618ea1ce36563b942",
+      "bytes": 25421
+    },
+    "server/src/footprints-art/v4/guangzhou/umbrella-walk.5890dd82e5d69b07.png": {
+      "sha256": "5890dd82e5d69b07cb5a12b81d07b65b3261572824ffe6d3dd387b42d2cd18d4",
+      "bytes": 28980
+    },
+    "server/src/footprints-art/v4/guangzhou/window-canton-tower.208fd83364c07ec5.png": {
+      "sha256": "208fd83364c07ec579641ee4e33dc649e78c6e4adf1c918f2e43459e472c1270",
+      "bytes": 8631
+    },
+    "server/src/footprints-art/v4/guangzhou/window-dessert-counter.647eba54d7fe1328.png": {
+      "sha256": "647eba54d7fe1328c95576d4b14b6d6d4b2faa57ca54fcaef8ed361f9a2989d9",
+      "bytes": 10589
+    },
+    "server/src/footprints-art/v4/guangzhou/window-flowers-quay.c65ecfd8c8e9d71f.png": {
+      "sha256": "c65ecfd8c8e9d71f525ec6cc4ab90ac43dd08da72a46c64a6f6b3f618a5da34a",
+      "bytes": 25140
+    },
+    "server/src/footprints-art/v4/guangzhou/window-lane-bicycle.15163af8f4f13f4d.png": {
+      "sha256": "15163af8f4f13f4d3e2d824b588628de59d8fffa24caabaa5a99bbc77f2f6f9d",
+      "bytes": 13944
+    },
+    "server/src/footprints-art/v4/guangzhou/window-lantern-boat.3cc4b17327466dfb.png": {
+      "sha256": "3cc4b17327466dfb8261c35dfeb8da614c12d28523cc0533351d9a6ca099bebc",
+      "bytes": 33074
+    },
+    "server/src/footprints-art/v4/guangzhou/window-tea-and-opera.2049fa1c800f2778.png": {
+      "sha256": "2049fa1c800f27782d2cb0e77e13afaa1150534a90a6a943b7ec3a8dae9bd1d8",
+      "bytes": 315965
+    },
+    "server/src/footprints-art/v4/guangzhou/window.d8eb7260082b94c5.jpg": {
+      "sha256": "d8eb7260082b94c572642d56d766531b89be9d530e96c956eae25c5f9ba81ca1",
+      "bytes": 58335
+    },
+    "server/src/footprints-content/catalog.json": {
+      "sha256": "9e91e51498f4c3a85747ba790e13d85ee2833ea468cda759d38609a44ca3a7d8",
+      "bytes": 1024
+    },
+    "server/src/footprints-content/chengdu.json": {
+      "sha256": "2c8e653c61ceb83c3899bab6fa1734c281c50ae11ea11d0c5d3ad17731235faf",
+      "bytes": 3291
+    },
+    "server/src/footprints-content/chongqing.json": {
+      "sha256": "99d5c92359ad634cea8d28c951b6fd84d4764cae6dd23827260924b4c6e9284f",
+      "bytes": 3249
+    },
+    "server/src/footprints-content/guangzhou.json": {
+      "sha256": "8a0b58fea7decc31c48a934622760094e929f8e87d84d25296cae9230dd330b4",
+      "bytes": 1574
+    },
+    "server/src/footprints-content/guiyang.json": {
+      "sha256": "2392cd687175d396bcf1dea94fe72aa3343376e4b27bd5d3509e427357c306a7",
+      "bytes": 1710
+    },
+    "server/src/footprints-content/kunming.json": {
+      "sha256": "a6a91fa4e0a1e35e46aef26cbddf3d73cdd6ab0c0aec44019e149ed27fb9f10e",
+      "bytes": 2411
+    },
+    "server/src/footprints-release.js": {
+      "sha256": "e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94",
+      "bytes": 6479
+    }
+  },
+  "treeSha256": "a1795109ab32ab865d732dff2b94aa4aba5bf7a8f71f2b01daba743775b256f9",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

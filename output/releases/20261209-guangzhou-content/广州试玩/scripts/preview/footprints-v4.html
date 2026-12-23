@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>足迹 V4 本地试玩</title>
+<style>
+body{display:grid;place-items:center;min-height:100dvh;margin:0;background:#f8eedb;color:#513d39;font:16px/1.6 "PingFang SC",sans-serif}
+main{margin:22px;padding:30px;background:#fff8e8;border-radius:24px;text-align:center;width:min(320px,calc(100% - 104px))}
+h1{font:700 32px "Songti SC",serif;margin:0}button{font:inherit;color:#305747;border:1px solid #a9bd9f;padding:8px 17px;border-radius:10px;background:#e6eedb}
+</style>
+</head>
+<body>
+<main><h1>足迹 V4</h1><p id="status" role="status">正在打开本地游戏…</p><button id="retry" hidden>重试</button></main>
+<script>
+const dataGeneration = 'mood_bean_v5_20261112';
+const params = new URLSearchParams(location.search);
+const cityId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(params.get('city') || '') ? params.get('city') : 'chongqing';
+const trialKey = 'zyx_footprints_v4_trial' + (cityId === 'chongqing' ? '' : '_' + cityId);
+const completionTrial = params.get('completion') === '1';
+const videoTrial = params.get('video') === '1';
+const freshTrial = params.get('fresh') === '1';
+const status = document.querySelector('#status');
+const retry = document.querySelector('#retry');
+async function request(route, data, token) {
+    const response = await fetch('/v1/cocos-zyx' + route, {
+        method: data === undefined ? 'GET' : 'POST',
+        headers: { 'content-type': 'application/json', 'X-Footprints-Video': '1', ...(token ? { authorization: 'Bearer ' + token } : {}) },
+        body: JSON.stringify(data),
+    });
+    const result = await response.json();
+    if (!response.ok || result.code !== 0) throw new Error(result.message || '本地服务还未就绪');
+    return result.data;
+}
+
+async function prepareWindow(token) {
+    const route = '/footprints/cities/' + cityId;
+    let city = await request(route, undefined, token);
+    let remaining = city.scene.unlocks.length - city.unlocked.length;
+    const videos = new Set(city.scene.unlocks.filter(offer => offer.unlockMethod === 'video').map(offer => offer.id));
+    if (remaining === 0) throw new Error('这座城市没有剩余的小锁');
+    if (!city.owned) {
+        await request('/debug/profile', { moodBeanBalance: city.entryCost, totalMoodBeans: city.entryCost }, token);
+        city = await request(route + '/pass', { expectedBeanCost: city.entryCost }, token);
+    }
+    while (remaining > 1 && !(videoTrial && city.available.some(id => videos.has(id)))) {
+        const elementId = city.available[0];
+        const expectedBeanCost = city.prices[elementId];
+        if (city.profile.moodBeanBalance < expectedBeanCost) {
+            const budget = Math.max(100, expectedBeanCost);
+            await request('/debug/profile', { moodBeanBalance: budget, totalMoodBeans: city.profile.totalMoodBeans + budget }, token);
+        }
+        let intentId;
+        if (videos.has(elementId)) {
+            const intent = await request(route + '/video-intents', { elementId }, token);
+            await new Promise(resolve => setTimeout(resolve, Math.max(0, intent.minClaimAt - Date.now())));
+            await request('/games/reward-intents/complete', { intentId: intent.intentId }, token);
+            intentId = intent.intentId;
+        }
+        city = await request(route + '/unlocks', { elementId, expectedBeanCost, intentId }, token);
+        remaining--;
+    }
+    const budget = videoTrial ? 5 : city.prices[city.available[0]] + 100;
+    await request('/debug/profile', { moodBeanBalance: budget, totalMoodBeans: city.profile.totalMoodBeans + budget }, token);
+    if (cityId !== 'chongqing') await request(route + '/visits', {}, token);
+}
+
+async function enter() {
+    retry.hidden = true;
+    status.textContent = videoTrial ? '正在准备视频解锁点…' : completionTrial ? '正在准备最后一锁…' : '正在打开本地游戏…';
+    try {
+        const proof = localStorage.getItem(trialKey);
+        const deviceKey = trialKey + '_device';
+        const existingTrial = !completionTrial && !freshTrial && !videoTrial;
+        const deviceId = (existingTrial && localStorage.getItem(deviceKey)) || 'device_footprints_v4_' + crypto.randomUUID();
+        if (existingTrial) localStorage.setItem(deviceKey, deviceId);
+        const { token, profile } = await request('/players/bootstrap', { deviceId });
+        if (completionTrial || videoTrial) {
+            await prepareWindow(token);
+        } else if ((existingTrial && proof !== profile.playerId) || (cityId !== 'chongqing' && freshTrial)) {
+            // Only this isolated browser's trial player receives starter beans once.
+            const starterBeans = cityId === 'guangzhou' ? 140 : cityId === 'chongqing' ? 85 : 180;
+            await request('/debug/profile', { moodBeanBalance: starterBeans, totalMoodBeans: starterBeans }, token);
+            if (existingTrial) localStorage.setItem(trialKey, profile.playerId);
+        }
+        localStorage.setItem('zyx_data_generation', dataGeneration);
+        localStorage.setItem('zyx_cloud_device_id', deviceId);
+        localStorage.setItem('zyx_cloud_token', token);
+        location.replace('/?localApi=1&home=1');
+    } catch (error) {
+        status.textContent = error.message;
+        retry.hidden = false;
+    }
+}
+retry.addEventListener('click', enter);
+enter();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city beijing --manifest-sha256 a295e442deced35fa1cedb836127a6017be273181d8c65876768cdf43408520b
+
+足迹资源 beijing校验通过：50 个文件，12778823 字节

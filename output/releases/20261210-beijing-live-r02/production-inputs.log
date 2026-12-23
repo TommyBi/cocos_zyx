@@ -1,0 +1,17 @@
+cities.json: OK
+previous-cities.json: OK
+activate.sh: OK
+source.json: OK
+source-verified.json: OK
+production-readback.cjs: OK
+staging-client.cjs: OK
+staging-live.cjs: OK
+staging-caption.cjs: OK
+qa.yml: OK
+accept.cjs: OK
+record.py: OK
+revision.json: OK
+transition.json: OK
+play-small.json: OK
+play-large.json: OK
+cocos/results.json: OK

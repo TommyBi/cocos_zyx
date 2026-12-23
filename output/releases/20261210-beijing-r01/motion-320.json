@@ -1,0 +1,27 @@
+[
+  {
+    "target": "footprintsExploreHud",
+    "opacity": 77.13750000000016,
+    "scale": 0.4019748454628879
+  },
+  {
+    "target": "footprintElement-canal-photo",
+    "opacity": 73.063760945588,
+    "scale": 0.4037105263157895
+  },
+  {
+    "target": "footprintElement-temple-of-heaven",
+    "opacity": 73.06376094558897,
+    "scale": 0.4037105263157895
+  },
+  {
+    "target": "footprintElement-subway",
+    "opacity": 73.1703537189346,
+    "scale": 0.4037105263157895
+  },
+  {
+    "target": "footprintElement-hutong-rickshaw",
+    "opacity": 73.06376094558702,
+    "scale": 0.4037105263157895
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-10T12:24:23.484Z",
+  "revision": "d3b1993f98af2d593f6d3287bb9f4f8b01aa5c68d553d6088dfa731049259936",
+  "environment": "staging",
+  "caption": "北京！北京！",
+  "completionQuote": "在北京，工资一半给房东，一半给地铁\n剩下一点给‘再坚持一年’，朋友，生活要适当对自己好一点~",
+  "entry": 50,
+  "groups": 30,
+  "video": [
+    "door-leaves",
+    "west-taxi",
+    "autumn-clouds",
+    "red-scarf",
+    "west-office",
+    "east-taxi",
+    "brick-carving",
+    "white-car",
+    "drum-stone",
+    "east-tower"
+  ],
+  "cdnVerified": 50
+}

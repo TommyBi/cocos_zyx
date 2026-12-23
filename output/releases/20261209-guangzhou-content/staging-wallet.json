@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-09T13:32:08.346Z",
+  "revision": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "environment": "staging-image-isolated-wallet",
+  "caption": "嗰晚，我望住戏台，阿妈望住我。",
+  "completionQuote": "人一世，讲到尾，都系一个情字。\n慢慢嚟，听我讲落去。",
+  "entry": 50,
+  "groups": 18,
+  "video": [
+    "peony-lantern",
+    "umbrella-walk",
+    "opera-case",
+    "bridge-photographer"
+  ],
+  "paid": 140,
+  "stars": 18,
+  "duplicateReceipts": true,
+  "reentry": true
+}

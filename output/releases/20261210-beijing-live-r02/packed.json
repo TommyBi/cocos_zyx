@@ -1,0 +1,51 @@
+{
+  "cityId": "beijing",
+  "name": "北京",
+  "title": "胡同望国贸",
+  "stage": "production",
+  "revision": "20261210-r02",
+  "archive": "beijing-20261210-r02.zip",
+  "assets": 179,
+  "elements": 30,
+  "points": 51,
+  "originals": 20,
+  "stories": 3,
+  "files": {
+    "beijing-20261210-r02.zip": {
+      "bytes": 233765515,
+      "sha256": "f90eef1ceb73b8af29ec479c76e22fa5fd9a56cfac41edef2e69883d6ba036a2"
+    },
+    "config/annotations.json": {
+      "bytes": 36170,
+      "sha256": "5efc9318d7f4a2fa27481f193038954057d42b2c0305e034ecb9c04e6e876003"
+    },
+    "config/city.json": {
+      "bytes": 849,
+      "sha256": "a8972d6dffe0df91cd83228f0b3ba22105bb1765bce64deb1c77cc5449530303"
+    },
+    "config/element-owners.json": {
+      "bytes": 6484,
+      "sha256": "c902218210e4e1b3b3332fbb6f06a68243961a2b511c458e90105e1832931526"
+    },
+    "config/elements.json": {
+      "bytes": 22407,
+      "sha256": "e921cabca5b6dc16196d960c6b6c3904be3c5deffc9721df78f25903b7b6fe94"
+    },
+    "config/game.json": {
+      "bytes": 6969,
+      "sha256": "7745a3c8ac2bd3b242562aa174287e742bd30ce7160480db064c7cf0fd6da8eb"
+    },
+    "config/group-plan.json": {
+      "bytes": 15703,
+      "sha256": "9ec4b74c5c235c710a84a79764f4054e845c0419f944a26d756eb115a15bd798"
+    },
+    "config/stories.json": {
+      "bytes": 1737,
+      "sha256": "70238f4a78eb92b0bb3ca70d1617191a19481b75aa09deb88929b3eb5b817802"
+    },
+    "inventory.json": {
+      "bytes": 27103,
+      "sha256": "2608b81ac7c67f4d1509441cfb61513a484b54eaf308081b063dbc81145a7cd9"
+    }
+  }
+}

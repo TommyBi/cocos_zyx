@@ -1,0 +1,36 @@
+{
+  "stage": "review-candidate",
+  "revision": "9df1f114eac19bef58db87daac4e0d38c46dd7b4a2355b9b129d4837b5cf73dc",
+  "previous": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "priorCitiesIdentical": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "beijing"
+  ],
+  "city": "beijing",
+  "caption": "走，带您逛逛北京城！",
+  "completionQuote": "胡同里的风不急，\n咱们慢慢逛。",
+  "entryCost": 50,
+  "decorationCount": 30,
+  "decorationCost": 90,
+  "video": [
+    "door-leaves",
+    "west-taxi",
+    "autumn-clouds",
+    "red-scarf",
+    "west-office",
+    "east-taxi",
+    "brick-carving",
+    "white-car",
+    "drum-stone",
+    "east-tower"
+  ],
+  "artSha256": "ad4196da61f5793abe009d95b1da79ef0741b625f97c616abf88524b248d927c",
+  "artFiles": 50,
+  "artBytes": 12601840,
+  "masterSha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074"
+}

@@ -1,0 +1,71 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city guangzhou --manifest-sha256 b7536d0696ee1b810ea96931137e79da63bfc9f86fa98cbaddd22139b0e31cac
+
+足迹资源 guangzhou校验通过：30 个文件，4116418 字节
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city guangzhou --manifest-sha256 b7536d0696ee1b810ea96931137e79da63bfc9f86fa98cbaddd22139b0e31cac
+
+uploaded cocos-zyx/footprints/v4/guangzhou/window.d8eb7260082b94c5.jpg
+uploaded cocos-zyx/footprints/v4/guangzhou/glass.a07e3e9f062d270a.jpg
+uploaded cocos-zyx/footprints/v4/guangzhou/base-1.902962c0ad7a2a22.jpg
+uploaded cocos-zyx/footprints/v4/guangzhou/rim-top.d296e95938ea69fd.png
+uploaded cocos-zyx/footprints/v4/guangzhou/base-2.08c5cd65c51431e6.jpg
+uploaded cocos-zyx/footprints/v4/guangzhou/rim-bottom.e596faac2ab71c34.png
+uploaded cocos-zyx/footprints/v4/guangzhou/tea-service.51a8247f1cdcd09e.png
+uploaded cocos-zyx/footprints/v4/guangzhou/lantern-boat.af7340a75623d7a9.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-lantern-boat.3cc4b17327466dfb.png
+uploaded cocos-zyx/footprints/v4/guangzhou/peony-lantern.38f7d2a3e5dc1849.png
+uploaded cocos-zyx/footprints/v4/guangzhou/pastry-plates.2245834489ab1aea.png
+uploaded cocos-zyx/footprints/v4/guangzhou/lane-bicycle.b8181123d0976065.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-lane-bicycle.15163af8f4f13f4d.png
+uploaded cocos-zyx/footprints/v4/guangzhou/flowers-quay.17c3ed6e415c97fb.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-flowers-quay.c65ecfd8c8e9d71f.png
+uploaded cocos-zyx/footprints/v4/guangzhou/dessert-counter.f0238a9d6d132466.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-dessert-counter.647eba54d7fe1328.png
+uploaded cocos-zyx/footprints/v4/guangzhou/umbrella-walk.5890dd82e5d69b07.png
+uploaded cocos-zyx/footprints/v4/guangzhou/tea-cups.e7df411d4d4d517c.png
+uploaded cocos-zyx/footprints/v4/guangzhou/bridge-company.6a51fe06466e9fe8.png
+uploaded cocos-zyx/footprints/v4/guangzhou/round-tower-lights.8061f0b84fd0d43a.png
+uploaded cocos-zyx/footprints/v4/guangzhou/sesame-and-pudding.376ff944ab3ec702.png
+uploaded cocos-zyx/footprints/v4/guangzhou/stained-glass-light.e349a214b6eb83c9.png
+uploaded cocos-zyx/footprints/v4/guangzhou/opera-case.8303cd83bdc3d09b.png
+uploaded cocos-zyx/footprints/v4/guangzhou/lit-windows.55d1d109e33f3cdb.png
+uploaded cocos-zyx/footprints/v4/guangzhou/canton-tower.29e7ad706a8fbf25.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-canton-tower.208fd83364c07ec5.png
+uploaded cocos-zyx/footprints/v4/guangzhou/bridge-photographer.45ee2a8bd670e3b5.png
+uploaded cocos-zyx/footprints/v4/guangzhou/tea-and-opera.f7085f0f7145f3ad.png
+uploaded cocos-zyx/footprints/v4/guangzhou/window-tea-and-opera.2049fa1c800f2778.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window.d8eb7260082b94c5.jpg (58335 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/glass.a07e3e9f062d270a.jpg (5440 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/base-1.902962c0ad7a2a22.jpg (234456 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/rim-top.d296e95938ea69fd.png (66693 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/base-2.08c5cd65c51431e6.jpg (211884 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/rim-bottom.e596faac2ab71c34.png (65357 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/tea-service.51a8247f1cdcd09e.png (25421 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/lantern-boat.af7340a75623d7a9.png (128866 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-lantern-boat.3cc4b17327466dfb.png (33074 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/peony-lantern.38f7d2a3e5dc1849.png (134891 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/pastry-plates.2245834489ab1aea.png (23751 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/lane-bicycle.b8181123d0976065.png (40010 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-lane-bicycle.15163af8f4f13f4d.png (13944 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/flowers-quay.17c3ed6e415c97fb.png (123300 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-flowers-quay.c65ecfd8c8e9d71f.png (25140 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/dessert-counter.f0238a9d6d132466.png (94553 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-dessert-counter.647eba54d7fe1328.png (10589 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/umbrella-walk.5890dd82e5d69b07.png (28980 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/tea-cups.e7df411d4d4d517c.png (16680 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/bridge-company.6a51fe06466e9fe8.png (38424 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/round-tower-lights.8061f0b84fd0d43a.png (39598 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/sesame-and-pudding.376ff944ab3ec702.png (33387 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/stained-glass-light.e349a214b6eb83c9.png (38281 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/opera-case.8303cd83bdc3d09b.png (109948 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/lit-windows.55d1d109e33f3cdb.png (81877 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/canton-tower.29e7ad706a8fbf25.png (80552 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-canton-tower.208fd83364c07ec5.png (8631 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/bridge-photographer.45ee2a8bd670e3b5.png (20336 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/tea-and-opera.f7085f0f7145f3ad.png (2008055 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/guangzhou/window-tea-and-opera.2049fa1c800f2778.png (315965 bytes, WeChat Referer)
+完成：30 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/guangzhou/
+旧文件未删除。

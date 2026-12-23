@@ -1,0 +1,11 @@
+{
+  canvas: { width: 1882, height: 3344 },
+  priorHash: '84bc91fe5bc5b4aed979db134fb72be8cceca2b2fa682a2c09370c04eafbde5a',
+  areas: [ [ 425, 639, 715, 737 ], [ 1205, 253, 1842, 795 ] ],
+  changedInside: [ 15557, 178608 ],
+  changedOutside: 0,
+  diff: 0,
+  groups: 30,
+  video: 10,
+  beans: 90
+}

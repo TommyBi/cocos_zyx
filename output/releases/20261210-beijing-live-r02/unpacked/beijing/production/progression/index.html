@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>北京 · 胡同望国贸｜足迹</title>
+<style>
+:root{color-scheme:light;--ink:#203e43;--muted:#64716e;--red:#a54432;--gold:#a67536;--paper:#f9f5eb;--hair:#d9d0bb;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}body{margin:0;background:#e8e5d9;color:var(--ink);font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{margin:auto;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.13fr) minmax(380px,.94fr);max-width:1370px;background:var(--paper)}
+.stage{background:#203c42;position:relative;display:grid;place-items:center;padding:22px 18px;overflow:hidden;isolation:isolate}
+.stage:before{content:"";position:absolute;inset:-50px;background:center/cover url(../../phone.png);filter:blur(40px);opacity:.20;z-index:-1}
+figure{margin:0;position:relative;width:min(calc((100svh - 44px)*.5628),100%,625px);box-shadow:0 15px 40px #0e242a66;line-height:0}
+canvas{display:block;width:100%;height:auto}#scene{aspect-ratio:1882/3344;background:#7798ab}
+.panel{display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.5vh,28px);padding:30px clamp(26px,4vw,73px);min-width:0}
+p,h1,h2{margin:0}h1,h2{font-family:var(--serif);line-height:1.26}h1{font-size:clamp(34px,3.8vw,59px);letter-spacing:.035em}h2{font-size:clamp(20px,2vw,29px)}
+.mast,.line,.legend,.tools,.controls,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mast{justify-content:flex-start;gap:16px}.stamp{font:700 23px/1.12 var(--serif);border:2px solid;color:var(--red);border-radius:4px;padding:5px;writing-mode:vertical-rl;letter-spacing:3px}
+.kicker{font-size:12px;letter-spacing:.25em;color:var(--muted);margin-bottom:7px}.line{align-items:baseline}#count{font:500 15px ui-monospace,monospace;white-space:nowrap;color:var(--red)}
+.detail{position:relative;background:#e0dacc;overflow:hidden;margin:10px 0 0;border-radius:4px}#detail{aspect-ratio:2.26;object-fit:cover;max-height:27svh}
+#how{white-space:pre-line;color:var(--muted);font-size:13px;margin-top:7px;min-height:1.6em}
+.legend{padding:11px 0;border-block:1px solid var(--hair);font-size:13px;gap:5px;color:var(--muted);font-variant-numeric:tabular-nums}.legend b{font:600 18px var(--serif);color:var(--ink)}
+button,select{appearance:none;border:1px solid #bfb9aa;border-radius:9px;background:transparent;cursor:pointer;color:inherit;font:inherit;touch-action:manipulation}
+button{min-height:42px;padding:6px 14px;white-space:nowrap;transition:background .15s}button:enabled:hover{background:#e7e9db}button:disabled{cursor:default;opacity:.4}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d8a851;outline-offset:2px}
+#play{background:var(--ink);color:#fff9ea;border-color:var(--ink);flex:1.5;font-weight:600}#play:hover{background:#315b57}
+.controls{gap:8px}.controls button{flex:1;min-width:0;padding:6px 4px}
+.go{display:inline-flex;gap:9px;align-items:center;justify-content:center}.go span{font-size:11px}
+.tools{gap:8px;font-size:13px;color:var(--muted)}.tools button,.tools select{min-height:35px;padding:3px 10px}
+select{appearance:auto;min-width:0;max-width:100%;padding:8px}.row{margin-top:12px;font-size:14px}.row select{flex:1}
+.actions{display:grid;gap:11px}#step{display:block;accent-color:var(--red);cursor:pointer;width:100%;margin:0;height:22px}
+#locks{position:absolute;inset:0;pointer-events:none}
+.pin{--tone:#285750;position:absolute;transform:translate(-50%,-50%);pointer-events:auto;padding:0 8px;display:inline-flex;align-items:center;gap:4px;justify-content:center;min-height:32px;border:2px solid #fff5d6;border-radius:22px;background:var(--tone);color:white;box-shadow:0 2px 7px #263e4f59,0 0 0 1px #294f4d66;font-weight:600;font-size:14px;line-height:1.2}
+.pin.movie{--tone:#9f4835}.pin:enabled:hover{background:var(--tone);filter:brightness(1.15)}.pin svg{display:block;width:15px;height:16px}.pin:before{position:absolute;content:"";inset:-8px}
+#ring{position:absolute;border:2px solid #ffefab;box-shadow:0 0 0 1px #9e6b3a,0 0 10px #ffdd8a;transform:translate(-50%,-50%);pointer-events:none;opacity:0;border-radius:50%;width:38px;height:38px}
+#ring.flash{animation:shine .65s ease-out}@keyframes shine{from{opacity:1;transform:translate(-50%,-50%) scale(.5)}to{opacity:0;transform:translate(-50%,-50%) scale(1.65)}}
+input{accent-color:var(--ink)}.tools label{display:flex;align-items:center;gap:2px}#speed{max-width:99px}.choice{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}.choice a{color:var(--ink);text-underline-offset:3px}
+@media(max-height:748px) and (min-width:761px){.panel{gap:11px;padding-block:18px}.legend{padding:6px 0}#detail{max-height:24vh}.actions{gap:7px}.row{margin-top:7px}.mast h1{font-size:33px}}
+@media(max-width:760px){main{display:block}.stage{padding:9px}figure{width:min(100%,calc(55svh * .5628))}.panel{padding:14px max(15px,calc((100vw - 455px)/2)) max(12px,env(safe-area-inset-bottom));gap:8px}.kicker,.detail,.stamp{display:none}.mast{gap:6px;justify-content:space-between}.mast:before{content:"北京";font:600 16px var(--serif);border:1.5px solid;padding:2px 5px;color:var(--red);border-radius:4px}h1{font-size:22px}.mast div{margin-right:auto}.legend{border-top:0;padding:1px 0 6px;font-size:12px}.legend b{font-size:16px}h2{font-size:18px}#how{font-size:12px;margin:2px 0 0}.actions{gap:6px}.row{margin-top:0}.row select{padding:5px}.pin{font-size:12px;min-height:28px;padding:0 6px}.pin svg{width:13px}.controls button{min-height:39px;font-size:14px}.tools{font-size:12px}.tools button,.tools select{min-height:30px;padding:3px 7px}.choice{font-size:11px}#step{height:19px}}
+@media(max-width:760px) and (max-height:715px){figure{width:min(100%,calc(48svh * .5628))}.panel{gap:6px;padding-block:9px}.mast{display:none}.tools{gap:4px}.row{font-size:13px}.choice{line-height:1.3}}
+@media(prefers-reduced-motion:reduce){#ring.flash{animation:none}}
+</style></head>
+<body><main>
+<section class="stage" aria-label="北京全景"><figure><canvas id="scene" width="1882" height="3344" aria-label="胡同望国贸"></canvas><div id="locks"></div><div id="ring"></div></figure></section>
+<section class="panel">
+<header class="mast"><span class="stamp">北京</span><div><p class="kicker">足迹　华北第一站</p><h1>胡同望国贸</h1></div></header>
+<div class="legend"><span>开心豆　<b id="beans">0</b> / 90</span><span>视频　<b id="videos">0</b> / 10</span><span>门票另计 50 豆</span></div>
+<div><div class="line" role="status"><h2 id="title">正在铺开画卷…</h2><span id="count">00 / 30</span></div>
+<div class="detail"><canvas id="detail" width="960" height="424" aria-label="当前点亮位置的放大图"></canvas></div>
+<p id="how">载入北京的 30 组风景</p></div>
+<div class="actions">
+<div class="tools"><button id="empty">空景</button><button id="full">全亮</button><label><input id="show" type="checkbox" checked> 显示锁点</label><select id="speed" aria-label="播放速度"><option value="2400">慢速</option><option value="1500" selected>标准</option><option value="740">快速</option></select></div>
+<input type="range" min="0" max="30" step="1" value="0" id="step" aria-label="点亮进度">
+<div class="controls"><button id="prev">上一步</button><button id="next">下一步</button><button class="go" id="play">自动播放 <span>▶</span></button></div>
+<div class="row"><label for="focus">单独看</label><select id="focus"><option value="">按进度查看全景</option></select></div>
+</div>
+<footer class="choice"><span>视频点为模拟体验，不消耗账户余额。</span><a href="../../master/scene.png" target="_blank" rel="noopener">查看原图 ↗</a></footer>
+</section></main>
+<script src="manifest.js"></script><script src="player.js"></script></body></html>
