@@ -1,0 +1,348 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "route": "港澳台",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "refinement",
+  "shortlist": [
+    "A",
+    "B",
+    "E"
+  ],
+  "selected": null,
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "concepts": [
+    {
+      "letter": "A2",
+      "title": "叮叮车横过坡底",
+      "place": "西营盘",
+      "input": "../round-01/A-sai-ying-pun-tram.png",
+      "inputSha256": "ff8648e9824ae91c2c7e1476c640bdf9c7dcb1787c236ff6a391f5abd4ac8073",
+      "original": "A2-sai-ying-pun-bing-sutt.png",
+      "source": "exec-770fcb0b-9586-4c40-af7b-299b8e67bc70.png",
+      "width": 992,
+      "height": 1586,
+      "sha256": "d09aaa9a8f3a4e8629fba14052a2b38c4f0ea281254a158fb6c46ca406404e74",
+      "candidates": [
+        {
+          "id": "a-bun-flatmates",
+          "name": "两位室友递菠萝包"
+        },
+        {
+          "id": "a-corner-bougainvillea",
+          "name": "转角簕杜鹃"
+        },
+        {
+          "id": "a-striped-awning",
+          "name": "条纹篷与吊灯"
+        },
+        {
+          "id": "a-bakery-counter",
+          "name": "面包师与出炉柜台"
+        },
+        {
+          "id": "a-bakery-cat",
+          "name": "店门橘猫"
+        },
+        {
+          "id": "a-florist",
+          "name": "花档与理花人"
+        },
+        {
+          "id": "a-iced-tea-toast",
+          "name": "冰室外窗的冻奶茶和西多士"
+        },
+        {
+          "id": "a-tea-pour",
+          "name": "高举茶壶的师傅与杯子"
+        },
+        {
+          "id": "a-market-trolley",
+          "name": "拉格子车的街坊"
+        },
+        {
+          "id": "a-booth-diners",
+          "name": "冰室卡座的食客"
+        },
+        {
+          "id": "a-cafe-pendant",
+          "name": "冰室外窗吊灯"
+        },
+        {
+          "id": "a-courier",
+          "name": "黄箱送餐员"
+        },
+        {
+          "id": "a-icc",
+          "name": "环球贸易广场"
+        },
+        {
+          "id": "a-commuters",
+          "name": "上坡通勤搭档"
+        },
+        {
+          "id": "a-red-taxi",
+          "name": "红的士"
+        },
+        {
+          "id": "a-dog-walker",
+          "name": "遛狗街坊"
+        },
+        {
+          "id": "a-arch",
+          "name": "凯旋门楼群"
+        },
+        {
+          "id": "a-green-tram",
+          "name": "绿白双层电车"
+        },
+        {
+          "id": "a-green-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "a-mplus",
+          "name": "M+ 临海幕墙与基座"
+        },
+        {
+          "id": "a-window-vines",
+          "name": "窗台垂藤"
+        },
+        {
+          "id": "a-harbour-ferry",
+          "name": "渡海小轮与尾浪"
+        },
+        {
+          "id": "a-red-junk",
+          "name": "红帆船与水纹"
+        },
+        {
+          "id": "a-swifts",
+          "name": "楼缝里的飞燕"
+        }
+      ]
+    },
+    {
+      "letter": "B2",
+      "title": "金紫荆下，海风来了",
+      "place": "湾仔",
+      "input": "../round-01/B-tsim-sha-tsui-pinwheel.png",
+      "inputSha256": "0e59b0eaf209e205d37637bdeeee3b04b773b8aaebf384055b470a21ba6d93cc",
+      "original": "B2-wan-chai-golden-bauhinia.png",
+      "source": "exec-d08a3063-fa15-434f-a190-d5432f3227b8.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "67c35fcd2a3fc7b459912c14372ab6407a8c3aff64da05e37c7b1a144cf5ee2c",
+      "candidates": [
+        {
+          "id": "b-pinwheel-family",
+          "name": "父女和迎风的纸风车"
+        },
+        {
+          "id": "b-near-lifering",
+          "name": "近处栏边救生圈"
+        },
+        {
+          "id": "b-promenade-flowers",
+          "name": "海旁花丛"
+        },
+        {
+          "id": "b-sketcher",
+          "name": "海滨速写者"
+        },
+        {
+          "id": "b-bench-neighbours",
+          "name": "前排长椅和两位街坊"
+        },
+        {
+          "id": "b-tea-soft-serve",
+          "name": "拿冻奶茶和软雪糕的两位朋友"
+        },
+        {
+          "id": "b-ice-cream-van",
+          "name": "雪糕车与买雪糕的孩子"
+        },
+        {
+          "id": "b-selfie-couple",
+          "name": "栏边自拍的情侣"
+        },
+        {
+          "id": "b-runner",
+          "name": "慢跑者"
+        },
+        {
+          "id": "b-dog-walker",
+          "name": "牵金毛的行人"
+        },
+        {
+          "id": "b-harbour-photographer",
+          "name": "望海摄影师"
+        },
+        {
+          "id": "b-stroller",
+          "name": "婴儿车一家"
+        },
+        {
+          "id": "b-sea-gazers",
+          "name": "中段长椅看海人"
+        },
+        {
+          "id": "b-plaza-walkers",
+          "name": "背对镜头走向广场的两人"
+        },
+        {
+          "id": "b-bauhinia-visitors",
+          "name": "雕塑旁的合影人群"
+        },
+        {
+          "id": "b-convention-centre",
+          "name": "会展中心侧翼"
+        },
+        {
+          "id": "b-two-ifc",
+          "name": "国际金融中心二期"
+        },
+        {
+          "id": "b-pier-palms",
+          "name": "棕榈树丛"
+        },
+        {
+          "id": "b-golden-bauhinia",
+          "name": "金紫荆雕塑与基座"
+        },
+        {
+          "id": "b-star-ferry",
+          "name": "天星小轮与尾浪"
+        },
+        {
+          "id": "b-red-junk",
+          "name": "红帆船与倒影"
+        },
+        {
+          "id": "b-tugboat",
+          "name": "拖轮"
+        },
+        {
+          "id": "b-speedboat",
+          "name": "白色快艇"
+        },
+        {
+          "id": "b-observation-wheel",
+          "name": "中环摩天轮"
+        }
+      ]
+    },
+    {
+      "letter": "E2",
+      "title": "山顶，歇一歇",
+      "place": "太平山",
+      "input": "../round-01/E-lugard-road-water-break.png",
+      "inputSha256": "0cf7ac9589063e667e800b4f3b710781b16196dd7adf0e1a6a0c328cda6a528b",
+      "original": "E2-lugard-road-pineapple-bun.png",
+      "source": "exec-e4891740-e28c-4555-bc0d-252d6043740d.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "fe0068c0cbd52cf85aa3e778dbf7c1ffcdda5aeda8c79652f2171ba42efb17e8",
+      "candidates": [
+        {
+          "id": "e-water-break",
+          "name": "晨跑者、饮水狗和蓝碗"
+        },
+        {
+          "id": "e-pineapple-bun-breakfast",
+          "name": "石凳上的菠萝油和冻奶茶"
+        },
+        {
+          "id": "e-azalea-butterfly",
+          "name": "映山红与蝴蝶"
+        },
+        {
+          "id": "e-trail-lamp",
+          "name": "路口铁灯"
+        },
+        {
+          "id": "e-hiking-pair",
+          "name": "结伴的行山客"
+        },
+        {
+          "id": "e-trail-runner",
+          "name": "背向的跑者"
+        },
+        {
+          "id": "e-lookout-visitor",
+          "name": "黄衣观景人"
+        },
+        {
+          "id": "e-tripod-photographer",
+          "name": "弯道脚架摄影师"
+        },
+        {
+          "id": "e-white-hat-walker",
+          "name": "白帽徒步客"
+        },
+        {
+          "id": "e-peak-tram",
+          "name": "绿色山顶缆车"
+        },
+        {
+          "id": "e-red-taxi",
+          "name": "山路红的士"
+        },
+        {
+          "id": "e-double-decker",
+          "name": "黄蓝双层巴士"
+        },
+        {
+          "id": "e-hillside-villa",
+          "name": "红顶山居"
+        },
+        {
+          "id": "e-terrace-gardens",
+          "name": "层叠的花台"
+        },
+        {
+          "id": "e-bulbuls",
+          "name": "枝头两只红耳鹎"
+        },
+        {
+          "id": "e-soaring-raptor",
+          "name": "滑翔的猛禽"
+        },
+        {
+          "id": "e-harbour-ferry",
+          "name": "双层渡轮与航迹"
+        },
+        {
+          "id": "e-red-junk",
+          "name": "红帆船"
+        },
+        {
+          "id": "e-white-yacht",
+          "name": "白色游艇"
+        },
+        {
+          "id": "e-container-ship",
+          "name": "货柜船"
+        },
+        {
+          "id": "e-observation-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "e-convention-centre",
+          "name": "会展中心翼形屋顶"
+        },
+        {
+          "id": "e-bank-of-china-tower",
+          "name": "中银大厦"
+        },
+        {
+          "id": "e-two-ifc",
+          "name": "国际金融中心二期"
+        }
+      ]
+    }
+  ]
+}

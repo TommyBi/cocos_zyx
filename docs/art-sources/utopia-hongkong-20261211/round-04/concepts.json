@@ -1,0 +1,165 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "route": "港澳台",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "refinement",
+  "selected": null,
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "concepts": [
+    {
+      "letter": "A4",
+      "title": "街口的早高峰",
+      "place": "九龙望港岛，组合取景",
+      "inputs": [
+        {
+          "role": "人物、斜街和店铺",
+          "input": "../round-02/A2-sai-ying-pun-bing-sutt.png",
+          "sha256": "d09aaa9a8f3a4e8629fba14052a2b38c4f0ea281254a158fb6c46ca406404e74"
+        },
+        {
+          "role": "天际线、船和双层巴士",
+          "input": "../round-03/A3-victoria-harbour-steps.png",
+          "sha256": "caad57a8c50d190561d9bb0f11aeb7f1220b38893e13a3387f367b167cc80fee"
+        },
+        {
+          "role": "修正过街人流前的构图",
+          "input": "originals/harbour-crossing-layout.png",
+          "source": "exec-bb9f2680-59ee-4ed6-b919-60cbea3bb325.png",
+          "width": 941,
+          "height": 1672,
+          "sha256": "ca512090f6b8720c33792d447fe5cc20167cb47909fa51e5912b7add813177b5"
+        }
+      ],
+      "original": "A4-harbour-crossing.png",
+      "source": "exec-74aa7c56-2d50-469a-8ebc-398616e3ebf5.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "3090323b5ddb20eb0b83166c142b42b4c5fb82a5e1fad358cd9255dc8ea25c42",
+      "candidates": [
+        {
+          "id": "a-bun-flatmates",
+          "name": "两位室友递菠萝包"
+        },
+        {
+          "id": "a-corner-bougainvillea",
+          "name": "转角簕杜鹃"
+        },
+        {
+          "id": "a-striped-awning",
+          "name": "条纹篷与吊灯"
+        },
+        {
+          "id": "a-bakery-counter",
+          "name": "面包师与出炉柜台"
+        },
+        {
+          "id": "a-bakery-cat",
+          "name": "店门橘猫"
+        },
+        {
+          "id": "a-florist",
+          "name": "花档与理花人"
+        },
+        {
+          "id": "a-iced-tea-toast",
+          "name": "冰室外窗的冻奶茶和西多士"
+        },
+        {
+          "id": "a-tea-pour",
+          "name": "冲茶的手、提壶和杯子"
+        },
+        {
+          "id": "a-booth-diners",
+          "name": "冰室卡座的食客"
+        },
+        {
+          "id": "a-cafe-pendant",
+          "name": "冰室外窗吊灯"
+        },
+        {
+          "id": "a-courier",
+          "name": "黄箱送餐员"
+        },
+        {
+          "id": "a-commuters",
+          "name": "上坡通勤搭档"
+        },
+        {
+          "id": "a-window-vines",
+          "name": "窗台垂藤"
+        },
+        {
+          "id": "a-harbour-ferry",
+          "name": "渡海小轮与尾浪"
+        },
+        {
+          "id": "a-swifts",
+          "name": "楼缝里的飞燕"
+        },
+        {
+          "id": "a-checkered-bag",
+          "name": "手提格子袋的街坊"
+        },
+        {
+          "id": "a-red-double-decker",
+          "name": "红色 1A 双层九巴和乘客"
+        },
+        {
+          "id": "a-white-cruise-ship",
+          "name": "白色多层邮轮及尾浪"
+        },
+        {
+          "id": "a-convention-centre",
+          "name": "香港会展中心"
+        },
+        {
+          "id": "a-bank-of-china-tower",
+          "name": "中银大厦"
+        },
+        {
+          "id": "a-hsbc-main-building",
+          "name": "汇丰总行大厦"
+        },
+        {
+          "id": "a-observation-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "a-two-ifc",
+          "name": "国际金融中心二期"
+        },
+        {
+          "id": "a-dog-walker",
+          "name": "牵小狗的街坊"
+        },
+        {
+          "id": "a-red-taxi",
+          "name": "右侧等灯的红的士"
+        },
+        {
+          "id": "a-departing-taxi",
+          "name": "驶离过路处的左侧红的士"
+        },
+        {
+          "id": "a-pedestrian-signals",
+          "name": "路口交通灯与人像灯"
+        },
+        {
+          "id": "a-harbour-bound",
+          "name": "往海边走的过街行人"
+        },
+        {
+          "id": "a-street-bound",
+          "name": "往冰室方向过街的行人"
+        },
+        {
+          "id": "a-promenade-walkers",
+          "name": "海旁散步的街坊"
+        }
+      ]
+    }
+  ]
+}

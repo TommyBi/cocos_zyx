@@ -1,0 +1,548 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "route": "港澳台",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "concepts",
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "selected": null,
+  "concepts": [
+    {
+      "letter": "A",
+      "title": "叮叮车横过坡底",
+      "original": "A-sai-ying-pun-tram.png",
+      "source": "exec-21fb3c03-3a00-4ac4-a9b5-6aeb0ad200df.png",
+      "candidates": [
+        {
+          "id": "a-bun-flatmates",
+          "name": "两位室友递菠萝包"
+        },
+        {
+          "id": "a-corner-bougainvillea",
+          "name": "转角簕杜鹃"
+        },
+        {
+          "id": "a-striped-awning",
+          "name": "条纹篷与吊灯"
+        },
+        {
+          "id": "a-bakery-counter",
+          "name": "面包师与出炉柜台"
+        },
+        {
+          "id": "a-bakery-cat",
+          "name": "店门橘猫"
+        },
+        {
+          "id": "a-florist",
+          "name": "花档与理花人"
+        },
+        {
+          "id": "a-fruit-stand",
+          "name": "生果档"
+        },
+        {
+          "id": "a-crate-cart",
+          "name": "彩筐手推车"
+        },
+        {
+          "id": "a-market-trolley",
+          "name": "拉格子车的街坊"
+        },
+        {
+          "id": "a-breakfast-table",
+          "name": "露天餐桌与食客"
+        },
+        {
+          "id": "a-solo-diner",
+          "name": "后桌独坐的客人"
+        },
+        {
+          "id": "a-courier",
+          "name": "黄箱送餐员"
+        },
+        {
+          "id": "a-seafood-display",
+          "name": "海味档挂货与玻璃罐"
+        },
+        {
+          "id": "a-commuters",
+          "name": "上坡通勤搭档"
+        },
+        {
+          "id": "a-red-taxi",
+          "name": "红的士"
+        },
+        {
+          "id": "a-dog-walker",
+          "name": "遛狗街坊"
+        },
+        {
+          "id": "a-slope-photo",
+          "name": "举手机拍坡道的游客"
+        },
+        {
+          "id": "a-green-tram",
+          "name": "绿白双层电车"
+        },
+        {
+          "id": "a-green-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "a-hanging-laundry",
+          "name": "外墙晾衣架"
+        },
+        {
+          "id": "a-window-vines",
+          "name": "窗台垂藤"
+        },
+        {
+          "id": "a-harbour-ferry",
+          "name": "渡海小轮与尾浪"
+        },
+        {
+          "id": "a-work-barge",
+          "name": "趸船与吊臂"
+        },
+        {
+          "id": "a-swifts",
+          "name": "楼缝里的飞燕"
+        }
+      ],
+      "width": 992,
+      "height": 1586,
+      "sha256": "ff8648e9824ae91c2c7e1476c640bdf9c7dcb1787c236ff6a391f5abd4ac8073"
+    },
+    {
+      "letter": "B",
+      "title": "风车转了，船也来了",
+      "original": "B-tsim-sha-tsui-pinwheel.png",
+      "source": "exec-599e50e9-746d-4207-af54-550a32b6f0c3.png",
+      "candidates": [
+        {
+          "id": "b-pinwheel-family",
+          "name": "父女和迎风的纸风车"
+        },
+        {
+          "id": "b-near-lifering",
+          "name": "近处栏边救生圈"
+        },
+        {
+          "id": "b-promenade-flowers",
+          "name": "海旁花丛"
+        },
+        {
+          "id": "b-sketcher",
+          "name": "画钟楼的速写者"
+        },
+        {
+          "id": "b-bench-neighbours",
+          "name": "前排长椅和两位街坊"
+        },
+        {
+          "id": "b-eggette-friends",
+          "name": "边走边吃鸡蛋仔的朋友"
+        },
+        {
+          "id": "b-ice-cream-van",
+          "name": "雪糕车与买雪糕的孩子"
+        },
+        {
+          "id": "b-selfie-couple",
+          "name": "栏边自拍的情侣"
+        },
+        {
+          "id": "b-runner",
+          "name": "慢跑者"
+        },
+        {
+          "id": "b-dog-walker",
+          "name": "牵金毛的行人"
+        },
+        {
+          "id": "b-harbour-photographer",
+          "name": "望海摄影师"
+        },
+        {
+          "id": "b-stroller",
+          "name": "婴儿车一家"
+        },
+        {
+          "id": "b-sea-gazers",
+          "name": "中段长椅看海人"
+        },
+        {
+          "id": "b-pier-walkers",
+          "name": "去码头的两位乘客"
+        },
+        {
+          "id": "b-boarding-queue",
+          "name": "候船人群"
+        },
+        {
+          "id": "b-red-taxi",
+          "name": "钟楼旁红的士"
+        },
+        {
+          "id": "b-double-decker",
+          "name": "双层巴士"
+        },
+        {
+          "id": "b-pier-palms",
+          "name": "棕榈树丛"
+        },
+        {
+          "id": "b-clock-tower",
+          "name": "尖沙咀钟楼"
+        },
+        {
+          "id": "b-star-ferry",
+          "name": "天星小轮与尾浪"
+        },
+        {
+          "id": "b-red-junk",
+          "name": "红帆船与倒影"
+        },
+        {
+          "id": "b-tugboat",
+          "name": "拖轮"
+        },
+        {
+          "id": "b-speedboat",
+          "name": "白色快艇"
+        },
+        {
+          "id": "b-observation-wheel",
+          "name": "中环摩天轮"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "0e59b0eaf209e205d37637bdeeee3b04b773b8aaebf384055b470a21ba6d93cc"
+    },
+    {
+      "letter": "C",
+      "title": "这球算你的",
+      "original": "C-choi-hung-basketball.png",
+      "source": "exec-a7957a08-197b-4cf1-9fe9-21b87873b4e1.png",
+      "candidates": [
+        {
+          "id": "c-high-five",
+          "name": "击掌的两位队友和球"
+        },
+        {
+          "id": "c-court-flowers",
+          "name": "角落簕杜鹃"
+        },
+        {
+          "id": "c-sparrows",
+          "name": "白线旁麻雀"
+        },
+        {
+          "id": "c-near-hoop",
+          "name": "近侧篮架"
+        },
+        {
+          "id": "c-ball-rack",
+          "name": "装球推车"
+        },
+        {
+          "id": "c-shoelaces",
+          "name": "系鞋带的球员"
+        },
+        {
+          "id": "c-coach",
+          "name": "记录成绩的教练"
+        },
+        {
+          "id": "c-eggette-break",
+          "name": "长椅边吃鸡蛋仔的同学"
+        },
+        {
+          "id": "c-phone-video",
+          "name": "举手机录像的同学"
+        },
+        {
+          "id": "c-portrait-pair",
+          "name": "墙边拍照的两人"
+        },
+        {
+          "id": "c-pigeon",
+          "name": "矮墙上的鸽子"
+        },
+        {
+          "id": "c-skipping-rope",
+          "name": "跳绳的两个学生"
+        },
+        {
+          "id": "c-scooter-family",
+          "name": "滑板车亲子"
+        },
+        {
+          "id": "c-back-court-game",
+          "name": "后场投篮的一队人"
+        },
+        {
+          "id": "c-sun-parasol",
+          "name": "遮阳伞和桌椅"
+        },
+        {
+          "id": "c-bicycle",
+          "name": "栏网旁的自行车"
+        },
+        {
+          "id": "c-stairwell-pair",
+          "name": "楼梯口的两个学生"
+        },
+        {
+          "id": "c-window-garden",
+          "name": "公屋窗前的花草与住户"
+        },
+        {
+          "id": "c-white-curtain",
+          "name": "迎风的白帘"
+        },
+        {
+          "id": "c-laundry-line",
+          "name": "蓝色楼层晾衣"
+        },
+        {
+          "id": "c-court-palms",
+          "name": "球场棕榈"
+        },
+        {
+          "id": "c-double-decker",
+          "name": "双层巴士"
+        },
+        {
+          "id": "c-green-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "c-red-taxi",
+          "name": "红的士"
+        }
+      ],
+      "width": 1054,
+      "height": 1492,
+      "sha256": "49a6194c35d7f82d85c15c6fe0c8fb0ec747b811ad3e9c61eb9a5c16e8bd488c"
+    },
+    {
+      "letter": "D",
+      "title": "两碗艇仔粉",
+      "original": "D-aberdeen-boat-noodles.png",
+      "source": "exec-9334d40d-6e44-4074-950f-78728b33828e.png",
+      "candidates": [
+        {
+          "id": "d-noodle-sampan",
+          "name": "船家与队员接粉、厨房舢舨"
+        },
+        {
+          "id": "d-catch-crates",
+          "name": "码头的鱼虾筐"
+        },
+        {
+          "id": "d-heron",
+          "name": "木桩上的苍鹭"
+        },
+        {
+          "id": "d-mooring-buoy",
+          "name": "红色浮标"
+        },
+        {
+          "id": "d-resting-paddler",
+          "name": "坐着等候的女桨手"
+        },
+        {
+          "id": "d-lacing-paddler",
+          "name": "系鞋带的队友"
+        },
+        {
+          "id": "d-dragon-boat",
+          "name": "金头龙舟全队与桨花"
+        },
+        {
+          "id": "d-passenger-sampan",
+          "name": "枣红篷载客舢舨"
+        },
+        {
+          "id": "d-moored-skiff",
+          "name": "系泊白艇"
+        },
+        {
+          "id": "d-runner",
+          "name": "海边慢跑者"
+        },
+        {
+          "id": "d-quay-photographer",
+          "name": "栏边摄影师"
+        },
+        {
+          "id": "d-pavilion-players",
+          "name": "凉亭棋友"
+        },
+        {
+          "id": "d-quay-walkers",
+          "name": "树下散步人群"
+        },
+        {
+          "id": "d-shore-flowers",
+          "name": "粉色花丛"
+        },
+        {
+          "id": "d-boatyard",
+          "name": "船坞里上架的艇"
+        },
+        {
+          "id": "d-net-menders",
+          "name": "理网工人与网具"
+        },
+        {
+          "id": "d-fishing-trawler",
+          "name": "青壳渔船"
+        },
+        {
+          "id": "d-tugboat",
+          "name": "港内拖轮"
+        },
+        {
+          "id": "d-motor-yacht",
+          "name": "白游艇"
+        },
+        {
+          "id": "d-cargo-pontoon",
+          "name": "岸边货驳"
+        },
+        {
+          "id": "d-double-decker",
+          "name": "黄色双层巴士"
+        },
+        {
+          "id": "d-green-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "d-island-train",
+          "name": "山腰列车"
+        },
+        {
+          "id": "d-balcony-laundry",
+          "name": "临海住宅晾衣"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "53e6e554209773f36889e7bc032a17cb32637a79b65dd293676774f2ad1aa726"
+    },
+    {
+      "letter": "E",
+      "title": "山顶，歇一歇",
+      "original": "E-lugard-road-water-break.png",
+      "source": "exec-0449e12f-51a9-42ed-a3ef-02ce32057a5d.png",
+      "candidates": [
+        {
+          "id": "e-water-break",
+          "name": "晨跑者、饮水狗和蓝碗"
+        },
+        {
+          "id": "e-tart-breakfast",
+          "name": "石凳上的蛋挞与冻茶"
+        },
+        {
+          "id": "e-azalea-butterfly",
+          "name": "映山红与蝴蝶"
+        },
+        {
+          "id": "e-trail-lamp",
+          "name": "路口铁灯"
+        },
+        {
+          "id": "e-hiking-pair",
+          "name": "结伴的行山客"
+        },
+        {
+          "id": "e-trail-runner",
+          "name": "背向的跑者"
+        },
+        {
+          "id": "e-lookout-visitor",
+          "name": "黄衣观景人"
+        },
+        {
+          "id": "e-tripod-photographer",
+          "name": "弯道脚架摄影师"
+        },
+        {
+          "id": "e-white-hat-walker",
+          "name": "白帽徒步客"
+        },
+        {
+          "id": "e-peak-tram",
+          "name": "绿色山顶缆车"
+        },
+        {
+          "id": "e-red-taxi",
+          "name": "山路红的士"
+        },
+        {
+          "id": "e-double-decker",
+          "name": "黄蓝双层巴士"
+        },
+        {
+          "id": "e-hillside-villa",
+          "name": "红顶山居"
+        },
+        {
+          "id": "e-terrace-gardens",
+          "name": "层叠的花台"
+        },
+        {
+          "id": "e-bulbuls",
+          "name": "枝头两只红耳鹎"
+        },
+        {
+          "id": "e-soaring-raptor",
+          "name": "滑翔的猛禽"
+        },
+        {
+          "id": "e-harbour-ferry",
+          "name": "双层渡轮与航迹"
+        },
+        {
+          "id": "e-red-junk",
+          "name": "红帆船"
+        },
+        {
+          "id": "e-white-yacht",
+          "name": "白色游艇"
+        },
+        {
+          "id": "e-container-ship",
+          "name": "货柜船"
+        },
+        {
+          "id": "e-observation-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "e-convention-centre",
+          "name": "会展中心翼形屋顶"
+        },
+        {
+          "id": "e-bank-of-china-tower",
+          "name": "中银大厦"
+        },
+        {
+          "id": "e-two-ifc",
+          "name": "国际金融中心二期"
+        }
+      ],
+      "width": 1053,
+      "height": 1493,
+      "sha256": "0cf7ac9589063e667e800b4f3b710781b16196dd7adf0e1a6a0c328cda6a528b"
+    }
+  ]
+}

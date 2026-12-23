@@ -1,0 +1,1235 @@
+{
+  "cityId": "shanghai",
+  "revision": "north-bund-after-work-v6",
+  "title": "下班，去江边吹风",
+  "image": "B-north-bund-after-work.png",
+  "approval": {
+    "date": "2026-12-09",
+    "version": "B v6",
+    "stage": "母图已确认，讲解与分组设计"
+  },
+  "imageSha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+  "canvas": {
+    "width": 1024,
+    "height": 1536,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "usage": "编号为审画位置。购买序号与绘制层级分别记录，取景框可重叠。",
+  "zones": [
+    {
+      "id": "sky",
+      "name": "江风与晚霞"
+    },
+    {
+      "id": "pudong",
+      "name": "隔江看浦东"
+    },
+    {
+      "id": "river",
+      "name": "水上的航线"
+    },
+    {
+      "id": "promenade",
+      "name": "步道与慢跑"
+    },
+    {
+      "id": "terrace",
+      "name": "露台与花池"
+    },
+    {
+      "id": "people",
+      "name": "江边的人与猫"
+    }
+  ],
+  "sources": {
+    "city": {
+      "title": "上海市政府 · 黄浦滨江地标",
+      "url": "https://english.shanghai.gov.cn/en-CityTour/20250527/0ed4212054564179be6a914ba23c32b1.html"
+    },
+    "river": {
+      "title": "上海市政府 · 黄浦江两岸",
+      "url": "https://english.shanghai.gov.cn/en-Transportation/20250910/65267b72530645bdacc119d56380d363.html"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "evening-cloud",
+      "zone": "sky",
+      "name": "江上的粉霞",
+      "anchor": [
+        525,
+        182
+      ],
+      "bounds": [
+        358,
+        64,
+        699,
+        279
+      ],
+      "owner": "evening-cloud",
+      "includes": "江上的粉霞",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "地平线还泛着暖黄，高处的云已经染成淡紫。江面的颜色也从这里来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 2,
+      "id": "gold-leaves",
+      "zone": "sky",
+      "name": "透光的树叶",
+      "anchor": [
+        337,
+        59
+      ],
+      "bounds": [
+        130,
+        0,
+        655,
+        192
+      ],
+      "owner": "evening-canopy",
+      "includes": "落日下的树冠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "同一片树冠里，朝光的叶缘发亮，背光的叶子遮住了一角天空。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "old-branch"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "old-branch",
+      "zone": "sky",
+      "name": "斜伸的粗枝",
+      "anchor": [
+        110,
+        173
+      ],
+      "bounds": [
+        0,
+        61,
+        326,
+        287
+      ],
+      "owner": "evening-canopy",
+      "includes": "落日下的树冠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "粗枝从画外伸进来，把视线领向远处开阔的江面。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "gold-leaves"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "bund-facades",
+      "zone": "sky",
+      "name": "外滩的穹顶",
+      "anchor": [
+        247,
+        292
+      ],
+      "bounds": [
+        215,
+        238,
+        284,
+        350
+      ],
+      "owner": "bund-dome",
+      "includes": "外滩的铜色穹顶",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "街角的穹顶越过露台檐口，弧形的屋面接住一片夕阳。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "river"
+      ],
+      "related": []
+    },
+    {
+      "number": 5,
+      "id": "clock-face",
+      "zone": "sky",
+      "name": "钟楼表盘",
+      "anchor": [
+        310,
+        316
+      ],
+      "bounds": [
+        285,
+        234,
+        337,
+        359
+      ],
+      "owner": "bund-clock",
+      "includes": "外滩钟楼",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "沿着老建筑的屋脊找过去，方形塔楼把一面钟举到了树梢上方。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 6,
+      "id": "pearl-spire",
+      "zone": "pudong",
+      "name": "东方明珠的针尖",
+      "anchor": [
+        726,
+        134
+      ],
+      "bounds": [
+        712,
+        70,
+        733,
+        218
+      ],
+      "owner": "oriental-pearl",
+      "includes": "东方明珠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "细长塔尖先在晚霞里露头，顺着它向下，才看见两颗玫红色的球。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "city"
+      ],
+      "related": [
+        "pearl-spheres"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "pearl-spheres",
+      "zone": "pudong",
+      "name": "江畔双球",
+      "anchor": [
+        722,
+        369
+      ],
+      "bounds": [
+        685,
+        207,
+        761,
+        458
+      ],
+      "owner": "oriental-pearl",
+      "includes": "东方明珠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "上下两颗球体被细长塔柱串起来，是隔江寻找东方明珠最直观的线索。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "city"
+      ],
+      "related": [
+        "pearl-spire"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "jin-mao",
+      "zone": "pudong",
+      "name": "金茂大厦",
+      "anchor": [
+        838,
+        317
+      ],
+      "bounds": [
+        808,
+        202,
+        870,
+        454
+      ],
+      "owner": "lujiazui-trio",
+      "includes": "金茂大厦",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "在两座玻璃高楼旁找逐级收窄的一座，塔冠的层次把金茂从楼群中分出来。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "city"
+      ],
+      "related": []
+    },
+    {
+      "number": 9,
+      "id": "swfc",
+      "zone": "pudong",
+      "name": "环球金融中心",
+      "anchor": [
+        891,
+        207
+      ],
+      "bounds": [
+        853,
+        169,
+        925,
+        451
+      ],
+      "owner": "swfc",
+      "includes": "环球金融中心",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "夕照从楼顶的梯形开口透过，这一小块天空比楼身更容易认出来。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "city"
+      ],
+      "related": []
+    },
+    {
+      "number": 10,
+      "id": "shanghai-tower",
+      "zone": "pudong",
+      "name": "上海中心",
+      "anchor": [
+        965,
+        125
+      ],
+      "bounds": [
+        922,
+        57,
+        1011,
+        451
+      ],
+      "owner": "shanghai-tower",
+      "includes": "上海中心大厦",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "最右侧的高楼向上渐收，玻璃上的斜线带着目光绕向弧形塔冠。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "city"
+      ],
+      "related": []
+    },
+    {
+      "number": 11,
+      "id": "bank-edge",
+      "zone": "pudong",
+      "name": "对岸树线",
+      "anchor": [
+        808,
+        461
+      ],
+      "bounds": [
+        596,
+        447,
+        1023,
+        479
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "高楼脚下的一线深绿把建筑和水面分开，也给渡轮留下了一段清楚的轮廓。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 12,
+      "id": "huangpu",
+      "zone": "river",
+      "name": "黄浦江水面",
+      "anchor": [
+        663,
+        508
+      ],
+      "bounds": [
+        561,
+        476,
+        785,
+        535
+      ],
+      "owner": "river-glow",
+      "includes": "江上的落日余晖",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "两岸之间留出一片平缓的水。水纹横着走，和高楼的竖线相接。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "river"
+      ],
+      "related": []
+    },
+    {
+      "number": 13,
+      "id": "distant-boat",
+      "zone": "river",
+      "name": "远处的小船",
+      "anchor": [
+        592,
+        474
+      ],
+      "bounds": [
+        563,
+        457,
+        619,
+        486
+      ],
+      "owner": "distant-boat",
+      "includes": "江心的白色小船",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "远船缩成一小段白色，和近处能看清窗格的渡轮拉开距离。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 14,
+      "id": "cross-river-ferry",
+      "zone": "river",
+      "name": "白绿渡轮",
+      "anchor": [
+        937,
+        501
+      ],
+      "bounds": [
+        858,
+        466,
+        1001,
+        543
+      ],
+      "owner": "bund-ferry",
+      "includes": "驶过的白绿渡轮",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "白色上层客舱下压着一条绿船身，正从江面的晚霞里经过。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "ferry-wake"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "ferry-wake",
+      "zone": "river",
+      "name": "船尾的白浪",
+      "anchor": [
+        852,
+        529
+      ],
+      "bounds": [
+        804,
+        507,
+        959,
+        550
+      ],
+      "owner": "bund-ferry",
+      "includes": "驶过的白绿渡轮",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "白浪紧跟船尾散开，和周围细小的粉色水光有不同的方向。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "cross-river-ferry"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "paving",
+      "zone": "promenade",
+      "name": "步道石砖",
+      "anchor": [
+        795,
+        936
+      ],
+      "bounds": [
+        716,
+        889,
+        899,
+        956
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "砖缝在脚下宽，到了远处渐渐收拢。不同距离的脚步都落在这张透视网里。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 17,
+      "id": "river-lamp",
+      "zone": "promenade",
+      "name": "江边栏灯",
+      "anchor": [
+        841,
+        625
+      ],
+      "bounds": [
+        821,
+        601,
+        861,
+        757
+      ],
+      "owner": "river-lamps",
+      "includes": "沿江亮起的栏灯",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "岸灯一盏一盏排到远处，暖光照在木扶手上。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 18,
+      "id": "backpack-walk",
+      "zone": "promenade",
+      "name": "提袋的西装客",
+      "anchor": [
+        270,
+        547
+      ],
+      "bounds": [
+        239,
+        495,
+        340,
+        641
+      ],
+      "owner": "bund-pedestrians",
+      "includes": "提袋走来的西装客",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "一个穿西装的男人迎面走来，手里的纸袋随着脚步轻轻晃动。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 19,
+      "id": "briefcase-walk",
+      "zone": "promenade",
+      "name": "提包的上班族",
+      "anchor": [
+        409,
+        582
+      ],
+      "bounds": [
+        356,
+        512,
+        460,
+        764
+      ],
+      "owner": "quayside-workers",
+      "includes": "下班路上的同伴",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "肩上背着包，手里还拎着东西。他放慢一步，侧头看向身边的人。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "phone-walk"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "phone-walk",
+      "zone": "promenade",
+      "name": "低头看手机的人",
+      "anchor": [
+        484,
+        606
+      ],
+      "bounds": [
+        440,
+        533,
+        516,
+        749
+      ],
+      "owner": "quayside-workers",
+      "includes": "下班路上的同伴",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "她边走边看手机，肩包靠在身侧，鞋尖落在石砖上一小片暖光里。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "briefcase-walk"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "blue-runner",
+      "zone": "promenade",
+      "name": "远处的蓝衣跑者",
+      "anchor": [
+        540,
+        560
+      ],
+      "bounds": [
+        520,
+        528,
+        559,
+        632
+      ],
+      "owner": "bund-joggers",
+      "includes": "沿栏远去的蓝衣跑者",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "蓝色背影贴近消失点，身体最小，双肘自然留在身侧。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 22,
+      "id": "green-runner",
+      "zone": "promenade",
+      "name": "马尾与绿跑衫",
+      "anchor": [
+        694,
+        602
+      ],
+      "bounds": [
+        667,
+        545,
+        727,
+        748
+      ],
+      "owner": "green-runner",
+      "includes": "迎风扬起的马尾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "最靠近我们的跑者露出后领和马尾，一只鞋的鞋底正翻起来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 23,
+      "id": "grey-runner",
+      "zone": "promenade",
+      "name": "灰衣背跑",
+      "anchor": [
+        578,
+        581
+      ],
+      "bounds": [
+        558,
+        537,
+        602,
+        659
+      ],
+      "owner": "bund-running-partners",
+      "includes": "擦肩而过的灰衣跑友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "灰衣男子背向我们，和前面的蓝衣跑者隔着一小段路。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 24,
+      "id": "red-runner",
+      "zone": "promenade",
+      "name": "迎面的红衣跑者",
+      "anchor": [
+        625,
+        625
+      ],
+      "bounds": [
+        602,
+        547,
+        651,
+        709
+      ],
+      "owner": "red-runner",
+      "includes": "迎面而来的红衣跑友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "红衣女子迎着视线跑来，与背向的跑友错开，步道上的节奏因此有了变化。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 25,
+      "id": "glass-pavilion",
+      "zone": "terrace",
+      "name": "临江玻璃露台",
+      "anchor": [
+        74,
+        432
+      ],
+      "bounds": [
+        0,
+        270,
+        239,
+        562
+      ],
+      "owner": "pavilion-lights",
+      "includes": "玻璃露台的暖灯",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "伸出的檐口给玻璃露台遮出阴凉，人可以在这儿坐着看江。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 26,
+      "id": "snack-company",
+      "zone": "terrace",
+      "name": "分食的三位朋友",
+      "anchor": [
+        165,
+        647
+      ],
+      "bounds": [
+        0,
+        577,
+        330,
+        826
+      ],
+      "owner": "terrace-snacks",
+      "includes": "分享生煎的朋友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "三个人围着小桌说笑，有人刚拿起一只热生煎，谈话还没停。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "snack-box",
+        "hat-brim"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "snack-box",
+      "zone": "terrace",
+      "name": "桌上的生煎盒",
+      "anchor": [
+        165,
+        746
+      ],
+      "bounds": [
+        114,
+        716,
+        218,
+        771
+      ],
+      "owner": "terrace-snacks",
+      "includes": "分享生煎的朋友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "打开的餐盒放在桌中央，伸手就能分一只。盒子跟这桌朋友一起出现。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "snack-company",
+        "hat-brim"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "hat-brim",
+      "zone": "terrace",
+      "name": "露台上的棒球帽",
+      "anchor": [
+        258,
+        625
+      ],
+      "bounds": [
+        206,
+        593,
+        312,
+        658
+      ],
+      "owner": "terrace-snacks",
+      "includes": "分享生煎的朋友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "帽檐朝着同桌的朋友，侧面的笑容刚好留在阴影里。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "snack-company",
+        "snack-box"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "flower-heads",
+      "zone": "terrace",
+      "name": "花池里的绣球",
+      "anchor": [
+        393,
+        1400
+      ],
+      "bounds": [
+        328,
+        1212,
+        525,
+        1520
+      ],
+      "owner": "hydrangea-bed",
+      "includes": "扶手下的绣球",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "蓝紫小花聚成花团，暖光落在叶边。花池把步道与前景人物隔开一层。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 30,
+      "id": "near-rail",
+      "zone": "terrace",
+      "name": "近处的扶手",
+      "anchor": [
+        928,
+        1173
+      ],
+      "bounds": [
+        743,
+        1093,
+        1024,
+        1230
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "近处扶手横过画面下方，托住主角的手肘；远处江栏则收向另一条透视线。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 31,
+      "id": "selfie-clothes",
+      "zone": "people",
+      "name": "倚栏的两个人",
+      "anchor": [
+        904,
+        617
+      ],
+      "bounds": [
+        825,
+        543,
+        1002,
+        878
+      ],
+      "owner": "bund-selfie-couple",
+      "includes": "倚栏自拍的情侣",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "酒红外套和墨绿针织靠在一起，两个人把黄浦江留在身后。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "selfie-phone"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "selfie-phone",
+      "zone": "people",
+      "name": "举起来的自拍手机",
+      "anchor": [
+        985,
+        575
+      ],
+      "bounds": [
+        969,
+        553,
+        1001,
+        617
+      ],
+      "owner": "bund-selfie-couple",
+      "includes": "倚栏自拍的情侣",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "两张脸朝向同一块屏幕。把手机举高一点，身后的天际线就能一起入镜。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "selfie-clothes"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "cat-ginger",
+      "zone": "people",
+      "name": "舔爪的橘猫",
+      "anchor": [
+        851,
+        978
+      ],
+      "bounds": [
+        819,
+        949,
+        885,
+        1017
+      ],
+      "owner": "promenade-grooming-cats",
+      "includes": "舔着前爪的橘猫",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "橘猫把一只前爪抬到嘴边，尾巴收在脚旁，安心坐在步道边。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 34,
+      "id": "cat-tuxedo",
+      "zone": "people",
+      "name": "低头的黑白猫",
+      "anchor": [
+        942,
+        1007
+      ],
+      "bounds": [
+        906,
+        974,
+        966,
+        1041
+      ],
+      "owner": "tuxedo-cat",
+      "includes": "低头洗脸的黑白猫",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "黑白猫朝着另一边，低头舔自己的爪子。两团短影各自在脚下。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 35,
+      "id": "office-folio",
+      "zone": "people",
+      "name": "下班的文件夹",
+      "anchor": [
+        91,
+        1362
+      ],
+      "bounds": [
+        0,
+        1252,
+        180,
+        1508
+      ],
+      "owner": "after-work-couple",
+      "includes": "一起吹江风的两个人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "文件夹还拿在手里，上班的一天却已经结束了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "smile-at-river",
+        "pointing-hand",
+        "shoulder-bag"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "smile-at-river",
+      "zone": "people",
+      "name": "江边的笑脸",
+      "anchor": [
+        545,
+        853
+      ],
+      "bounds": [
+        440,
+        755,
+        623,
+        966
+      ],
+      "owner": "after-work-couple",
+      "includes": "一起吹江风的两个人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "她笑着伸出手，同伴顺着她的目光望过去。画面在这里把两个人和整条江连起来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "office-folio",
+        "pointing-hand",
+        "shoulder-bag"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "pointing-hand",
+      "zone": "people",
+      "name": "指尖前的晚霞",
+      "anchor": [
+        836,
+        825
+      ],
+      "bounds": [
+        743,
+        784,
+        877,
+        866
+      ],
+      "owner": "after-work-couple",
+      "includes": "一起吹江风的两个人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "近处的指尖从自拍女子的裤腿前经过。指尖和后方的人分属不同景深。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "office-folio",
+        "smile-at-river",
+        "shoulder-bag"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "shoulder-bag",
+      "zone": "people",
+      "name": "奶油色肩包",
+      "anchor": [
+        702,
+        1065
+      ],
+      "bounds": [
+        626,
+        950,
+        778,
+        1132
+      ],
+      "owner": "after-work-couple",
+      "includes": "一起吹江风的两个人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "小包斜挂在腰侧，金属扣和耳环都带着一线夕照。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "office-folio",
+        "smile-at-river",
+        "pointing-hand"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "cafe-guests",
+      "zone": "terrace",
+      "name": "窗边的客人",
+      "anchor": [
+        83,
+        509
+      ],
+      "bounds": [
+        0,
+        467,
+        143,
+        567
+      ],
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "窗前有人落座，也有人刚站起来。花池外，晚饭前的步道渐渐热闹了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "owner": "cafe-guests",
+      "includes": "玻璃窗边的食客",
+      "related": []
+    },
+    {
+      "number": 40,
+      "id": "cream-dress",
+      "zone": "promenade",
+      "name": "白裙姑娘",
+      "anchor": [
+        185,
+        533
+      ],
+      "bounds": [
+        144,
+        467,
+        232,
+        588
+      ],
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "裙摆随脚步轻轻散开，她正沿着一排树往前走。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "owner": "cream-dress",
+      "includes": "沿街散步的白裙姑娘",
+      "related": []
+    },
+    {
+      "number": 41,
+      "id": "terrace-hydrangeas",
+      "zone": "terrace",
+      "name": "露台边的紫绣球",
+      "anchor": [
+        116,
+        1092
+      ],
+      "bounds": [
+        0,
+        895,
+        255,
+        1220
+      ],
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "一小片绣球从绿叶里探出来，连着栏杆尽头的露台。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "owner": "terrace-hydrangeas",
+      "includes": "露台边的紫绣球",
+      "related": []
+    },
+    {
+      "number": 42,
+      "id": "skirt-walker",
+      "zone": "promenade",
+      "name": "肩包与半裙",
+      "anchor": [
+        311,
+        591
+      ],
+      "bounds": [
+        285,
+        512,
+        343,
+        654
+      ],
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "浅色衣衫的女孩背对江风，包带从肩头垂下来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "owner": "skirt-walker",
+      "includes": "背着肩包的女孩",
+      "related": []
+    },
+    {
+      "number": 43,
+      "id": "pudong-glass",
+      "zone": "pudong",
+      "name": "隔江的写字楼",
+      "anchor": [
+        587,
+        365
+      ],
+      "bounds": [
+        499,
+        285,
+        704,
+        454
+      ],
+      "feedback": {
+        "type": "局部取景",
+        "cue": "轻触查看母图中的这一处。",
+        "copy": "几栋楼的玻璃映着不同颜色的晚霞，沿着江岸一层层排开。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "owner": "pudong-glass",
+      "includes": "浦东写字楼群",
+      "related": []
+    }
+  ]
+}

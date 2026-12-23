@@ -1,0 +1,100 @@
+{
+  "sourceSha256": "eeaacfb3eeeca4e711f768930ca0f5d410b1fd828b5aa3240541e4589e514119",
+  "master": {
+    "width": 941,
+    "height": 1672
+  },
+  "crop": {
+    "x": 20,
+    "y": 205,
+    "width": 900,
+    "height": 576
+  },
+  "source": "single candidate artwork, actual Cocos WebGL city and home; Chengdu preview slot, temporary database and responses for Kunming artwork only",
+  "results": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "dpr": 2,
+      "home": {
+        "initial": [
+          16,
+          7,
+          17
+        ],
+        "next": [
+          15.650500941763449,
+          6.8470941620215084,
+          16.81432862531183
+        ],
+        "clip": {
+          "x": 67,
+          "y": 312,
+          "width": 186,
+          "height": 111
+        },
+        "webgl": true
+      },
+      "bounds": {
+        "size": [
+          941,
+          1672
+        ],
+        "scale": 0.807421052631579,
+        "topLeft": [
+          -1.7529473684210635,
+          -3.408000000000003
+        ],
+        "bottomRight": [
+          321.752947368421,
+          571.408
+        ]
+      },
+      "interceptedConceptTextures": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "home": {
+        "initial": [
+          16,
+          7,
+          17
+        ],
+        "next": [
+          15.650500941763449,
+          6.8470941620215084,
+          16.81432862531183
+        ],
+        "clip": {
+          "x": 82,
+          "y": 470,
+          "width": 226,
+          "height": 135
+        },
+        "webgl": true
+      },
+      "bounds": {
+        "size": [
+          941,
+          1672
+        ],
+        "scale": 0.8065887353878852,
+        "topLeft": [
+          -2.34,
+          71.35974495217863
+        ],
+        "bottomRight": [
+          392.34,
+          772.6402550478215
+        ]
+      },
+      "interceptedConceptTextures": 6
+    }
+  ]
+}

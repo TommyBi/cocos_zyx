@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香港 · 足迹首轮五稿</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0 auto;background:#faf7ef;color:#213e3e;font:16px/1.55 "PingFang SC","Microsoft YaHei",sans-serif;max-width:2100px}
+header,footer {margin:0 1.25%;display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 20px}
+header {padding:28px 0 18px;border-bottom:1px solid #d7dcd4}
+h1 {font:600 30px/1.3 "Songti SC","STSong",serif;margin:0 auto 0 0}
+header span,footer,small {color:#576e68;font-size:14px}
+label {cursor:pointer;font-size:15px}
+input {accent-color:#196659;margin-right:6px}
+main {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;padding:16px}
+figure {margin:0}
+a {display:flex;width:100%;aspect-ratio:9/16;align-items:center;background:#faf7ef}
+img {display:block;width:100%;height:100%;object-fit:contain}
+body:has(#phone:checked) img {object-fit:cover}
+figcaption {padding:12px 0 0;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;line-height:1.35}
+b {font:italic 600 24px/1.2 Georgia,serif;color:#a24a33}
+strong {font:600 clamp(15px,1.24vw,24px)/1.4 "Songti SC","STSong",serif}
+small {margin-left:auto;white-space:nowrap}
+footer {border-top:1px solid #d7dcd4;padding:14px 0 26px}
+@media(min-width:1121px) {
+  body:has(#original:checked) main {grid-template-columns:0.62547289fr 0.56279904fr 0.70643432fr 0.56279904fr 0.70529136fr}
+  body:has(#original:checked) a {aspect-ratio:auto}
+  body:has(#original:checked) img {height:auto}
+}
+@media(max-width:1120px) {main{grid-template-columns:repeat(3,minmax(0,1fr))}header,footer{margin:0 16px}}
+@media(max-width:780px) {main{grid-template-columns:repeat(2,minmax(0,1fr))}header span{width:100%}}
+@media(max-width:540px) {main{grid-template-columns:1fr;gap:30px;padding:16px 0}h1{font-size:24px}header{padding-top:18px}figure{max-width:390px;width:100%;margin:auto}strong{font-size:20px}figcaption{padding:6px 14px 0}a{aspect-ratio:auto}body:has(#phone:checked) a{aspect-ratio:9/16}body:has(#phone:checked) img{height:100%}}
+</style>
+<header>
+  <h1>香港 · 港澳台第一站</h1>
+  <span>足迹城市原画　首轮五稿</span>
+  <label><input type="radio" name="view" id="original" checked>完整原稿</label>
+  <label><input type="radio" name="view" id="phone">9∶16 取景</label>
+</header>
+<main>
+    <figure>
+      <a href="A-sai-ying-pun-tram.png" target="_blank" rel="noopener" aria-label="放大看西营盘原稿"><img src="A-sai-ying-pun-tram.png" alt="清早，西营盘两位合租的年轻上班族赶着出门，跑在前面的姑娘回头，把刚买的菠萝包递给室友。"></a>
+      <figcaption><b>A</b><strong>叮叮车横过坡底</strong><small>西营盘</small></figcaption>
+    </figure>
+    <figure>
+      <a href="B-tsim-sha-tsui-pinwheel.png" target="_blank" rel="noopener" aria-label="放大看尖沙咀原稿"><img src="B-tsim-sha-tsui-pinwheel.png" alt="傍晚，爸爸蹲到女儿身边，两个人把小风车迎向尖沙咀吹来的海风。"></a>
+      <figcaption><b>B</b><strong>风车转了，船也来了</strong><small>尖沙咀</small></figcaption>
+    </figure>
+    <figure>
+      <a href="C-choi-hung-basketball.png" target="_blank" rel="noopener" aria-label="放大看彩虹邨原稿"><img src="C-choi-hung-basketball.png" alt="放学后，彩虹邨球场上刚投进一球的女生转身，先和传球的队友击掌。"></a>
+      <figcaption><b>C</b><strong>这球算你的</strong><small>彩虹邨</small></figcaption>
+    </figure>
+    <figure>
+      <a href="D-aberdeen-boat-noodles.png" target="_blank" rel="noopener" aria-label="放大看香港仔原稿"><img src="D-aberdeen-boat-noodles.png" alt="晨练散场，队友靠好船，在香港仔避风塘接过热腾腾的艇仔粉。"></a>
+      <figcaption><b>D</b><strong>两碗艇仔粉</strong><small>香港仔</small></figcaption>
+    </figure>
+    <figure>
+      <a href="E-lugard-road-water-break.png" target="_blank" rel="noopener" aria-label="放大看太平山原稿"><img src="E-lugard-road-water-break.png" alt="周末清晨，独自晨跑的姑娘在卢吉道蹲下来，等陪跑的小狗喝完水。"></a>
+      <figcaption><b>E</b><strong>山顶，歇一歇</strong><small>太平山</small></figcaption>
+    </figure>
+</main>
+<footer>点画面可打开高清原稿。取景模式按画面中心预览两侧裁切范围，原图保持完整。</footer>
+</html>

@@ -1,0 +1,264 @@
+{
+  "revision": "north-bund-after-work-v6",
+  "source": "../elements.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "evening-cloud",
+      "name": "江上的粉霞",
+      "owner": "evening-cloud"
+    },
+    {
+      "number": 2,
+      "id": "gold-leaves",
+      "name": "透光的树叶",
+      "owner": "evening-canopy"
+    },
+    {
+      "number": 3,
+      "id": "old-branch",
+      "name": "斜伸的粗枝",
+      "owner": "evening-canopy"
+    },
+    {
+      "number": 4,
+      "id": "bund-facades",
+      "name": "外滩的穹顶",
+      "owner": "bund-dome"
+    },
+    {
+      "number": 5,
+      "id": "clock-face",
+      "name": "钟楼表盘",
+      "owner": "bund-clock"
+    },
+    {
+      "number": 6,
+      "id": "pearl-spire",
+      "name": "东方明珠的针尖",
+      "owner": "oriental-pearl"
+    },
+    {
+      "number": 7,
+      "id": "pearl-spheres",
+      "name": "江畔双球",
+      "owner": "oriental-pearl"
+    },
+    {
+      "number": 8,
+      "id": "jin-mao",
+      "name": "金茂大厦",
+      "owner": "lujiazui-trio"
+    },
+    {
+      "number": 9,
+      "id": "swfc",
+      "name": "环球金融中心",
+      "owner": "swfc"
+    },
+    {
+      "number": 10,
+      "id": "shanghai-tower",
+      "name": "上海中心",
+      "owner": "shanghai-tower"
+    },
+    {
+      "number": 11,
+      "id": "bank-edge",
+      "name": "对岸树线",
+      "owner": "base"
+    },
+    {
+      "number": 12,
+      "id": "huangpu",
+      "name": "黄浦江水面",
+      "owner": "river-glow"
+    },
+    {
+      "number": 13,
+      "id": "distant-boat",
+      "name": "远处的小船",
+      "owner": "distant-boat"
+    },
+    {
+      "number": 14,
+      "id": "cross-river-ferry",
+      "name": "白绿渡轮",
+      "owner": "bund-ferry"
+    },
+    {
+      "number": 15,
+      "id": "ferry-wake",
+      "name": "船尾的白浪",
+      "owner": "bund-ferry"
+    },
+    {
+      "number": 16,
+      "id": "paving",
+      "name": "步道石砖",
+      "owner": "base"
+    },
+    {
+      "number": 17,
+      "id": "river-lamp",
+      "name": "江边栏灯",
+      "owner": "river-lamps"
+    },
+    {
+      "number": 18,
+      "id": "backpack-walk",
+      "name": "提袋的西装客",
+      "owner": "bund-pedestrians"
+    },
+    {
+      "number": 19,
+      "id": "briefcase-walk",
+      "name": "提包的上班族",
+      "owner": "quayside-workers"
+    },
+    {
+      "number": 20,
+      "id": "phone-walk",
+      "name": "低头看手机的人",
+      "owner": "quayside-workers"
+    },
+    {
+      "number": 21,
+      "id": "blue-runner",
+      "name": "远处的蓝衣跑者",
+      "owner": "bund-joggers"
+    },
+    {
+      "number": 22,
+      "id": "green-runner",
+      "name": "马尾与绿跑衫",
+      "owner": "green-runner"
+    },
+    {
+      "number": 23,
+      "id": "grey-runner",
+      "name": "灰衣背跑",
+      "owner": "bund-running-partners"
+    },
+    {
+      "number": 24,
+      "id": "red-runner",
+      "name": "迎面的红衣跑者",
+      "owner": "red-runner"
+    },
+    {
+      "number": 25,
+      "id": "glass-pavilion",
+      "name": "临江玻璃露台",
+      "owner": "pavilion-lights"
+    },
+    {
+      "number": 26,
+      "id": "snack-company",
+      "name": "分食的三位朋友",
+      "owner": "terrace-snacks"
+    },
+    {
+      "number": 27,
+      "id": "snack-box",
+      "name": "桌上的生煎盒",
+      "owner": "terrace-snacks"
+    },
+    {
+      "number": 28,
+      "id": "hat-brim",
+      "name": "露台上的棒球帽",
+      "owner": "terrace-snacks"
+    },
+    {
+      "number": 29,
+      "id": "flower-heads",
+      "name": "花池里的绣球",
+      "owner": "hydrangea-bed"
+    },
+    {
+      "number": 30,
+      "id": "near-rail",
+      "name": "近处的扶手",
+      "owner": "base"
+    },
+    {
+      "number": 31,
+      "id": "selfie-clothes",
+      "name": "倚栏的两个人",
+      "owner": "bund-selfie-couple"
+    },
+    {
+      "number": 32,
+      "id": "selfie-phone",
+      "name": "举起来的自拍手机",
+      "owner": "bund-selfie-couple"
+    },
+    {
+      "number": 33,
+      "id": "cat-ginger",
+      "name": "舔爪的橘猫",
+      "owner": "promenade-grooming-cats"
+    },
+    {
+      "number": 34,
+      "id": "cat-tuxedo",
+      "name": "低头的黑白猫",
+      "owner": "tuxedo-cat"
+    },
+    {
+      "number": 35,
+      "id": "office-folio",
+      "name": "下班的文件夹",
+      "owner": "after-work-couple"
+    },
+    {
+      "number": 36,
+      "id": "smile-at-river",
+      "name": "江边的笑脸",
+      "owner": "after-work-couple"
+    },
+    {
+      "number": 37,
+      "id": "pointing-hand",
+      "name": "指尖前的晚霞",
+      "owner": "after-work-couple"
+    },
+    {
+      "number": 38,
+      "id": "shoulder-bag",
+      "name": "奶油色肩包",
+      "owner": "after-work-couple"
+    },
+    {
+      "number": 39,
+      "id": "cafe-guests",
+      "name": "窗边的客人",
+      "owner": "cafe-guests"
+    },
+    {
+      "number": 40,
+      "id": "cream-dress",
+      "name": "白裙姑娘",
+      "owner": "cream-dress"
+    },
+    {
+      "number": 41,
+      "id": "terrace-hydrangeas",
+      "name": "露台边的紫绣球",
+      "owner": "terrace-hydrangeas"
+    },
+    {
+      "number": 42,
+      "id": "skirt-walker",
+      "name": "肩包与半裙",
+      "owner": "skirt-walker"
+    },
+    {
+      "number": 43,
+      "id": "pudong-glass",
+      "name": "隔江的写字楼",
+      "owner": "pudong-glass"
+    }
+  ]
+}

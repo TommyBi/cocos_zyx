@@ -1,0 +1,202 @@
+{
+  "gate": "npm run verify:footprints-compositing",
+  "runtime": "Cocos WebGL · isolated local API",
+  "failures": [],
+  "scene": [
+    {
+      "visible": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "meanToneError": 1.9927392997241142,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0
+    },
+    {
+      "visible": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "meanToneError": 1.9991251419689264,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0
+    },
+    {
+      "visible": 0,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "meanToneError": 1.9992911209865645,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0
+    },
+    {
+      "visible": 28,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "meanToneError": 1.5492694106896736,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 11
+    },
+    {
+      "visible": 28,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "meanToneError": 1.5795188167089738,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 3
+    },
+    {
+      "visible": 28,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "meanToneError": 1.5857442868941116,
+      "darkEdgePixels": 7,
+      "brightEdgePixels": 10
+    },
+    {
+      "visible": 32,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "meanToneError": 1.5255679529077102,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 12
+    },
+    {
+      "visible": 32,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "meanToneError": 1.5592958607019345,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 3
+    },
+    {
+      "visible": 32,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "meanToneError": 1.5603917474190465,
+      "darkEdgePixels": 7,
+      "brightEdgePixels": 10
+    }
+  ],
+  "home": [
+    {
+      "visible": 0,
+      "width": 452,
+      "height": 270,
+      "opacityOutliers": 0,
+      "poses": [
+        "start",
+        "start-opaque",
+        "middle",
+        "end"
+      ]
+    },
+    {
+      "visible": 0,
+      "width": 372,
+      "height": 222,
+      "opacityOutliers": 0,
+      "poses": [
+        "start",
+        "start-opaque",
+        "middle",
+        "end"
+      ]
+    },
+    {
+      "visible": 32,
+      "width": 452,
+      "height": 270,
+      "opacityOutliers": 0,
+      "poses": [
+        "start",
+        "start-opaque",
+        "middle",
+        "end"
+      ]
+    },
+    {
+      "visible": 32,
+      "width": 372,
+      "height": 222,
+      "opacityOutliers": 0,
+      "poses": [
+        "start",
+        "start-opaque",
+        "middle",
+        "end"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "zoom": {
+        "kind": "zoom",
+        "id": "academy",
+        "zoom": 1.0013038000337462,
+        "scale": 0.7980636025773749,
+        "alpha": null,
+        "shot": "motion-390-zoom.png"
+      },
+      "fade": {
+        "kind": "reveal",
+        "id": "academy",
+        "zoom": 1,
+        "scale": 0.8065887353878852,
+        "alpha": 55.19210155421624,
+        "shot": "motion-390-reveal.png"
+      }
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "zoom": {
+        "kind": "zoom",
+        "id": "academy",
+        "zoom": 1.0013064024982237,
+        "scale": 0.7988891991223865,
+        "alpha": null,
+        "shot": "motion-320-zoom.png"
+      },
+      "fade": {
+        "kind": "reveal",
+        "id": "academy",
+        "zoom": 1,
+        "scale": 0.807421052631579,
+        "alpha": 36.81083125524797,
+        "shot": "motion-320-reveal.png"
+      }
+    }
+  ]
+}

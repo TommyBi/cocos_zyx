@@ -1,0 +1,112 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "round": 6,
+  "stage": "approved-master-annotations",
+  "selectionStatus": "master-confirmed",
+  "masterConfirmed": true,
+  "title": "海风吹过相纸",
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "base": {
+    "letter": "A",
+    "source": "../round-05/A-star-ferry-breeze.png",
+    "sha256": "9358d67f91c092ce4777f9a0367bb2af2aff80541bfd35846123190e11206d0c"
+  },
+  "output": {
+    "file": "A-star-ferry-breeze-refined.png",
+    "width": 941,
+    "height": 1672,
+    "sha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e"
+  },
+  "layers": [
+    {
+      "id": "cabin",
+      "title": "右侧船舱与乘客",
+      "elementIds": [
+        "star-ferry-cabin-pair",
+        "star-ferry-reader",
+        "star-ferry-commuter",
+        "star-ferry-crew"
+      ],
+      "crop": {
+        "x": 701,
+        "y": 438,
+        "width": 240,
+        "height": 400,
+        "inputScale": 4
+      },
+      "original": "originals/cabin.png",
+      "source": "exec-42971500-1241-43f2-b12f-313a37ff0558.png",
+      "width": 971,
+      "height": 1619,
+      "sha256": "090778880fcfacd85be85df1d6b2cf907360f3833b4c1d849f26aa1e933eb142",
+      "registered": "registered/cabin.png",
+      "registeredSha256": "a455061ba20133b04d3d284c85876382d1b32c001b81f8cd4cc9ebf65a293c5c",
+      "nonzeroPixels": 59429
+    },
+    {
+      "id": "ferry",
+      "title": "对向天星小轮",
+      "elementIds": [
+        "star-ferry-crossing-ferry",
+        "star-ferry-shore-bus"
+      ],
+      "crop": {
+        "x": 62,
+        "y": 566,
+        "width": 336,
+        "height": 224,
+        "inputScale": 3
+      },
+      "original": "originals/ferry.png",
+      "source": "exec-10b90b97-2dd6-451e-af22-45f615843d20.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c050967f31e4a4f6b19cdae1155b2c324c6f0f678ecef51b4ee1ed3f1949038a",
+      "registered": "registered/ferry.png",
+      "registeredSha256": "eda87ef2adb7a4813847740b2a1cca3eb855947f9c8515bd76eae9dcedccc923",
+      "nonzeroPixels": 50091
+    },
+    {
+      "id": "central",
+      "title": "中环天际线与码头",
+      "elementIds": [
+        "star-ferry-convention-centre",
+        "star-ferry-bank-of-china",
+        "star-ferry-hsbc",
+        "star-ferry-wheel",
+        "star-ferry-two-ifc",
+        "star-ferry-piers"
+      ],
+      "crop": {
+        "x": 28,
+        "y": 192,
+        "width": 672,
+        "height": 448,
+        "inputScale": 2
+      },
+      "original": "originals/central.png",
+      "source": "exec-e723b62e-0703-4ce4-98d5-8d28e48794cc.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6f65f3885ed5cc47ec80439ee766fd80b32d18906e1aea65ff8e06bd18bda3be",
+      "registered": "registered/central.png",
+      "registeredSha256": "91324b69b68fb3b88bbf9e9758452687b47e3cfc5b36e0a925d6966e50226125",
+      "nonzeroPixels": 187652
+    }
+  ],
+  "paintOrder": [
+    "central",
+    "ferry",
+    "cabin"
+  ],
+  "verification": {
+    "changedPixels": 284974,
+    "maskPixels": 287487,
+    "unchangedPixels": 1288378,
+    "changesOutsideMasks": 0,
+    "protectedChanges": 0
+  },
+  "confirmedAt": "2026-12-11"
+}

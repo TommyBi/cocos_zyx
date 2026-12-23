@@ -1,0 +1,46 @@
+{
+  "source": "../v3/B-north-bund-after-work.png",
+  "sourceSha256": "5c355e2d49b6aecf7f0b04a5dae286e227fd7397a7887c903993e71dd7714dee",
+  "master": "B-north-bund-after-work.png",
+  "masterSha256": "9e9aa785a82ce1ce09018b457c4a9f639cdf7e7ce702a7d1543e7d664f93ffb4",
+  "size": [
+    1024,
+    1536
+  ],
+  "changedPixels": 17199,
+  "outsideRegionsChangedPixels": 0,
+  "details": [
+    {
+      "elementId": "bund-running-partners",
+      "source": "originals/bund-running-partners.png",
+      "size": [
+        1180,
+        1333
+      ],
+      "sha256": "03c041e6b5fcc11a78999bee6812c3ee134cb310fe5f71979785a8d2a46dfb7f",
+      "bounds": [
+        510,
+        530,
+        655,
+        715
+      ],
+      "changedPixels": 10523
+    },
+    {
+      "elementId": "promenade-grooming-cats",
+      "source": "originals/promenade-grooming-cats.png",
+      "size": [
+        1342,
+        1172
+      ],
+      "sha256": "aa4ba3bd38dc76009b746509ba0a1821f7cf7d268c2c6dfab5b2be663f20c01b",
+      "bounds": [
+        799,
+        941,
+        973,
+        1044
+      ],
+      "changedPixels": 6676
+    }
+  ]
+}

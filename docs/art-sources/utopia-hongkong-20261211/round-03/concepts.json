@@ -1,0 +1,141 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "route": "港澳台",
+  "station": 1,
+  "date": "2026-12-11",
+  "stage": "refinement",
+  "selected": null,
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "concepts": [
+    {
+      "letter": "A3",
+      "title": "石阶尽头是维港",
+      "place": "九龙望港岛，组合取景",
+      "inputs": [
+        {
+          "role": "底图",
+          "input": "../round-02/A2-sai-ying-pun-bing-sutt.png",
+          "sha256": "d09aaa9a8f3a4e8629fba14052a2b38c4f0ea281254a158fb6c46ca406404e74"
+        },
+        {
+          "role": "天际线造型参考",
+          "input": "../round-02/B2-wan-chai-golden-bauhinia.png",
+          "sha256": "67c35fcd2a3fc7b459912c14372ab6407a8c3aff64da05e37c7b1a144cf5ee2c"
+        }
+      ],
+      "original": "A3-victoria-harbour-steps.png",
+      "source": "exec-966067f3-d9f7-442a-b38c-931a59d73879.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "caad57a8c50d190561d9bb0f11aeb7f1220b38893e13a3387f367b167cc80fee",
+      "candidates": [
+        {
+          "id": "a-bun-flatmates",
+          "name": "两位室友递菠萝包"
+        },
+        {
+          "id": "a-corner-bougainvillea",
+          "name": "转角簕杜鹃"
+        },
+        {
+          "id": "a-striped-awning",
+          "name": "条纹篷与吊灯"
+        },
+        {
+          "id": "a-bakery-counter",
+          "name": "面包师与出炉柜台"
+        },
+        {
+          "id": "a-bakery-cat",
+          "name": "店门橘猫"
+        },
+        {
+          "id": "a-florist",
+          "name": "花档与理花人"
+        },
+        {
+          "id": "a-iced-tea-toast",
+          "name": "冰室外窗的冻奶茶和西多士"
+        },
+        {
+          "id": "a-tea-pour",
+          "name": "高举茶壶的师傅与杯子"
+        },
+        {
+          "id": "a-booth-diners",
+          "name": "冰室卡座的食客"
+        },
+        {
+          "id": "a-cafe-pendant",
+          "name": "冰室外窗吊灯"
+        },
+        {
+          "id": "a-courier",
+          "name": "黄箱送餐员"
+        },
+        {
+          "id": "a-commuters",
+          "name": "上坡通勤搭档"
+        },
+        {
+          "id": "a-window-vines",
+          "name": "窗台垂藤"
+        },
+        {
+          "id": "a-harbour-ferry",
+          "name": "渡海小轮与尾浪"
+        },
+        {
+          "id": "a-swifts",
+          "name": "楼缝里的飞燕"
+        },
+        {
+          "id": "a-checkered-bag",
+          "name": "手提格子袋的街坊"
+        },
+        {
+          "id": "a-steps-family",
+          "name": "戴蓝帽的小朋友和同行大人"
+        },
+        {
+          "id": "a-camera-traveller",
+          "name": "在平台拍照的游客"
+        },
+        {
+          "id": "a-phone-reader",
+          "name": "低头看手机的行人"
+        },
+        {
+          "id": "a-red-double-decker",
+          "name": "红色 1A 双层九巴和乘客"
+        },
+        {
+          "id": "a-white-cruise-ship",
+          "name": "白色多层邮轮及尾浪"
+        },
+        {
+          "id": "a-convention-centre",
+          "name": "香港会展中心"
+        },
+        {
+          "id": "a-bank-of-china-tower",
+          "name": "中银大厦"
+        },
+        {
+          "id": "a-hsbc-main-building",
+          "name": "汇丰总行大厦"
+        },
+        {
+          "id": "a-observation-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "a-two-ifc",
+          "name": "国际金融中心二期"
+        }
+      ]
+    }
+  ]
+}

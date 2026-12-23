@@ -1,0 +1,80 @@
+{
+  "cityId": "shanghai",
+  "source": "../v3/C-wukang-date.png",
+  "sourceSha256": "a42f2109a9470417c50def12ce68f5e3d3685304d65df692815a805366f287c1",
+  "master": "C-wukang-date.png",
+  "masterSha256": "34a905dc2bfbb2fead59fd2e4d08c64c4845f4b7558b2fe02dc471be1f728c87",
+  "size": [
+    1024,
+    1536
+  ],
+  "changedPixels": 107474,
+  "unchangedPercent": 93.167,
+  "outsideFourRegionsChangedPixels": 0,
+  "details": [
+    {
+      "elementId": "pastry-shop-artists",
+      "source": "originals/pastry-shop-artists.png",
+      "sourceSize": [
+        1321,
+        1191
+      ],
+      "sha256": "a0cab670850118498048d4b3eb0eb987649bfb6c57acc670cafd7cc26748b8aa",
+      "reviewBounds": [
+        403,
+        907,
+        732,
+        1188
+      ],
+      "changedPixels": 56544
+    },
+    {
+      "elementId": "wukang-top-balcony",
+      "source": "originals/wukang-top-balcony.png",
+      "sourceSize": [
+        1452,
+        1083
+      ],
+      "sha256": "9dbeafdb51f572031f335a285d7fd81b4485ab3f0feeb75a1047c8d95cd3ed8a",
+      "reviewBounds": [
+        411,
+        103,
+        500,
+        181
+      ],
+      "changedPixels": 4378
+    },
+    {
+      "elementId": "shanghai-tx4-taxi",
+      "source": "originals/shanghai-tx4-taxi.png",
+      "sourceSize": [
+        1282,
+        1227
+      ],
+      "sha256": "ba7b4c886d8156a447db5d3b63d731e32ac15ddbb970018253ef832493446bf6",
+      "reviewBounds": [
+        382,
+        747,
+        561,
+        884
+      ],
+      "changedPixels": 17230
+    },
+    {
+      "elementId": "lujiazui-three-towers",
+      "source": "originals/lujiazui-three-towers.png",
+      "sourceSize": [
+        943,
+        1668
+      ],
+      "sha256": "77ab73e705fbb3ddff5a767595a9004837947c017529258d97fc3fb980f1f693",
+      "reviewBounds": [
+        171,
+        287,
+        328,
+        557
+      ],
+      "changedPixels": 29322
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "cityId": "hongkong",
+  "revision": "star-ferry-breeze-r06",
+  "imageSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "source": "../elements.json",
+  "units": "原图像素，左上角为原点。order 为开放顺序，paintOrder 为从后到前的绘制顺序，marker 是拟用锁位。",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "roof",
+      "summer-cloud",
+      "peak",
+      "blue-water",
+      "cleat",
+      "rail",
+      "spray",
+      "bench",
+      "seat-bracket"
+    ],
+    "retain": "保留船梁、白柱、舱壁和固定窗框、船栏与系缆柱、柚木长椅及支架、远山、蓝天薄云、普通楼群与海堤、港水和本船近浪。空座旁能看见完整的白栏与水光。"
+  },
+  "groups": [
+    {
+      "id": "star-ferry-crossing-ferry",
+      "label": "迎面来的天星小轮",
+      "order": 1,
+      "paintOrder": 68,
+      "marker": {
+        "x": 238,
+        "y": 701
+      },
+      "pointIds": [
+        "twin-ended",
+        "funnel-star",
+        "ferry-rails",
+        "ferry-people",
+        "fenders",
+        "bow-wave"
+      ],
+      "include": "绿白渡轮、桅杆、乘客、救生圈、挡碰轮胎、船底反光及贴船的两道白浪。",
+      "restore": "补齐码头前的水纹和树下护栏，桅杆后留出完整岸线。左边白浪随船收尽，保留本船的近浪。"
+    },
+    {
+      "id": "star-ferry-deck-lamp",
+      "label": "船梁下的暖灯",
+      "order": 2,
+      "paintOrder": 89,
+      "marker": {
+        "x": 815,
+        "y": 194
+      },
+      "pointIds": [
+        "lantern"
+      ],
+      "include": "灯罩、网格、短支架和靠近灯罩的一圈暖光。",
+      "restore": "接回奶油色舱顶的板缝，墨绿横梁保持连续，环境亮度不随灯消失。"
+    },
+    {
+      "id": "star-ferry-pineapple-bun",
+      "label": "纸袋里的菠萝包",
+      "order": 3,
+      "paintOrder": 123,
+      "marker": {
+        "x": 316,
+        "y": 1360
+      },
+      "pointIds": [
+        "bun"
+      ],
+      "include": "面包、敞开的纸袋和落在椅条上的浅影。",
+      "restore": "补足斜向木纹。纸袋右边被手臂遮住，纸袋要能单独放在长椅上。"
+    },
+    {
+      "id": "star-ferry-bank-of-china",
+      "label": "中银大厦",
+      "order": 4,
+      "paintOrder": 20,
+      "marker": {
+        "x": 218,
+        "y": 367
+      },
+      "pointIds": [
+        "boc-spires",
+        "boc-diagonals"
+      ],
+      "include": "两根天线、递减的棱柱和白色斜撑。",
+      "restore": "楼身后接山坡，塔尖后补云。下部补到会展屋顶及树冠后，不要留下白斜线。"
+    },
+    {
+      "id": "star-ferry-cabin-pair",
+      "label": "舱窗里的笑声",
+      "order": 5,
+      "paintOrder": 79,
+      "marker": {
+        "x": 810,
+        "y": 511
+      },
+      "pointIds": [
+        "window-smile",
+        "window-listener"
+      ],
+      "include": "窗内说笑的两人和背包，完整保留窗台前沿。",
+      "restore": "恢复窗内座位、窗柱和蓝天，窗框归船舱。与窗外的船员分开。"
+    },
+    {
+      "id": "star-ferry-tug",
+      "label": "蓝白小拖轮",
+      "order": 6,
+      "paintOrder": 60,
+      "marker": {
+        "x": 517,
+        "y": 670
+      },
+      "pointIds": [
+        "tug",
+        "tug-wake"
+      ],
+      "include": "小拖轮、驾驶舱、天线及向左拖开的白浪。",
+      "restore": "接回码头脚下短水纹，天线露在码头前，尾浪到大船右侧之前收尾。"
+    },
+    {
+      "id": "star-ferry-life-ring",
+      "label": "船边的救生圈",
+      "order": 7,
+      "paintOrder": 98,
+      "marker": {
+        "x": 110,
+        "y": 1030
+      },
+      "pointIds": [
+        "ring"
+      ],
+      "include": "可见的红白圈体、圈绳、固定绳和栏杆上的接触影。",
+      "restore": "续接白色立柱、横栏、蓝绿色水面与木椅左端，圈体沿左缘自然出画。"
+    },
+    {
+      "id": "star-ferry-wheel",
+      "label": "中环海旁的摩天轮",
+      "order": 8,
+      "paintOrder": 37,
+      "marker": {
+        "x": 462,
+        "y": 484
+      },
+      "pointIds": [
+        "wheel-rim",
+        "wheel-feet"
+      ],
+      "include": "轮缘、红色吊舱、细辐条、中心轴和落地支架。",
+      "restore": "穿过轮内空隙恢复楼窗。脚架画到地面，前面的码头与树冠可独立点亮。"
+    },
+    {
+      "id": "star-ferry-hinged-window",
+      "label": "撑开的绿窗",
+      "order": 9,
+      "paintOrder": 86,
+      "marker": {
+        "x": 748,
+        "y": 432
+      },
+      "pointIds": [
+        "green-pane",
+        "hinge"
+      ],
+      "include": "斜撑、活动窗扇、玻璃反光和小铰链。",
+      "restore": "固定窗洞留在船舱，透过开口接回远楼。窗扇下沿与船员帽檐分开。"
+    },
+    {
+      "id": "star-ferry-piers",
+      "label": "中环码头",
+      "order": 10,
+      "paintOrder": 47,
+      "marker": {
+        "x": 354,
+        "y": 615
+      },
+      "pointIds": [
+        "central-pier",
+        "pier-posts"
+      ],
+      "include": "临水低楼、浅绿屋顶、连续栈桥和水中短倒影。",
+      "restore": "补岸堤与后方楼脚。码头独显时不含小轮桅杆、拖轮天线和摩天轮底脚。"
+    },
+    {
+      "id": "star-ferry-reader",
+      "label": "读到哪一页",
+      "order": 11,
+      "paintOrder": 106,
+      "marker": {
+        "x": 794,
+        "y": 728
+      },
+      "pointIds": [
+        "reader",
+        "book"
+      ],
+      "include": "灰发读者、眼镜、衬衫、捧书的手和翻开的书页。",
+      "restore": "补全靠窗座与舱壁。读者被前排奶茶杯遮挡的袖子要接全，书角与发带分离。"
+    },
+    {
+      "id": "star-ferry-shore-bus",
+      "label": "花树下的红巴士",
+      "order": 12,
+      "paintOrder": 44,
+      "marker": {
+        "x": 190,
+        "y": 564
+      },
+      "pointIds": [
+        "flowers",
+        "red-bus"
+      ],
+      "include": "红色双层巴士、车轮接地影及左侧岸边一小片粉花树冠。",
+      "restore": "接回路面和常绿树冠，车轮不带走堤岸。左侧桅杆先隐去，再核花枝边缘。"
+    },
+    {
+      "id": "star-ferry-two-ifc",
+      "label": "国金二期的银冠",
+      "order": 13,
+      "paintOrder": 25,
+      "marker": {
+        "x": 581,
+        "y": 349
+      },
+      "pointIds": [
+        "ifc-crown",
+        "ifc-glass"
+      ],
+      "include": "银色冠顶、竖向肋线与渐收的玻璃楼身。",
+      "restore": "修复塔顶天空与背后山脊，补足被码头遮住的楼脚，不动船梁。"
+    },
+    {
+      "id": "star-ferry-crew",
+      "label": "看向码头的船员",
+      "order": 14,
+      "paintOrder": 95,
+      "marker": {
+        "x": 724,
+        "y": 614
+      },
+      "pointIds": [
+        "deckhand"
+      ],
+      "include": "白制服、帽子、肩章和侧身望向岸边的船员。",
+      "restore": "恢复身后水面、舱柱与白色邮轮船头。缆绳和系缆柱常驻，头发与发带归主角。"
+    },
+    {
+      "id": "star-ferry-launch",
+      "label": "贴水而过的小艇",
+      "order": 15,
+      "paintOrder": 58,
+      "marker": {
+        "x": 594,
+        "y": 732
+      },
+      "pointIds": [
+        "launch"
+      ],
+      "include": "一艘白色机动艇、深色舷窗、船尾窄浪与船底的暗影。",
+      "restore": "只接回细水纹，与上方邮轮及左边拖轮分开，艇后白线不留残段。"
+    },
+    {
+      "id": "star-ferry-hsbc",
+      "label": "汇丰总行的钢架",
+      "order": 16,
+      "paintOrder": 29,
+      "marker": {
+        "x": 380,
+        "y": 444
+      },
+      "pointIds": [
+        "hsbc-frame"
+      ],
+      "include": "银白外框、四道横向桁架和内侧蓝灰窗带。",
+      "restore": "后方补低饱和楼群，保留相邻直塔，通过树冠遮挡落到岸线。"
+    },
+    {
+      "id": "star-ferry-commuter",
+      "label": "手里的冻奶茶",
+      "order": 17,
+      "paintOrder": 112,
+      "marker": {
+        "x": 821,
+        "y": 808
+      },
+      "pointIds": [
+        "office",
+        "milk-tea"
+      ],
+      "include": "白衬衫乘客、眼镜、领带、杯子、冰块、吸管和完整手指。",
+      "restore": "还原后排衣袖和木椅扶手，杯盖旁不能残留吸管。右缘裁切跟随母图。"
+    },
+    {
+      "id": "star-ferry-kites",
+      "label": "两只盘旋的麻鹰",
+      "order": 18,
+      "paintOrder": 6,
+      "marker": {
+        "x": 404,
+        "y": 230
+      },
+      "pointIds": [
+        "near-kite",
+        "far-kite"
+      ],
+      "include": "一近一远两只飞鸟和翼尖，按一组出现。",
+      "restore": "沿天空补回淡蓝和薄云，山脊信号塔保留，鸟翼不粘船梁。"
+    },
+    {
+      "id": "star-ferry-convention-centre",
+      "label": "湾仔的银色双翼",
+      "order": 19,
+      "paintOrder": 33,
+      "marker": {
+        "x": 109,
+        "y": 463
+      },
+      "pointIds": [
+        "wing",
+        "glass-wall"
+      ],
+      "include": "会展中心的双弧屋面和玻璃立面，含屋檐下的暗面。",
+      "restore": "左端延至白柱背后，恢复中银下半部与远楼，岸边公共绿带常驻。"
+    },
+    {
+      "id": "star-ferry-liner",
+      "label": "远处的白色邮轮",
+      "order": 20,
+      "paintOrder": 52,
+      "marker": {
+        "x": 650,
+        "y": 553
+      },
+      "pointIds": [
+        "liner"
+      ],
+      "include": "白色多层船楼、连续舷窗、橙色救生艇和船身水影。",
+      "restore": "用背景岸线和港水补齐，右端外延到船员和舱柱后，不能带走帽檐。"
+    },
+    {
+      "id": "star-ferry-bell",
+      "label": "船头的铜钟",
+      "order": 21,
+      "paintOrder": 90,
+      "marker": {
+        "x": 106,
+        "y": 245
+      },
+      "pointIds": [
+        "bell-body",
+        "bell-cord"
+      ],
+      "include": "黄铜钟体、弯钩、绳结和绳穗。",
+      "restore": "补回蓝天、山色和左侧白柱，弯钩座随钟一起收起。"
+    },
+    {
+      "id": "star-ferry-photographer",
+      "label": "海风吹过相纸",
+      "order": 22,
+      "paintOrder": 140,
+      "marker": {
+        "x": 581,
+        "y": 1045
+      },
+      "pointIds": [
+        "ribbon",
+        "portrait",
+        "camera",
+        "bag",
+        "prints"
+      ],
+      "include": "摄影师全身、发带、相机、斜挎包、指下两张相片和人物接触影。",
+      "restore": "补齐手后纸袋、木椅、两道白栏、海面与三位身后乘客。坐姿和碎发一次显现，相机和相纸随人物点亮。"
+    }
+  ]
+}

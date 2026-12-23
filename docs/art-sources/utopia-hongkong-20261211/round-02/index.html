@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香港 · 三幅精修原画对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1800px;color:#163f42;background:#fbf8f1;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+header,footer{display:flex;flex-wrap:wrap;align-items:baseline;margin:0 16px;gap:8px 22px}
+header{padding:22px 0 17px;border-bottom:1px solid #daddd2}
+h1{margin:0 auto 0 0;font:600 28px/1.2 "Songti SC",serif}
+footer{border-top:1px solid #daddd2;padding:15px 0 28px;font-size:14px;color:#566963}
+label{cursor:pointer;font-size:15px}input{accent-color:#147065;margin:0 6px 0 0}
+main{display:grid;gap:16px;padding:16px;grid-template-columns:var(--edits)}
+figure{margin:0;min-width:0}
+a{display:block;text-decoration:none;color:inherit}
+img{display:block;width:100%;height:auto}
+figcaption{display:flex;gap:10px;align-items:baseline;padding-top:9px;flex-wrap:wrap}
+b{font:italic bold 24px/1.3 Georgia,serif;color:#a44a2e}
+strong{font:600 clamp(17px,1.68vw,24px)/1.4 "Songti SC",serif}
+small{margin-left:auto;white-space:nowrap;color:#496862;font-size:14px}
+.old{display:none}
+body:has(#old:checked) .old,body:has(#pairs:checked) .old{display:block}
+body:has(#old:checked) main{grid-template-columns:var(--originals)}
+body:has(#old:checked) .new{display:none}
+body:has(#pairs:checked) main{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1150px;margin:auto;gap:32px 16px}
+body:has(#pairs:checked) main img{aspect-ratio:9/16;object-fit:contain}
+body:has(#phone:checked) main{grid-template-columns:repeat(3,minmax(0,1fr))}
+body:has(#phone:checked) main img{aspect-ratio:9/16;object-fit:cover}
+@media(max-width:880px){
+header{gap:10px 16px;padding:16px 0 12px}h1{width:100%;font-size:24px}
+body main,body:has(#old:checked) main,body:has(#phone:checked) main{grid-template-columns:1fr;gap:26px;padding:14px 0}
+figure{width:100%;max-width:500px;margin:auto}figcaption{padding:7px 13px 0}
+body:has(#pairs:checked) main{gap:18px 6px;padding:12px 6px}
+body:has(#pairs:checked) figcaption{padding:7px 0 0;gap:5px}
+body:has(#pairs:checked) strong{display:none}
+}
+</style>
+<header><h1>香港 · 足迹原画</h1>
+<label><input id="edits" type="radio" name="display" checked>精修稿</label>
+<label><input id="old" type="radio" name="display">首轮稿</label>
+<label><input id="pairs" type="radio" name="display">前后对照</label>
+<label><input id="phone" type="radio" name="display">9∶16 取景</label>
+</header>
+<main style="--edits:0.625472888fr 0.562799043fr 0.562799043fr;--originals:0.625472888fr 0.562799043fr 0.705291360fr">
+<figure class="old"><a href="../round-01/A-sai-ying-pun-tram.png" target="_blank" rel="noopener"><img alt="西营盘首轮稿" src="../round-01/A-sai-ying-pun-tram.png"></a>
+<figcaption><b>A</b><strong>叮叮车横过坡底</strong><small>西营盘</small></figcaption></figure>
+<figure class="new"><a href="A2-sai-ying-pun-bing-sutt.png" target="_blank" rel="noopener"><img alt="从冰室门前的石级一路望向绿电车和西九龙，两个朋友笑着递菠萝包。" src="A2-sai-ying-pun-bing-sutt.png"></a>
+<figcaption><b>A2</b><strong>叮叮车横过坡底</strong><small>西营盘</small></figcaption></figure>
+<figure class="old"><a href="../round-01/B-tsim-sha-tsui-pinwheel.png" target="_blank" rel="noopener"><img alt="尖沙咀首轮稿" src="../round-01/B-tsim-sha-tsui-pinwheel.png"></a>
+<figcaption><b>B</b><strong>风车转了，船也来了</strong><small>尖沙咀</small></figcaption></figure>
+<figure class="new"><a href="B2-wan-chai-golden-bauhinia.png" target="_blank" rel="noopener"><img alt="海风转动女孩的纸风车，远处是金紫荆和中环灯火。" src="B2-wan-chai-golden-bauhinia.png"></a>
+<figcaption><b>B2</b><strong>金紫荆下，海风来了</strong><small>湾仔</small></figcaption></figure>
+<figure class="old"><a href="../round-01/E-lugard-road-water-break.png" target="_blank" rel="noopener"><img alt="太平山首轮稿" src="../round-01/E-lugard-road-water-break.png"></a>
+<figcaption><b>E</b><strong>山顶，歇一歇</strong><small>太平山</small></figcaption></figure>
+<figure class="new"><a href="E2-lugard-road-pineapple-bun.png" target="_blank" rel="noopener"><img alt="山路旁的小狗低头喝水，石凳上放着菠萝油与冻奶茶，树荫下俯瞰维港。" src="E2-lugard-road-pineapple-bun.png"></a>
+<figcaption><b>E2</b><strong>山顶，歇一歇</strong><small>太平山</small></figcaption></figure>
+</main>
+<footer>点画面打开高清原稿。前后对照左边为首轮，右边为精修。9∶16 取景按画面居中显示，保留原始文件。</footer>
+</html>

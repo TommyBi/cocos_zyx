@@ -1,0 +1,22 @@
+{
+  "pixels": 1573352,
+  "differentPixels": 0,
+  "masterSha256": "653e29325ff245bee296d29323f02e989e9218fdb267238c3689733df6035e0a",
+  "pieces": 32,
+  "fixedPoints": 21,
+  "linkedPoints": 63,
+  "partialIds": [
+    "winter-gulls",
+    "academy",
+    "noodle-lamp",
+    "spring-city-66",
+    "waterside-pavilion",
+    "bus-and-stop",
+    "flower-bicycle",
+    "railcar",
+    "cuihu-musicians",
+    "noodle-cook",
+    "wanda-twins",
+    "craftsman"
+  ]
+}

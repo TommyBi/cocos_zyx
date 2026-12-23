@@ -1,0 +1,23 @@
+{
+  "cityId": "shanghai",
+  "elementId": "bund-selfie-couple",
+  "base": "../v5/B-north-bund-after-work.png",
+  "baseSha256": "9e9aa785a82ce1ce09018b457c4a9f639cdf7e7ce702a7d1543e7d664f93ffb4",
+  "artwork": "B-north-bund-after-work.png",
+  "sha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+  "width": 1024,
+  "height": 1536,
+  "original": "originals/bund-selfie-couple.png",
+  "originalSize": [
+    1045,
+    1506
+  ],
+  "originalSha256": "446452629f27c3a7cf09fb1b61d1f8febc80e4bf6ff82e87e3a483e846668f9b",
+  "changedPixels": 42198,
+  "changedBounds": [
+    820,
+    543,
+    1002,
+    879
+  ]
+}

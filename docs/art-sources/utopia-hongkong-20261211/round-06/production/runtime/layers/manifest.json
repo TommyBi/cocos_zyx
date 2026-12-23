@@ -1,0 +1,407 @@
+{
+  "title": "海风吹过相纸",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "windowCrop": {
+    "x": 12,
+    "y": 280,
+    "width": 912,
+    "height": 584,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 836
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 836,
+      "width": 941,
+      "height": 836
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "star-ferry-crossing-ferry",
+      "label": "迎面来的天星小轮",
+      "marker": {
+        "x": 238,
+        "y": 701
+      },
+      "order": 1,
+      "paintOrder": 68,
+      "layer": {
+        "x": 18,
+        "y": 581,
+        "width": 403,
+        "height": 207,
+        "file": "star-ferry-crossing-ferry.png"
+      }
+    },
+    {
+      "id": "star-ferry-deck-lamp",
+      "label": "船梁下的暖灯",
+      "marker": {
+        "x": 815,
+        "y": 194
+      },
+      "order": 2,
+      "paintOrder": 89,
+      "layer": {
+        "x": 785,
+        "y": 68,
+        "width": 129,
+        "height": 157,
+        "file": "star-ferry-deck-lamp.png"
+      }
+    },
+    {
+      "id": "star-ferry-pineapple-bun",
+      "label": "纸袋里的菠萝包",
+      "marker": {
+        "x": 316,
+        "y": 1360
+      },
+      "order": 3,
+      "paintOrder": 123,
+      "layer": {
+        "x": 182,
+        "y": 1297,
+        "width": 245,
+        "height": 184,
+        "file": "star-ferry-pineapple-bun.png"
+      }
+    },
+    {
+      "id": "star-ferry-bank-of-china",
+      "label": "中银大厦",
+      "marker": {
+        "x": 218,
+        "y": 367
+      },
+      "order": 4,
+      "paintOrder": 20,
+      "layer": {
+        "x": 170,
+        "y": 244,
+        "width": 97,
+        "height": 329,
+        "file": "star-ferry-bank-of-china.png"
+      }
+    },
+    {
+      "id": "star-ferry-cabin-pair",
+      "label": "舱窗里的笑声",
+      "marker": {
+        "x": 810,
+        "y": 511
+      },
+      "order": 5,
+      "paintOrder": 79,
+      "layer": {
+        "x": 826,
+        "y": 518,
+        "width": 109,
+        "height": 79,
+        "file": "star-ferry-cabin-pair.png"
+      }
+    },
+    {
+      "id": "star-ferry-tug",
+      "label": "蓝白小拖轮",
+      "marker": {
+        "x": 517,
+        "y": 670
+      },
+      "order": 6,
+      "paintOrder": 60,
+      "layer": {
+        "x": 364,
+        "y": 614,
+        "width": 210,
+        "height": 65,
+        "file": "star-ferry-tug.png"
+      }
+    },
+    {
+      "id": "star-ferry-life-ring",
+      "label": "船边的救生圈",
+      "marker": {
+        "x": 110,
+        "y": 1030
+      },
+      "order": 7,
+      "paintOrder": 98,
+      "layer": {
+        "x": 0,
+        "y": 852,
+        "width": 125,
+        "height": 397,
+        "file": "star-ferry-life-ring.png"
+      }
+    },
+    {
+      "id": "star-ferry-wheel",
+      "label": "中环海旁的摩天轮",
+      "marker": {
+        "x": 462,
+        "y": 484
+      },
+      "order": 8,
+      "paintOrder": 37,
+      "layer": {
+        "x": 435,
+        "y": 506,
+        "width": 89,
+        "height": 93,
+        "file": "star-ferry-wheel.png"
+      }
+    },
+    {
+      "id": "star-ferry-hinged-window",
+      "label": "撑开的绿窗",
+      "marker": {
+        "x": 748,
+        "y": 432
+      },
+      "order": 9,
+      "paintOrder": 86,
+      "layer": {
+        "x": 696,
+        "y": 434,
+        "width": 126,
+        "height": 143,
+        "file": "star-ferry-hinged-window.png"
+      }
+    },
+    {
+      "id": "star-ferry-piers",
+      "label": "中环码头",
+      "marker": {
+        "x": 354,
+        "y": 615
+      },
+      "order": 10,
+      "paintOrder": 47,
+      "layer": {
+        "x": 332,
+        "y": 573,
+        "width": 309,
+        "height": 54,
+        "file": "star-ferry-piers.png"
+      }
+    },
+    {
+      "id": "star-ferry-reader",
+      "label": "读到哪一页",
+      "marker": {
+        "x": 794,
+        "y": 728
+      },
+      "order": 11,
+      "paintOrder": 106,
+      "layer": {
+        "x": 747,
+        "y": 621,
+        "width": 164,
+        "height": 344,
+        "file": "star-ferry-reader.png"
+      }
+    },
+    {
+      "id": "star-ferry-shore-bus",
+      "label": "花树下的红巴士",
+      "marker": {
+        "x": 190,
+        "y": 564
+      },
+      "order": 12,
+      "paintOrder": 44,
+      "layer": {
+        "x": 65,
+        "y": 565,
+        "width": 190,
+        "height": 46,
+        "file": "star-ferry-shore-bus.png"
+      }
+    },
+    {
+      "id": "star-ferry-two-ifc",
+      "label": "国金二期的银冠",
+      "marker": {
+        "x": 581,
+        "y": 349
+      },
+      "order": 13,
+      "paintOrder": 25,
+      "layer": {
+        "x": 545,
+        "y": 282,
+        "width": 62,
+        "height": 304,
+        "file": "star-ferry-two-ifc.png"
+      }
+    },
+    {
+      "id": "star-ferry-crew",
+      "label": "看向码头的船员",
+      "marker": {
+        "x": 724,
+        "y": 614
+      },
+      "order": 14,
+      "paintOrder": 95,
+      "layer": {
+        "x": 672,
+        "y": 559,
+        "width": 269,
+        "height": 438,
+        "file": "star-ferry-crew.png"
+      }
+    },
+    {
+      "id": "star-ferry-launch",
+      "label": "贴水而过的小艇",
+      "marker": {
+        "x": 594,
+        "y": 732
+      },
+      "order": 15,
+      "paintOrder": 58,
+      "layer": {
+        "x": 615,
+        "y": 612,
+        "width": 97,
+        "height": 28,
+        "file": "star-ferry-launch.png"
+      }
+    },
+    {
+      "id": "star-ferry-hsbc",
+      "label": "汇丰总行的钢架",
+      "marker": {
+        "x": 380,
+        "y": 444
+      },
+      "order": 16,
+      "paintOrder": 29,
+      "layer": {
+        "x": 338,
+        "y": 402,
+        "width": 103,
+        "height": 180,
+        "file": "star-ferry-hsbc.png"
+      }
+    },
+    {
+      "id": "star-ferry-commuter",
+      "label": "手里的冻奶茶",
+      "marker": {
+        "x": 821,
+        "y": 808
+      },
+      "order": 17,
+      "paintOrder": 112,
+      "layer": {
+        "x": 700,
+        "y": 603,
+        "width": 241,
+        "height": 397,
+        "file": "star-ferry-commuter.png"
+      }
+    },
+    {
+      "id": "star-ferry-kites",
+      "label": "两只盘旋的麻鹰",
+      "marker": {
+        "x": 404,
+        "y": 230
+      },
+      "order": 18,
+      "paintOrder": 6,
+      "layer": {
+        "x": 337,
+        "y": 210,
+        "width": 140,
+        "height": 85,
+        "file": "star-ferry-kites.png"
+      }
+    },
+    {
+      "id": "star-ferry-convention-centre",
+      "label": "湾仔的银色双翼",
+      "marker": {
+        "x": 109,
+        "y": 463
+      },
+      "order": 19,
+      "paintOrder": 33,
+      "layer": {
+        "x": 23,
+        "y": 463,
+        "width": 212,
+        "height": 121,
+        "file": "star-ferry-convention-centre.png"
+      }
+    },
+    {
+      "id": "star-ferry-liner",
+      "label": "远处的白色邮轮",
+      "marker": {
+        "x": 650,
+        "y": 553
+      },
+      "order": 20,
+      "paintOrder": 52,
+      "layer": {
+        "x": 627,
+        "y": 557,
+        "width": 122,
+        "height": 62,
+        "file": "star-ferry-liner.png"
+      }
+    },
+    {
+      "id": "star-ferry-bell",
+      "label": "船头的铜钟",
+      "marker": {
+        "x": 106,
+        "y": 245
+      },
+      "order": 21,
+      "paintOrder": 90,
+      "layer": {
+        "x": 4,
+        "y": 134,
+        "width": 113,
+        "height": 238,
+        "file": "star-ferry-bell.png"
+      }
+    },
+    {
+      "id": "star-ferry-photographer",
+      "label": "海风吹过相纸",
+      "marker": {
+        "x": 581,
+        "y": 1045
+      },
+      "order": 22,
+      "paintOrder": 140,
+      "layer": {
+        "x": 245,
+        "y": 664,
+        "width": 696,
+        "height": 1008,
+        "file": "star-ferry-photographer.png"
+      }
+    }
+  ]
+}

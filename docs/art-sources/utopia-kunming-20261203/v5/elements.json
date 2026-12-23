@@ -1,0 +1,1785 @@
+{
+  "cityId": "kunming",
+  "revision": "spring-city-v5",
+  "title": "春城赶早",
+  "image": "spring-city-v5.png",
+  "base": "用户指定的多街区 v3",
+  "imageSha256": "653e29325ff245bee296d29323f02e989e9218fdb267238c3689733df6035e0a",
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "anchor": "[x, y]",
+    "bounds": "[left, top, right, bottom]"
+  },
+  "usage": "number 用于对照图，id 供日后绑定；bounds 是局部取景及拾取参考，可交叠。装饰所有权、购买顺位、定价另行配置。对白及拟音是创作，地标在同一幅画中采用艺术压缩。",
+  "zones": [
+    {
+      "id": "horizon",
+      "name": "西山、滇池与新城"
+    },
+    {
+      "id": "park",
+      "name": "翠湖与讲武堂"
+    },
+    {
+      "id": "rail",
+      "name": "火车北站与公交"
+    },
+    {
+      "id": "street",
+      "name": "光华街与卖花人"
+    },
+    {
+      "id": "noodles",
+      "name": "米线铺与等早饭的人"
+    },
+    {
+      "id": "craft",
+      "name": "乌铜走银作坊"
+    }
+  ],
+  "sources": {
+    "dianchi": {
+      "title": "昆明市政府 · 滇池与西山",
+      "url": "https://en.www.km.gov.cn/2021-09/24/c_663298.htm"
+    },
+    "gulls": {
+      "title": "新华社 · 昆明越冬红嘴鸥",
+      "url": "https://www.news.cn/20241209/66609105dff346e2be8f4bae70bc760d/c.html"
+    },
+    "kpf": {
+      "title": "KPF · 昆明恒隆广场设计",
+      "url": "https://www.kpf.com/project/spring-city-66"
+    },
+    "wanda": {
+      "title": "万达商业规划院 · 昆明西山万达广场设计",
+      "url": "https://www.wanda.cn/mobile/magazine/mobile/44/1182_info.html?icon=4&id=1182"
+    },
+    "academy": {
+      "title": "云南网信网 · 翠湖与讲武堂",
+      "url": "https://www.ynxc.gov.cn/html/2023/dazaoxuanchuantiejun_0502/630.html"
+    },
+    "cuihu": {
+      "title": "新华社 · 冬日昆明的翠湖与山茶",
+      "url": "https://www.news.cn/local/20240130/ac7ba73176b64cceb5fadff5fcea2fad/c.html"
+    },
+    "parkmusic": {
+      "title": "云南省民族宗教委 · 翠湖群众文艺活动",
+      "url": "https://mzzj.yn.gov.cn/html/2024/lvyoucujingeminzujiaowangjiaoliujiaorong_0315/53085.html"
+    },
+    "rail": {
+      "title": "新华社 · 云南铁路博物馆藏品",
+      "url": "https://www.xinhuanet.com/20250517/b08cf25f85bc4a45b266896ba370f941/c.html"
+    },
+    "winecup": {
+      "title": "云南网 · 光华街酒杯楼",
+      "url": "https://society.yunnan.cn/system/2019/01/13/030176884.shtml"
+    },
+    "flowers": {
+      "title": "云南省商务厅 · 斗南鲜切花",
+      "url": "https://swt.yn.gov.cn/swxx/202606/t20260625_3218172.html"
+    },
+    "noodles": {
+      "title": "云南网 · 昆明小锅米线",
+      "url": "https://m.yunnan.cn/system/2023/10/02/032779293.shtml"
+    },
+    "craft": {
+      "title": "云南非遗保护网 · 官渡乌铜走银制作技艺",
+      "url": "https://www.ynich.cn/item/2567.html"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "winter-sky",
+      "zone": "horizon",
+      "name": "晴空与晨云",
+      "anchor": [
+        492,
+        32
+      ],
+      "bounds": [
+        363,
+        1,
+        624,
+        67
+      ],
+      "includes": "蓝天、薄云、晨光",
+      "feedback": {
+        "type": "环境声",
+        "cue": "轻放一声风，云影向山头移半步。",
+        "copy": "今天的云很薄，远到山脊都看得清。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 2,
+      "id": "frame-tree",
+      "zone": "horizon",
+      "name": "画外的冬树",
+      "anchor": [
+        41,
+        54
+      ],
+      "bounds": [
+        0,
+        0,
+        370,
+        186
+      ],
+      "includes": "树干、伸入画面的枝叶",
+      "feedback": {
+        "type": "微动",
+        "cue": "枝梢轻摆，停在原位。",
+        "copy": "先在这棵树的阴影里站一会儿，整条街都在脚下。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 3,
+      "id": "west-hills",
+      "zone": "horizon",
+      "name": "西山山脊",
+      "anchor": [
+        453,
+        88
+      ],
+      "bounds": [
+        103,
+        47,
+        661,
+        125
+      ],
+      "includes": "长山脊、山脚远岸",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "沿远山轮廓描一笔，再收回。",
+        "copy": "滇池西侧的山脊就是西山。一条长长的青线，把水面和天空分开。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "dianchi"
+      ],
+      "related": [
+        "spring-city-66",
+        "winecup-building"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "dianchi",
+      "zone": "horizon",
+      "name": "滇池水面",
+      "anchor": [
+        352,
+        147
+      ],
+      "bounds": [
+        178,
+        127,
+        546,
+        182
+      ],
+      "includes": "远湖、粼光、对岸",
+      "feedback": {
+        "type": "环境声",
+        "cue": "放一小段轻浪，让水纹散开。",
+        "copy": "翠湖在城里；越过楼顶，这一大片敞开的水才是滇池。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "dianchi"
+      ],
+      "related": [
+        "cuihu-water",
+        "winter-gulls"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "winter-gulls",
+      "zone": "horizon",
+      "name": "越冬的红嘴鸥",
+      "anchor": [
+        642,
+        111
+      ],
+      "bounds": [
+        548,
+        96,
+        665,
+        173
+      ],
+      "includes": "三只远近不同的鸥、黑色翼尖",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "一只鸥展翼掠过，留一声短鸣。",
+        "copy": "从1985年那次大规模到访起，冬天等红嘴鸥回来，渐渐成了昆明人的习惯。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "gulls"
+      ],
+      "related": [
+        "dianchi",
+        "cuihu-water"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "spring-city-66",
+      "zone": "horizon",
+      "name": "昆明恒隆广场办公塔",
+      "anchor": [
+        693,
+        153
+      ],
+      "bounds": [
+        677,
+        104,
+        709,
+        217
+      ],
+      "includes": "退台、斜切塔冠、竖向轮廓",
+      "feedback": {
+        "type": "轮廓对照",
+        "cue": "沿塔冠的折线向下描到退台，可跳看西山。",
+        "copy": "看最左边这座斜顶高楼。设计师从云南石林取意，把岩壁般的转折画进了春城的天际线。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "kpf"
+      ],
+      "related": [
+        "west-hills",
+        "winecup-building"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "wanda-twins",
+      "zone": "horizon",
+      "name": "昆明西山万达双塔",
+      "anchor": [
+        778,
+        182
+      ],
+      "bounds": [
+        751,
+        145,
+        810,
+        225
+      ],
+      "includes": "并立的两塔、两道花瓣状立面曲线",
+      "feedback": {
+        "type": "轮廓对照",
+        "cue": "依次勾出两塔立面花瓣曲线，可跳看前景山茶。",
+        "copy": "双塔上的弧线取意昆明市花山茶。把目光移到米线铺脚边，再看一朵真正的花。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "wanda"
+      ],
+      "related": [
+        "camellia"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "haigeng",
+      "zone": "horizon",
+      "name": "海埂观鸥人",
+      "anchor": [
+        877,
+        192
+      ],
+      "bounds": [
+        813,
+        164,
+        941,
+        214
+      ],
+      "includes": "湖堤、栏边游客、行道树和灯",
+      "feedback": {
+        "type": "人声与环境声",
+        "cue": "远处一声招呼，接上一声鸥鸣。",
+        "copy": "想象有人在堤上招手：“往这边看，今年的鸥又来了！”"
+      },
+      "contentKind": "生活想象与取材",
+      "sourceKeys": [
+        "gulls"
+      ],
+      "related": []
+    },
+    {
+      "number": 9,
+      "id": "neighborhood",
+      "zone": "horizon",
+      "name": "湖前居民楼",
+      "anchor": [
+        567,
+        219
+      ],
+      "bounds": [
+        464,
+        188,
+        652,
+        254
+      ],
+      "includes": "白墙住宅、阳台、屋顶与街树",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "拉近住宅的一排窗，再退回远景。",
+        "copy": "高楼前面还有一排排小窗。有人出了这扇门，就去街口吃早饭。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 10,
+      "id": "academy",
+      "zone": "park",
+      "name": "云南陆军讲武堂旧址",
+      "anchor": [
+        237,
+        261
+      ],
+      "bounds": [
+        32,
+        210,
+        493,
+        325
+      ],
+      "includes": "黄墙长楼、灰瓦、边楼和门楼",
+      "feedback": {
+        "type": "历史图卡",
+        "cue": "抬亮长楼外轮廓，显示地点小卡。",
+        "copy": "翠湖西岸的这片黄墙是云南陆军讲武堂旧址。今天，人们从院门走进去参观。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "academy"
+      ],
+      "related": []
+    },
+    {
+      "number": 11,
+      "id": "academy-visitors",
+      "zone": "park",
+      "name": "院前参观的人",
+      "anchor": [
+        333,
+        348
+      ],
+      "bounds": [
+        246,
+        302,
+        394,
+        366
+      ],
+      "includes": "院场、入馆人流、停步的小组",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "一组参观者停步，显示一句轻声交谈。",
+        "copy": "“你看这排窗，一直连到那头。我们从院门走进去看看。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 12,
+      "id": "park-trees",
+      "zone": "park",
+      "name": "公园的林带",
+      "anchor": [
+        408,
+        389
+      ],
+      "bounds": [
+        307,
+        348,
+        479,
+        433
+      ],
+      "includes": "常绿树冠、步道旁开花的小树",
+      "feedback": {
+        "type": "微动",
+        "cue": "两层树冠向不同方向轻晃。",
+        "copy": "站在林带里听，街上的车声远了，水边的乐声慢慢清楚起来。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 13,
+      "id": "cuihu-water",
+      "zone": "park",
+      "name": "翠湖园内水面",
+      "anchor": [
+        193,
+        573
+      ],
+      "bounds": [
+        74,
+        532,
+        328,
+        627
+      ],
+      "includes": "小片绿水、倒影、贴水的鸟",
+      "feedback": {
+        "type": "环境声",
+        "cue": "圈出水纹，放一小段园内水声。",
+        "copy": "眼前的翠湖就在昆明城中。水面绕着亭子和步道，走着走着就能听见人声。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "cuihu"
+      ],
+      "related": [
+        "dianchi",
+        "winter-gulls"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "waterside-pavilion",
+      "zone": "park",
+      "name": "翠湖水亭",
+      "anchor": [
+        225,
+        459
+      ],
+      "bounds": [
+        146,
+        392,
+        301,
+        523
+      ],
+      "includes": "灰瓦亭顶、翘檐、红柱",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "沿亭檐抬起视线，停在临水一面。",
+        "copy": "亭檐伸到水边。沿堤绕过去，刚坐过的地方又会出现在对岸。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 15,
+      "id": "willow",
+      "zone": "park",
+      "name": "临水垂柳",
+      "anchor": [
+        66,
+        432
+      ],
+      "bounds": [
+        0,
+        319,
+        171,
+        599
+      ],
+      "includes": "近侧垂柳、树干、对岸柳枝",
+      "feedback": {
+        "type": "微动",
+        "cue": "几绺柳条掠过水面，倒影跟着一晃。",
+        "copy": "柳条这么低，坐在水边的人一伸手就像能碰到。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 16,
+      "id": "park-railing",
+      "zone": "park",
+      "name": "园内堤桥与石栏",
+      "anchor": [
+        293,
+        741
+      ],
+      "bounds": [
+        200,
+        687,
+        371,
+        792
+      ],
+      "includes": "弯堤、石栏、过桥石板",
+      "feedback": {
+        "type": "路线描画",
+        "cue": "从琴友身旁沿石栏描到另一端。",
+        "copy": "这条弯弯的步道把听琴的岸边接回老街，沿着石栏就能走。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 17,
+      "id": "park-walkers",
+      "zone": "park",
+      "name": "绕湖散步的人",
+      "anchor": [
+        83,
+        596
+      ],
+      "bounds": [
+        48,
+        560,
+        117,
+        623
+      ],
+      "includes": "近岸散步者、亭下游客与对岸行人",
+      "feedback": {
+        "type": "环境声",
+        "cue": "脚步声经过，接一阵远处说话声。",
+        "copy": "有人绕湖走一圈，有人走到亭子就停了下来。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 18,
+      "id": "music-friends",
+      "zone": "park",
+      "name": "翠湖琴友",
+      "anchor": [
+        140,
+        658
+      ],
+      "bounds": [
+        75,
+        606,
+        191,
+        730
+      ],
+      "includes": "两位乐友、乐器、坐凳",
+      "feedback": {
+        "type": "音乐短句",
+        "cue": "试作一段短小的弓弦与吹奏应答。",
+        "copy": "翠湖边常有市民结伴奏乐。这一小段刚收住，另一位琴友就接了上来。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "parkmusic"
+      ],
+      "related": [
+        "park-listener",
+        "music-stand"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "music-stand",
+      "zone": "park",
+      "name": "岸边的谱架",
+      "anchor": [
+        202,
+        677
+      ],
+      "bounds": [
+        177,
+        657,
+        224,
+        745
+      ],
+      "includes": "谱页、支架与架脚",
+      "feedback": {
+        "type": "微动",
+        "cue": "谱页掀起一角，轻轻落回。",
+        "copy": "风也来翻谱。翻得早了，还得把这一句接着奏完。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": [
+        "music-friends",
+        "park-listener"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "park-listener",
+      "zone": "park",
+      "name": "坐下听曲的街坊",
+      "anchor": [
+        255,
+        683
+      ],
+      "bounds": [
+        216,
+        639,
+        285,
+        736
+      ],
+      "includes": "听众、坐凳和转向琴友的身姿",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "听客侧过脸，弹出一句对白。",
+        "copy": "“我就坐这儿，把这一段听完。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": [
+        "music-friends",
+        "music-stand"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "park-flowers",
+      "zone": "park",
+      "name": "堤边花丛",
+      "anchor": [
+        66,
+        736
+      ],
+      "bounds": [
+        4,
+        656,
+        166,
+        797
+      ],
+      "includes": "栏旁红花、近处花坡和绿篱",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "花枝轻晃，在琴声结束时停住。",
+        "copy": "琴友身边的花丛挡住一截凳脚，红花却先从绿叶里探了出来。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 22,
+      "id": "city-bus",
+      "zone": "rail",
+      "name": "城市公交",
+      "anchor": [
+        542,
+        370
+      ],
+      "bounds": [
+        495,
+        343,
+        589,
+        388
+      ],
+      "includes": "车身、车窗、车轮和道路",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "一声轻柔开门提示，车门打开。",
+        "copy": "远处是老车的展台，今天的公交就在旁边靠站。等车的人往前挪了一步。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": [
+        "historic-railcar"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "bus-stop",
+      "zone": "rail",
+      "name": "站亭与候车人",
+      "anchor": [
+        613,
+        366
+      ],
+      "bounds": [
+        578,
+        339,
+        649,
+        392
+      ],
+      "includes": "候车棚、站牌、排队市民",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "队首的人抬头看车，显示一句对白。",
+        "copy": "“是这趟。你先上，我还有一站才换车。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 24,
+      "id": "museum-shed",
+      "zone": "rail",
+      "name": "铁路展棚",
+      "anchor": [
+        812,
+        346
+      ],
+      "bounds": [
+        632,
+        278,
+        940,
+        466
+      ],
+      "includes": "钢梁、柱列、站棚与展厅",
+      "feedback": {
+        "type": "历史图卡",
+        "cue": "描出棚架和轨道，展开火车北站图卡。",
+        "copy": "昆明火车北站有一座云南铁路博物馆，收藏着米轨、寸轨和准轨铁路的物件。画里把展厅敞开给你看。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "rail"
+      ],
+      "related": [
+        "historic-railcar",
+        "rail-family"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "station-clock",
+      "zone": "rail",
+      "name": "站台挂钟",
+      "anchor": [
+        733,
+        405
+      ],
+      "bounds": [
+        713,
+        388,
+        752,
+        426
+      ],
+      "includes": "圆形钟面、指针与悬架",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "秒针走一格，传出一声轻响。",
+        "copy": "一抬头就能看清时间，这是站台上最容易约人的地方。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 26,
+      "id": "historic-railcar",
+      "zone": "rail",
+      "name": "展台上的米轨客车意象",
+      "anchor": [
+        857,
+        453
+      ],
+      "bounds": [
+        804,
+        405,
+        941,
+        519
+      ],
+      "includes": "奶黄车体、红色腰线、车窗与车轮",
+      "feedback": {
+        "type": "历史图卡",
+        "cue": "拉近车头并展开米轨小卡。",
+        "copy": "米轨，两根钢轨之间相距一米。这辆画中客车借昆明的铁路记忆而来；馆中还收藏着“米其林”胶轮动车。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "rail"
+      ],
+      "related": [
+        "city-bus",
+        "museum-shed",
+        "rail-family"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "track-platform",
+      "zone": "rail",
+      "name": "展轨与站台",
+      "anchor": [
+        865,
+        525
+      ],
+      "bounds": [
+        785,
+        497,
+        941,
+        554
+      ],
+      "includes": "两条展轨、站台边缘、护栏",
+      "feedback": {
+        "type": "结构特写",
+        "cue": "从车轮向下描出平行钢轨。",
+        "copy": "顺着轮子往下看，车停在展轨上。看车的人站在栏杆这一边。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 28,
+      "id": "rail-family",
+      "zone": "rail",
+      "name": "指车的孩子和家人",
+      "anchor": [
+        761,
+        500
+      ],
+      "bounds": [
+        711,
+        448,
+        793,
+        551
+      ],
+      "includes": "指车的孩子、陪同大人、随身背包",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "孩子抬手，冒出一句提问。",
+        "copy": "“它以前也载着小朋友去很远的地方吗？”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": [
+        "museum-shed",
+        "historic-railcar"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "exhibit-label",
+      "zone": "rail",
+      "name": "展品说明牌",
+      "anchor": [
+        787,
+        483
+      ],
+      "bounds": [
+        767,
+        470,
+        805,
+        500
+      ],
+      "includes": "斜面铭牌、支脚及前方参观线",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "掀开一张小展签，显示提问。",
+        "copy": "站近一点读展签，看看一辆老车是从哪条铁路驶来的。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 30,
+      "id": "museum-visitors",
+      "zone": "rail",
+      "name": "棚下参观者",
+      "anchor": [
+        677,
+        470
+      ],
+      "bounds": [
+        631,
+        443,
+        708,
+        501
+      ],
+      "includes": "柱后参观者、站内入口和过道",
+      "feedback": {
+        "type": "环境声",
+        "cue": "两三声脚步从柱后传来。",
+        "copy": "从站棚这头走到那头，可以把车身从头看到尾。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 31,
+      "id": "winecup-building",
+      "zone": "street",
+      "name": "光华街酒杯楼",
+      "anchor": [
+        461,
+        617
+      ],
+      "bounds": [
+        385,
+        431,
+        683,
+        991
+      ],
+      "includes": "弧形楼头、三层窗列、横向分层",
+      "feedback": {
+        "type": "轮廓对照",
+        "cue": "从圆角沿楼面画一弧，与远处恒隆的折线互看。",
+        "copy": "光华街胜利堂前，两座弧形建筑相对而立，人们叫它们酒杯楼。画里借其中一侧的转角分出两条街。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "winecup"
+      ],
+      "related": [
+        "spring-city-66",
+        "west-hills"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "street-fronts",
+      "zone": "street",
+      "name": "临街木门与橱窗",
+      "anchor": [
+        556,
+        899
+      ],
+      "bounds": [
+        523,
+        835,
+        681,
+        973
+      ],
+      "includes": "木门、沿街店面、盆栽、门前顾客",
+      "feedback": {
+        "type": "环境声",
+        "cue": "开门声和街头招呼声接连响起。",
+        "copy": "清早刚开门，有人站在橱窗前看，有人已经同店主打起了招呼。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 33,
+      "id": "tiled-lane",
+      "zone": "street",
+      "name": "灰瓦老街巷",
+      "anchor": [
+        809,
+        718
+      ],
+      "bounds": [
+        687,
+        623,
+        939,
+        854
+      ],
+      "includes": "沿巷店铺、层叠瓦檐和木柱",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "沿着错落的屋檐向巷深处移动。",
+        "copy": "屋檐一层叠一层，顺着晒到太阳的那边走，能逛到更深的巷子。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 34,
+      "id": "old-street-path",
+      "zone": "street",
+      "name": "石板岔路",
+      "anchor": [
+        481,
+        1220
+      ],
+      "bounds": [
+        419,
+        1092,
+        618,
+        1412
+      ],
+      "includes": "中央路面、店前空间和穿街树影",
+      "feedback": {
+        "type": "路线描画",
+        "cue": "从脚下分出两条路，一条到翠湖，一条到展棚。",
+        "copy": "走到黄色楼头就要选方向了。想听琴往左，想看火车往右。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 35,
+      "id": "uphill-walkers",
+      "zone": "street",
+      "name": "往翠湖走的街坊",
+      "anchor": [
+        304,
+        811
+      ],
+      "bounds": [
+        265,
+        768,
+        346,
+        856
+      ],
+      "includes": "背向的三位街坊和坡巷",
+      "feedback": {
+        "type": "微动",
+        "cue": "三人往巷里走半步。",
+        "copy": "沿着这条小巷再走一段，就听得见水边的琴声了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 36,
+      "id": "morning-couple",
+      "zone": "street",
+      "name": "转角迎面走来的两人",
+      "anchor": [
+        318,
+        938
+      ],
+      "bounds": [
+        274,
+        859,
+        366,
+        1034
+      ],
+      "includes": "并排的两位行人、外套和随身包",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "两个人相视一下，弹出对话。",
+        "copy": "“回去走哪边？”“有花的那边。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 37,
+      "id": "cap-neighbor",
+      "zone": "street",
+      "name": "戴帽子的老街坊",
+      "anchor": [
+        436,
+        993
+      ],
+      "bounds": [
+        404,
+        917,
+        469,
+        1072
+      ],
+      "includes": "帽子、深色外套、背影和脚下投影",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "脚步停一下，显示一句心里话。",
+        "copy": "“先去街口转一圈，等会儿回来吃米线。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 38,
+      "id": "lane-crowd",
+      "zone": "street",
+      "name": "逛铺与穿巷的行人",
+      "anchor": [
+        756,
+        773
+      ],
+      "bounds": [
+        689,
+        693,
+        827,
+        866
+      ],
+      "includes": "巷口人群、窗边看客和远处同行者",
+      "feedback": {
+        "type": "环境声",
+        "cue": "让脚步、招呼和笑声从巷里传来。",
+        "copy": "过了屋檐，脚步声一下近了。有人赶路，也有人一家铺子一家铺子地看。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 39,
+      "id": "right-corner-pair",
+      "zone": "street",
+      "name": "右侧街口的行人",
+      "anchor": [
+        765,
+        916
+      ],
+      "bounds": [
+        710,
+        843,
+        804,
+        1006
+      ],
+      "includes": "蓝衣行人、背包街坊及身旁过客",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "其中一人瞥一眼手里的手机。",
+        "copy": "“我到转角了，你看见那栋圆头的黄楼没有？”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 40,
+      "id": "flower-seller",
+      "zone": "street",
+      "name": "低头包花的花商",
+      "anchor": [
+        567,
+        1008
+      ],
+      "bounds": [
+        524,
+        955,
+        612,
+        1095
+      ],
+      "includes": "花商、牛皮纸、拢住花束的双手",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "双手收紧纸边，响一声纸的轻擦。",
+        "copy": "斗南的鲜切花一路来到街坊手里。花商先拢齐花头，再把纸边往里折。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "flowers"
+      ],
+      "related": [
+        "rose-buckets",
+        "flower-bicycle"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "rose-buckets",
+      "zone": "street",
+      "name": "桶里的鲜切玫瑰",
+      "anchor": [
+        495,
+        1103
+      ],
+      "bounds": [
+        451,
+        1056,
+        541,
+        1161
+      ],
+      "includes": "花桶、成把切花、待包装花束",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "放大一束新剪的玫瑰，显示花档小卡。",
+        "copy": "这些玫瑰从枝上剪下，扎成花束出售。带回家，还得找个盛水的花瓶。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "flowers"
+      ],
+      "related": [
+        "flower-seller",
+        "flower-bicycle"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "flower-bicycle",
+      "zone": "street",
+      "name": "送花单车",
+      "anchor": [
+        605,
+        1135
+      ],
+      "bounds": [
+        529,
+        1022,
+        695,
+        1202
+      ],
+      "includes": "车筐、车座、车轮、车架和车上花束",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "轻响一声车铃，花束随车把晃一下。",
+        "copy": "纸包的花搁稳了，按一下车铃，下一束花就要送出街口。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": [
+        "flower-seller",
+        "rose-buckets"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "street-gardens",
+      "zone": "street",
+      "name": "街巷花木",
+      "anchor": [
+        880,
+        872
+      ],
+      "bounds": [
+        829,
+        804,
+        940,
+        970
+      ],
+      "includes": "酒杯楼街角盆花、店外绿植及两侧路树",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "提亮窗边几盆花和瓦下枝叶。",
+        "copy": "街上卖花的人有一车花，附近住户也在门口给自己留了一盆。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 44,
+      "id": "noodle-shop",
+      "zone": "noodles",
+      "name": "米线铺木檐",
+      "anchor": [
+        152,
+        962
+      ],
+      "bounds": [
+        0,
+        792,
+        282,
+        1062
+      ],
+      "includes": "门面、灰瓦、柱头、柜台和木招檐",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "从灰瓦屋檐向下揭开早点铺的局部。",
+        "copy": "顺着这层灰瓦往里看，今天第一锅米线已经忙上了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 45,
+      "id": "shop-lamp",
+      "zone": "noodles",
+      "name": "米线铺吊灯",
+      "anchor": [
+        113,
+        1110
+      ],
+      "bounds": [
+        70,
+        1048,
+        158,
+        1131
+      ],
+      "includes": "吊灯、悬线、灯下暖光",
+      "feedback": {
+        "type": "微动",
+        "cue": "灯罩轻晃，暖光落回碗边。",
+        "copy": "天已经亮了，铺子深处还留着一盏灯，好让师傅看清锅里的汤。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 46,
+      "id": "bowl-shelf",
+      "zone": "noodles",
+      "name": "碗架与备餐处",
+      "anchor": [
+        34,
+        1173
+      ],
+      "bounds": [
+        0,
+        1137,
+        82,
+        1211
+      ],
+      "includes": "一摞青花碗、木隔板、后方锅具",
+      "feedback": {
+        "type": "环境声",
+        "cue": "一只碗从碗摞里取下，轻碰一声。",
+        "copy": "师傅伸手又取下一只碗。门口等早饭的人，很快就要轮到下一位了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 47,
+      "id": "noodle-cook",
+      "zone": "noodles",
+      "name": "出餐的米线师傅",
+      "anchor": [
+        144,
+        1236
+      ],
+      "bounds": [
+        17,
+        1136,
+        205,
+        1423
+      ],
+      "includes": "围裙、挽起的袖口、握柄的手",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "师傅抬头招呼一句。",
+        "copy": "“你的这碗好了，当心烫。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 48,
+      "id": "copper-pot",
+      "zone": "noodles",
+      "name": "长柄小铜锅",
+      "anchor": [
+        202,
+        1341
+      ],
+      "bounds": [
+        107,
+        1280,
+        243,
+        1380
+      ],
+      "includes": "铜锅、长柄、热汤与蒸汽",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "锅口倾下，一缕热汽伴着汤声升起。",
+        "copy": "昆明小锅米线用带把的小铜锅现煮。肉末、酸腌菜和韭菜在汤里煮出滋味，再趁热盛碗。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "noodles"
+      ],
+      "related": [
+        "noodle-bowl",
+        "condiment-tray"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "noodle-bowl",
+      "zone": "noodles",
+      "name": "青花碗里的米线",
+      "anchor": [
+        239,
+        1401
+      ],
+      "bounds": [
+        174,
+        1366,
+        306,
+        1454
+      ],
+      "includes": "青花碗、米线、汤面和葱绿配料",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "放大汤面，显示一碗早餐的小卡。",
+        "copy": "汤面上浮着一层翠绿。筷子一挑起米线，热气便扑到脸上了。"
+      },
+      "contentKind": "生活想象与取材",
+      "sourceKeys": [
+        "noodles"
+      ],
+      "related": [
+        "copper-pot",
+        "condiment-tray"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "condiment-tray",
+      "zone": "noodles",
+      "name": "案边的韭菜与酸腌菜",
+      "anchor": [
+        126,
+        1454
+      ],
+      "bounds": [
+        43,
+        1410,
+        198,
+        1499
+      ],
+      "includes": "切碎的绿叶、金黄腌菜和备料小碗",
+      "feedback": {
+        "type": "食材图卡",
+        "cue": "依次亮起两碗配料，展示各自名字。",
+        "copy": "一碗翠绿，一碗金黄。韭菜的鲜和酸腌菜的酸，都是小锅米线里熟悉的滋味。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "noodles"
+      ],
+      "related": [
+        "copper-pot",
+        "noodle-bowl"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "chopstick-cup",
+      "zone": "noodles",
+      "name": "筷笼与餐具",
+      "anchor": [
+        23,
+        1422
+      ],
+      "bounds": [
+        0,
+        1360,
+        55,
+        1494
+      ],
+      "includes": "青花筷笼、木筷和小碗",
+      "feedback": {
+        "type": "微动与声音",
+        "cue": "抽出一双筷子，轻碰筷笼。",
+        "copy": "筷子在这儿，往前挪一步就可以接碗了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 52,
+      "id": "waiting-guest",
+      "zone": "noodles",
+      "name": "系围巾的等餐人",
+      "anchor": [
+        372,
+        1322
+      ],
+      "bounds": [
+        302,
+        1204,
+        448,
+        1672
+      ],
+      "includes": "围巾、布袋、等餐姿势和大衣",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "显示候餐人的一句话。",
+        "copy": "“是我的吧？我在这儿闻了好一会儿了。”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 53,
+      "id": "seated-diner",
+      "zone": "noodles",
+      "name": "铺里埋头吃米线的客人",
+      "anchor": [
+        292,
+        1201
+      ],
+      "bounds": [
+        240,
+        1146,
+        362,
+        1334
+      ],
+      "includes": "碗、筷子、俯身吃饭的食客和桌椅",
+      "feedback": {
+        "type": "环境声",
+        "cue": "筷子轻碰碗沿，接一小声吸米线。",
+        "copy": "门口的人还在等，他已经在挑第二筷了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 54,
+      "id": "stools",
+      "zone": "noodles",
+      "name": "灶前木凳",
+      "anchor": [
+        307,
+        1577
+      ],
+      "bounds": [
+        224,
+        1519,
+        350,
+        1672
+      ],
+      "includes": "灶边长凳、前排空位和桌腿",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "镜头落在一张空凳上。",
+        "copy": "空凳就在柜台边，端了米线，转个身便能坐下。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 55,
+      "id": "camellia",
+      "zone": "noodles",
+      "name": "米线铺脚边的山茶",
+      "anchor": [
+        111,
+        1578
+      ],
+      "bounds": [
+        0,
+        1491,
+        204,
+        1672
+      ],
+      "includes": "红色山茶、花苞和厚绿叶片",
+      "feedback": {
+        "type": "轮廓对照",
+        "cue": "花瓣依次轻亮，可跳看远处万达双塔。",
+        "copy": "山茶是昆明市花。看过这朵花，再去看双塔玻璃上的弧线，那里也藏着花瓣。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "cuihu",
+        "wanda"
+      ],
+      "related": [
+        "wanda-twins"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "copper-shop",
+      "zone": "craft",
+      "name": "乌铜作坊的门面",
+      "anchor": [
+        756,
+        1080
+      ],
+      "bounds": [
+        647,
+        933,
+        941,
+        1233
+      ],
+      "includes": "木柱、作坊檐口、木墙和工作区",
+      "feedback": {
+        "type": "地点图卡",
+        "cue": "沿门框推近，揭开作坊图卡。",
+        "copy": "昆明官渡有乌铜走银的传承。这间街边作坊，是画里为这门手艺留的位置。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "craft"
+      ],
+      "related": []
+    },
+    {
+      "number": 57,
+      "id": "workshop-lamp",
+      "zone": "craft",
+      "name": "作坊吊灯与挂具",
+      "anchor": [
+        835,
+        1159
+      ],
+      "bounds": [
+        781,
+        1097,
+        901,
+        1190
+      ],
+      "includes": "吊灯、悬钩、背后的挂件",
+      "feedback": {
+        "type": "微动",
+        "cue": "灯光在桌上移一小步，照见纹路。",
+        "copy": "灯光落在案面上。师傅低头转一转盒盖，细细的花纹就显出来了。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 58,
+      "id": "silversmith",
+      "zone": "craft",
+      "name": "低头干活的匠人",
+      "anchor": [
+        811,
+        1264
+      ],
+      "bounds": [
+        718,
+        1194,
+        927,
+        1507
+      ],
+      "includes": "匠人、眼镜、蓝围裙和坐凳",
+      "feedback": {
+        "type": "人物对白",
+        "cue": "师傅停一下手，让人凑近看。",
+        "copy": "“别急，靠近一点。看得见这条细线拐到哪儿了吗？”"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 59,
+      "id": "workpiece",
+      "zone": "craft",
+      "name": "掌中的乌铜墨盒",
+      "anchor": [
+        871,
+        1352
+      ],
+      "bounds": [
+        811,
+        1319,
+        902,
+        1381
+      ],
+      "includes": "手持墨盒、两手和细工具",
+      "feedback": {
+        "type": "工艺图卡",
+        "cue": "放大盒面，让银纹沿着錾槽显现。",
+        "copy": "匠人先在铜胎上錾出纹路，再让银进入纹槽。经过打磨、变色，银纹从深色铜底上显出来。"
+      },
+      "contentKind": "资料取材",
+      "sourceKeys": [
+        "craft"
+      ],
+      "related": [
+        "round-ink-box",
+        "silver-vase"
+      ]
+    },
+    {
+      "number": 60,
+      "id": "silver-vase",
+      "zone": "craft",
+      "name": "银花乌铜瓶",
+      "anchor": [
+        693,
+        1517
+      ],
+      "bounds": [
+        646,
+        1437,
+        752,
+        1580
+      ],
+      "includes": "细颈瓶、花叶银纹和瓶底",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "沿瓶身一朵银花描过，再还原纸色。",
+        "copy": "这只瓶把银纹留给花和叶，把乌铜底色留给空处。隔着一条街，也能看见这朵亮花。"
+      },
+      "contentKind": "生活想象与取材",
+      "sourceKeys": [
+        "craft"
+      ],
+      "related": [
+        "workpiece",
+        "round-ink-box"
+      ]
+    },
+    {
+      "number": 61,
+      "id": "round-ink-box",
+      "zone": "craft",
+      "name": "圆盒上的银竹",
+      "anchor": [
+        821,
+        1553
+      ],
+      "bounds": [
+        759,
+        1504,
+        894,
+        1592
+      ],
+      "includes": "圆盒、盒盖接缝、竹叶纹样",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "放大盒盖，逐片点亮竹叶纹。",
+        "copy": "圆盖上几片竹叶舒展开来。目光从盒沿走一圈，就能看见盖与盒身的接缝。"
+      },
+      "contentKind": "生活想象与取材",
+      "sourceKeys": [
+        "craft"
+      ],
+      "related": [
+        "workpiece",
+        "silver-vase"
+      ]
+    },
+    {
+      "number": 62,
+      "id": "craft-tools",
+      "zone": "craft",
+      "name": "工作案与手工具",
+      "anchor": [
+        901,
+        1601
+      ],
+      "bounds": [
+        734,
+        1575,
+        941,
+        1652
+      ],
+      "includes": "木案、细工具、锤柄、布卷、工具筒",
+      "feedback": {
+        "type": "环境声",
+        "cue": "细工具轻落木案，接一声短促的碰响。",
+        "copy": "一把一把工具摊在手边，拿起哪一把，要看眼前这道纹还差什么。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 63,
+      "id": "craft-shelves",
+      "zone": "craft",
+      "name": "作坊后架与立放工具",
+      "anchor": [
+        919,
+        1260
+      ],
+      "bounds": [
+        900,
+        1188,
+        941,
+        1320
+      ],
+      "includes": "木格、挂具、细杆和立放工具",
+      "feedback": {
+        "type": "局部特写",
+        "cue": "镜头沿后架扫到常用工具。",
+        "copy": "抬手够得到的那几样，最容易留下经年使用的颜色。"
+      },
+      "contentKind": "情境创作",
+      "sourceKeys": [],
+      "related": []
+    }
+  ]
+}

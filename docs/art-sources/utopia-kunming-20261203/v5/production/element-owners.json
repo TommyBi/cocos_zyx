@@ -1,0 +1,384 @@
+{
+  "revision": "spring-city-v5",
+  "source": "../elements.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "winter-sky",
+      "name": "晴空与晨云",
+      "owner": "base"
+    },
+    {
+      "number": 2,
+      "id": "frame-tree",
+      "name": "画外的冬树",
+      "owner": "base"
+    },
+    {
+      "number": 3,
+      "id": "west-hills",
+      "name": "西山山脊",
+      "owner": "base"
+    },
+    {
+      "number": 4,
+      "id": "dianchi",
+      "name": "滇池水面",
+      "owner": "base"
+    },
+    {
+      "number": 5,
+      "id": "winter-gulls",
+      "name": "越冬的红嘴鸥",
+      "owner": "winter-gulls"
+    },
+    {
+      "number": 6,
+      "id": "spring-city-66",
+      "name": "昆明恒隆广场办公塔",
+      "owner": "spring-city-66"
+    },
+    {
+      "number": 7,
+      "id": "wanda-twins",
+      "name": "昆明西山万达双塔",
+      "owner": "wanda-twins"
+    },
+    {
+      "number": 8,
+      "id": "haigeng",
+      "name": "海埂观鸥人",
+      "owner": "haigeng-watchers"
+    },
+    {
+      "number": 9,
+      "id": "neighborhood",
+      "name": "湖前居民楼",
+      "owner": "base"
+    },
+    {
+      "number": 10,
+      "id": "academy",
+      "name": "云南陆军讲武堂旧址",
+      "owner": "academy"
+    },
+    {
+      "number": 11,
+      "id": "academy-visitors",
+      "name": "院前参观的人",
+      "owner": "academy-visitors"
+    },
+    {
+      "number": 12,
+      "id": "park-trees",
+      "name": "公园的林带",
+      "owner": "base"
+    },
+    {
+      "number": 13,
+      "id": "cuihu-water",
+      "name": "翠湖园内水面",
+      "owner": "base"
+    },
+    {
+      "number": 14,
+      "id": "waterside-pavilion",
+      "name": "翠湖水亭",
+      "owner": "waterside-pavilion"
+    },
+    {
+      "number": 15,
+      "id": "willow",
+      "name": "临水垂柳",
+      "owner": "base"
+    },
+    {
+      "number": 16,
+      "id": "park-railing",
+      "name": "园内堤桥与石栏",
+      "owner": "base"
+    },
+    {
+      "number": 17,
+      "id": "park-walkers",
+      "name": "绕湖散步的人",
+      "owner": "pavilion-promenade"
+    },
+    {
+      "number": 18,
+      "id": "music-friends",
+      "name": "翠湖琴友",
+      "owner": "cuihu-musicians"
+    },
+    {
+      "number": 19,
+      "id": "music-stand",
+      "name": "岸边的谱架",
+      "owner": "cuihu-musicians"
+    },
+    {
+      "number": 20,
+      "id": "park-listener",
+      "name": "坐下听曲的街坊",
+      "owner": "cuihu-listener"
+    },
+    {
+      "number": 21,
+      "id": "park-flowers",
+      "name": "堤边花丛",
+      "owner": "base"
+    },
+    {
+      "number": 22,
+      "id": "city-bus",
+      "name": "城市公交",
+      "owner": "bus-and-stop"
+    },
+    {
+      "number": 23,
+      "id": "bus-stop",
+      "name": "站亭与候车人",
+      "owner": "bus-and-stop"
+    },
+    {
+      "number": 24,
+      "id": "museum-shed",
+      "name": "铁路展棚",
+      "owner": "base"
+    },
+    {
+      "number": 25,
+      "id": "station-clock",
+      "name": "站台挂钟",
+      "owner": "station-clock"
+    },
+    {
+      "number": 26,
+      "id": "historic-railcar",
+      "name": "展台上的米轨客车意象",
+      "owner": "railcar"
+    },
+    {
+      "number": 27,
+      "id": "track-platform",
+      "name": "展轨与站台",
+      "owner": "base"
+    },
+    {
+      "number": 28,
+      "id": "rail-family",
+      "name": "指车的孩子和家人",
+      "owner": "rail-family"
+    },
+    {
+      "number": 29,
+      "id": "exhibit-label",
+      "name": "展品说明牌",
+      "owner": "rail-family"
+    },
+    {
+      "number": 30,
+      "id": "museum-visitors",
+      "name": "棚下参观者",
+      "owner": "museum-walkers"
+    },
+    {
+      "number": 31,
+      "id": "winecup-building",
+      "name": "光华街酒杯楼",
+      "owner": "base"
+    },
+    {
+      "number": 32,
+      "id": "street-fronts",
+      "name": "临街木门与橱窗",
+      "owner": "base"
+    },
+    {
+      "number": 33,
+      "id": "tiled-lane",
+      "name": "灰瓦老街巷",
+      "owner": "base"
+    },
+    {
+      "number": 34,
+      "id": "old-street-path",
+      "name": "石板岔路",
+      "owner": "base"
+    },
+    {
+      "number": 35,
+      "id": "uphill-walkers",
+      "name": "往翠湖走的街坊",
+      "owner": "uphill-walkers"
+    },
+    {
+      "number": 36,
+      "id": "morning-couple",
+      "name": "转角迎面走来的两人",
+      "owner": "morning-couple"
+    },
+    {
+      "number": 37,
+      "id": "cap-neighbor",
+      "name": "戴帽子的老街坊",
+      "owner": "cap-neighbor"
+    },
+    {
+      "number": 38,
+      "id": "lane-crowd",
+      "name": "逛铺与穿巷的行人",
+      "owner": "lane-crowd"
+    },
+    {
+      "number": 39,
+      "id": "right-corner-pair",
+      "name": "右侧街口的行人",
+      "owner": "corner-walkers"
+    },
+    {
+      "number": 40,
+      "id": "flower-seller",
+      "name": "低头包花的花商",
+      "owner": "flower-bicycle"
+    },
+    {
+      "number": 41,
+      "id": "rose-buckets",
+      "name": "桶里的鲜切玫瑰",
+      "owner": "flower-bicycle"
+    },
+    {
+      "number": 42,
+      "id": "flower-bicycle",
+      "name": "送花单车",
+      "owner": "flower-bicycle"
+    },
+    {
+      "number": 43,
+      "id": "street-gardens",
+      "name": "街巷花木",
+      "owner": "base"
+    },
+    {
+      "number": 44,
+      "id": "noodle-shop",
+      "name": "米线铺木檐",
+      "owner": "base"
+    },
+    {
+      "number": 45,
+      "id": "shop-lamp",
+      "name": "米线铺吊灯",
+      "owner": "noodle-lamp"
+    },
+    {
+      "number": 46,
+      "id": "bowl-shelf",
+      "name": "碗架与备餐处",
+      "owner": "base"
+    },
+    {
+      "number": 47,
+      "id": "noodle-cook",
+      "name": "出餐的米线师傅",
+      "owner": "noodle-cook"
+    },
+    {
+      "number": 48,
+      "id": "copper-pot",
+      "name": "长柄小铜锅",
+      "owner": "noodle-cook"
+    },
+    {
+      "number": 49,
+      "id": "noodle-bowl",
+      "name": "青花碗里的米线",
+      "owner": "noodle-cook"
+    },
+    {
+      "number": 50,
+      "id": "condiment-tray",
+      "name": "案边的韭菜与酸腌菜",
+      "owner": "noodle-cook"
+    },
+    {
+      "number": 51,
+      "id": "chopstick-cup",
+      "name": "筷笼与餐具",
+      "owner": "noodle-cook"
+    },
+    {
+      "number": 52,
+      "id": "waiting-guest",
+      "name": "系围巾的等餐人",
+      "owner": "waiting-guest"
+    },
+    {
+      "number": 53,
+      "id": "seated-diner",
+      "name": "铺里埋头吃米线的客人",
+      "owner": "seated-diner"
+    },
+    {
+      "number": 54,
+      "id": "stools",
+      "name": "灶前木凳",
+      "owner": "noodle-stools"
+    },
+    {
+      "number": 55,
+      "id": "camellia",
+      "name": "米线铺脚边的山茶",
+      "owner": "camellia"
+    },
+    {
+      "number": 56,
+      "id": "copper-shop",
+      "name": "乌铜作坊的门面",
+      "owner": "base"
+    },
+    {
+      "number": 57,
+      "id": "workshop-lamp",
+      "name": "作坊吊灯与挂具",
+      "owner": "workshop-lamp"
+    },
+    {
+      "number": 58,
+      "id": "silversmith",
+      "name": "低头干活的匠人",
+      "owner": "craftsman"
+    },
+    {
+      "number": 59,
+      "id": "workpiece",
+      "name": "掌中的乌铜墨盒",
+      "owner": "craftsman"
+    },
+    {
+      "number": 60,
+      "id": "silver-vase",
+      "name": "银花乌铜瓶",
+      "owner": "silver-vase"
+    },
+    {
+      "number": 61,
+      "id": "round-ink-box",
+      "name": "圆盒上的银竹",
+      "owner": "ink-box"
+    },
+    {
+      "number": 62,
+      "id": "craft-tools",
+      "name": "工作案与手工具",
+      "owner": "workbench-tools"
+    },
+    {
+      "number": 63,
+      "id": "craft-shelves",
+      "name": "作坊后架与立放工具",
+      "owner": "base"
+    }
+  ]
+}

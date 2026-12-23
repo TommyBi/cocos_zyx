@@ -1,0 +1,567 @@
+{
+  "cityId": "hongkong",
+  "city": "香港",
+  "route": "港澳台",
+  "station": 1,
+  "date": "2026-12-11",
+  "round": 5,
+  "stage": "concepts",
+  "selected": "A",
+  "selectionStatus": "selected-for-refinement",
+  "masterConfirmed": false,
+  "tool": "内置 ImageGen",
+  "prompts": "prompts.md",
+  "concepts": [
+    {
+      "letter": "A",
+      "title": "海风吹过相纸",
+      "place": "天星小轮",
+      "description": "摄影师坐在天星小轮上，一手按住相纸，望向风里的中环。",
+      "original": "A-star-ferry-breeze.png",
+      "source": "exec-90dfd3d6-9f3f-4899-a9bd-5f038b3ee478.png",
+      "candidates": [
+        {
+          "id": "star-ferry-photographer",
+          "name": "压住相片的摄影师和相机"
+        },
+        {
+          "id": "star-ferry-pineapple-bun",
+          "name": "牛皮纸袋里的菠萝包"
+        },
+        {
+          "id": "star-ferry-life-ring",
+          "name": "船舷救生圈"
+        },
+        {
+          "id": "star-ferry-bell",
+          "name": "舱顶铜铃"
+        },
+        {
+          "id": "star-ferry-deck-lamp",
+          "name": "防护罩船灯"
+        },
+        {
+          "id": "star-ferry-hinged-window",
+          "name": "撑开的侧窗"
+        },
+        {
+          "id": "star-ferry-crew",
+          "name": "驾驶舱边的船员"
+        },
+        {
+          "id": "star-ferry-cabin-pair",
+          "name": "船舱窗里的乘客"
+        },
+        {
+          "id": "star-ferry-reader",
+          "name": "低头看书的乘客"
+        },
+        {
+          "id": "star-ferry-commuter",
+          "name": "拿冻奶茶的上班族"
+        },
+        {
+          "id": "star-ferry-launch",
+          "name": "海面白色小艇"
+        },
+        {
+          "id": "star-ferry-crossing-ferry",
+          "name": "对向天星小轮与尾浪"
+        },
+        {
+          "id": "star-ferry-tug",
+          "name": "港内拖轮"
+        },
+        {
+          "id": "star-ferry-liner",
+          "name": "白色邮轮"
+        },
+        {
+          "id": "star-ferry-kites",
+          "name": "山上盘旋的飞鸟"
+        },
+        {
+          "id": "star-ferry-convention-centre",
+          "name": "会展中心翼形屋顶"
+        },
+        {
+          "id": "star-ferry-bank-of-china",
+          "name": "中银大厦"
+        },
+        {
+          "id": "star-ferry-hsbc",
+          "name": "汇丰总行大厦"
+        },
+        {
+          "id": "star-ferry-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "star-ferry-two-ifc",
+          "name": "国金二期"
+        },
+        {
+          "id": "star-ferry-piers",
+          "name": "中环码头"
+        },
+        {
+          "id": "star-ferry-shore-bus",
+          "name": "海旁的红色双层巴士"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "9358d67f91c092ce4777f9a0367bb2af2aff80541bfd35846123190e11206d0c"
+    },
+    {
+      "letter": "B",
+      "title": "趁牛油还没化",
+      "place": "上环西港城",
+      "description": "冰室的早市刚开，伙计把夹好厚牛油的菠萝包推到街坊的窗边桌上。",
+      "original": "B-western-market-breakfast.png",
+      "source": "exec-a4000265-625e-48b4-96db-c86fecef6b99.png",
+      "candidates": [
+        {
+          "id": "bing-sutt-waiter",
+          "name": "递上菠萝油的伙计和餐碟"
+        },
+        {
+          "id": "bing-sutt-regular",
+          "name": "拿冻奶茶的窗边食客"
+        },
+        {
+          "id": "bing-sutt-teacup",
+          "name": "茶杯与茶托"
+        },
+        {
+          "id": "bing-sutt-teapot",
+          "name": "不锈钢茶壶"
+        },
+        {
+          "id": "bing-sutt-sugar",
+          "name": "玻璃糖罐"
+        },
+        {
+          "id": "bing-sutt-bag",
+          "name": "皮包与太阳眼镜"
+        },
+        {
+          "id": "bing-sutt-readers",
+          "name": "邻桌两位读者"
+        },
+        {
+          "id": "bing-sutt-lamp",
+          "name": "玻璃吊灯"
+        },
+        {
+          "id": "bing-sutt-fern",
+          "name": "窗边垂蕨"
+        },
+        {
+          "id": "bing-sutt-sparrows",
+          "name": "窗台麻雀"
+        },
+        {
+          "id": "bing-sutt-clock",
+          "name": "窗外壁钟"
+        },
+        {
+          "id": "bing-sutt-bougainvillea",
+          "name": "转角簕杜鹃"
+        },
+        {
+          "id": "bing-sutt-florist",
+          "name": "花店遮篷与花桶"
+        },
+        {
+          "id": "bing-sutt-delivery",
+          "name": "推货车的送货人"
+        },
+        {
+          "id": "bing-sutt-waiting",
+          "name": "护栏旁的候车人"
+        },
+        {
+          "id": "bing-sutt-crossing",
+          "name": "过街的上班族"
+        },
+        {
+          "id": "bing-sutt-tram",
+          "name": "绿白双层电车"
+        },
+        {
+          "id": "bing-sutt-taxi",
+          "name": "红的士"
+        },
+        {
+          "id": "bing-sutt-bus",
+          "name": "黄蓝双层巴士"
+        },
+        {
+          "id": "bing-sutt-signals",
+          "name": "过街灯组"
+        },
+        {
+          "id": "bing-sutt-arcade",
+          "name": "拱廊前的行人"
+        },
+        {
+          "id": "bing-sutt-office-towers",
+          "name": "西港城上方的玻璃高楼"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "4358ab5e0f3c00f7d39612eafdc9a1f54e2b2d9ae981c5f50f0ce11494452f37"
+    },
+    {
+      "letter": "C",
+      "title": "把伞往花那边挪",
+      "place": "旺角花墟",
+      "description": "午后骤雨落下，来接花店女孩下班的男生把伞悄悄往她怀里的花束那边挪了挪。",
+      "original": "C-flower-market-green.png",
+      "candidates": [
+        {
+          "id": "flower-market-umbrella",
+          "name": "共遮一把伞的两人和花束"
+        },
+        {
+          "id": "flower-market-lilies",
+          "name": "前景粉百合"
+        },
+        {
+          "id": "flower-market-cat",
+          "name": "花架上的三花猫与凳子"
+        },
+        {
+          "id": "flower-market-sunflowers",
+          "name": "向日葵花桶"
+        },
+        {
+          "id": "flower-market-purple-basket",
+          "name": "薰衣草色花篮"
+        },
+        {
+          "id": "flower-market-handcart",
+          "name": "红色手推车"
+        },
+        {
+          "id": "flower-market-fern",
+          "name": "悬吊蕨草"
+        },
+        {
+          "id": "flower-market-flower-blade",
+          "name": "花店图案灯箱"
+        },
+        {
+          "id": "flower-market-fish-blade",
+          "name": "金鱼图案灯箱"
+        },
+        {
+          "id": "flower-market-laundry",
+          "name": "窗台花丛和晾衣"
+        },
+        {
+          "id": "flower-market-warm-lamps",
+          "name": "雨棚下的暖灯"
+        },
+        {
+          "id": "flower-market-taxi",
+          "name": "红色银顶的士"
+        },
+        {
+          "id": "flower-market-office-worker",
+          "name": "提袋的上班族"
+        },
+        {
+          "id": "flower-market-reader",
+          "name": "路边读报人"
+        },
+        {
+          "id": "flower-market-newsstand",
+          "name": "报刊架"
+        },
+        {
+          "id": "flower-market-bus",
+          "name": "双层巴士"
+        },
+        {
+          "id": "flower-market-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "flower-market-snack-stall",
+          "name": "街角灯下的食档"
+        },
+        {
+          "id": "flower-market-snack-queue",
+          "name": "食档前的顾客"
+        },
+        {
+          "id": "flower-market-crossing",
+          "name": "过街伞群"
+        },
+        {
+          "id": "flower-market-signals",
+          "name": "行人灯"
+        },
+        {
+          "id": "flower-market-street-light",
+          "name": "悬臂路灯"
+        }
+      ],
+      "inputs": [
+        {
+          "input": "originals/C-flower-market-first.png",
+          "role": "本轮花墟全景",
+          "source": "exec-d008f352-1b77-4982-b769-a5b7b456d51a.png",
+          "width": 941,
+          "height": 1672,
+          "sha256": "8033cded86711243dc85076a55ce861d3eda86ceb834dd12d06100d54cb3bde8"
+        },
+        {
+          "input": "originals/C-crossing-light.png",
+          "role": "行人灯灯面",
+          "source": "exec-acfede7e-e7b4-41b6-9b94-a4e8a54a2356.png",
+          "region": {
+            "x": 330,
+            "y": 550,
+            "width": 16,
+            "height": 51
+          },
+          "width": 941,
+          "height": 1672,
+          "sha256": "c67eb5acce05ea11a8852ffdcf54accc85034c699a0701b274fd0e1278c4b386"
+        }
+      ],
+      "changedPixels": 816,
+      "changedPixelsOutsideRegion": 0,
+      "width": 941,
+      "height": 1672,
+      "sha256": "8048434f51033c0aa8836ca880d03a4f9ee40e40d00874c7277a4866d24ae373"
+    },
+    {
+      "letter": "D",
+      "title": "留了个位给你",
+      "place": "西九艺术公园",
+      "description": "毕业照倒数快结束了，刚按完快门的同学跑回草地，朋友笑着给她让出中间的位置。",
+      "original": "D-west-kowloon-graduation.png",
+      "source": "exec-eaf82c43-6813-4fd5-80d1-18449c77ed16.png",
+      "candidates": [
+        {
+          "id": "art-park-graduates",
+          "name": "跑进合照的三位毕业生"
+        },
+        {
+          "id": "art-park-self-timer",
+          "name": "手机和计时脚架"
+        },
+        {
+          "id": "art-park-basket",
+          "name": "菠萝包与奶茶野餐篮"
+        },
+        {
+          "id": "art-park-corgi",
+          "name": "趴在野餐垫上的柯基"
+        },
+        {
+          "id": "art-park-gifts",
+          "name": "礼品袋与小花束"
+        },
+        {
+          "id": "art-park-skateboard",
+          "name": "滑板"
+        },
+        {
+          "id": "art-park-sparrows",
+          "name": "草地上的麻雀"
+        },
+        {
+          "id": "art-park-picnic",
+          "name": "草坪野餐的朋友"
+        },
+        {
+          "id": "art-park-sketcher",
+          "name": "树下写生的人"
+        },
+        {
+          "id": "art-park-bubbles",
+          "name": "吹泡泡的小朋友"
+        },
+        {
+          "id": "art-park-family",
+          "name": "矮墙上陪孩子玩的家长"
+        },
+        {
+          "id": "art-park-jogger",
+          "name": "海边慢跑者"
+        },
+        {
+          "id": "art-park-cyclist",
+          "name": "骑行者和单车"
+        },
+        {
+          "id": "art-park-ice-cream",
+          "name": "雪糕摊与等雪糕的孩子"
+        },
+        {
+          "id": "art-park-visitors",
+          "name": "海边看景的游人"
+        },
+        {
+          "id": "art-park-sculpture",
+          "name": "环形雕塑"
+        },
+        {
+          "id": "art-park-lamp",
+          "name": "草地路灯"
+        },
+        {
+          "id": "art-park-flame-tree",
+          "name": "凤凰花枝"
+        },
+        {
+          "id": "art-park-kite",
+          "name": "云下的风筝"
+        },
+        {
+          "id": "art-park-ferry",
+          "name": "天星小轮"
+        },
+        {
+          "id": "art-park-liner",
+          "name": "白色邮轮"
+        },
+        {
+          "id": "art-park-wheel",
+          "name": "中环摩天轮"
+        },
+        {
+          "id": "art-park-bank-of-china",
+          "name": "中银大厦"
+        },
+        {
+          "id": "art-park-two-ifc",
+          "name": "国金二期"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "2c02957ad7959474f38fa45babfa94c860d12c920c1afd9541204b319335d674"
+    },
+    {
+      "letter": "E",
+      "title": "楼上开饭喇",
+      "place": "九龙天台",
+      "description": "暮色里，爸爸用布垫捧来一锅热饭，小女儿把空凳拉近圆桌，给他留了一个位置。",
+      "original": "E-kowloon-rooftop-dinner.png",
+      "source": "exec-f1305676-6dc9-437b-b7c5-328c3f1a010b.png",
+      "candidates": [
+        {
+          "id": "rooftop-family-supper",
+          "name": "一家人的晚饭、煲仔饭和圆桌凳椅"
+        },
+        {
+          "id": "rooftop-cat",
+          "name": "桌下三花猫"
+        },
+        {
+          "id": "rooftop-flask",
+          "name": "红色保温瓶"
+        },
+        {
+          "id": "rooftop-drawing",
+          "name": "格布小桌上的蜡笔画和铅笔"
+        },
+        {
+          "id": "rooftop-pink-flowers",
+          "name": "桌边两盆花"
+        },
+        {
+          "id": "rooftop-fan",
+          "name": "落地风扇"
+        },
+        {
+          "id": "rooftop-kumquat",
+          "name": "金桔树"
+        },
+        {
+          "id": "rooftop-laundry",
+          "name": "晾衣绳和衣物"
+        },
+        {
+          "id": "rooftop-window",
+          "name": "暖灯窗台和盆栽"
+        },
+        {
+          "id": "rooftop-awning",
+          "name": "屋檐条纹遮篷"
+        },
+        {
+          "id": "rooftop-lights",
+          "name": "天台灯串"
+        },
+        {
+          "id": "rooftop-aerial",
+          "name": "屋顶电视天线"
+        },
+        {
+          "id": "rooftop-tanks",
+          "name": "不锈钢水箱"
+        },
+        {
+          "id": "rooftop-gardener",
+          "name": "邻居浇花的小阳台"
+        },
+        {
+          "id": "rooftop-board-game",
+          "name": "灯下下棋的街坊"
+        },
+        {
+          "id": "rooftop-compressor",
+          "name": "外墙空调机"
+        },
+        {
+          "id": "rooftop-herbs",
+          "name": "矮墙上的菜盆"
+        },
+        {
+          "id": "rooftop-bougainvillea",
+          "name": "右侧簕杜鹃和浇水壶"
+        },
+        {
+          "id": "rooftop-ball-court",
+          "name": "灯下球场与球员"
+        },
+        {
+          "id": "rooftop-bakery",
+          "name": "街边面包店橱窗"
+        },
+        {
+          "id": "rooftop-bus",
+          "name": "黄色双层巴士"
+        },
+        {
+          "id": "rooftop-minibus",
+          "name": "绿顶小巴"
+        },
+        {
+          "id": "rooftop-taxi",
+          "name": "红的士"
+        },
+        {
+          "id": "rooftop-shoppers",
+          "name": "沿街晚归的人群"
+        },
+        {
+          "id": "rooftop-birds",
+          "name": "晚霞里的两只飞鸟"
+        }
+      ],
+      "width": 941,
+      "height": 1672,
+      "sha256": "de6f27ee34fbf1d4532c5665af9fae7326712152b826f63412e847a53249e776"
+    }
+  ],
+  "confirmedMaster": "../round-06/A-star-ferry-breeze-refined.png"
+}

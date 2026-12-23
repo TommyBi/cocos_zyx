@@ -1,0 +1,47 @@
+{
+  "park": {
+    "file": "park.png",
+    "x": 22,
+    "y": 90
+  },
+  "monuments": {
+    "file": "monuments.png",
+    "x": 7,
+    "y": 183
+  },
+  "street": {
+    "file": "street.png",
+    "x": 241,
+    "y": 668
+  },
+  "shop": {
+    "file": "shop.png",
+    "x": 0,
+    "y": 1007
+  },
+  "guest": {
+    "file": "guest.png",
+    "x": 279,
+    "y": 1181
+  },
+  "props": {
+    "file": "props.png",
+    "x": 0,
+    "y": 1415
+  },
+  "sky": {
+    "file": "sky.png",
+    "x": 645,
+    "y": 70
+  },
+  "museum": {
+    "file": "museum.png",
+    "x": 605,
+    "y": 290
+  },
+  "quay": {
+    "file": "quay.png",
+    "x": 692,
+    "y": 145
+  }
+}

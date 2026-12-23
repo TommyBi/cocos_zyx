@@ -1,0 +1,94 @@
+{
+  "masterSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "differingPixels": 0,
+  "checks": [
+    {
+      "id": "star-ferry-crossing-ferry",
+      "visiblePixels": 38459
+    },
+    {
+      "id": "star-ferry-deck-lamp",
+      "visiblePixels": 10814
+    },
+    {
+      "id": "star-ferry-pineapple-bun",
+      "visiblePixels": 27815
+    },
+    {
+      "id": "star-ferry-bank-of-china",
+      "visiblePixels": 18204
+    },
+    {
+      "id": "star-ferry-cabin-pair",
+      "visiblePixels": 5624
+    },
+    {
+      "id": "star-ferry-tug",
+      "visiblePixels": 4457
+    },
+    {
+      "id": "star-ferry-life-ring",
+      "visiblePixels": 35991
+    },
+    {
+      "id": "star-ferry-wheel",
+      "visiblePixels": 5282
+    },
+    {
+      "id": "star-ferry-hinged-window",
+      "visiblePixels": 10030
+    },
+    {
+      "id": "star-ferry-piers",
+      "visiblePixels": 11803
+    },
+    {
+      "id": "star-ferry-reader",
+      "visiblePixels": 25601
+    },
+    {
+      "id": "star-ferry-shore-bus",
+      "visiblePixels": 3403
+    },
+    {
+      "id": "star-ferry-two-ifc",
+      "visiblePixels": 14973
+    },
+    {
+      "id": "star-ferry-crew",
+      "visiblePixels": 49554
+    },
+    {
+      "id": "star-ferry-launch",
+      "visiblePixels": 973
+    },
+    {
+      "id": "star-ferry-hsbc",
+      "visiblePixels": 14826
+    },
+    {
+      "id": "star-ferry-commuter",
+      "visiblePixels": 33095
+    },
+    {
+      "id": "star-ferry-kites",
+      "visiblePixels": 770
+    },
+    {
+      "id": "star-ferry-convention-centre",
+      "visiblePixels": 17844
+    },
+    {
+      "id": "star-ferry-liner",
+      "visiblePixels": 2285
+    },
+    {
+      "id": "star-ferry-bell",
+      "visiblePixels": 12093
+    },
+    {
+      "id": "star-ferry-photographer",
+      "visiblePixels": 358099
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "masterSha256": "57b4b9b95cbf18261ee49284866b6d6340d90b759cc8ae84a864310a44f8c85e",
+  "points": 53,
+  "fixed": 9,
+  "groups": 22,
+  "uniqueOwnership": true,
+  "stories": 3,
+  "video": 7,
+  "paid": 15,
+  "cost": 90,
+  "entry": 50,
+  "total": 140,
+  "redistributed": 14,
+  "defaultThreeMarkerMinDistance320": "57.74",
+  "validation": "内存调用项目 prepareCities 核算草案，连续三组按 320 像素等比缩放检查中心距。未模拟游戏触区。"
+}
