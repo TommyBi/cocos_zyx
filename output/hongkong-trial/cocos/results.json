@@ -1,0 +1,1388 @@
+{
+  "cityId": "hongkong",
+  "origin": "http://127.0.0.1:7673",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 3,
+      "largeErrorRatio": 0.000003444664902998236,
+      "meanToneError": 1.8021835409332754,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 4,
+      "largeErrorRatio": 0.000006841817186644773,
+      "meanToneError": 1.8037101618098608,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "0-941x1672@1-actual.png",
+      "expected": "0-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 6,
+      "largeErrorRatio": 0.000004731353734930639,
+      "meanToneError": 1.8080604020413509,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 18,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "18-390x844@2-actual.png",
+      "expected": "18-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.4627054811520979,
+      "edgePixels": 40273,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 2875,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 1159,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 3018,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 3565,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 7714,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 698,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 1792,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 1791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 952,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 689,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 2325,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 2288,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 3519,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 3229,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 1226,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 1614,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 2171,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-wheel": {
+          "samples": 1104,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 18,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "18-320x568@2-actual.png",
+      "expected": "18-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000008552271483305966,
+      "meanToneError": 1.476248611111591,
+      "edgePixels": 29666,
+      "darkEdgePixels": 1,
+      "brightEdgePixels": 1,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 2093,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 872,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 2251,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 2679,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 5513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 1336,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 1340,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 732,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 525,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 1709,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 1730,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 2586,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 2425,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 942,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 1189,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 1573,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "star-ferry-wheel": {
+          "samples": 813,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 18,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "18-941x1672@1-actual.png",
+      "expected": "18-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000003942794779108865,
+      "meanToneError": 1.462511385216513,
+      "edgePixels": 54204,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 3879,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 1505,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 3973,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 4826,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 10671,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 933,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 2360,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 2376,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 1263,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 954,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 3142,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 3007,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 4847,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 4280,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 1584,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 2057,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 2811,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-wheel": {
+          "samples": 1442,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-bell",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-convention-centre",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-liner",
+        "star-ferry-photographer",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "22-390x844@2-actual.png",
+      "expected": "22-390x844@2-reference.png",
+      "total": 870912,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.0453629689345052,
+      "edgePixels": 58162,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 2875,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-bell": {
+          "samples": 1735,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 1159,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 3018,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-convention-centre": {
+          "samples": 2115,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 3565,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 7714,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 698,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 1792,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 1791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 952,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 689,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 2325,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-liner": {
+          "samples": 1123,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-photographer": {
+          "samples": 14063,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 2288,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 3519,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 3229,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 1226,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 1614,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 2171,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-wheel": {
+          "samples": 1104,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-bell",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-convention-centre",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-liner",
+        "star-ferry-photographer",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "22-320x568@2-actual.png",
+      "expected": "22-320x568@2-reference.png",
+      "total": 584640,
+      "largeErrors": 4,
+      "largeErrorRatio": 0.000006841817186644773,
+      "meanToneError": 1.0437020097838055,
+      "edgePixels": 42697,
+      "darkEdgePixels": 1,
+      "brightEdgePixels": 1,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 2093,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-bell": {
+          "samples": 1307,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 872,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 2251,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-convention-centre": {
+          "samples": 1580,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 2679,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 5513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 513,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 1336,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 1340,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 732,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 525,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 1709,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-liner": {
+          "samples": 846,
+          "darkSamples": 1,
+          "brightSamples": 0
+        },
+        "star-ferry-photographer": {
+          "samples": 10244,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 1730,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 2586,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 2425,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 942,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 1189,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 1573,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "star-ferry-wheel": {
+          "samples": 813,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -5.646000000000004,
+        -10.032000000000009
+      ],
+      "bottomRight": [
+        946.6459999999998,
+        1682.032
+      ],
+      "isWebGl": true,
+      "ids": [
+        "star-ferry-bank-of-china",
+        "star-ferry-bell",
+        "star-ferry-cabin-pair",
+        "star-ferry-commuter",
+        "star-ferry-convention-centre",
+        "star-ferry-crew",
+        "star-ferry-crossing-ferry",
+        "star-ferry-deck-lamp",
+        "star-ferry-hinged-window",
+        "star-ferry-hsbc",
+        "star-ferry-kites",
+        "star-ferry-launch",
+        "star-ferry-life-ring",
+        "star-ferry-liner",
+        "star-ferry-photographer",
+        "star-ferry-piers",
+        "star-ferry-pineapple-bun",
+        "star-ferry-reader",
+        "star-ferry-shore-bus",
+        "star-ferry-tug",
+        "star-ferry-two-ifc",
+        "star-ferry-wheel"
+      ],
+      "width": 941,
+      "height": 1672,
+      "viewport": {
+        "width": 941,
+        "height": 1672,
+        "dpr": 1
+      },
+      "actual": "22-941x1672@1-actual.png",
+      "expected": "22-941x1672@1-reference.png",
+      "total": 1268136,
+      "largeErrors": 4,
+      "largeErrorRatio": 0.0000031542358232870923,
+      "meanToneError": 1.0060203605941538,
+      "edgePixels": 78450,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {
+        "star-ferry-bank-of-china": {
+          "samples": 3879,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-bell": {
+          "samples": 2311,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-cabin-pair": {
+          "samples": 1505,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-commuter": {
+          "samples": 3973,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-convention-centre": {
+          "samples": 2888,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crew": {
+          "samples": 4826,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-crossing-ferry": {
+          "samples": 10671,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-deck-lamp": {
+          "samples": 933,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hinged-window": {
+          "samples": 2360,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-hsbc": {
+          "samples": 2376,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-kites": {
+          "samples": 1263,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-launch": {
+          "samples": 954,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-life-ring": {
+          "samples": 3142,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-liner": {
+          "samples": 1488,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-photographer": {
+          "samples": 19005,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-piers": {
+          "samples": 3007,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-pineapple-bun": {
+          "samples": 4847,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-reader": {
+          "samples": 4280,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-shore-bus": {
+          "samples": 1584,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-tug": {
+          "samples": 2057,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-two-ifc": {
+          "samples": 2811,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "star-ferry-wheel": {
+          "samples": 1442,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94427190999916,
+          "y": 5.663118960624632,
+          "opacity": 239.62335554781293
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.9019214232200774,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000007045826052646412
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.9624645576972235,
+          "darkPixels": 1,
+          "brightPixels": 3,
+          "largeErrorRatio": 0.000028183304210585648
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.9221139501816763,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000007045826052646412
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.9479753377271406,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.916130857417175,
+          "darkPixels": 0,
+          "brightPixels": 28,
+          "largeErrorRatio": 0.0002940188172043011
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.9770235194923966,
+          "darkPixels": 0,
+          "brightPixels": 30,
+          "largeErrorRatio": 0.00031502016129032257
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.9429473898063622,
+          "darkPixels": 1,
+          "brightPixels": 65,
+          "largeErrorRatio": 0.0006930443548387097
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.9893257604780125,
+          "darkPixels": 1,
+          "brightPixels": 124,
+          "largeErrorRatio": 0.001312584005376344
+        }
+      ],
+      "opacityErrors": 146,
+      "opacityErrorRatio": 0.0015330981182795698
+    },
+    {
+      "count": 22,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.138387346139265,
+          "y": 5.748044463935928,
+          "opacity": 239.52023172236352
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-22-390x844@2-start-actual.png",
+          "expected": "home-22-390x844@2-start-reference.png",
+          "meanToneError": 0.6132623502889049,
+          "darkPixels": 11,
+          "brightPixels": 28,
+          "largeErrorRatio": 0.00027478721605321007
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-22-390x844@2-start-opaque-actual.png",
+          "expected": "home-22-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.6547738560614489,
+          "darkPixels": 12,
+          "brightPixels": 40,
+          "largeErrorRatio": 0.00036638295473761346
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-22-390x844@2-middle-actual.png",
+          "expected": "home-22-390x844@2-middle-reference.png",
+          "meanToneError": 0.6485637636834358,
+          "darkPixels": 2,
+          "brightPixels": 26,
+          "largeErrorRatio": 0.00019728312947409955
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-22-390x844@2-end-actual.png",
+          "expected": "home-22-390x844@2-end-reference.png",
+          "meanToneError": 0.6816275635944498,
+          "darkPixels": 12,
+          "brightPixels": 23,
+          "largeErrorRatio": 0.00024660391184262443
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 22,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94427190999916,
+          "y": 5.663118960624632,
+          "opacity": 239.62335554781293
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-22-320x568@2-start-actual.png",
+          "expected": "home-22-320x568@2-start-reference.png",
+          "meanToneError": 0.689118781879794,
+          "darkPixels": 10,
+          "brightPixels": 51,
+          "largeErrorRatio": 0.0006405409946236559
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-22-320x568@2-start-opaque-actual.png",
+          "expected": "home-22-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.7353717430769344,
+          "darkPixels": 10,
+          "brightPixels": 64,
+          "largeErrorRatio": 0.0007770497311827957
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-22-320x568@2-middle-actual.png",
+          "expected": "home-22-320x568@2-middle-reference.png",
+          "meanToneError": 0.7129183137270056,
+          "darkPixels": 1,
+          "brightPixels": 82,
+          "largeErrorRatio": 0.0008715557795698925
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-22-320x568@2-end-actual.png",
+          "expected": "home-22-320x568@2-end-reference.png",
+          "meanToneError": 0.7579396931789224,
+          "darkPixels": 4,
+          "brightPixels": 155,
+          "largeErrorRatio": 0.0016696068548387097
+        }
+      ],
+      "opacityErrors": 135,
+      "opacityErrorRatio": 0.0014175907258064517
+    }
+  ],
+  "failures": []
+}

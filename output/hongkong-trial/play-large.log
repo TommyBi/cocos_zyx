@@ -1,0 +1,65 @@
+点亮 star-ferry-pineapple-bun
+点亮 star-ferry-deck-lamp
+点亮 star-ferry-crossing-ferry
+点亮 star-ferry-bank-of-china
+点亮 star-ferry-cabin-pair
+点亮 star-ferry-tug
+点亮 star-ferry-life-ring
+点亮 star-ferry-wheel
+点亮 star-ferry-hinged-window
+点亮 star-ferry-piers
+点亮 star-ferry-reader
+点亮 star-ferry-shore-bus
+点亮 star-ferry-two-ifc
+点亮 star-ferry-crew
+点亮 star-ferry-launch
+点亮 star-ferry-hsbc
+点亮 star-ferry-commuter
+点亮 star-ferry-kites
+点亮 star-ferry-convention-centre
+点亮 star-ferry-photographer
+点亮 star-ferry-bell
+点亮 star-ferry-liner
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "order": [
+    "star-ferry-pineapple-bun",
+    "star-ferry-deck-lamp",
+    "star-ferry-crossing-ferry",
+    "star-ferry-bank-of-china",
+    "star-ferry-cabin-pair",
+    "star-ferry-tug",
+    "star-ferry-life-ring",
+    "star-ferry-wheel",
+    "star-ferry-hinged-window",
+    "star-ferry-piers",
+    "star-ferry-reader",
+    "star-ferry-shore-bus",
+    "star-ferry-two-ifc",
+    "star-ferry-crew",
+    "star-ferry-launch",
+    "star-ferry-hsbc",
+    "star-ferry-commuter",
+    "star-ferry-kites",
+    "star-ferry-convention-centre",
+    "star-ferry-photographer",
+    "star-ferry-bell",
+    "star-ferry-liner"
+  ],
+  "firstWindow": [
+    "star-ferry-crossing-ferry",
+    "star-ferry-deck-lamp",
+    "star-ferry-pineapple-bun"
+  ],
+  "shareCard": true,
+  "city": "hongkong",
+  "paid": 140,
+  "stars": 22,
+  "simulatedVideos": 7,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

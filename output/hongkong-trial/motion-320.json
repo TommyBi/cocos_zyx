@@ -1,0 +1,22 @@
+[
+  {
+    "target": "footprintsExploreHud",
+    "opacity": 77.05781249999987,
+    "scale": 0.803948081364642
+  },
+  {
+    "target": "footprintElement-star-ferry-crossing-ferry",
+    "opacity": 90.65627992649343,
+    "scale": 0.807421052631579
+  },
+  {
+    "target": "footprintElement-star-ferry-pineapple-bun",
+    "opacity": 73.17035371893411,
+    "scale": 0.807421052631579
+  },
+  {
+    "target": "footprintElement-star-ferry-crew",
+    "opacity": 73.06376094558897,
+    "scale": 0.807421052631579
+  }
+]

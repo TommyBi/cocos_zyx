@@ -1,0 +1,19 @@
+{
+  full: false,
+  level: 3,
+  busy: false,
+  moving: 0,
+  won: false,
+  selecting: false,
+  count: 0,
+  boxes: [ 4, 6, -2, -2 ],
+  holes: [ -1, -1, -1, -1, -1 ],
+  remaining: [ 3, 3, 3, 3, 3, 3 ]
+}
+cancel OK 17
+retry OK 17
+revived 17 18 12 17 [ -1, -1, -1, -1, -1 ]
+revived 45 47 40 45 [ -1, -1, -1, -1, -1 ]
+revived 69 72 64 69 [ -1, -1, -1, -1, -1 ]
+revived 101 105 96 101 [ -1, -1, -1, -1, -1 ]
+passed { level: 3, beans: 7, version: 127, picks: 123 } ads 4

@@ -1,0 +1,158 @@
+{
+  "B1-1": {
+    "seconds": 0.26,
+    "peak_dbfs": -8.57
+  },
+  "B1-2": {
+    "seconds": 0.26,
+    "peak_dbfs": -7.0
+  },
+  "B1-3": {
+    "seconds": 0.26,
+    "peak_dbfs": -7.0
+  },
+  "B1": {
+    "seconds": 0.4,
+    "peak_dbfs": -6.74
+  },
+  "B2-1": {
+    "seconds": 0.26,
+    "peak_dbfs": -10.95
+  },
+  "B2-2": {
+    "seconds": 0.26,
+    "peak_dbfs": -10.81
+  },
+  "B2-3": {
+    "seconds": 0.26,
+    "peak_dbfs": -9.98
+  },
+  "B2": {
+    "seconds": 0.4,
+    "peak_dbfs": -9.44
+  },
+  "B3-1": {
+    "seconds": 0.26,
+    "peak_dbfs": -7.15
+  },
+  "B3-2": {
+    "seconds": 0.26,
+    "peak_dbfs": -7.87
+  },
+  "B3-3": {
+    "seconds": 0.26,
+    "peak_dbfs": -7.0
+  },
+  "B3": {
+    "seconds": 0.4,
+    "peak_dbfs": -6.87
+  },
+  "D1": {
+    "seconds": 0.89,
+    "peak_dbfs": -7.23
+  },
+  "D2": {
+    "seconds": 0.89,
+    "peak_dbfs": -6.94
+  },
+  "D3": {
+    "seconds": 0.89,
+    "peak_dbfs": -6.01
+  },
+  "H1": {
+    "seconds": 0.68,
+    "peak_dbfs": -4.0
+  },
+  "H2": {
+    "seconds": 0.68,
+    "peak_dbfs": -4.0
+  },
+  "H3": {
+    "seconds": 0.68,
+    "peak_dbfs": -4.81
+  },
+  "M1": {
+    "seconds": 77.837846,
+    "peak_dbfs": -6.33,
+    "lufs": -20.3,
+    "frames": 3432649,
+    "join_peak": 0.002065
+  },
+  "M2": {
+    "seconds": 68.571429,
+    "peak_dbfs": -6.94,
+    "lufs": -20.2,
+    "frames": 3024000,
+    "join_peak": 0.003854
+  },
+  "M3": {
+    "seconds": 77.419365,
+    "peak_dbfs": -6.67,
+    "lufs": -20.3,
+    "frames": 3414194,
+    "join_peak": 0.000519
+  },
+  "M4": {
+    "seconds": 66.976735,
+    "peak_dbfs": -6.42,
+    "lufs": -20.2,
+    "frames": 2953674,
+    "join_peak": 0.000814
+  },
+  "P1": {
+    "seconds": 0.115011,
+    "peak_dbfs": -7.0
+  },
+  "P2": {
+    "seconds": 0.15,
+    "peak_dbfs": -8.87
+  },
+  "P3": {
+    "seconds": 0.128005,
+    "peak_dbfs": -7.66
+  },
+  "S1-5": {
+    "seconds": 0.804989,
+    "peak_dbfs": -5.78
+  },
+  "S1-6": {
+    "seconds": 0.891995,
+    "peak_dbfs": -5.81
+  },
+  "S1-7": {
+    "seconds": 0.979002,
+    "peak_dbfs": -5.68
+  },
+  "S2-5": {
+    "seconds": 0.804989,
+    "peak_dbfs": -5.0
+  },
+  "S2-6": {
+    "seconds": 0.891995,
+    "peak_dbfs": -5.2
+  },
+  "S2-7": {
+    "seconds": 0.979002,
+    "peak_dbfs": -5.0
+  },
+  "S3-5": {
+    "seconds": 0.804989,
+    "peak_dbfs": -5.0
+  },
+  "S3-6": {
+    "seconds": 0.891995,
+    "peak_dbfs": -5.0
+  },
+  "S3-7": {
+    "seconds": 0.979002,
+    "peak_dbfs": -5.0
+  },
+  "loss": {
+    "seconds": 2.272653,
+    "peak_dbfs": -2.87
+  },
+  "win": {
+    "seconds": 2.821043,
+    "peak_dbfs": -6.99
+  }
+}

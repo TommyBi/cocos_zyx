@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>香港 · 海风吹过相纸</title>
+  <style>
+    * { box-sizing: border-box }
+    html, body { height: 100%; margin: 0 }
+    body { display: grid; place-items: center; background: #e5e9e1 }
+    iframe { display: block; border: 0; width: 100%; height: 100%; background: #f7efdf }
+    @media (min-width: 600px) and (min-aspect-ratio: 3/4) {
+      iframe { width: min(430px, 51dvh); height: min(100dvh, 932px); box-shadow: 0 0 38px #293f3330 }
+    }
+  </style>
+</head>
+<body>
+  <iframe title="香港足迹试玩" allow="autoplay; fullscreen"></iframe>
+  <script>
+    const mode = new URLSearchParams(location.search);
+    const entry = new URL('/footprints-v4.html?city=hongkong', location.origin);
+    if (mode.get('completion') === '1') entry.searchParams.set('completion', '1');
+    document.querySelector('iframe').src = entry.href;
+  </script>
+</body>
+</html>

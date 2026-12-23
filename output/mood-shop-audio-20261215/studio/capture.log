@@ -1,0 +1,27 @@
+film 37 [ [ 'hole', 7 ] ]
+pins [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ] {
+  full: false,
+  level: 1,
+  busy: false,
+  moving: 0,
+  won: false,
+  selecting: false,
+  count: 0,
+  boxes: [ 0, 1, -2, -2 ],
+  holes: [ -1, -1, -1, -1, -1, -1 ],
+  remaining: [ 3, 3, 3 ]
+}
+film 33 [ [ 'pick', 7 ] ]
+film 33 [ [ 'pick', 7 ] ]
+film 33 [ [ 'pick', 7 ] ]
+held 3
+film 43 [
+  [ 'sweep', 7 ],
+  [ 'basket', 25 ],
+  [ 'basket', 28 ],
+  [ 'basket', 30 ]
+]
+film 60 [ [ 'melt', 7 ], [ 'basket', 46 ], [ 'basket', 48 ], [ 'basket', 50 ] ]
+film 33 [ [ 'pick', 7 ] ]
+film 33 [ [ 'pick', 7 ] ]
+film 50 [ [ 'pick', 7 ], [ 'basket', 36 ], [ 'basket', 38 ], [ 'basket', 40 ] ]
