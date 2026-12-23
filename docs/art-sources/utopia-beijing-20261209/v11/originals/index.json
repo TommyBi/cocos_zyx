@@ -1,0 +1,47 @@
+{
+  "cityId": "beijing",
+  "stage": "skyline-study",
+  "version": "v11",
+  "source": "../../v10/hutong-to-guomao.png",
+  "sourceSha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074",
+  "generator": "OpenAI ImageGen",
+  "assets": [
+    {
+      "file": "beijing-observation-towers.png",
+      "sha256": "06990852c8082e3ca3722ea377fa15698a1a9b6b1963c1b1961afc535b71ecb8",
+      "ids": [
+        "west-office",
+        "east-tower"
+      ],
+      "prompt": "left",
+      "sourceXYWH": [
+        250,
+        228,
+        596,
+        512
+      ],
+      "size": [
+        1354,
+        1162
+      ]
+    },
+    {
+      "file": "guomao-bronze-towers.png",
+      "sha256": "dfa9e49eeea2013f8a6ab1455598129dddc7b116f7a61fdc9d5987918dcf5720",
+      "ids": [
+        "east-glass"
+      ],
+      "prompt": "right",
+      "sourceXYWH": [
+        984,
+        358,
+        884,
+        560
+      ],
+      "size": [
+        1576,
+        998
+      ]
+    }
+  ]
+}

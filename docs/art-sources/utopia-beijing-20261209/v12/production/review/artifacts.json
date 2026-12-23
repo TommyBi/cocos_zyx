@@ -1,0 +1,14 @@
+{
+  "layers": [
+    "east-glass",
+    "west-office",
+    "china-zun",
+    "east-tower"
+  ],
+  "unchanged": 26,
+  "samePricing": true,
+  "sameOrder": true,
+  "renderAssets": 50,
+  "bytes": 12778823,
+  "revision": "7201a9ce661ba96845c190ac98a0fe73e0449ec4b05abfc8aac2b55179457338"
+}

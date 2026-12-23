@@ -1,0 +1,101 @@
+[
+  {
+    "id": "city-composition",
+    "file": "city-composition.png",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "b1f46e834592f88cb702adf8f03bfffd0e03dc588e3d2c2fe2ac2d6776fab46e"
+  },
+  {
+    "id": "park-and-city",
+    "file": "park-and-city.png",
+    "pixels": [
+      1783,
+      882
+    ],
+    "sha256": "4109696e535d537a2a0e58eb38883bd3e5677b87a755aeb2d0283d81cd7e3dca",
+    "boxOnBase": [
+      0,
+      0,
+      941,
+      465
+    ]
+  },
+  {
+    "id": "train-and-road",
+    "file": "train-and-road.png",
+    "pixels": [
+      1492,
+      1054
+    ],
+    "sha256": "5d3e94e84dac5774e6137fc6bc0263109c605f842d1002b0d7ce2c9164ff3316",
+    "boxOnBase": [
+      277,
+      443,
+      941,
+      912
+    ]
+  },
+  {
+    "id": "people-at-gate",
+    "file": "people-at-gate.png",
+    "pixels": [
+      1385,
+      1136
+    ],
+    "sha256": "c27aac008c7b6ef07280a9963008f578b25d380cd71b40294cfbcfb5e1d15482",
+    "boxOnBase": [
+      0,
+      1103,
+      693,
+      1672
+    ]
+  },
+  {
+    "id": "hutong-breakfast",
+    "file": "hutong-breakfast.png",
+    "pixels": [
+      1103,
+      1426
+    ],
+    "sha256": "4f64f2591653b02cb65ab5f528c417396bc68b2abedd96591667526cb1e671ed",
+    "boxOnBase": [
+      0,
+      523,
+      507,
+      1178
+    ]
+  },
+  {
+    "id": "hutong-rickshaw",
+    "file": "hutong-rickshaw.png",
+    "pixels": [
+      1109,
+      1418
+    ],
+    "sha256": "9fc68c020bca1ffa4ef166b189841b6545e399e6ee6a7ab59d5daabaa74daf8f",
+    "boxOnBase": [
+      560,
+      908,
+      941,
+      1395
+    ]
+  },
+  {
+    "id": "canal-promenade",
+    "file": "canal-promenade.png",
+    "pixels": [
+      1440,
+      1092
+    ],
+    "sha256": "eb510f903e2175711455790cf9be0d19c4ecf56357975b7bb1407f6da7c81b83",
+    "boxOnBase": [
+      390,
+      800,
+      941,
+      1218
+    ]
+  }
+]

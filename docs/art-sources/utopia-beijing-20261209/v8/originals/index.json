@@ -1,0 +1,56 @@
+[
+  {
+    "id": "city-composition",
+    "file": "city-composition.png",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "9d03bbc47c124cdf3fa4e9dcf0b0d8239d99acf89b9b2fb6c8e9f624d88b8662"
+  },
+  {
+    "id": "hutong-rickshaw",
+    "file": "hutong-rickshaw.png",
+    "pixels": [
+      1153,
+      1364
+    ],
+    "sha256": "2aee84b6763dc70fac4564b4dd91b16714902702c4286a15517a4f13dc287ad2"
+  },
+  {
+    "id": "park-and-city",
+    "file": "park-and-city.png",
+    "pixels": [
+      1774,
+      886
+    ],
+    "sha256": "fce91a67bd862062e849f730b8477da6b39a13b2b9061e98b3301e88a507f64c"
+  },
+  {
+    "id": "train-and-road",
+    "file": "train-and-road.png",
+    "pixels": [
+      1489,
+      1056
+    ],
+    "sha256": "495f2eb10b56a30d4772bac603fd7ff841a90d1a7bcbabbce80475a65a747553"
+  },
+  {
+    "id": "people-at-gate",
+    "file": "people-at-gate.png",
+    "pixels": [
+      1368,
+      1150
+    ],
+    "sha256": "2e2a1072a0546157a7867e31db039df62be7e17d2a49a2bab956effe2b0eef4b"
+  },
+  {
+    "id": "hutong-breakfast",
+    "file": "hutong-breakfast.png",
+    "pixels": [
+      1151,
+      1367
+    ],
+    "sha256": "8b51f3ed320c76a1f6ed58df50a23cc8c67741e6c578508d8e537ac80e63329c"
+  }
+]

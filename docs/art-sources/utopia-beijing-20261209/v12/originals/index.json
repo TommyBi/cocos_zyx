@@ -1,0 +1,51 @@
+{
+  "cityId": "beijing",
+  "version": "v12",
+  "stage": "skyline-study",
+  "generator": "OpenAI ImageGen",
+  "source": "../../v11/hutong-to-guomao.png",
+  "sourceSha256": "84bc91fe5bc5b4aed979db134fb72be8cceca2b2fa682a2c09370c04eafbde5a",
+  "fullImageSha256": "a9751b96901ad6e15c1bc319cf91782ab51bbda310096182e3efe96bc72dbb93",
+  "assets": [
+    {
+      "file": "olympic-green.png",
+      "prompt": "stadiums",
+      "sourceXYWH": [
+        374,
+        496,
+        390,
+        284
+      ],
+      "size": [
+        1470,
+        1070
+      ],
+      "ids": [
+        "west-office",
+        "east-tower"
+      ],
+      "research": "https://s.visitbeijing.com.cn/index.php/line/990",
+      "sha256": "643088b98bf4fe6361196212e0d4ce756f7c7d08a8bd2127c0b05a906ef07ce8"
+    },
+    {
+      "file": "china-world.png",
+      "prompt": "guomao",
+      "sourceXYWH": [
+        972,
+        164,
+        910,
+        730
+      ],
+      "size": [
+        1401,
+        1123
+      ],
+      "ids": [
+        "east-glass"
+      ],
+      "research": "https://www.cwtc.com/gmxzl.html",
+      "architecturePhoto": "https://www.cwtc.com/Uploads/Picture/2025/08/25/s68ac2c5cb5c35.jpg",
+      "sha256": "22b3feb334a8da4ebd1e49e0b3fe43230cbbf83a22fd22302d93a31f3357b13e"
+    }
+  ]
+}

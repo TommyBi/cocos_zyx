@@ -1,0 +1,56 @@
+[
+  {
+    "id": "city-composition",
+    "file": "city-composition.png",
+    "pixels": [
+      941,
+      1672
+    ],
+    "sha256": "a78936a32087816cf69984145fd204952a0a0ec7bd44da0d588af67ef1a00b57"
+  },
+  {
+    "id": "park-and-city",
+    "file": "park-and-city.png",
+    "pixels": [
+      1718,
+      915
+    ],
+    "sha256": "2b6f9253844b9eb38d832644b43bb93cc60088d65ae59c68631745a79f09016e"
+  },
+  {
+    "id": "train-and-road",
+    "file": "train-and-road.png",
+    "pixels": [
+      1695,
+      928
+    ],
+    "sha256": "1fc66915d539fab975a3d6b5b5b1cb55204a93d354568a2053f70e7c2f7f84d0"
+  },
+  {
+    "id": "people-at-gate",
+    "file": "people-at-gate.png",
+    "pixels": [
+      1363,
+      1154
+    ],
+    "sha256": "ecb2bcadeb651d186a720b1eadd4a6e7c2f8cf6366d0bc629575f7e3a88db33d"
+  },
+  {
+    "id": "hutong-rickshaw",
+    "file": "hutong-rickshaw.png",
+    "pixels": [
+      1154,
+      1363
+    ],
+    "sha256": "8766dda9cf4b8912cf65c8340567139e99faeb914440fb6e14147bb09f0c9a27"
+  },
+  {
+    "id": "qiniandian-terrace",
+    "file": "qiniandian-terrace.png",
+    "pixels": [
+      1774,
+      887
+    ],
+    "sha256": "a2cef889b82f768dc0140893d16da04440ed03e2d929e10ee889696ebb66a4b2"
+  }
+]

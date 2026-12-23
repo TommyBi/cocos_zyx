@@ -1,0 +1,31 @@
+{
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "priorHash": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074",
+  "areas": [
+    [
+      398,
+      352,
+      741,
+      708
+    ],
+    [
+      1105,
+      573,
+      1785,
+      899
+    ]
+  ],
+  "changedInside": [
+    73506,
+    55332
+  ],
+  "changedOutside": 0,
+  "diff": 0,
+  "groups": 30,
+  "video": 10,
+  "beans": 90,
+  "sha256": "84bc91fe5bc5b4aed979db134fb72be8cceca2b2fa682a2c09370c04eafbde5a"
+}

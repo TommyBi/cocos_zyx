@@ -1,0 +1,543 @@
+{
+  "title": "胡同望国贸",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "windowCrop": {
+    "x": 0,
+    "y": 226,
+    "width": 1882,
+    "height": 1206,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1882,
+      "height": 1672
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 1672,
+      "width": 1882,
+      "height": 1672
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "canal-ferry",
+      "label": "运河上的红白游船",
+      "order": 1,
+      "paintOrder": 84,
+      "marker": {
+        "x": 1612,
+        "y": 1632
+      },
+      "layer": {
+        "file": "canal-ferry.png",
+        "x": 1319,
+        "y": 1533,
+        "width": 480,
+        "height": 230
+      }
+    },
+    {
+      "id": "door-leaves",
+      "label": "风吹过朱门",
+      "order": 2,
+      "paintOrder": 91,
+      "marker": {
+        "x": 752,
+        "y": 2068
+      },
+      "layer": {
+        "file": "door-leaves.png",
+        "x": 397,
+        "y": 1933,
+        "width": 426,
+        "height": 354
+      }
+    },
+    {
+      "id": "east-glass",
+      "label": "国贸的咖色双塔",
+      "order": 3,
+      "paintOrder": 82,
+      "marker": {
+        "x": 1622,
+        "y": 679
+      },
+      "layer": {
+        "x": 1206,
+        "y": 593,
+        "width": 509,
+        "height": 199,
+        "file": "east-glass.png"
+      }
+    },
+    {
+      "id": "canal-photo",
+      "label": "一起拍张秋日照",
+      "order": 4,
+      "paintOrder": 98,
+      "marker": {
+        "x": 1108,
+        "y": 2050
+      },
+      "layer": {
+        "file": "canal-photo.png",
+        "x": 943,
+        "y": 1890,
+        "width": 283,
+        "height": 406
+      }
+    },
+    {
+      "id": "west-taxi",
+      "label": "桥头的两辆小车",
+      "order": 5,
+      "paintOrder": 81,
+      "marker": {
+        "x": 910,
+        "y": 1338
+      },
+      "layer": {
+        "file": "west-taxi.png",
+        "x": 777,
+        "y": 1275,
+        "width": 226,
+        "height": 108
+      }
+    },
+    {
+      "id": "temple-of-heaven",
+      "label": "银杏林里的祈年殿",
+      "order": 6,
+      "paintOrder": 78,
+      "marker": {
+        "x": 362,
+        "y": 736
+      },
+      "layer": {
+        "file": "temple-of-heaven.png",
+        "x": 181,
+        "y": 617,
+        "width": 350,
+        "height": 218
+      }
+    },
+    {
+      "id": "shop-open",
+      "label": "推开早点铺的窗",
+      "order": 7,
+      "paintOrder": 89,
+      "marker": {
+        "x": 212,
+        "y": 1920
+      },
+      "layer": {
+        "file": "shop-open.png",
+        "x": 0,
+        "y": 1675,
+        "width": 393,
+        "height": 684
+      }
+    },
+    {
+      "id": "autumn-clouds",
+      "label": "高楼间的薄云",
+      "order": 8,
+      "paintOrder": 76,
+      "marker": {
+        "x": 1038,
+        "y": 302
+      },
+      "layer": {
+        "file": "autumn-clouds.png",
+        "x": 641,
+        "y": 105,
+        "width": 1241,
+        "height": 286
+      }
+    },
+    {
+      "id": "city-bus",
+      "label": "蓝白公交车",
+      "order": 9,
+      "paintOrder": 83,
+      "marker": {
+        "x": 1686,
+        "y": 1300
+      },
+      "layer": {
+        "file": "city-bus.png",
+        "x": 1497,
+        "y": 1229,
+        "width": 385,
+        "height": 162
+      }
+    },
+    {
+      "id": "painted-gate",
+      "label": "垂花门上的彩画",
+      "order": 10,
+      "paintOrder": 87,
+      "marker": {
+        "x": 680,
+        "y": 1720
+      },
+      "layer": {
+        "file": "painted-gate.png",
+        "x": 517,
+        "y": 1577,
+        "width": 316,
+        "height": 354
+      }
+    },
+    {
+      "id": "red-scarf",
+      "label": "栏边的红围巾",
+      "order": 11,
+      "paintOrder": 94,
+      "marker": {
+        "x": 1236,
+        "y": 1878
+      },
+      "layer": {
+        "file": "red-scarf.png",
+        "x": 1179,
+        "y": 1819,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "id": "ginkgo-sky",
+      "label": "伸进蓝天的银杏",
+      "order": 12,
+      "paintOrder": 77,
+      "marker": {
+        "x": 312,
+        "y": 244
+      },
+      "layer": {
+        "file": "ginkgo-sky.png",
+        "x": 0,
+        "y": 0,
+        "width": 1177,
+        "height": 557
+      }
+    },
+    {
+      "id": "flowerpots",
+      "label": "门边的金黄秋菊",
+      "order": 13,
+      "paintOrder": 97,
+      "marker": {
+        "x": 882,
+        "y": 2230
+      },
+      "layer": {
+        "file": "flowerpots.png",
+        "x": 747,
+        "y": 2125,
+        "width": 242,
+        "height": 262
+      }
+    },
+    {
+      "id": "west-office",
+      "label": "中央广播电视塔",
+      "order": 14,
+      "paintOrder": 80,
+      "marker": {
+        "x": 486,
+        "y": 505
+      },
+      "layer": {
+        "x": 452,
+        "y": 352,
+        "width": 67,
+        "height": 292,
+        "file": "west-office.png"
+      }
+    },
+    {
+      "id": "subway",
+      "label": "高架上的地铁",
+      "order": 15,
+      "paintOrder": 82,
+      "marker": {
+        "x": 1318,
+        "y": 1018
+      },
+      "layer": {
+        "file": "subway.png",
+        "x": 773,
+        "y": 899,
+        "width": 1070,
+        "height": 274
+      }
+    },
+    {
+      "id": "promenade",
+      "label": "树下的街坊",
+      "order": 16,
+      "paintOrder": 93,
+      "marker": {
+        "x": 1026,
+        "y": 1818
+      },
+      "layer": {
+        "file": "promenade.png",
+        "x": 873,
+        "y": 1671,
+        "width": 212,
+        "height": 290
+      }
+    },
+    {
+      "id": "east-taxi",
+      "label": "黄车穿过拱桥",
+      "order": 17,
+      "paintOrder": 80,
+      "marker": {
+        "x": 1402,
+        "y": 1358
+      },
+      "layer": {
+        "file": "east-taxi.png",
+        "x": 1295,
+        "y": 1299,
+        "width": 214,
+        "height": 108
+      }
+    },
+    {
+      "id": "shaobing",
+      "label": "刚出炉的芝麻烧饼",
+      "order": 18,
+      "paintOrder": 90,
+      "marker": {
+        "x": 184,
+        "y": 2114
+      },
+      "layer": {
+        "file": "shaobing.png",
+        "x": 0,
+        "y": 1849,
+        "width": 343,
+        "height": 468
+      }
+    },
+    {
+      "id": "eaves-ginkgo",
+      "label": "瓦檐前的一枝金黄",
+      "order": 19,
+      "paintOrder": 88,
+      "marker": {
+        "x": 286,
+        "y": 1438
+      },
+      "layer": {
+        "file": "eaves-ginkgo.png",
+        "x": 0,
+        "y": 1075,
+        "width": 607,
+        "height": 668
+      }
+    },
+    {
+      "id": "brick-carving",
+      "label": "胡同砖雕",
+      "order": 20,
+      "paintOrder": 86,
+      "marker": {
+        "x": 474,
+        "y": 1978
+      },
+      "layer": {
+        "file": "brick-carving.png",
+        "x": 419,
+        "y": 1803,
+        "width": 116,
+        "height": 360
+      }
+    },
+    {
+      "id": "cctv",
+      "label": "央视总部大楼",
+      "order": 21,
+      "paintOrder": 75,
+      "marker": {
+        "x": 1036,
+        "y": 466
+      },
+      "layer": {
+        "file": "cctv.png",
+        "x": 865,
+        "y": 363,
+        "width": 356,
+        "height": 350
+      }
+    },
+    {
+      "id": "canvas-tote",
+      "label": "帆布袋与橄榄绿外套",
+      "order": 22,
+      "paintOrder": 96,
+      "marker": {
+        "x": 974,
+        "y": 1982
+      },
+      "layer": {
+        "file": "canvas-tote.png",
+        "x": 943,
+        "y": 1891,
+        "width": 70,
+        "height": 166
+      }
+    },
+    {
+      "id": "white-car",
+      "label": "白色小轿车",
+      "order": 23,
+      "paintOrder": 79,
+      "marker": {
+        "x": 1134,
+        "y": 1324
+      },
+      "layer": {
+        "file": "white-car.png",
+        "x": 1041,
+        "y": 1227,
+        "width": 190,
+        "height": 148
+      }
+    },
+    {
+      "id": "china-zun",
+      "label": "中国尊",
+      "order": 24,
+      "paintOrder": 73,
+      "marker": {
+        "x": 1372,
+        "y": 344
+      },
+      "layer": {
+        "file": "china-zun.png",
+        "x": 1281,
+        "y": 67,
+        "width": 176,
+        "height": 592
+      }
+    },
+    {
+      "id": "paving-leaves",
+      "label": "青石路上的金扇子",
+      "order": 25,
+      "paintOrder": 85,
+      "marker": {
+        "x": 1522,
+        "y": 3012
+      },
+      "layer": {
+        "file": "paving-leaves.png",
+        "x": 1243,
+        "y": 2715,
+        "width": 639,
+        "height": 629
+      }
+    },
+    {
+      "id": "drum-stone",
+      "label": "门前抱鼓石",
+      "order": 26,
+      "paintOrder": 92,
+      "marker": {
+        "x": 682,
+        "y": 2244
+      },
+      "layer": {
+        "file": "drum-stone.png",
+        "x": 597,
+        "y": 2121,
+        "width": 172,
+        "height": 264
+      }
+    },
+    {
+      "id": "hutong-rickshaw",
+      "label": "师傅，您讲到哪儿了？",
+      "order": 27,
+      "paintOrder": 99,
+      "marker": {
+        "x": 1542,
+        "y": 2182
+      },
+      "layer": {
+        "file": "hutong-rickshaw.png",
+        "x": 1169,
+        "y": 1849,
+        "width": 713,
+        "height": 1076
+      }
+    },
+    {
+      "id": "river-date",
+      "label": "沿河散步的两个人",
+      "order": 28,
+      "paintOrder": 95,
+      "marker": {
+        "x": 1128,
+        "y": 1870
+      },
+      "layer": {
+        "file": "river-date.png",
+        "x": 1078,
+        "y": 1806,
+        "width": 104,
+        "height": 149
+      }
+    },
+    {
+      "id": "east-tower",
+      "label": "奥林匹克塔",
+      "order": 29,
+      "paintOrder": 81,
+      "marker": {
+        "x": 654,
+        "y": 528
+      },
+      "layer": {
+        "x": 616,
+        "y": 455,
+        "width": 78,
+        "height": 192,
+        "file": "east-tower.png"
+      }
+    },
+    {
+      "id": "photo-friends",
+      "label": "这张拍得真好",
+      "order": 30,
+      "paintOrder": 100,
+      "marker": {
+        "x": 564,
+        "y": 2728
+      },
+      "layer": {
+        "file": "photo-friends.png",
+        "x": 0,
+        "y": 2225,
+        "width": 1415,
+        "height": 1119
+      }
+    }
+  ]
+}

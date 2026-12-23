@@ -1,0 +1,51 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "order": [
+    "east-glass",
+    "door-leaves",
+    "canal-ferry",
+    "canal-photo",
+    "west-taxi",
+    "temple-of-heaven",
+    "shop-open",
+    "autumn-clouds",
+    "city-bus",
+    "painted-gate",
+    "red-scarf",
+    "ginkgo-sky",
+    "flowerpots",
+    "west-office",
+    "subway",
+    "promenade",
+    "east-taxi",
+    "shaobing",
+    "eaves-ginkgo",
+    "brick-carving",
+    "cctv",
+    "canvas-tote",
+    "white-car",
+    "china-zun",
+    "paving-leaves",
+    "drum-stone",
+    "hutong-rickshaw",
+    "photo-friends",
+    "east-tower",
+    "river-date"
+  ],
+  "firstWindow": [
+    "canal-ferry",
+    "door-leaves",
+    "east-glass"
+  ],
+  "shareCard": true,
+  "city": "beijing",
+  "paid": 140,
+  "stars": 30,
+  "simulatedVideos": 10,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

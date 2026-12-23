@@ -1,0 +1,1676 @@
+{
+  "cityId": "beijing",
+  "origin": "http://127.0.0.1:7664",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 986504,
+      "largeErrors": 1,
+      "largeErrorRatio": 0.0000010136806338342267,
+      "meanToneError": 1.6930453196359345,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 662244,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.6946954415607098,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -11.292000000000009,
+        -20.064000000000018
+      ],
+      "bottomRight": [
+        1893.2919999999997,
+        3364.064
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 1882,
+      "height": 3344,
+      "viewport": {
+        "width": 1882,
+        "height": 3344,
+        "dpr": 1
+      },
+      "actual": "0-1882x3344@1-actual.png",
+      "expected": "0-1882x3344@1-reference.png",
+      "total": 5752800,
+      "largeErrors": 14,
+      "largeErrorRatio": 0.0000024335975524961757,
+      "meanToneError": 1.6971090357744836,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "painted-gate",
+        "paving-leaves",
+        "promenade",
+        "red-scarf",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "26-390x844@2-actual.png",
+      "expected": "26-390x844@2-reference.png",
+      "total": 986504,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000005068403169171133,
+      "meanToneError": 1.3266350313858306,
+      "edgePixels": 63024,
+      "darkEdgePixels": 2,
+      "brightEdgePixels": 2,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 7361,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 1558,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 3533,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "canal-photo": {
+          "samples": 1630,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canvas-tote": {
+          "samples": 559,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 2428,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 2396,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "city-bus": {
+          "samples": 1327,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "door-leaves": {
+          "samples": 2487,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 1349,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 2183,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 875,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "eaves-ginkgo": {
+          "samples": 4308,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 1540,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 5409,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "painted-gate": {
+          "samples": 2648,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 4733,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 1188,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 707,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 1851,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 2362,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 6057,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "temple-of-heaven": {
+          "samples": 2453,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 1082,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 944,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-car": {
+          "samples": 1182,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "painted-gate",
+        "paving-leaves",
+        "promenade",
+        "red-scarf",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "26-320x568@2-actual.png",
+      "expected": "26-320x568@2-reference.png",
+      "total": 662244,
+      "largeErrors": 8,
+      "largeErrorRatio": 0.000012080139646414313,
+      "meanToneError": 1.333690639704673,
+      "edgePixels": 46026,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 7,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 5197,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 1134,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 2548,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-photo": {
+          "samples": 1279,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canvas-tote": {
+          "samples": 440,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 1803,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 1722,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "city-bus": {
+          "samples": 985,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "door-leaves": {
+          "samples": 1887,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 1013,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 1725,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 664,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "eaves-ginkgo": {
+          "samples": 3151,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 1158,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 3835,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "painted-gate": {
+          "samples": 1973,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 3352,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 918,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 552,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 1363,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 1753,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 4398,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "temple-of-heaven": {
+          "samples": 1768,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 797,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 741,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "white-car": {
+          "samples": 860,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -11.292000000000009,
+        -20.064000000000018
+      ],
+      "bottomRight": [
+        1893.2919999999997,
+        3364.064
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "painted-gate",
+        "paving-leaves",
+        "promenade",
+        "red-scarf",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 1882,
+      "height": 3344,
+      "viewport": {
+        "width": 1882,
+        "height": 3344,
+        "dpr": 1
+      },
+      "actual": "26-1882x3344@1-actual.png",
+      "expected": "26-1882x3344@1-reference.png",
+      "total": 5752800,
+      "largeErrors": 33,
+      "largeErrorRatio": 0.0000057363370880267,
+      "meanToneError": 1.1973065232585687,
+      "edgePixels": 251825,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 22,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 24224,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 6391,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 15399,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "canal-photo": {
+          "samples": 5248,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "canvas-tote": {
+          "samples": 2082,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 10264,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 10535,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "city-bus": {
+          "samples": 5406,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "door-leaves": {
+          "samples": 10294,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 5479,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 8188,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 3395,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "eaves-ginkgo": {
+          "samples": 19047,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 6199,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 23889,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "painted-gate": {
+          "samples": 11227,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 13095,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 4179,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 2492,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 7397,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 9627,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 27187,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "temple-of-heaven": {
+          "samples": 10724,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 4292,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 3701,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "white-car": {
+          "samples": 5061,
+          "darkSamples": 0,
+          "brightSamples": 6
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -2.34,
+        71.35974495217863
+      ],
+      "bottomRight": [
+        392.34,
+        772.6402550478215
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "east-tower",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "hutong-rickshaw",
+        "painted-gate",
+        "paving-leaves",
+        "photo-friends",
+        "promenade",
+        "red-scarf",
+        "river-date",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "30-390x844@2-actual.png",
+      "expected": "30-390x844@2-reference.png",
+      "total": 986504,
+      "largeErrors": 5,
+      "largeErrorRatio": 0.000005068403169171133,
+      "meanToneError": 0.9856670190910779,
+      "edgePixels": 77254,
+      "darkEdgePixels": 2,
+      "brightEdgePixels": 2,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 7361,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 1558,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 3533,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "canal-photo": {
+          "samples": 1630,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canvas-tote": {
+          "samples": 559,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 2428,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 2396,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "city-bus": {
+          "samples": 1327,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "door-leaves": {
+          "samples": 2487,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 1349,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 2183,
+          "darkSamples": 2,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 875,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-tower": {
+          "samples": 769,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "eaves-ginkgo": {
+          "samples": 4308,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 1540,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 5409,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hutong-rickshaw": {
+          "samples": 7430,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "painted-gate": {
+          "samples": 2648,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 4733,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "photo-friends": {
+          "samples": 6264,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 1188,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 707,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-date": {
+          "samples": 564,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 1851,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 2362,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 6057,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "temple-of-heaven": {
+          "samples": 2453,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 1082,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 944,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-car": {
+          "samples": 1182,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -1.7529473684210635,
+        -3.408000000000003
+      ],
+      "bottomRight": [
+        321.752947368421,
+        571.408
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "east-tower",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "hutong-rickshaw",
+        "painted-gate",
+        "paving-leaves",
+        "photo-friends",
+        "promenade",
+        "red-scarf",
+        "river-date",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "30-320x568@2-actual.png",
+      "expected": "30-320x568@2-reference.png",
+      "total": 662244,
+      "largeErrors": 8,
+      "largeErrorRatio": 0.000012080139646414313,
+      "meanToneError": 0.9861601101716766,
+      "edgePixels": 56407,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 7,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 5197,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 1134,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 2548,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-photo": {
+          "samples": 1279,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canvas-tote": {
+          "samples": 440,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 1803,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 1722,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "city-bus": {
+          "samples": 985,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "door-leaves": {
+          "samples": 1887,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 1013,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 1725,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 664,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "east-tower": {
+          "samples": 559,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "eaves-ginkgo": {
+          "samples": 3151,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 1158,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 3835,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hutong-rickshaw": {
+          "samples": 5487,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "painted-gate": {
+          "samples": 1973,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 3352,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "photo-friends": {
+          "samples": 4539,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 918,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 552,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-date": {
+          "samples": 442,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 1363,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 1753,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 4398,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "temple-of-heaven": {
+          "samples": 1768,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 797,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 741,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "white-car": {
+          "samples": 860,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 30,
+      "topLeft": [
+        -11.292000000000009,
+        -20.064000000000018
+      ],
+      "bottomRight": [
+        1893.2919999999997,
+        3364.064
+      ],
+      "isWebGl": true,
+      "ids": [
+        "autumn-clouds",
+        "brick-carving",
+        "canal-ferry",
+        "canal-photo",
+        "canvas-tote",
+        "cctv",
+        "china-zun",
+        "city-bus",
+        "door-leaves",
+        "drum-stone",
+        "east-glass",
+        "east-taxi",
+        "east-tower",
+        "eaves-ginkgo",
+        "flowerpots",
+        "ginkgo-sky",
+        "hutong-rickshaw",
+        "painted-gate",
+        "paving-leaves",
+        "photo-friends",
+        "promenade",
+        "red-scarf",
+        "river-date",
+        "shaobing",
+        "shop-open",
+        "subway",
+        "temple-of-heaven",
+        "west-office",
+        "west-taxi",
+        "white-car"
+      ],
+      "width": 1882,
+      "height": 3344,
+      "viewport": {
+        "width": 1882,
+        "height": 3344,
+        "dpr": 1
+      },
+      "actual": "30-1882x3344@1-actual.png",
+      "expected": "30-1882x3344@1-reference.png",
+      "total": 5752800,
+      "largeErrors": 34,
+      "largeErrorRatio": 0.00000591016548463357,
+      "meanToneError": 0.8059821700748818,
+      "edgePixels": 314479,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 23,
+      "elements": {
+        "autumn-clouds": {
+          "samples": 24224,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "brick-carving": {
+          "samples": 6391,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "canal-ferry": {
+          "samples": 15399,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "canal-photo": {
+          "samples": 5248,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "canvas-tote": {
+          "samples": 2082,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "cctv": {
+          "samples": 10264,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "china-zun": {
+          "samples": 10535,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "city-bus": {
+          "samples": 5406,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "door-leaves": {
+          "samples": 10294,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-stone": {
+          "samples": 5479,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-glass": {
+          "samples": 8188,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "east-taxi": {
+          "samples": 3395,
+          "darkSamples": 0,
+          "brightSamples": 4
+        },
+        "east-tower": {
+          "samples": 2922,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "eaves-ginkgo": {
+          "samples": 19047,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flowerpots": {
+          "samples": 6199,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "ginkgo-sky": {
+          "samples": 23889,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "hutong-rickshaw": {
+          "samples": 32239,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "painted-gate": {
+          "samples": 11227,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "paving-leaves": {
+          "samples": 13095,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "photo-friends": {
+          "samples": 27855,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "promenade": {
+          "samples": 4179,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "red-scarf": {
+          "samples": 2492,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "river-date": {
+          "samples": 1898,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shaobing": {
+          "samples": 7397,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "shop-open": {
+          "samples": 9627,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "subway": {
+          "samples": 27187,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "temple-of-heaven": {
+          "samples": 10724,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-office": {
+          "samples": 4292,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "west-taxi": {
+          "samples": 3701,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "white-car": {
+          "samples": 5061,
+          "darkSamples": 0,
+          "brightSamples": 6
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.07457592069511,
+          "y": 5.720126965304111,
+          "opacity": 239.55413154213073
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.8885044511886766,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000007045826052646412
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.9450287945226976,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000007045826052646412
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.9058604062325005,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.9241676608063514,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94466583610023,
+          "y": 5.6632913032938506,
+          "opacity": 239.62314627457175
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.9101102446435175,
+          "darkPixels": 0,
+          "brightPixels": 90,
+          "largeErrorRatio": 0.0009450604838709678
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.9699926056021477,
+          "darkPixels": 0,
+          "brightPixels": 115,
+          "largeErrorRatio": 0.0012075772849462366
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.9322613706383411,
+          "darkPixels": 0,
+          "brightPixels": 136,
+          "largeErrorRatio": 0.0014280913978494624
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.9556248933473125,
+          "darkPixels": 1,
+          "brightPixels": 134,
+          "largeErrorRatio": 0.0014175907258064517
+        }
+      ],
+      "opacityErrors": 216,
+      "opacityErrorRatio": 0.0022681451612903227
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-390x844@2-start-actual.png",
+          "expected": "home-30-390x844@2-start-reference.png",
+          "meanToneError": 0.6414547363048583,
+          "darkPixels": 11,
+          "brightPixels": 45,
+          "largeErrorRatio": 0.0003945662589481991
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-start-opaque-actual.png",
+          "expected": "home-30-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.6835337411878941,
+          "darkPixels": 15,
+          "brightPixels": 57,
+          "largeErrorRatio": 0.0005072994757905416
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-390x844@2-middle-actual.png",
+          "expected": "home-30-390x844@2-middle-reference.png",
+          "meanToneError": 0.6422010512841984,
+          "darkPixels": 10,
+          "brightPixels": 44,
+          "largeErrorRatio": 0.0003804746068429063
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-390x844@2-end-actual.png",
+          "expected": "home-30-390x844@2-end-reference.png",
+          "meanToneError": 0.6573117765975691,
+          "darkPixels": 9,
+          "brightPixels": 42,
+          "largeErrorRatio": 0.000359337128684967
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 30,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-30-320x568@2-start-actual.png",
+          "expected": "home-30-320x568@2-start-reference.png",
+          "meanToneError": 0.777239822735385,
+          "darkPixels": 7,
+          "brightPixels": 103,
+          "largeErrorRatio": 0.0011550739247311829
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-start-opaque-actual.png",
+          "expected": "home-30-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.8268854671010137,
+          "darkPixels": 9,
+          "brightPixels": 124,
+          "largeErrorRatio": 0.0013965893817204302
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-30-320x568@2-middle-actual.png",
+          "expected": "home-30-320x568@2-middle-reference.png",
+          "meanToneError": 0.7640785536864168,
+          "darkPixels": 10,
+          "brightPixels": 155,
+          "largeErrorRatio": 0.0017326108870967742
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-30-320x568@2-end-actual.png",
+          "expected": "home-30-320x568@2-end-reference.png",
+          "meanToneError": 0.7572047507320466,
+          "darkPixels": 12,
+          "brightPixels": 148,
+          "largeErrorRatio": 0.0016801075268817205
+        }
+      ],
+      "opacityErrors": 196,
+      "opacityErrorRatio": 0.0020581317204301074
+    }
+  ],
+  "failures": []
+}

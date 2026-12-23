@@ -1,0 +1,641 @@
+{
+  "cityId": "beijing",
+  "revision": "hutong-to-guomao-v10",
+  "imageSha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074",
+  "units": "母图左上原点，像素",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "park-trees",
+      "vermilion-wall",
+      "canal-bend",
+      "viaduct",
+      "arches",
+      "gray-tiles",
+      "stone-rail",
+      "turn-in-lane"
+    ],
+    "retain": "远处的楼群、园林红墙、桥梁水道、石栏、胡同灰墙与青石路保持连续。"
+  },
+  "groups": [
+    {
+      "id": "canal-ferry",
+      "label": "运河上的红白游船",
+      "order": 1,
+      "paintOrder": 84,
+      "marker": {
+        "x": 1612,
+        "y": 1632
+      },
+      "pointIds": [
+        "canal-boat",
+        "boat-reflection"
+      ],
+      "include": "红白游船、船尾的亮纹。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "door-leaves",
+      "label": "风吹过朱门",
+      "order": 2,
+      "paintOrder": 91,
+      "marker": {
+        "x": 752,
+        "y": 2068
+      },
+      "pointIds": [
+        "falling-gold"
+      ],
+      "include": "风穿过门洞。",
+      "restore": "接好门边和路沿的石板、花盆与墙根。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-lane.png"
+      ]
+    },
+    {
+      "id": "east-glass",
+      "label": "东边的玻璃楼",
+      "order": 3,
+      "paintOrder": 71,
+      "marker": {
+        "x": 1756,
+        "y": 484
+      },
+      "pointIds": [
+        "east-glass-wall"
+      ],
+      "include": "最东边的玻璃楼。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "canal-photo",
+      "label": "一起拍张秋日照",
+      "order": 4,
+      "paintOrder": 98,
+      "marker": {
+        "x": 1108,
+        "y": 2050
+      },
+      "pointIds": [
+        "photo-trio",
+        "raised-phone"
+      ],
+      "include": "河岸三人的秋装、蝴蝶结旁的手机。",
+      "restore": "保留花盆边缘，接上拍照人群身后的步道。",
+      "originals": [
+        "city-composition.png",
+        "canal-promenade.png",
+        "photo-trio-underpaint.png",
+        "promenade-fashion.png"
+      ]
+    },
+    {
+      "id": "west-taxi",
+      "label": "桥头的两辆小车",
+      "order": 5,
+      "paintOrder": 81,
+      "marker": {
+        "x": 910,
+        "y": 1338
+      },
+      "pointIds": [
+        "west-cars"
+      ],
+      "include": "桥头一前一后的小车。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "temple-of-heaven",
+      "label": "银杏林里的祈年殿",
+      "order": 6,
+      "paintOrder": 78,
+      "marker": {
+        "x": 362,
+        "y": 736
+      },
+      "pointIds": [
+        "temple-eaves",
+        "white-terrace"
+      ],
+      "include": "祈年殿的三重蓝檐、白石圆台。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "shop-open",
+      "label": "推开早点铺的窗",
+      "order": 7,
+      "paintOrder": 89,
+      "marker": {
+        "x": 212,
+        "y": 1920
+      },
+      "pointIds": [
+        "bakery-window"
+      ],
+      "include": "刚打开的木窗。",
+      "restore": "补齐砖墙、灰瓦与门楼木构。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-door.png"
+      ]
+    },
+    {
+      "id": "autumn-clouds",
+      "label": "高楼间的薄云",
+      "order": 8,
+      "paintOrder": 76,
+      "marker": {
+        "x": 1038,
+        "y": 302
+      },
+      "pointIds": [
+        "autumn-cloud"
+      ],
+      "include": "一笔薄云。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "city-bus",
+      "label": "蓝白公交车",
+      "order": 9,
+      "paintOrder": 83,
+      "marker": {
+        "x": 1686,
+        "y": 1300
+      },
+      "pointIds": [
+        "blue-bus"
+      ],
+      "include": "蓝白公交车。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "painted-gate",
+      "label": "垂花门上的彩画",
+      "order": 10,
+      "paintOrder": 87,
+      "marker": {
+        "x": 680,
+        "y": 1720
+      },
+      "pointIds": [
+        "gate-color"
+      ],
+      "include": "垂花门上的彩画。",
+      "restore": "补齐砖墙、灰瓦与门楼木构。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-door.png"
+      ]
+    },
+    {
+      "id": "red-scarf",
+      "label": "栏边的红围巾",
+      "order": 11,
+      "paintOrder": 94,
+      "marker": {
+        "x": 1236,
+        "y": 1878
+      },
+      "pointIds": [
+        "scarf"
+      ],
+      "include": "驼色外套和红围巾。",
+      "restore": "补足行人背后的石栏、树干与铺地。",
+      "originals": [
+        "city-composition.png",
+        "canal-promenade.png",
+        "promenade-fashion.png",
+        "promenade-underpaint.png"
+      ]
+    },
+    {
+      "id": "ginkgo-sky",
+      "label": "伸进蓝天的银杏",
+      "order": 12,
+      "paintOrder": 77,
+      "marker": {
+        "x": 312,
+        "y": 244
+      },
+      "pointIds": [
+        "ginkgo-crown",
+        "flying-leaf"
+      ],
+      "include": "一树金扇、飞过高楼的一片叶。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "flowerpots",
+      "label": "门边的金黄秋菊",
+      "order": 13,
+      "paintOrder": 97,
+      "marker": {
+        "x": 882,
+        "y": 2230
+      },
+      "pointIds": [
+        "chrysanthemums"
+      ],
+      "include": "墙边一盆秋菊。",
+      "restore": "接好门边和路沿的石板、花盆与墙根。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "canal-promenade.png",
+        "clean-lane.png"
+      ]
+    },
+    {
+      "id": "west-office",
+      "label": "暮蓝色的写字楼",
+      "order": 14,
+      "paintOrder": 74,
+      "marker": {
+        "x": 810,
+        "y": 524
+      },
+      "pointIds": [
+        "west-windows"
+      ],
+      "include": "窗格里的天光。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "subway",
+      "label": "高架上的地铁",
+      "order": 15,
+      "paintOrder": 82,
+      "marker": {
+        "x": 1318,
+        "y": 1018
+      },
+      "pointIds": [
+        "carriage",
+        "train-head"
+      ],
+      "include": "地铁车厢里的乘客、弯道上的车头。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "promenade",
+      "label": "树下的街坊",
+      "order": 16,
+      "paintOrder": 93,
+      "marker": {
+        "x": 1026,
+        "y": 1818
+      },
+      "pointIds": [
+        "friends-on-path"
+      ],
+      "include": "树下相遇的两拨人。",
+      "restore": "补足行人背后的石栏、树干与铺地。",
+      "originals": [
+        "city-composition.png",
+        "canal-promenade.png",
+        "promenade-fashion.png",
+        "promenade-underpaint.png"
+      ]
+    },
+    {
+      "id": "east-taxi",
+      "label": "黄车穿过拱桥",
+      "order": 17,
+      "paintOrder": 80,
+      "marker": {
+        "x": 1402,
+        "y": 1358
+      },
+      "pointIds": [
+        "east-cab"
+      ],
+      "include": "快追上公交车的出租车。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "shaobing",
+      "label": "刚出炉的芝麻烧饼",
+      "order": 18,
+      "paintOrder": 90,
+      "marker": {
+        "x": 184,
+        "y": 2114
+      },
+      "pointIds": [
+        "baker",
+        "sesame-roll",
+        "steam"
+      ],
+      "include": "低头忙活的师傅、一筐芝麻烧饼、杯口的热气。",
+      "restore": "接好门边和路沿的石板、花盆与墙根。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-lane.png"
+      ]
+    },
+    {
+      "id": "eaves-ginkgo",
+      "label": "瓦檐前的一枝金黄",
+      "order": 19,
+      "paintOrder": 88,
+      "marker": {
+        "x": 286,
+        "y": 1438
+      },
+      "pointIds": [
+        "branch-at-eaves"
+      ],
+      "include": "贴着瓦檐的银杏。",
+      "restore": "补齐砖墙、灰瓦与门楼木构。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-door.png"
+      ]
+    },
+    {
+      "id": "brick-carving",
+      "label": "胡同砖雕",
+      "order": 20,
+      "paintOrder": 86,
+      "marker": {
+        "x": 474,
+        "y": 1978
+      },
+      "pointIds": [
+        "flower-carving"
+      ],
+      "include": "青砖上的卷叶纹。",
+      "restore": "补齐砖墙、灰瓦与门楼木构。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-door.png"
+      ]
+    },
+    {
+      "id": "cctv",
+      "label": "央视总部大楼",
+      "order": 21,
+      "paintOrder": 75,
+      "marker": {
+        "x": 1036,
+        "y": 466
+      },
+      "pointIds": [
+        "angled-loop"
+      ],
+      "include": "央视总部的空中一角。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "canvas-tote",
+      "label": "帆布袋与橄榄绿外套",
+      "order": 22,
+      "paintOrder": 96,
+      "marker": {
+        "x": 974,
+        "y": 1982
+      },
+      "pointIds": [
+        "olive-jacket"
+      ],
+      "include": "橄榄绿外套和帆布袋。",
+      "restore": "补足行人背后的石栏、树干与铺地。",
+      "originals": [
+        "city-composition.png",
+        "canal-promenade.png",
+        "promenade-fashion.png",
+        "promenade-underpaint.png"
+      ]
+    },
+    {
+      "id": "white-car",
+      "label": "白色小轿车",
+      "order": 23,
+      "paintOrder": 79,
+      "marker": {
+        "x": 1134,
+        "y": 1324
+      },
+      "pointIds": [
+        "white-sedan"
+      ],
+      "include": "白色小轿车。",
+      "restore": "接续桥面、护栏、轨道或水纹，保持桥孔的透视。",
+      "originals": [
+        "city-composition.png",
+        "train-and-road.png",
+        "clean-bridge.png"
+      ]
+    },
+    {
+      "id": "china-zun",
+      "label": "中国尊",
+      "order": 24,
+      "paintOrder": 73,
+      "marker": {
+        "x": 1372,
+        "y": 344
+      },
+      "pointIds": [
+        "tower-waist"
+      ],
+      "include": "中国尊的收腰。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "paving-leaves",
+      "label": "青石路上的金扇子",
+      "order": 25,
+      "paintOrder": 85,
+      "marker": {
+        "x": 1522,
+        "y": 3012
+      },
+      "pointIds": [
+        "leaf-on-stone"
+      ],
+      "include": "落在脚边的金扇子。",
+      "restore": "接好门边和路沿的石板、花盆与墙根。",
+      "originals": [
+        "city-composition.png",
+        "clean-lane.png"
+      ]
+    },
+    {
+      "id": "drum-stone",
+      "label": "门前抱鼓石",
+      "order": 26,
+      "paintOrder": 92,
+      "marker": {
+        "x": 682,
+        "y": 2244
+      },
+      "pointIds": [
+        "stone-drum"
+      ],
+      "include": "门边的抱鼓石。",
+      "restore": "接好门边和路沿的石板、花盆与墙根。",
+      "originals": [
+        "city-composition.png",
+        "hutong-breakfast.png",
+        "clean-lane.png"
+      ]
+    },
+    {
+      "id": "hutong-rickshaw",
+      "label": "师傅，您讲到哪儿了？",
+      "order": 27,
+      "paintOrder": 99,
+      "marker": {
+        "x": 1542,
+        "y": 2182
+      },
+      "pointIds": [
+        "rickshaw-canopy",
+        "guide",
+        "visitor",
+        "coffee",
+        "rickshaw-wheel"
+      ],
+      "include": "暗红色的车篷、师傅指的方向、听讲解的乘客、留在膝边的咖啡、车轮和倒影。",
+      "restore": "沿车篷、车轮和投影还原石板路及河岸。",
+      "originals": [
+        "city-composition.png",
+        "hutong-rickshaw.png",
+        "rickshaw-underpaint.png"
+      ]
+    },
+    {
+      "id": "river-date",
+      "label": "沿河散步的两个人",
+      "order": 28,
+      "paintOrder": 95,
+      "marker": {
+        "x": 1128,
+        "y": 1870
+      },
+      "pointIds": [
+        "walking-pair"
+      ],
+      "include": "并肩往回走。",
+      "restore": "补足行人背后的石栏、树干与铺地。",
+      "originals": [
+        "city-composition.png",
+        "canal-promenade.png",
+        "promenade-fashion.png",
+        "promenade-underpaint.png"
+      ]
+    },
+    {
+      "id": "east-tower",
+      "label": "楼顶的秋光",
+      "order": 29,
+      "paintOrder": 72,
+      "marker": {
+        "x": 1572,
+        "y": 456
+      },
+      "pointIds": [
+        "warm-crown"
+      ],
+      "include": "楼顶的一线金色。",
+      "restore": "延续原位置的天空、远楼与林冠。",
+      "originals": [
+        "city-composition.png",
+        "park-and-city.png",
+        "clean-city.png"
+      ]
+    },
+    {
+      "id": "photo-friends",
+      "label": "这张拍得真好",
+      "order": 30,
+      "paintOrder": 100,
+      "marker": {
+        "x": 564,
+        "y": 2728
+      },
+      "pointIds": [
+        "laughing-friend",
+        "hand-over-mouth",
+        "phone-screen"
+      ],
+      "include": "笑得眯起眼的朋友、忍不住的笑、两个人的手机相册。",
+      "restore": "沿头发和衣袖外缘还原灰墙、路面、树影与路沿。",
+      "originals": [
+        "city-composition.png",
+        "people-at-gate.png",
+        "friends-underpaint.png"
+      ]
+    }
+  ]
+}

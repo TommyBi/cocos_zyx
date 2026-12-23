@@ -1,0 +1,109 @@
+[
+  {
+    "file": "carbase.png",
+    "width": 1086,
+    "height": 1449,
+    "sha256": "edd2b7a0ebe4a779bb623d6d8d421c1f2507122e463556147182e462f50b4f7f",
+    "elementIds": [
+      "hutong-rickshaw"
+    ]
+  },
+  {
+    "file": "clean-bridge.png",
+    "width": 1598,
+    "height": 984,
+    "sha256": "062fe327ee589b1347c2bf60bf965ea0379532ccdd7f4b354084dca62a355878",
+    "elementIds": [
+      "canal-ferry",
+      "west-taxi",
+      "city-bus",
+      "subway",
+      "east-taxi",
+      "white-car"
+    ]
+  },
+  {
+    "file": "clean-city.png",
+    "width": 1560,
+    "height": 1008,
+    "sha256": "9396b483dd76f2e88cba42138987e822b60597e136fa9293fe46345b28e08317",
+    "elementIds": [
+      "east-glass",
+      "temple-of-heaven",
+      "autumn-clouds",
+      "ginkgo-sky",
+      "west-office",
+      "cctv",
+      "china-zun",
+      "east-tower"
+    ]
+  },
+  {
+    "file": "clean-door.png",
+    "width": 1107,
+    "height": 1421,
+    "sha256": "3130251f73bdfe248b5580fea371e5efdcd797bd21d3651da1df91cfc9bfd975",
+    "elementIds": [
+      "shop-open",
+      "painted-gate",
+      "eaves-ginkgo",
+      "brick-carving"
+    ]
+  },
+  {
+    "file": "clean-lane.png",
+    "width": 1274,
+    "height": 1234,
+    "sha256": "833eeb4003313fa60ccda362499fd4bbb7388bcdf0887fe0a18cf173f5d09ce7",
+    "elementIds": [
+      "door-leaves",
+      "flowerpots",
+      "shaobing",
+      "paving-leaves",
+      "drum-stone"
+    ]
+  },
+  {
+    "file": "no-near.png",
+    "width": 1102,
+    "height": 1427,
+    "sha256": "4bb78874ff719f05a70f03af0126be2937e4ecc29e6933e8d66a6b2486b5ec5d",
+    "elementIds": [
+      "canal-photo"
+    ]
+  },
+  {
+    "file": "promenade-fashion.png",
+    "width": 1187,
+    "height": 1325,
+    "sha256": "70fc3776b29fdd2812b7c341b1253510561b66d5f1d065f34590c03552fd32dd",
+    "elementIds": [
+      "canal-photo",
+      "red-scarf",
+      "promenade",
+      "canvas-tote",
+      "river-date"
+    ]
+  },
+  {
+    "file": "without-girls.png",
+    "width": 1516,
+    "height": 1037,
+    "sha256": "4d85bae27a8b5890c68d2bfbba91900e8088a4d417f034834f447da919a43d30",
+    "elementIds": [
+      "photo-friends"
+    ]
+  },
+  {
+    "file": "without-walkers.png",
+    "width": 1183,
+    "height": 1330,
+    "sha256": "a306691ba79752e61002e28c1d1fe88060dae752c3890ec1841e05a4e3e010d5",
+    "elementIds": [
+      "red-scarf",
+      "promenade",
+      "canvas-tote",
+      "river-date"
+    ]
+  }
+]
