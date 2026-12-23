@@ -1,0 +1,11 @@
+{
+  "cityId": "guiyang",
+  "stage": "approved-master-annotations",
+  "revision": "20261205-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "objectKey": "cocos-zyx/city/guiyang/design/20261205-r01/guiyang-design-20261205-r01.zip",
+  "sha256": "01160a9147ddb395dc71d72b8f6bab40c4a302d8ab93e2026ffbeed248dfbaac",
+  "bytes": 48649840,
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-05T16:37:55+08:00"
+}

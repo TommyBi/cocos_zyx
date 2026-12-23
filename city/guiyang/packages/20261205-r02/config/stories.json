@@ -1,0 +1,38 @@
+{
+  "cityId": "guiyang",
+  "kind": "创作提案",
+  "synopsis": "孩子在山台上画桥，奶奶拿着纸包糯米饭陪她坐一会儿。山路上的公交、河边的楼阁和远山里的红桥陆续进入画本。",
+  "stories": [
+    {
+      "id": "borrow-a-red-pencil",
+      "title": "借一支红色",
+      "elementIds": [
+        "canvas-pencil-roll",
+        "drawing-hand",
+        "bridge-on-paper",
+        "red-pylons"
+      ],
+      "text": "奶奶把笔袋摊平。孩子只抽出那支最短的红铅笔。她先画两根竖线，再把它们之间的路轻轻接起来。奶奶顺着笔尖看过去，才发现她画的是山那头那座桥。"
+    },
+    {
+      "id": "rice-before-it-cools",
+      "title": "趁热吃",
+      "elementIds": [
+        "grandmother-profile",
+        "sticky-rice",
+        "paired-back-panels"
+      ],
+      "text": "画到一半，孩子肩头的背饰滑了一点。奶奶替她理齐，把纸包朝她递近些。孩子说再添一根线就吃，奶奶笑着把纸角又折了回去。"
+    },
+    {
+      "id": "little-blue-bus",
+      "title": "弯道里的蓝点",
+      "elementIds": [
+        "blue-city-bus",
+        "switchback",
+        "housing-bank"
+      ],
+      "text": "蓝公交从树影里转出来，一下就被孩子认出了。她把纸角留给回家的路，打算等车下一次出现，再记下它转弯的样子。"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cityId": "guangzhou",
+  "name": "广州",
+  "title": "等你收腔",
+  "stage": "production",
+  "revision": "20261209-r02",
+  "archive": "guangzhou-20261209-r02.zip",
+  "assets": 119,
+  "elements": 18,
+  "points": 40,
+  "originals": 2,
+  "stories": 2,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 27259,
+      "sha256": "70d9161b339a39950977b6a7d92e074ffd03b96dbbdd334c5ba00fa5cd52c37d"
+    },
+    "config/city.json": {
+      "bytes": 757,
+      "sha256": "e03184ff8a7ea0b7d552349c287f1fd74f8cb70324286b86d7a6a2f0ac6d6646"
+    },
+    "config/element-owners.json": {
+      "bytes": 4896,
+      "sha256": "89d2bfdf9a6106da4150b6454f9b0251d2954d4a5a7cbc128be63d528e6dd633"
+    },
+    "config/elements.json": {
+      "bytes": 12342,
+      "sha256": "12b77887617ba079697abe75ec43b97d16241e3c92e37fb22f983ddb133ad682"
+    },
+    "config/game.json": {
+      "bytes": 4387,
+      "sha256": "8fe5c6ff57a0e80c7ca5dd525405f6df4145410c0562002902f7ef1a549a3a75"
+    },
+    "config/group-plan.json": {
+      "bytes": 9011,
+      "sha256": "ea8a1e9958a65d561e8039fa6303f9958d03636ba59a056bec55a7aee0361631"
+    },
+    "config/stories.json": {
+      "bytes": 966,
+      "sha256": "eccc3150bf38c682040af3e6df8420dec6b68a9dabaae07bf1a62d41660b2cf1"
+    },
+    "guangzhou-20261209-r02.zip": {
+      "bytes": 64048737,
+      "sha256": "6f8ddefd1541a39316abd1e8ba0c8a1929007e7110dc5115acd93591ce05c3ff"
+    },
+    "inventory.json": {
+      "bytes": 19164,
+      "sha256": "dd8deff1350ce62d1b77b03e0ce5f6fc5327111817880e2cdf973c57021b3048"
+    }
+  }
+}

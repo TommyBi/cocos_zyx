@@ -1,0 +1,425 @@
+{
+  "cityId": "guiyang",
+  "elements": [
+    {
+      "id": "pencil-roll",
+      "name": "摊开的彩铅卷",
+      "art": "layers/pencil-roll.png",
+      "marker": {
+        "x": 818,
+        "y": 1552
+      },
+      "placement": {
+        "x": 630,
+        "y": 1468,
+        "width": 273,
+        "height": 162
+      },
+      "paintOrder": 80,
+      "description": "花布从两侧卷起，露出一排不同颜色的铅笔，褐色扣带放在旁边。 蓝和绿可以留给远山，女孩手上那支红色已经派上了用场。",
+      "pointIds": [
+        "canvas-pencil-roll",
+        "colored-pencils"
+      ],
+      "originalFiles": [],
+      "storyIds": [
+        "borrow-a-red-pencil"
+      ]
+    },
+    {
+      "id": "blue-bus",
+      "name": "弯道上的蓝公交",
+      "art": "layers/blue-bus.png",
+      "marker": {
+        "x": 588,
+        "y": 1054
+      },
+      "placement": {
+        "x": 529,
+        "y": 1019,
+        "width": 111,
+        "height": 83
+      },
+      "paintOrder": 43,
+      "description": "蓝车刚从树后转出来，前轮还在弯里，车尾已经离开阴影。",
+      "pointIds": [
+        "blue-city-bus"
+      ],
+      "originalFiles": [],
+      "storyIds": [
+        "little-blue-bus"
+      ]
+    },
+    {
+      "id": "persimmon-fruit",
+      "name": "枝头的秋柿",
+      "art": "layers/persimmon-fruit.png",
+      "marker": {
+        "x": 754,
+        "y": 155
+      },
+      "placement": {
+        "x": 505,
+        "y": 0,
+        "width": 436,
+        "height": 192
+      },
+      "paintOrder": 60,
+      "description": "红塔上方有几枚同色的果实。一近一远，让山风有了秋天的温度。",
+      "pointIds": [
+        "autumn-fruit"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "sketch-thermos",
+      "name": "山台上的保温壶",
+      "art": "layers/sketch-thermos.png",
+      "marker": {
+        "x": 822,
+        "y": 1394
+      },
+      "placement": {
+        "x": 765,
+        "y": 1301,
+        "width": 124,
+        "height": 210
+      },
+      "paintOrder": 72,
+      "description": "保温壶放在石头的平处，提手朝外，画累了伸手就能够到。",
+      "pointIds": [
+        "vacuum-flask"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "hill-walkers",
+      "name": "沿栏杆上山的人",
+      "art": "layers/hill-walkers.png",
+      "marker": {
+        "x": 53,
+        "y": 1008
+      },
+      "placement": {
+        "x": 0,
+        "y": 935,
+        "width": 118,
+        "height": 149
+      },
+      "paintOrder": 50,
+      "description": "左边的背包客走在石阶上。同行的人和脚下的短影一起出现。",
+      "pointIds": [
+        "backpack-hiker"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lane-lanterns",
+      "name": "屋檐下的红灯笼",
+      "art": "layers/lane-lanterns.png",
+      "marker": {
+        "x": 187,
+        "y": 942
+      },
+      "placement": {
+        "x": 40,
+        "y": 850,
+        "width": 415,
+        "height": 125
+      },
+      "paintOrder": 37,
+      "description": "红灯笼落在临街木柱的间隙里，山上也能认出街边有人家。",
+      "pointIds": [
+        "wood-lanterns"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "overlook-friends",
+      "name": "步道上的三个朋友",
+      "art": "layers/overlook-friends.png",
+      "marker": {
+        "x": 247,
+        "y": 1016
+      },
+      "placement": {
+        "x": 181,
+        "y": 973,
+        "width": 118,
+        "height": 175
+      },
+      "paintOrder": 51,
+      "description": "三个人在栏杆边凑近，身后的城正好收进同一个取景框。合影是为此画拟写的生活片段。",
+      "pointIds": [
+        "three-friends"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "balcony-laundry",
+      "name": "晾在阳台的衣服",
+      "art": "layers/balcony-laundry.png",
+      "marker": {
+        "x": 753,
+        "y": 1045
+      },
+      "placement": {
+        "x": 708,
+        "y": 1014,
+        "width": 207,
+        "height": 81
+      },
+      "paintOrder": 44,
+      "description": "阳台栏杆上晾着浅色衣物。远看是一排住宅，放大看才有一家人的生活。",
+      "pointIds": [
+        "laundry-rail"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lakeside-blossoms",
+      "name": "湖畔的一片花树",
+      "art": "layers/lakeside-blossoms.png",
+      "marker": {
+        "x": 385,
+        "y": 700
+      },
+      "placement": {
+        "x": 316,
+        "y": 673,
+        "width": 161,
+        "height": 78
+      },
+      "paintOrder": 29,
+      "description": "从楼群移向湖边，大片绿叶中有一团粉色，是步行视线可以停下来的地方。",
+      "pointIds": [
+        "pink-grove"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "jiaxiu-pavilion",
+      "name": "甲秀楼",
+      "art": "layers/jiaxiu-pavilion.png",
+      "marker": {
+        "x": 679,
+        "y": 830
+      },
+      "placement": {
+        "x": 609,
+        "y": 743,
+        "width": 149,
+        "height": 235
+      },
+      "paintOrder": 36,
+      "description": "三层檐角在水上依次挑开，楼身的红与石栏的白，在树丛中仍然分得清。 楼身在水面散成一条较软的红褐色影子，和岸上的实线形成呼应。",
+      "pointIds": [
+        "jiaxiu-eaves",
+        "jiaxiu-reflection"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "river-willows",
+      "name": "红楼旁的垂柳",
+      "art": "layers/river-willows.png",
+      "marker": {
+        "x": 782,
+        "y": 857
+      },
+      "placement": {
+        "x": 715,
+        "y": 809,
+        "width": 123,
+        "height": 147
+      },
+      "paintOrder": 38,
+      "description": "细柳垂到水边，楼前石台显得更高，水岸的转弯也柔和下来。",
+      "pointIds": [
+        "islet-willows"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "arts-center",
+      "name": "湖边的花果园艺术中心",
+      "art": "layers/arts-center.png",
+      "marker": {
+        "x": 659,
+        "y": 649
+      },
+      "placement": {
+        "x": 434,
+        "y": 520,
+        "width": 433,
+        "height": 278
+      },
+      "paintOrder": 27,
+      "description": "一层层退进的白色立面和深色屋顶，取自花果园湿地旁俗称“白宫”的艺术中心。 水里的一小段乳白色跟着楼身一起出现，树影间仍透着湖水的蓝。",
+      "pointIds": [
+        "arts-facade",
+        "arts-reflection"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lake-twin-towers",
+      "name": "花果园双子塔",
+      "art": "layers/lake-twin-towers.png",
+      "marker": {
+        "x": 836,
+        "y": 515
+      },
+      "placement": {
+        "x": 709,
+        "y": 388,
+        "width": 221,
+        "height": 296
+      },
+      "paintOrder": 23,
+      "description": "两栋塔身靠得近，在一片暖色住宅之上留下两条冷色竖线。",
+      "pointIds": [
+        "twin-silhouette"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "hillside-plumes",
+      "name": "山风里的芒穗",
+      "art": "layers/hillside-plumes.png",
+      "marker": {
+        "x": 855,
+        "y": 1229
+      },
+      "placement": {
+        "x": 615,
+        "y": 1126,
+        "width": 326,
+        "height": 277
+      },
+      "paintOrder": 68,
+      "description": "几枝浅穗从深绿草丛里探出头，弯曲的长茎带着山风的方向。",
+      "pointIds": [
+        "plume-grass"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "distant-viaduct",
+      "name": "雾中的高架桥",
+      "art": "layers/distant-viaduct.png",
+      "marker": {
+        "x": 160,
+        "y": 172
+      },
+      "placement": {
+        "x": 41,
+        "y": 141,
+        "width": 253,
+        "height": 83
+      },
+      "paintOrder": 10,
+      "description": "最高一层山脊上的弯桥用一排细墩站稳，远端渐渐隐入雾线。",
+      "pointIds": [
+        "viaduct-piers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "canyon-arch",
+      "name": "峡谷中的拱桥",
+      "art": "layers/canyon-arch.png",
+      "marker": {
+        "x": 448,
+        "y": 224
+      },
+      "placement": {
+        "x": 287,
+        "y": 148,
+        "width": 365,
+        "height": 127
+      },
+      "paintOrder": 11,
+      "description": "桥面下方的一道弧线是识别这座桥的线索，拱肋与桥面之间露出山色。",
+      "pointIds": [
+        "steel-arch"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "yachi-bridge",
+      "name": "红色鸭池河大桥",
+      "art": "layers/yachi-bridge.png",
+      "marker": {
+        "x": 584,
+        "y": 324
+      },
+      "placement": {
+        "x": 0,
+        "y": 174,
+        "width": 941,
+        "height": 294
+      },
+      "paintOrder": 13,
+      "description": "桥型取自连接贵阳清镇和毕节黔西的鸭池河大桥。两座红塔立起了画中最远也最醒目的路标。 细索从塔身斜向桥面，在山色前张开。女孩把这几组斜线也收进了画本。 横梁下面连续的小三角，让这条远处的横线读得出厚度。",
+      "pointIds": [
+        "red-pylons",
+        "stay-fan",
+        "truss-deck"
+      ],
+      "originalFiles": [],
+      "storyIds": [
+        "borrow-a-red-pencil"
+      ]
+    },
+    {
+      "id": "family-sketch",
+      "name": "祖孙山台写生",
+      "art": "layers/family-sketch.png",
+      "marker": {
+        "x": 359,
+        "y": 1419
+      },
+      "placement": {
+        "x": 0,
+        "y": 999,
+        "width": 798,
+        "height": 673
+      },
+      "paintOrder": 75,
+      "description": "奶奶坐在孩子身边，手里的早饭还热着。画里的这一刻，她愿意陪孩子把桥画完。 宽幅盘帕与侧边的布花参考了贵阳花溪高坡苗族服饰的现场照片。 奶奶转头的时候，层叠项饰贴着领边，侧脸下方露出一只小耳坠。 纸角向外翻开，让热气散一散；奶奶把这份山上的早点握在手心。 孩子的盘帕尺寸小些，布花落在左后侧，低头时能从山色里认出她的轮廓。 两片背饰从肩头垂下来。画里按儿童身量调整了高坡背牌的比例，腰间的扣饰随着布带落下。 腰带压住裙褶，上身的纹样密，膝头的布面静，让握笔的动作更清楚。 笔尖正停在纸上的峡谷边。笔、手、袖口与画本随孩子一起出现。 从孩子肩后看去，纸上两座红塔和对岸的桥同向。她已经把眼前的一条路画进了本子。",
+      "pointIds": [
+        "grandmother-profile",
+        "grandmother-wrap",
+        "silver-collar",
+        "sticky-rice",
+        "child-headwrap",
+        "paired-back-panels",
+        "sash-and-pleats",
+        "drawing-hand",
+        "bridge-on-paper"
+      ],
+      "originalFiles": [
+        "originals/gaopo-grandmother-and-sketcher.png"
+      ],
+      "storyIds": [
+        "borrow-a-red-pencil",
+        "rice-before-it-cools"
+      ]
+    }
+  ]
+}

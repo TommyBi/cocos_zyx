@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cityId": "guangzhou",
+  "name": "广州",
+  "title": "等你收腔",
+  "revision": "20261209-r02",
+  "stage": "production",
+  "canvas": {
+    "width": 940,
+    "height": 1672
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 18,
+  "pointCount": 40,
+  "synopsis": "雨夜的西关茶席上，孩子仰头学花旦做手势。妈妈守着一壶茶，等她收腔。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/group-plan.json",
+    "config/stories.json"
+  ]
+}

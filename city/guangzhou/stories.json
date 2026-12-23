@@ -1,0 +1,31 @@
+{
+  "cityId": "guangzhou",
+  "kind": "情境创作",
+  "synopsis": "雨夜的西关茶席上，孩子仰头学花旦做手势。妈妈守着一壶茶，等她收腔。",
+  "stories": [
+    {
+      "id": "tea-can-wait",
+      "kind": "情境创作",
+      "elementIds": [
+        "teapot",
+        "egg-tarts",
+        "mother",
+        "girl-hand"
+      ],
+      "title": "等一盏茶的工夫",
+      "text": "妈妈本想招呼女儿来吃蛋挞，看见她像模像样地弯起了手腕，又把话咽了回去。壶里还有茶，让她再学一会儿。"
+    },
+    {
+      "id": "lights-on-water",
+      "kind": "情境创作",
+      "elementIds": [
+        "boat-canopy",
+        "boat-ripples",
+        "tower-tip",
+        "tower-water"
+      ],
+      "title": "雨把灯色揉开",
+      "text": "船篷底下有人指给同伴看，水面那一小截粉紫颜色从哪里来。两个人一起越过灰瓦抬头，才看见雨里的塔尖。"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "config/annotations.json": {
+      "bytes": 27259,
+      "sha256": "70d9161b339a39950977b6a7d92e074ffd03b96dbbdd334c5ba00fa5cd52c37d"
+    },
+    "config/city.json": {
+      "bytes": 757,
+      "sha256": "e03184ff8a7ea0b7d552349c287f1fd74f8cb70324286b86d7a6a2f0ac6d6646"
+    },
+    "config/element-owners.json": {
+      "bytes": 4896,
+      "sha256": "89d2bfdf9a6106da4150b6454f9b0251d2954d4a5a7cbc128be63d528e6dd633"
+    },
+    "config/elements.json": {
+      "bytes": 12342,
+      "sha256": "12b77887617ba079697abe75ec43b97d16241e3c92e37fb22f983ddb133ad682"
+    },
+    "config/game.json": {
+      "bytes": 4387,
+      "sha256": "8fe5c6ff57a0e80c7ca5dd525405f6df4145410c0562002902f7ef1a549a3a75"
+    },
+    "config/group-plan.json": {
+      "bytes": 9011,
+      "sha256": "ea8a1e9958a65d561e8039fa6303f9958d03636ba59a056bec55a7aee0361631"
+    },
+    "config/stories.json": {
+      "bytes": 966,
+      "sha256": "eccc3150bf38c682040af3e6df8420dec6b68a9dabaae07bf1a62d41660b2cf1"
+    },
+    "design/A-xiguan-morning-tea.png": {
+      "bytes": 3356468,
+      "sha256": "5b6dce2645233ce9dec059e33fe0134b73b6098147374e24f81b63e9e98a7af8"
+    },
+    "design/B-pearl-river-tram.png": {
+      "bytes": 3381203,
+      "sha256": "cf9402b90d03b168186d57b3d7b735136c256964e3dc1ae9d7a342c257377735"
+    },
+    "design/C-pantang-dragon-boat.png": {
+      "bytes": 3633073,
+      "sha256": "c4fa41e3e2d8e1cd562593b0f233b32d243f4a456e2c33c26c41899d50fe4272"
+    },
+    "design/D-new-year-flower-market.png": {
+      "bytes": 3659773,
+      "sha256": "42b23fe322ceb8535a5ac4039d79f70c2ab27a2e7ba18373daac84f8cf767531"
+    },
+    "design/E-yongqing-opera-lane.png": {
+      "bytes": 3526154,
+      "sha256": "eb1e2ba4f8cd52bed6baf8aca2ad4ac50f724b90b72252a3a77b767d61cf16ee"
+    },
+    "design/README.md": {
+      "bytes": 4951,
+      "sha256": "2d40335bee15ce2ccc43f82145238b343c37d601ae76dcbee5a8f2a0bc1fa193"
+    },
+    "design/five-concepts.jpg": {
+      "bytes": 522388,
+      "sha256": "ff95dd7b086efdd32ddb381d665dbebe7220fadd162fb282690995199be7052a"
+    },
+    "design/prompts.md": {
+      "bytes": 7806,
+      "sha256": "1dd2f53f16b50583cbeadae4b50a08ac2955a364aedc1801001e6ed717c471a4"
+    },
+    "design/studies/C-pantang-first-framing.png": {
+      "bytes": 3562583,
+      "sha256": "4ed202a92513a3cb4bf919692935e02a5237a386f28dfca21359722e14bb7335"
+    },
+    "design/v2/E-opera-tea-canton-tower-night.png": {
+      "bytes": 3338036,
+      "sha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4"
+    },
+    "design/v2/E-phone.png": {
+      "bytes": 398500,
+      "sha256": "ea5392aeda77dc6df361c26970fe58442dc36932465a81d197624f23bca2e1b8"
+    },
+    "design/v2/annotated-map.png": {
+      "bytes": 3444333,
+      "sha256": "8119ed5fcd7354aa1cb6e0f930e5354059c01e11891e6588d7df72106db3e204"
+    },
+    "design/v2/elements.json": {
+      "bytes": 27274,
+      "sha256": "6f72ad0c8da18148bd64437afa90f762cbf2143e967e78f6178273e2100d581e"
+    },
+    "design/v2/index.html": {
+      "bytes": 39430,
+      "sha256": "cd719a3756c8e72014c09c420e03524610201a90cedb5a72809bb27589e43c20"
+    },
+    "design/v2/production/README.md": {
+      "bytes": 5540,
+      "sha256": "53d602382436a610c5f1a1ddf3dee0db32a0bb86db29586ed0c945c632c662c4"
+    },
+    "design/v2/production/element-owners.json": {
+      "bytes": 4896,
+      "sha256": "564d972b0a6e06a48f7fd21a1c726a050232daec2465e7fc54143f540e4d1c91"
+    },
+    "design/v2/production/group-plan.json": {
+      "bytes": 9011,
+      "sha256": "ea8a1e9958a65d561e8039fa6303f9958d03636ba59a056bec55a7aee0361631"
+    },
+    "design/v2/production/pricing.json": {
+      "bytes": 828,
+      "sha256": "4c2c0b4c2bca20d008f1151e384824c721c69d1e7a029f4ed5d87d41ac07f588"
+    },
+    "design/v2/production/progression/bicycle-review.jpg": {
+      "bytes": 180845,
+      "sha256": "4ca3b7a8b6399288a5089536a647c70a95146fef2921f7f4ffef73d15520fcda"
+    },
+    "design/v2/production/progression/contours.json": {
+      "bytes": 4730,
+      "sha256": "0b780d29d211b39be280c1f34cc39d4f7143c8e1a35d6f9b27214e156eddaeee"
+    },
+    "design/v2/production/progression/guangzhou-progress.mp4": {
+      "bytes": 1780012,
+      "sha256": "3f9235c5286b027cf7aa0a3ff64eb2df952d198d367b75123de644c708288ef2"
+    },
+    "design/v2/production/progression/index.html": {
+      "bytes": 4946,
+      "sha256": "2f301432647a43fcc7f559f752203fab3321d4075846f837aa9e371e944735e0"
+    },
+    "design/v2/production/progression/layers/base-1.png": {
+      "bytes": 1521002,
+      "sha256": "3d45559a6fe85baf2a27f5f578f616a95e294732b26019fde75b13111d1a088b"
+    },
+    "design/v2/production/progression/layers/base-2.png": {
+      "bytes": 1470545,
+      "sha256": "eb341da0507c3795af0efb0e1589ba00ecd316d484be7f036c8908ef0336e42e"
+    },
+    "design/v2/production/progression/layers/bridge-company.png": {
+      "bytes": 38424,
+      "sha256": "6a51fe06466e9fe850a8748e9c8eaee9e3a32653630d41b6e27ababa535064ba"
+    },
+    "design/v2/production/progression/layers/bridge-photographer.png": {
+      "bytes": 20336,
+      "sha256": "45ee2a8bd670e3b5a142bb80ce3b131eea6d9ec531089b96d7672b369999447a"
+    },
+    "design/v2/production/progression/layers/canton-tower.png": {
+      "bytes": 80552,
+      "sha256": "29e7ad706a8fbf25e6236880e02574099e414e26ae1b3a9a01d4f74eed575cb0"
+    },
+    "design/v2/production/progression/layers/dessert-counter.png": {
+      "bytes": 94553,
+      "sha256": "f0238a9d6d132466d1267b421a7ee4db2053410b2724e982b92a650f72d2e732"
+    },
+    "design/v2/production/progression/layers/empty.png": {
+      "bytes": 2991019,
+      "sha256": "a645f8bf51b6c6758a669668fe0473f16a5a11bf54db43af9d363770d9d4893f"
+    },
+    "design/v2/production/progression/layers/flowers-quay.png": {
+      "bytes": 123300,
+      "sha256": "17c3ed6e415c97fb342e54690d64761357b88d93966a5807e2f95eb193165464"
+    },
+    "design/v2/production/progression/layers/lane-bicycle.png": {
+      "bytes": 40010,
+      "sha256": "b8181123d097606514458136b4011e38a5ab435aaee0a2c5fc774749e316c83d"
+    },
+    "design/v2/production/progression/layers/lantern-boat.png": {
+      "bytes": 128866,
+      "sha256": "af7340a75623d7a95737a5c8abf37c0691dddd4e1594f2668903ecef6612ca28"
+    },
+    "design/v2/production/progression/layers/lit-windows.png": {
+      "bytes": 81877,
+      "sha256": "55d1d109e33f3cdb1d480c5b941c9fefd4fa4606fa250ece1b80408358d55c2a"
+    },
+    "design/v2/production/progression/layers/opera-case.png": {
+      "bytes": 112230,
+      "sha256": "4bd436eb16ee3900e1fb1200553af4b8ba73b65a930ec5a3f8bbde34f7b64af5"
+    },
+    "design/v2/production/progression/layers/pastry-plates.png": {
+      "bytes": 23751,
+      "sha256": "2245834489ab1aeaeacca7a79e719f803da676cab0e3cc3f0dd5b244943a300e"
+    },
+    "design/v2/production/progression/layers/peony-lantern.png": {
+      "bytes": 131267,
+      "sha256": "80569ec8eea93a200c7e8bfa2fff5a2c4b3dbe55f6acb90fdf171cacacb349a1"
+    },
+    "design/v2/production/progression/layers/round-tower-lights.png": {
+      "bytes": 39598,
+      "sha256": "8061f0b84fd0d43a7c34a2d1160be869706dc1cef8c92feabda8edfb084fed60"
+    },
+    "design/v2/production/progression/layers/sesame-and-pudding.png": {
+      "bytes": 33387,
+      "sha256": "376ff944ab3ec702d9df13c2cce4c308fb0fa9740fdf1a26eb9855ae1ffd4567"
+    },
+    "design/v2/production/progression/layers/stained-glass-light.png": {
+      "bytes": 38281,
+      "sha256": "e349a214b6eb83c9f83c7d97834e37f44ef7d4091da6427f2be3876e0805142f"
+    },
+    "design/v2/production/progression/layers/tea-and-opera.png": {
+      "bytes": 1972505,
+      "sha256": "ed7c19e5f4533bdb136d7932258bb4cdbaa60715971de4d83e95be428d47a0ec"
+    },
+    "design/v2/production/progression/layers/tea-cups.png": {
+      "bytes": 16680,
+      "sha256": "e7df411d4d4d517c47f97ea4eae5d961f5c76ad064ce2ecb23eb6e0f98796ba2"
+    },
+    "design/v2/production/progression/layers/tea-service.png": {
+      "bytes": 25421,
+      "sha256": "51a8247f1cdcd09ee84f8a49d3679bd6a62563dc0c4659d618ea1ce36563b942"
+    },
+    "design/v2/production/progression/layers/umbrella-walk.png": {
+      "bytes": 28980,
+      "sha256": "5890dd82e5d69b07cb5a12b81d07b65b3261572824ffe6d3dd387b42d2cd18d4"
+    },
+    "design/v2/production/progression/manifest.js": {
+      "bytes": 4561,
+      "sha256": "c142cf670dc41435ab124373e1e9db5b56d0beaa966ea0b648506640ff1f5772"
+    },
+    "design/v2/production/progression/pixel-check.json": {
+      "bytes": 393,
+      "sha256": "6b3ae69de6c8aab9a8393760c5613cb1118963231bf5d07e10b1783fd9ae48c1"
+    },
+    "design/v2/production/progression/plates/bare-quay.png": {
+      "bytes": 321173,
+      "sha256": "6839fc5a8067486ba273242c7668015288a85f51d763fa8617609db805f7ce8f"
+    },
+    "design/v2/production/progression/plates/empty-stage.png": {
+      "bytes": 3149668,
+      "sha256": "3ff72e067102b2b0138f70955f1f340239cb6947616f0230c99e54a2bce657b7"
+    },
+    "design/v2/production/progression/plates/lane-bicycle-coverage.png": {
+      "bytes": 5202,
+      "sha256": "d391538d4f22a439b2e1b35311390f8b73d048a10c5d96738924d1df8f8ad5b7"
+    },
+    "design/v2/production/progression/plates/quay-input.png": {
+      "bytes": 326530,
+      "sha256": "5b333cf72fbff9c99cf66bad1c56d74c010e480a221df5ee92d0996d1ba26fb7"
+    },
+    "design/v2/production/progression/plates/quay-planter-coverage.png": {
+      "bytes": 1900,
+      "sha256": "7b271fb9a1cf17f6491bf8c3e32f3d98b30ef0fa038c0c83f762fc94c04af594"
+    },
+    "design/v2/production/progression/plates/quay-without-bike.png": {
+      "bytes": 136243,
+      "sha256": "2ff9a6f0cee3f0206f17caaa0e21cbdd6850b6fb8e40d365f5c022d01f3ebf12"
+    },
+    "design/v2/production/progression/player.js": {
+      "bytes": 5011,
+      "sha256": "206041ec86510ae0ef7f06b0770f4dc03c3c4707f22c79df2490cd137aef85a3"
+    },
+    "design/v2/prompt.md": {
+      "bytes": 3085,
+      "sha256": "2c07bba92a89d26dbd05aed49129126a0c5ddab426a5bd2ceb574c3cf4dbe221"
+    },
+    "design/v2/review/annotations-320.png": {
+      "bytes": 165299,
+      "sha256": "24cdd0844a48d547ebdfabbcdc2c71a7bc865f5381f5d6268c291f8a57fd91bd"
+    },
+    "design/v2/review/annotations-390.png": {
+      "bytes": 333439,
+      "sha256": "fb07155f22cc3e6463ccce9595a0e32c2b1bbb52764a2bb36a7e67807cbd6520"
+    },
+    "design/v2/review/layout-check.json": {
+      "bytes": 736,
+      "sha256": "61e561084fa6e8292a746adb920cfd2dd67ca687218c56ca983c469179f782c5"
+    },
+    "layers/base-1.png": {
+      "bytes": 1521002,
+      "sha256": "3d45559a6fe85baf2a27f5f578f616a95e294732b26019fde75b13111d1a088b"
+    },
+    "layers/base-2.png": {
+      "bytes": 1470545,
+      "sha256": "eb341da0507c3795af0efb0e1589ba00ecd316d484be7f036c8908ef0336e42e"
+    },
+    "layers/bridge-company.png": {
+      "bytes": 38424,
+      "sha256": "6a51fe06466e9fe850a8748e9c8eaee9e3a32653630d41b6e27ababa535064ba"
+    },
+    "layers/bridge-photographer.png": {
+      "bytes": 20336,
+      "sha256": "45ee2a8bd670e3b5a142bb80ce3b131eea6d9ec531089b96d7672b369999447a"
+    },
+    "layers/canton-tower.png": {
+      "bytes": 80552,
+      "sha256": "29e7ad706a8fbf25e6236880e02574099e414e26ae1b3a9a01d4f74eed575cb0"
+    },
+    "layers/dessert-counter.png": {
+      "bytes": 94553,
+      "sha256": "f0238a9d6d132466d1267b421a7ee4db2053410b2724e982b92a650f72d2e732"
+    },
+    "layers/flowers-quay.png": {
+      "bytes": 123300,
+      "sha256": "17c3ed6e415c97fb342e54690d64761357b88d93966a5807e2f95eb193165464"
+    },
+    "layers/lane-bicycle.png": {
+      "bytes": 40010,
+      "sha256": "b8181123d097606514458136b4011e38a5ab435aaee0a2c5fc774749e316c83d"
+    },
+    "layers/lantern-boat.png": {
+      "bytes": 128866,
+      "sha256": "af7340a75623d7a95737a5c8abf37c0691dddd4e1594f2668903ecef6612ca28"
+    },
+    "layers/lit-windows.png": {
+      "bytes": 81877,
+      "sha256": "55d1d109e33f3cdb1d480c5b941c9fefd4fa4606fa250ece1b80408358d55c2a"
+    },
+    "layers/manifest.json": {
+      "bytes": 5966,
+      "sha256": "c0b15cf43643bf71a77bc2dda77d076cd82d42c1a3d8ce7f3e301588f89833b5"
+    },
+    "layers/opera-case.png": {
+      "bytes": 112230,
+      "sha256": "4bd436eb16ee3900e1fb1200553af4b8ba73b65a930ec5a3f8bbde34f7b64af5"
+    },
+    "layers/pastry-plates.png": {
+      "bytes": 23751,
+      "sha256": "2245834489ab1aeaeacca7a79e719f803da676cab0e3cc3f0dd5b244943a300e"
+    },
+    "layers/peony-lantern.png": {
+      "bytes": 131267,
+      "sha256": "80569ec8eea93a200c7e8bfa2fff5a2c4b3dbe55f6acb90fdf171cacacb349a1"
+    },
+    "layers/round-tower-lights.png": {
+      "bytes": 39598,
+      "sha256": "8061f0b84fd0d43a7c34a2d1160be869706dc1cef8c92feabda8edfb084fed60"
+    },
+    "layers/sesame-and-pudding.png": {
+      "bytes": 33387,
+      "sha256": "376ff944ab3ec702d9df13c2cce4c308fb0fa9740fdf1a26eb9855ae1ffd4567"
+    },
+    "layers/stained-glass-light.png": {
+      "bytes": 38281,
+      "sha256": "e349a214b6eb83c9f83c7d97834e37f44ef7d4091da6427f2be3876e0805142f"
+    },
+    "layers/tea-and-opera.png": {
+      "bytes": 1972505,
+      "sha256": "ed7c19e5f4533bdb136d7932258bb4cdbaa60715971de4d83e95be428d47a0ec"
+    },
+    "layers/tea-cups.png": {
+      "bytes": 16680,
+      "sha256": "e7df411d4d4d517c47f97ea4eae5d961f5c76ad064ce2ecb23eb6e0f98796ba2"
+    },
+    "layers/tea-service.png": {
+      "bytes": 25421,
+      "sha256": "51a8247f1cdcd09ee84f8a49d3679bd6a62563dc0c4659d618ea1ce36563b942"
+    },
+    "layers/umbrella-walk.png": {
+      "bytes": 28980,
+      "sha256": "5890dd82e5d69b07cb5a12b81d07b65b3261572824ffe6d3dd387b42d2cd18d4"
+    },
+    "master/scene.png": {
+      "bytes": 3338036,
+      "sha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4"
+    },
+    "originals/index.json": {
+      "bytes": 1475,
+      "sha256": "4aa98a1d88c8a23f716fac04ab0e1313b9a553973f7b35e8a7e31c1658107fcd"
+    },
+    "originals/opera-tea-canton-tower-night.png": {
+      "bytes": 3338036,
+      "sha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4"
+    },
+    "originals/yongqing-opera-lane.png": {
+      "bytes": 3526154,
+      "sha256": "eb1e2ba4f8cd52bed6baf8aca2ad4ac50f724b90b72252a3a77b767d61cf16ee"
+    },
+    "runtime/base-1.902962c0ad7a2a22.jpg": {
+      "bytes": 234456,
+      "sha256": "902962c0ad7a2a22f75c43d6ad9e84d5778d8b51fabf0988054149df8c308f28"
+    },
+    "runtime/base-2.08c5cd65c51431e6.jpg": {
+      "bytes": 211884,
+      "sha256": "08c5cd65c51431e61a01c28c32d929b6c7c75d24e7ae2fe82fbc8a53a416a6c6"
+    },
+    "runtime/bridge-company.6a51fe06466e9fe8.png": {
+      "bytes": 38424,
+      "sha256": "6a51fe06466e9fe850a8748e9c8eaee9e3a32653630d41b6e27ababa535064ba"
+    },
+    "runtime/bridge-photographer.45ee2a8bd670e3b5.png": {
+      "bytes": 20336,
+      "sha256": "45ee2a8bd670e3b5a142bb80ce3b131eea6d9ec531089b96d7672b369999447a"
+    },
+    "runtime/canton-tower.29e7ad706a8fbf25.png": {
+      "bytes": 80552,
+      "sha256": "29e7ad706a8fbf25e6236880e02574099e414e26ae1b3a9a01d4f74eed575cb0"
+    },
+    "runtime/dessert-counter.f0238a9d6d132466.png": {
+      "bytes": 94553,
+      "sha256": "f0238a9d6d132466d1267b421a7ee4db2053410b2724e982b92a650f72d2e732"
+    },
+    "runtime/flowers-quay.17c3ed6e415c97fb.png": {
+      "bytes": 123300,
+      "sha256": "17c3ed6e415c97fb342e54690d64761357b88d93966a5807e2f95eb193165464"
+    },
+    "runtime/glass.a07e3e9f062d270a.jpg": {
+      "bytes": 5440,
+      "sha256": "a07e3e9f062d270a4c73edf38b2e43dc1491af746f674af7df47329b75df4477"
+    },
+    "runtime/lane-bicycle.b8181123d0976065.png": {
+      "bytes": 40010,
+      "sha256": "b8181123d097606514458136b4011e38a5ab435aaee0a2c5fc774749e316c83d"
+    },
+    "runtime/lantern-boat.af7340a75623d7a9.png": {
+      "bytes": 128866,
+      "sha256": "af7340a75623d7a95737a5c8abf37c0691dddd4e1594f2668903ecef6612ca28"
+    },
+    "runtime/lit-windows.55d1d109e33f3cdb.png": {
+      "bytes": 81877,
+      "sha256": "55d1d109e33f3cdb1d480c5b941c9fefd4fa4606fa250ece1b80408358d55c2a"
+    },
+    "runtime/manifest.json": {
+      "bytes": 12394,
+      "sha256": "b7536d0696ee1b810ea96931137e79da63bfc9f86fa98cbaddd22139b0e31cac"
+    },
+    "runtime/opera-case.8303cd83bdc3d09b.png": {
+      "bytes": 109948,
+      "sha256": "8303cd83bdc3d09bcb33782cb54d6badb674d86b31063ddb2a8c0bc50da5af89"
+    },
+    "runtime/pastry-plates.2245834489ab1aea.png": {
+      "bytes": 23751,
+      "sha256": "2245834489ab1aeaeacca7a79e719f803da676cab0e3cc3f0dd5b244943a300e"
+    },
+    "runtime/peony-lantern.38f7d2a3e5dc1849.png": {
+      "bytes": 134891,
+      "sha256": "38f7d2a3e5dc1849d7f5a8b80c965de2d6639d47c9bd4331498f2255c1eca84d"
+    },
+    "runtime/rim-bottom.e596faac2ab71c34.png": {
+      "bytes": 65357,
+      "sha256": "e596faac2ab71c341e923d61bbc8d0813a0538b0d5bd621d2714de33372f63cb"
+    },
+    "runtime/rim-top.d296e95938ea69fd.png": {
+      "bytes": 66693,
+      "sha256": "d296e95938ea69fdc4d3046420d0c2854e21090b5c4ebbb3a5474ef1e3d999ac"
+    },
+    "runtime/round-tower-lights.8061f0b84fd0d43a.png": {
+      "bytes": 39598,
+      "sha256": "8061f0b84fd0d43a7c34a2d1160be869706dc1cef8c92feabda8edfb084fed60"
+    },
+    "runtime/sesame-and-pudding.376ff944ab3ec702.png": {
+      "bytes": 33387,
+      "sha256": "376ff944ab3ec702d9df13c2cce4c308fb0fa9740fdf1a26eb9855ae1ffd4567"
+    },
+    "runtime/stained-glass-light.e349a214b6eb83c9.png": {
+      "bytes": 38281,
+      "sha256": "e349a214b6eb83c9f83c7d97834e37f44ef7d4091da6427f2be3876e0805142f"
+    },
+    "runtime/tea-and-opera.f7085f0f7145f3ad.png": {
+      "bytes": 2008055,
+      "sha256": "f7085f0f7145f3adda8e2bf6412ee6c328fd6b64f726a3f774540fadb9b42af5"
+    },
+    "runtime/tea-cups.e7df411d4d4d517c.png": {
+      "bytes": 16680,
+      "sha256": "e7df411d4d4d517c47f97ea4eae5d961f5c76ad064ce2ecb23eb6e0f98796ba2"
+    },
+    "runtime/tea-service.51a8247f1cdcd09e.png": {
+      "bytes": 25421,
+      "sha256": "51a8247f1cdcd09ee84f8a49d3679bd6a62563dc0c4659d618ea1ce36563b942"
+    },
+    "runtime/umbrella-walk.5890dd82e5d69b07.png": {
+      "bytes": 28980,
+      "sha256": "5890dd82e5d69b07cb5a12b81d07b65b3261572824ffe6d3dd387b42d2cd18d4"
+    },
+    "runtime/window-canton-tower.208fd83364c07ec5.png": {
+      "bytes": 8631,
+      "sha256": "208fd83364c07ec579641ee4e33dc649e78c6e4adf1c918f2e43459e472c1270"
+    },
+    "runtime/window-dessert-counter.647eba54d7fe1328.png": {
+      "bytes": 10589,
+      "sha256": "647eba54d7fe1328c95576d4b14b6d6d4b2faa57ca54fcaef8ed361f9a2989d9"
+    },
+    "runtime/window-flowers-quay.c65ecfd8c8e9d71f.png": {
+      "bytes": 25140,
+      "sha256": "c65ecfd8c8e9d71f525ec6cc4ab90ac43dd08da72a46c64a6f6b3f618a5da34a"
+    },
+    "runtime/window-lane-bicycle.15163af8f4f13f4d.png": {
+      "bytes": 13944,
+      "sha256": "15163af8f4f13f4d3e2d824b588628de59d8fffa24caabaa5a99bbc77f2f6f9d"
+    },
+    "runtime/window-lantern-boat.3cc4b17327466dfb.png": {
+      "bytes": 33074,
+      "sha256": "3cc4b17327466dfb8261c35dfeb8da614c12d28523cc0533351d9a6ca099bebc"
+    },
+    "runtime/window-tea-and-opera.2049fa1c800f2778.png": {
+      "bytes": 315965,
+      "sha256": "2049fa1c800f27782d2cb0e77e13afaa1150534a90a6a943b7ec3a8dae9bd1d8"
+    },
+    "runtime/window.d8eb7260082b94c5.jpg": {
+      "bytes": 58335,
+      "sha256": "d8eb7260082b94c572642d56d766531b89be9d530e96c956eae25c5f9ba81ca1"
+    }
+  }
+}

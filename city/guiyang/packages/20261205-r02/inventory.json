@@ -1,0 +1,377 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "authoring/contours.json": {
+      "bytes": 6291,
+      "sha256": "6e68ad1839f893349cfeae41df37fcb2fbe84b14a8b25077b7e7530c89fbd691"
+    },
+    "authoring/underpaint/clean-bare.png": {
+      "bytes": 1681959,
+      "sha256": "0e08e51998b65f22115a49440c6aeffdda9467033edfbf0de0ad0c47f3e9166f"
+    },
+    "authoring/underpaint/clean-city.png": {
+      "bytes": 1355628,
+      "sha256": "397fcdb7076375dabe7a95859b72fc9209daa73722e2ecf508b734f8eea3849a"
+    },
+    "authoring/underpaint/clean-ridge.png": {
+      "bytes": 989429,
+      "sha256": "80af626e6b2bb22fda4fb3710529117e5272362a9c68838b1caa276d429593f8"
+    },
+    "authoring/underpaint/clean-terrace.png": {
+      "bytes": 1679985,
+      "sha256": "a6a263045b5229bcd8075b2c024e1aa79c8aac3196dfd674546d8b2516447fbf"
+    },
+    "config/annotations.json": {
+      "bytes": 33265,
+      "sha256": "ec691f08d1e389cd4d97e419a2f88ba242cc90ef0d61e9157f2659dfaaaef3e2"
+    },
+    "config/city.json": {
+      "bytes": 848,
+      "sha256": "4eb4f208574fec8ad41c0c3891f147bd0311964c0589f35ca396a7698cbfe162"
+    },
+    "config/element-owners.json": {
+      "bytes": 5752,
+      "sha256": "524eb9f78a789dc23af14fee05321b1c42730d67dea4b1eb7f03021b0627b1fa"
+    },
+    "config/elements.json": {
+      "bytes": 11458,
+      "sha256": "3d8ffba8622d8daba75e3577bab0b810e01f195c23451a4a61d8018f09df96d2"
+    },
+    "config/game.json": {
+      "bytes": 4612,
+      "sha256": "a8939090a0aa7a640a88928896ccd40156d2375d2057d81660ac369aa68c8fad"
+    },
+    "config/group-plan.json": {
+      "bytes": 9118,
+      "sha256": "a55e6ee9d961da39062b13a850ecc315ae53ea4c8900758c956d5de22ca29bf1"
+    },
+    "config/guiyang.json": {
+      "bytes": 1710,
+      "sha256": "2392cd687175d396bcf1dea94fe72aa3343376e4b27bd5d3509e427357c306a7"
+    },
+    "config/stories.json": {
+      "bytes": 1412,
+      "sha256": "47fa895cadeb771e2471b2681d7b043c7e7f0388ca5998185cedaa86c88e401c"
+    },
+    "design/A-jiaxiu-river.png": {
+      "bytes": 3672498,
+      "sha256": "712adcc2c04c58b75eeaab6ac3e8652b36855e60278beae6caf7788b4ec9f0ea"
+    },
+    "design/B-siwawa-table.png": {
+      "bytes": 3565984,
+      "sha256": "e6541c11ac0acc9b1221283e2d6102e311d4b5289d3d2ab6c59b2ddf36095e8a"
+    },
+    "design/C-wenchang-music.png": {
+      "bytes": 3546759,
+      "sha256": "8fd7735df2f5207ba6ea7c20f0c876c255ee87ce83bf0b66d173c905af188309"
+    },
+    "design/D-hillside-sketch.png": {
+      "bytes": 3843299,
+      "sha256": "48230fe3c39e83058d452310d2cc371fae4c915f17e44d393d621b76ad516680"
+    },
+    "design/E-bus-window.png": {
+      "bytes": 3209116,
+      "sha256": "65263f5ff92bccae3dde7af01622143f2188fe2579468077d45f43e0a2da687f"
+    },
+    "design/README.md": {
+      "bytes": 9182,
+      "sha256": "043ff1a4c01478e5907e736fe1df699897a422d4e2fc1a1eeebd2d95a8e65f72"
+    },
+    "design/five-concepts.jpg": {
+      "bytes": 488988,
+      "sha256": "979d4b897b1037c5a8a61476cce00b64e384c923dc503346f8a229a1ad5080db"
+    },
+    "design/prompts.md": {
+      "bytes": 6722,
+      "sha256": "aa171b76e98626ddd511d4a570fdc8b7c2ab5f070b0982022b74724313927cc7"
+    },
+    "design/v2/C-wenchang-music-v2.png": {
+      "bytes": 2997289,
+      "sha256": "edef090ccb6c6d35757c6b95417d0be6783e662dd07df8ac61d30f7824a16d14"
+    },
+    "design/v2/CD-phone.jpg": {
+      "bytes": 386708,
+      "sha256": "c9c145df753a3812719b571841443b9aeb6801214febe86f8dfeff9c5a5e5c9a"
+    },
+    "design/v2/D-hillside-sketch-v2.png": {
+      "bytes": 3337812,
+      "sha256": "607728e03f5c72ba8e40268b9b9ace7036f8b7d22cea7a5b41f53877513524e6"
+    },
+    "design/v2/prompts.md": {
+      "bytes": 8115,
+      "sha256": "7f52d3767c548ab7d298bf3a0ec497085813a9cd94c234c2a4eef065c208efc8"
+    },
+    "design/v3/D-mountain-bridges-v3.png": {
+      "bytes": 3126634,
+      "sha256": "36f2fcf3661b76f769f9acbec7b3a89026be692ddf73ac92f89ed7b417df6b1f"
+    },
+    "design/v3/D-phone.jpg": {
+      "bytes": 195738,
+      "sha256": "63be41c0dced9213582af3b2ad8e364e6e9107865413f3aaaeb7a62c468e4b33"
+    },
+    "design/v3/prompt.txt": {
+      "bytes": 2290,
+      "sha256": "4e574c48f47cb390e118a8a7db4c5ae55b6c6ec38900ddf4771979b04a6cd5fc"
+    },
+    "design/v4/D-huaxi-embroidery-bridges.png": {
+      "bytes": 3143399,
+      "sha256": "f3499afe846ed5cca41c81f7678d97a30519afb837c49570e462e539a224f067"
+    },
+    "design/v4/D-huaxi-grandmother-child-detail-source.png": {
+      "bytes": 2808594,
+      "sha256": "d66887b44734a1f84493a3e5f9c0141fab5edb251c0c1c6ebc7e8cc9d678e8b2"
+    },
+    "design/v4/D-phone.jpg": {
+      "bytes": 204904,
+      "sha256": "ea03583c0d3d32512339c305c013f619b0dc4864a76e2e74c928358c2873b9b0"
+    },
+    "design/v4/prompt.txt": {
+      "bytes": 1912,
+      "sha256": "f13ef04cd0c416c73cf7cbad3d50c8e57d7757968590c6b7a2120bf70cbc1846"
+    },
+    "layers/arts-center.png": {
+      "bytes": 267094,
+      "sha256": "ef0e64c621f31129cdbb883f707b5d48fd28298200c852bc5ccfa2b8a387eadd"
+    },
+    "layers/balcony-laundry.png": {
+      "bytes": 12102,
+      "sha256": "22eff118080108923d26d3b8cfbd16525346dfa47d748095da36948506851b62"
+    },
+    "layers/base-1.png": {
+      "bytes": 1528815,
+      "sha256": "9aaea4d0750b287bf7d248cf9f0609215ff63b52058c8bcee514f2b374a01c2e"
+    },
+    "layers/base-2.png": {
+      "bytes": 1756089,
+      "sha256": "9a4f2109aa0bae57ca87a7b12564fa3044bed64cc9ef4f8662f4ac67c27ab282"
+    },
+    "layers/blue-bus.png": {
+      "bytes": 20132,
+      "sha256": "847ca9982d9fe2fb002daa6fb0282683719589d5cc51b53d7a65655bdfb99f16"
+    },
+    "layers/canyon-arch.png": {
+      "bytes": 30807,
+      "sha256": "21b6935000c735a6ddb5d13818416ca5801be3b72ce22e675f79eb3091d38f81"
+    },
+    "layers/distant-viaduct.png": {
+      "bytes": 25616,
+      "sha256": "610d1e678b457922edefec4a6717c553d3dfeb28817100003c2b143d52780367"
+    },
+    "layers/family-sketch.png": {
+      "bytes": 1259205,
+      "sha256": "3535bffba36ad39d5338922cc0acc5c349469cfe7e25a44d6ea16852a28ed710"
+    },
+    "layers/hill-walkers.png": {
+      "bytes": 43832,
+      "sha256": "efc2f146dbf071f1817b6f9a4a2d87dd023002f5a82861bcfa6fcf7f3b2fa848"
+    },
+    "layers/hillside-plumes.png": {
+      "bytes": 149233,
+      "sha256": "b154d7328f66c6226af1478be287ac6eadf31591bbcc588df77c11cc1d61e68d"
+    },
+    "layers/jiaxiu-pavilion.png": {
+      "bytes": 74294,
+      "sha256": "0c5f87dde192c7434085b5f44f6093af62d36097ba8a9794e2eef6c342914abe"
+    },
+    "layers/lake-twin-towers.png": {
+      "bytes": 155080,
+      "sha256": "f76e9a48800cee3169c3c4f7768a7c960c2e2368e2b9c6ed49e6135b4993ca4b"
+    },
+    "layers/lakeside-blossoms.png": {
+      "bytes": 27348,
+      "sha256": "aadad57e823a3bb608c97ccf0445aeb32e7f10b46f8cfce3f0dc5262b2c0eff3"
+    },
+    "layers/lane-lanterns.png": {
+      "bytes": 14586,
+      "sha256": "7cf87e2780dfc241c5e4cf2c1fca3edf16af6d3bf30780f6d05d0579b48f19fc"
+    },
+    "layers/manifest.json": {
+      "bytes": 6054,
+      "sha256": "2377a9d6bdf03ec3bd16f5490edf1e444a2a85818d3d70ce91eaa8435947160f"
+    },
+    "layers/overlook-friends.png": {
+      "bytes": 51403,
+      "sha256": "2ef14a96b31bda7e9c5bbfb2c77008bae5fd3bd18592d2d7e0db08bcbf3c37b3"
+    },
+    "layers/pencil-roll.png": {
+      "bytes": 102284,
+      "sha256": "32a09b06145dce8919148c00338c163c87564a924bc19d6e5d32097a6912fbd9"
+    },
+    "layers/persimmon-fruit.png": {
+      "bytes": 63867,
+      "sha256": "3f67d8263affe62e9b31190fed240272acfcf7752c6970248aac424cdf6beffc"
+    },
+    "layers/river-willows.png": {
+      "bytes": 42527,
+      "sha256": "8fecf3ecc3adbb79a8e617d542b38bacd5a91c5152c03bc161b095cf1a18697c"
+    },
+    "layers/sketch-thermos.png": {
+      "bytes": 62373,
+      "sha256": "95436937bd6212d421e257fd6b2482d731cb703802d154e0363ba537ee74a6ab"
+    },
+    "layers/yachi-bridge.png": {
+      "bytes": 453098,
+      "sha256": "3e211dfea67b279eb91b4ebd95f5b101939dcd19bfe724f995f9b38b410cf12e"
+    },
+    "master/scene.png": {
+      "bytes": 3246841,
+      "sha256": "1276fb2719ba4261de568eea067bf9f1073a6e69b009172a82f1fe893272e90a"
+    },
+    "notes/annotated-map.png": {
+      "bytes": 3627572,
+      "sha256": "9796eef35c6bf5795f56400f3e32e0113128921b632af855c1cb472fc7a0ea1a"
+    },
+    "notes/annotated-points.json": {
+      "bytes": 33269,
+      "sha256": "2e05b913822796ed61ba413413f92989360c8ec3fe777ca36c3fe56cfd4ab1d7"
+    },
+    "notes/approved-prompt.txt": {
+      "bytes": 3674,
+      "sha256": "68811b83d025ff5ea0ab40b8e03500377c06e70c77d9d43408a7a61f9fd373c4"
+    },
+    "originals/gaopo-grandmother-and-sketcher.png": {
+      "bytes": 3502582,
+      "sha256": "0257d39032de6ff2f357807bed0c9a494aa10ef9c5ee0bf5efd3fbc547d781e2"
+    },
+    "originals/index.json": {
+      "bytes": 396,
+      "sha256": "a871ddaa76f255800e93478dfaf321786e37a919871718df5e7bfe31b1309682"
+    },
+    "review/pixel-check.json": {
+      "bytes": 395,
+      "sha256": "ce4c3e8daaa8d0a54ba4a931269ac2e919b181ef34de54b2b729982092392190"
+    },
+    "review/progression.mp4": {
+      "bytes": 2066774,
+      "sha256": "3fde873c91662fc215a955b721b993eb4014e81ba9fd71a0931eff7c98c39601"
+    },
+    "runtime/arts-center.ef0e64c621f31129.png": {
+      "bytes": 267094,
+      "sha256": "ef0e64c621f31129cdbb883f707b5d48fd28298200c852bc5ccfa2b8a387eadd"
+    },
+    "runtime/balcony-laundry.22eff11808010892.png": {
+      "bytes": 12102,
+      "sha256": "22eff118080108923d26d3b8cfbd16525346dfa47d748095da36948506851b62"
+    },
+    "runtime/base-1.51b0f42d94b877c4.jpg": {
+      "bytes": 260844,
+      "sha256": "51b0f42d94b877c4764141505d9a8fac446d3572212d8bce5cbfa1911294eaca"
+    },
+    "runtime/base-2.5db7b09cef740d62.jpg": {
+      "bytes": 363543,
+      "sha256": "5db7b09cef740d62f6d0e8a8e1010847f49b2b33cff9662deda0a294909effd4"
+    },
+    "runtime/blue-bus.847ca9982d9fe2fb.png": {
+      "bytes": 20132,
+      "sha256": "847ca9982d9fe2fb002daa6fb0282683719589d5cc51b53d7a65655bdfb99f16"
+    },
+    "runtime/canyon-arch.21b6935000c735a6.png": {
+      "bytes": 30807,
+      "sha256": "21b6935000c735a6ddb5d13818416ca5801be3b72ce22e675f79eb3091d38f81"
+    },
+    "runtime/distant-viaduct.610d1e678b457922.png": {
+      "bytes": 25616,
+      "sha256": "610d1e678b457922edefec4a6717c553d3dfeb28817100003c2b143d52780367"
+    },
+    "runtime/family-sketch.0ce92fc12430b141.png": {
+      "bytes": 1275335,
+      "sha256": "0ce92fc12430b14164fd48b3a0e3facf42b6f6dfd0b7546b5fc80b6d27d99062"
+    },
+    "runtime/glass.7b66a2e224a5bad9.jpg": {
+      "bytes": 6010,
+      "sha256": "7b66a2e224a5bad94adbf74912873a342ffafa9a55a176bd7debdaaced660f88"
+    },
+    "runtime/hill-walkers.efc2f146dbf071f1.png": {
+      "bytes": 43832,
+      "sha256": "efc2f146dbf071f1817b6f9a4a2d87dd023002f5a82861bcfa6fcf7f3b2fa848"
+    },
+    "runtime/hillside-plumes.b154d7328f66c622.png": {
+      "bytes": 149233,
+      "sha256": "b154d7328f66c6226af1478be287ac6eadf31591bbcc588df77c11cc1d61e68d"
+    },
+    "runtime/jiaxiu-pavilion.0c5f87dde192c743.png": {
+      "bytes": 74294,
+      "sha256": "0c5f87dde192c7434085b5f44f6093af62d36097ba8a9794e2eef6c342914abe"
+    },
+    "runtime/lake-twin-towers.f76e9a48800cee31.png": {
+      "bytes": 155080,
+      "sha256": "f76e9a48800cee3169c3c4f7768a7c960c2e2368e2b9c6ed49e6135b4993ca4b"
+    },
+    "runtime/lakeside-blossoms.aadad57e823a3bb6.png": {
+      "bytes": 27348,
+      "sha256": "aadad57e823a3bb608c97ccf0445aeb32e7f10b46f8cfce3f0dc5262b2c0eff3"
+    },
+    "runtime/lane-lanterns.7cf87e2780dfc241.png": {
+      "bytes": 14586,
+      "sha256": "7cf87e2780dfc241c5e4cf2c1fca3edf16af6d3bf30780f6d05d0579b48f19fc"
+    },
+    "runtime/manifest.json": {
+      "bytes": 12831,
+      "sha256": "3f4df4cafb0ae938ab0576d5d179c9ca1e9747e3be3d24dd4d5f349b91b56e15"
+    },
+    "runtime/overlook-friends.2ef14a96b31bda7e.png": {
+      "bytes": 51403,
+      "sha256": "2ef14a96b31bda7e9c5bbfb2c77008bae5fd3bd18592d2d7e0db08bcbf3c37b3"
+    },
+    "runtime/pencil-roll.cffbdfd9728a21fe.png": {
+      "bytes": 105625,
+      "sha256": "cffbdfd9728a21fe572c1aa820a6a99644fed29bb1722191a9a4d12bb695bdde"
+    },
+    "runtime/persimmon-fruit.10f924b3d929a5ec.png": {
+      "bytes": 64855,
+      "sha256": "10f924b3d929a5ec44f6c072563786ca3081ac2568171e59a8bdc920fa1119db"
+    },
+    "runtime/rim-bottom.09aab38faa4794a0.png": {
+      "bytes": 77911,
+      "sha256": "09aab38faa4794a08797ad1234155616c93c25ae5ccd06efafd0d7e450f41813"
+    },
+    "runtime/rim-top.a1833d6deebb0d90.png": {
+      "bytes": 69446,
+      "sha256": "a1833d6deebb0d90562ed39766cc1a3b2313fbe420b220aa20bfacacb94ec509"
+    },
+    "runtime/river-willows.8fecf3ecc3adbb79.png": {
+      "bytes": 42527,
+      "sha256": "8fecf3ecc3adbb79a8e617d542b38bacd5a91c5152c03bc161b095cf1a18697c"
+    },
+    "runtime/sketch-thermos.95436937bd6212d4.png": {
+      "bytes": 62373,
+      "sha256": "95436937bd6212d421e257fd6b2482d731cb703802d154e0363ba537ee74a6ab"
+    },
+    "runtime/window-arts-center.a374d1d1a23ecca1.png": {
+      "bytes": 83122,
+      "sha256": "a374d1d1a23ecca1c45bc2f2c8249c59b87e3e989757af334c6123c4fb0536bf"
+    },
+    "runtime/window-jiaxiu-pavilion.3f4c3c042daaa44c.png": {
+      "bytes": 16085,
+      "sha256": "3f4c3c042daaa44c723289fb93f4de606e47264a5596acb146c1cb96ee5082bf"
+    },
+    "runtime/window-lake-twin-towers.2c9e0ad99d401569.png": {
+      "bytes": 39644,
+      "sha256": "2c9e0ad99d401569dfe835e89452271b3c49ce4d1bb81ad26fa248c135f19081"
+    },
+    "runtime/window-lakeside-blossoms.04bbe6e49f642a75.png": {
+      "bytes": 9944,
+      "sha256": "04bbe6e49f642a75a4eb1a1d2ee770e67788ab9e83e3ed5077144c96a05897da"
+    },
+    "runtime/window-lane-lanterns.f6d295153a381636.png": {
+      "bytes": 1379,
+      "sha256": "f6d295153a3816363735948f12ea7cf26b4a5e1ef3ddca2e44c5db337b0b6e3b"
+    },
+    "runtime/window-river-willows.2c3c9fc9585eebad.png": {
+      "bytes": 8099,
+      "sha256": "2c3c9fc9585eebad41c308032c34566f6ad19e021e9a865ef0d36b1b10ffab46"
+    },
+    "runtime/window-yachi-bridge.1e535d096f10e4fc.png": {
+      "bytes": 55576,
+      "sha256": "1e535d096f10e4fc5afdbc5b742878912c537ec6f52d0b683ef243831a075964"
+    },
+    "runtime/window.0f21a5d6e18fc78d.jpg": {
+      "bytes": 85325,
+      "sha256": "0f21a5d6e18fc78debb5e3c838df48035e57dce1516729a4680a72b0adb28dba"
+    },
+    "runtime/yachi-bridge.3e211dfea67b279e.png": {
+      "bytes": 453098,
+      "sha256": "3e211dfea67b279eb91b4ebd95f5b101939dcd19bfe724f995f9b38b410cf12e"
+    }
+  }
+}

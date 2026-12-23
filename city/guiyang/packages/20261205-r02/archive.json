@@ -1,0 +1,55 @@
+{
+  "cityId": "guiyang",
+  "name": "贵阳",
+  "title": "把贵阳画进本子里",
+  "stage": "production",
+  "revision": "20261205-r02",
+  "archive": "guiyang-20261205-r02.zip",
+  "assets": 93,
+  "elements": 18,
+  "points": 44,
+  "originals": 1,
+  "stories": 3,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 33265,
+      "sha256": "ec691f08d1e389cd4d97e419a2f88ba242cc90ef0d61e9157f2659dfaaaef3e2"
+    },
+    "config/city.json": {
+      "bytes": 848,
+      "sha256": "4eb4f208574fec8ad41c0c3891f147bd0311964c0589f35ca396a7698cbfe162"
+    },
+    "config/element-owners.json": {
+      "bytes": 5752,
+      "sha256": "524eb9f78a789dc23af14fee05321b1c42730d67dea4b1eb7f03021b0627b1fa"
+    },
+    "config/elements.json": {
+      "bytes": 11458,
+      "sha256": "3d8ffba8622d8daba75e3577bab0b810e01f195c23451a4a61d8018f09df96d2"
+    },
+    "config/game.json": {
+      "bytes": 4612,
+      "sha256": "a8939090a0aa7a640a88928896ccd40156d2375d2057d81660ac369aa68c8fad"
+    },
+    "config/group-plan.json": {
+      "bytes": 9118,
+      "sha256": "a55e6ee9d961da39062b13a850ecc315ae53ea4c8900758c956d5de22ca29bf1"
+    },
+    "config/guiyang.json": {
+      "bytes": 1710,
+      "sha256": "2392cd687175d396bcf1dea94fe72aa3343376e4b27bd5d3509e427357c306a7"
+    },
+    "config/stories.json": {
+      "bytes": 1412,
+      "sha256": "47fa895cadeb771e2471b2681d7b043c7e7f0388ca5998185cedaa86c88e401c"
+    },
+    "guiyang-20261205-r02.zip": {
+      "bytes": 62332277,
+      "sha256": "f07953ba34df9f6c8dafd12f9021000974c18622a860f26ebbabc1b4abb56681"
+    },
+    "inventory.json": {
+      "bytes": 14302,
+      "sha256": "536f7db78cc1da9da2ffea2621b6e7feb517ddbc771af41ce3fa6643b1363f25"
+    }
+  }
+}

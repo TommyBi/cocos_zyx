@@ -1,0 +1,57 @@
+[
+  {
+    "id": "yongqing-opera-lane",
+    "file": "yongqing-opera-lane.png",
+    "label": "首轮入选 E 稿 · 永庆坊水巷与花旦",
+    "source": "docs/art-sources/utopia-guangzhou-20261209/E-yongqing-opera-lane.png",
+    "size": [
+      940,
+      1672
+    ],
+    "sha256": "eb1e2ba4f8cd52bed6baf8aca2ad4ac50f724b90b72252a3a77b767d61cf16ee",
+    "elementIds": [
+      "lantern-boat",
+      "peony-lantern",
+      "lane-bicycle",
+      "flowers-quay",
+      "dessert-counter",
+      "umbrella-walk",
+      "bridge-company",
+      "opera-case",
+      "tea-and-opera",
+      "bridge-photographer",
+      "stained-glass-light"
+    ]
+  },
+  {
+    "id": "opera-tea-canton-tower-night",
+    "file": "opera-tea-canton-tower-night.png",
+    "label": "确认母图 · 茶席、学戏与广州塔",
+    "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+    "size": [
+      940,
+      1672
+    ],
+    "sha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+    "elementIds": [
+      "tea-service",
+      "lantern-boat",
+      "peony-lantern",
+      "pastry-plates",
+      "lane-bicycle",
+      "flowers-quay",
+      "dessert-counter",
+      "umbrella-walk",
+      "tea-cups",
+      "bridge-company",
+      "round-tower-lights",
+      "sesame-and-pudding",
+      "stained-glass-light",
+      "opera-case",
+      "lit-windows",
+      "canton-tower",
+      "bridge-photographer",
+      "tea-and-opera"
+    ]
+  }
+]

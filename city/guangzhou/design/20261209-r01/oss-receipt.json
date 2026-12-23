@@ -1,0 +1,11 @@
+{
+  "cityId": "guangzhou",
+  "stage": "design-approved",
+  "revision": "20261209-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "objectKey": "cocos-zyx/city/guangzhou/design/20261209-r01/guangzhou-design-20261209-r01.zip",
+  "sha256": "f32696a08b41217b451e62dc3de0fa88c7fb6cf5e67c97ecf0edf971cbf5276c",
+  "bytes": 39022532,
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-09T15:37:28+08:00"
+}

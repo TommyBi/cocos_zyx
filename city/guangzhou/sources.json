@@ -1,0 +1,252 @@
+{
+  "id": "guangzhou",
+  "name": "广州",
+  "title": "等你收腔",
+  "route": "华南",
+  "station": 1,
+  "revision": "20261209-r02",
+  "stage": "production",
+  "scope": "18 组正式拆件、价格、游戏资源及逐点讲解",
+  "master": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+  "masterSha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+  "annotations": "docs/art-sources/utopia-guangzhou-20261209/v2/elements.json",
+  "ownership": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+  "elementGroups": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+  "originals": "city/guangzhou/originals/index.json",
+  "stories": "city/guangzhou/stories.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/A-xiguan-morning-tea.png",
+      "path": "design/A-xiguan-morning-tea.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/B-pearl-river-tram.png",
+      "path": "design/B-pearl-river-tram.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/C-pantang-dragon-boat.png",
+      "path": "design/C-pantang-dragon-boat.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/D-new-year-flower-market.png",
+      "path": "design/D-new-year-flower-market.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/E-yongqing-opera-lane.png",
+      "path": "design/E-yongqing-opera-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/README.md",
+      "path": "design/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/five-concepts.jpg",
+      "path": "design/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/prompts.md",
+      "path": "design/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/studies/C-pantang-first-framing.png",
+      "path": "design/studies/C-pantang-first-framing.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+      "path": "design/v2/E-opera-tea-canton-tower-night.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-phone.png",
+      "path": "design/v2/E-phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/annotated-map.png",
+      "path": "design/v2/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/elements.json",
+      "path": "design/v2/elements.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/index.html",
+      "path": "design/v2/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/README.md",
+      "path": "design/v2/production/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+      "path": "design/v2/production/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+      "path": "design/v2/production/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/prompt.md",
+      "path": "design/v2/prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/annotations-320.png",
+      "path": "design/v2/review/annotations-320.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/annotations-390.png",
+      "path": "design/v2/review/annotations-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/layout-check.json",
+      "path": "design/v2/review/layout-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+      "path": "config/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/pricing.json",
+      "path": "design/v2/production/pricing.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/index.html",
+      "path": "design/v2/production/progression/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/manifest.js",
+      "path": "design/v2/production/progression/manifest.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/player.js",
+      "path": "design/v2/production/progression/player.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/pixel-check.json",
+      "path": "design/v2/production/progression/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/bicycle-review.jpg",
+      "path": "design/v2/production/progression/bicycle-review.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/guangzhou-progress.mp4",
+      "path": "design/v2/production/progression/guangzhou-progress.mp4"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/contours.json",
+      "path": "design/v2/production/progression/contours.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/umbrella-walk.png",
+      "path": "design/v2/production/progression/layers/umbrella-walk.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/base-1.png",
+      "path": "design/v2/production/progression/layers/base-1.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/tea-and-opera.png",
+      "path": "design/v2/production/progression/layers/tea-and-opera.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/base-2.png",
+      "path": "design/v2/production/progression/layers/base-2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/flowers-quay.png",
+      "path": "design/v2/production/progression/layers/flowers-quay.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/empty.png",
+      "path": "design/v2/production/progression/layers/empty.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/lit-windows.png",
+      "path": "design/v2/production/progression/layers/lit-windows.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/opera-case.png",
+      "path": "design/v2/production/progression/layers/opera-case.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/bridge-photographer.png",
+      "path": "design/v2/production/progression/layers/bridge-photographer.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/round-tower-lights.png",
+      "path": "design/v2/production/progression/layers/round-tower-lights.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/dessert-counter.png",
+      "path": "design/v2/production/progression/layers/dessert-counter.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/bridge-company.png",
+      "path": "design/v2/production/progression/layers/bridge-company.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/canton-tower.png",
+      "path": "design/v2/production/progression/layers/canton-tower.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/tea-service.png",
+      "path": "design/v2/production/progression/layers/tea-service.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/lantern-boat.png",
+      "path": "design/v2/production/progression/layers/lantern-boat.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/pastry-plates.png",
+      "path": "design/v2/production/progression/layers/pastry-plates.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/stained-glass-light.png",
+      "path": "design/v2/production/progression/layers/stained-glass-light.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/peony-lantern.png",
+      "path": "design/v2/production/progression/layers/peony-lantern.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/lane-bicycle.png",
+      "path": "design/v2/production/progression/layers/lane-bicycle.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/sesame-and-pudding.png",
+      "path": "design/v2/production/progression/layers/sesame-and-pudding.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers/tea-cups.png",
+      "path": "design/v2/production/progression/layers/tea-cups.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/empty-stage.png",
+      "path": "design/v2/production/progression/plates/empty-stage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/quay-planter-coverage.png",
+      "path": "design/v2/production/progression/plates/quay-planter-coverage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/bare-quay.png",
+      "path": "design/v2/production/progression/plates/bare-quay.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/quay-without-bike.png",
+      "path": "design/v2/production/progression/plates/quay-without-bike.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/quay-input.png",
+      "path": "design/v2/production/progression/plates/quay-input.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/plates/lane-bicycle-coverage.png",
+      "path": "design/v2/production/progression/plates/lane-bicycle-coverage.png"
+    }
+  ],
+  "layers": "docs/art-sources/utopia-guangzhou-20261209/v2/production/progression/layers"
+}

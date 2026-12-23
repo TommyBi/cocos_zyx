@@ -1,0 +1,135 @@
+{
+  "id": "guangzhou",
+  "name": "广州",
+  "title": "等你收腔",
+  "route": "华南",
+  "station": 1,
+  "revision": "20261209-r01",
+  "stage": "design-approved",
+  "scope": "已确认母图、逐点讲解与点亮分组设计",
+  "master": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+  "masterSha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+  "annotations": "docs/art-sources/utopia-guangzhou-20261209/v2/elements.json",
+  "ownership": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+  "elementGroups": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+  "originals": "city/guangzhou/originals/index.json",
+  "stories": "city/guangzhou/stories.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/A-xiguan-morning-tea.png",
+      "path": "design/A-xiguan-morning-tea.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/B-pearl-river-tram.png",
+      "path": "design/B-pearl-river-tram.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/C-pantang-dragon-boat.png",
+      "path": "design/C-pantang-dragon-boat.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/D-new-year-flower-market.png",
+      "path": "design/D-new-year-flower-market.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/E-yongqing-opera-lane.png",
+      "path": "design/E-yongqing-opera-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/README.md",
+      "path": "design/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/five-concepts.jpg",
+      "path": "design/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/prompts.md",
+      "path": "design/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/studies/C-pantang-first-framing.png",
+      "path": "design/studies/C-pantang-first-framing.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+      "path": "design/v2/E-opera-tea-canton-tower-night.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-phone.png",
+      "path": "design/v2/E-phone.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/annotated-map.png",
+      "path": "design/v2/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/elements.json",
+      "path": "design/v2/elements.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/index.html",
+      "path": "design/v2/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/README.md",
+      "path": "design/v2/production/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+      "path": "design/v2/production/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+      "path": "design/v2/production/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/prompt.md",
+      "path": "design/v2/prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/annotations-320.png",
+      "path": "design/v2/review/annotations-320.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/annotations-390.png",
+      "path": "design/v2/review/annotations-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/review/layout-check.json",
+      "path": "design/v2/review/layout-check.json"
+    },
+    {
+      "source": "city/guangzhou/originals/index.json",
+      "path": "originals/index.json"
+    },
+    {
+      "source": "city/guangzhou/originals/opera-tea-canton-tower-night.png",
+      "path": "originals/opera-tea-canton-tower-night.png"
+    },
+    {
+      "source": "city/guangzhou/originals/yongqing-opera-lane.png",
+      "path": "originals/yongqing-opera-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/E-opera-tea-canton-tower-night.png",
+      "path": "master/scene.png"
+    },
+    {
+      "source": "city/guangzhou/stories.json",
+      "path": "config/stories.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/elements.json",
+      "path": "config/annotations.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guangzhou-20261209/v2/production/group-plan.json",
+      "path": "config/group-plan.json"
+    }
+  ]
+}

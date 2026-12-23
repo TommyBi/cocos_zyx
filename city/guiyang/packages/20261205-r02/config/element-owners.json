@@ -1,0 +1,270 @@
+{
+  "revision": "hillside-sketch-v5",
+  "source": "annotations.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "morning-cloud",
+      "name": "雨后的晴空",
+      "owner": "base"
+    },
+    {
+      "number": 2,
+      "id": "green-ridges",
+      "name": "喀斯特山脊",
+      "owner": "base"
+    },
+    {
+      "number": 3,
+      "id": "limestone-face",
+      "name": "裸露的浅色岩壁",
+      "owner": "base"
+    },
+    {
+      "number": 4,
+      "id": "valley-river",
+      "name": "谷底的青绿河道",
+      "owner": "base"
+    },
+    {
+      "number": 5,
+      "id": "viaduct-piers",
+      "name": "远桥的细墩",
+      "owner": "distant-viaduct"
+    },
+    {
+      "number": 6,
+      "id": "steel-arch",
+      "name": "拱肋与立柱",
+      "owner": "canyon-arch"
+    },
+    {
+      "number": 7,
+      "id": "red-pylons",
+      "name": "鸭池河大桥的红塔",
+      "owner": "yachi-bridge"
+    },
+    {
+      "number": 8,
+      "id": "stay-fan",
+      "name": "扇形斜拉索",
+      "owner": "yachi-bridge"
+    },
+    {
+      "number": 9,
+      "id": "truss-deck",
+      "name": "跨谷的红色桁梁",
+      "owner": "yachi-bridge"
+    },
+    {
+      "number": 10,
+      "id": "frame-canopy",
+      "name": "伸进画里的树冠",
+      "owner": "base"
+    },
+    {
+      "number": 11,
+      "id": "autumn-fruit",
+      "name": "橘红的柿子",
+      "owner": "persimmon-fruit"
+    },
+    {
+      "number": 12,
+      "id": "housing-bank",
+      "name": "山坡上的花果园住宅",
+      "owner": "base"
+    },
+    {
+      "number": 13,
+      "id": "twin-silhouette",
+      "name": "并肩的双子塔",
+      "owner": "lake-twin-towers"
+    },
+    {
+      "number": 14,
+      "id": "arts-facade",
+      "name": "花果园的“白宫”",
+      "owner": "arts-center"
+    },
+    {
+      "number": 15,
+      "id": "wetland-water",
+      "name": "湿地公园的水光",
+      "owner": "base"
+    },
+    {
+      "number": 16,
+      "id": "arts-reflection",
+      "name": "白楼下的浅色倒影",
+      "owner": "arts-center"
+    },
+    {
+      "number": 17,
+      "id": "pink-grove",
+      "name": "岸边的粉色树冠",
+      "owner": "lakeside-blossoms"
+    },
+    {
+      "number": 18,
+      "id": "river-lane",
+      "name": "沿河的灰瓦街屋",
+      "owner": "base"
+    },
+    {
+      "number": 19,
+      "id": "wood-lanterns",
+      "name": "檐下成串的小灯笼",
+      "owner": "lane-lanterns"
+    },
+    {
+      "number": 20,
+      "id": "fuyu-crossing",
+      "name": "浮玉桥与石台",
+      "owner": "base"
+    },
+    {
+      "number": 21,
+      "id": "jiaxiu-eaves",
+      "name": "甲秀楼的三重檐",
+      "owner": "jiaxiu-pavilion"
+    },
+    {
+      "number": 22,
+      "id": "jiaxiu-reflection",
+      "name": "河里的红楼影子",
+      "owner": "jiaxiu-pavilion"
+    },
+    {
+      "number": 23,
+      "id": "islet-willows",
+      "name": "楼右的垂柳",
+      "owner": "river-willows"
+    },
+    {
+      "number": 24,
+      "id": "water-steps",
+      "name": "临水栏杆与石岸",
+      "owner": "base"
+    },
+    {
+      "number": 25,
+      "id": "switchback",
+      "name": "绕山的公路",
+      "owner": "base"
+    },
+    {
+      "number": 26,
+      "id": "blue-city-bus",
+      "name": "转弯的蓝公交",
+      "owner": "blue-bus"
+    },
+    {
+      "number": 27,
+      "id": "laundry-rail",
+      "name": "楼前晾晒的衣物",
+      "owner": "balcony-laundry"
+    },
+    {
+      "number": 28,
+      "id": "stone-walk",
+      "name": "观景步道与围栏",
+      "owner": "base"
+    },
+    {
+      "number": 29,
+      "id": "backpack-hiker",
+      "name": "背包上山的一行人",
+      "owner": "hill-walkers"
+    },
+    {
+      "number": 30,
+      "id": "three-friends",
+      "name": "在栏杆旁合影的朋友",
+      "owner": "overlook-friends"
+    },
+    {
+      "number": 31,
+      "id": "seat-rock",
+      "name": "可以坐下的山石",
+      "owner": "base"
+    },
+    {
+      "number": 32,
+      "id": "plume-grass",
+      "name": "风里的浅色芒穗",
+      "owner": "hillside-plumes"
+    },
+    {
+      "number": 33,
+      "id": "vacuum-flask",
+      "name": "伸手可及的保温壶",
+      "owner": "sketch-thermos"
+    },
+    {
+      "number": 34,
+      "id": "canvas-pencil-roll",
+      "name": "打开的花布笔袋",
+      "owner": "pencil-roll"
+    },
+    {
+      "number": 35,
+      "id": "colored-pencils",
+      "name": "笔卷里的几支颜色",
+      "owner": "pencil-roll"
+    },
+    {
+      "number": 36,
+      "id": "grandmother-profile",
+      "name": "奶奶看向山谷的侧脸",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 37,
+      "id": "grandmother-wrap",
+      "name": "奶奶的深色盘帕",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 38,
+      "id": "silver-collar",
+      "name": "银项圈与耳坠",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 39,
+      "id": "sticky-rice",
+      "name": "纸包里的糯米饭",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 40,
+      "id": "child-headwrap",
+      "name": "孩子盘帕上的布花",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 41,
+      "id": "paired-back-panels",
+      "name": "双辫下的挑花背饰",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 42,
+      "id": "sash-and-pleats",
+      "name": "织带与深色裙褶",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 43,
+      "id": "drawing-hand",
+      "name": "握住红铅笔的手",
+      "owner": "family-sketch"
+    },
+    {
+      "number": 44,
+      "id": "bridge-on-paper",
+      "name": "画本里的同一座桥",
+      "owner": "family-sketch"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "guiyang",
+  "name": "贵阳",
+  "revision": "20261205-r02",
+  "stage": "production",
+  "master": "docs/art-sources/utopia-guiyang-20261204/v5/D-gaopo-miao-attire.png",
+  "layers": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/layers",
+  "annotations": "docs/art-sources/utopia-guiyang-20261204/v5/elements.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/A-jiaxiu-river.png",
+      "path": "design/A-jiaxiu-river.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/B-siwawa-table.png",
+      "path": "design/B-siwawa-table.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/C-wenchang-music.png",
+      "path": "design/C-wenchang-music.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/D-hillside-sketch.png",
+      "path": "design/D-hillside-sketch.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/E-bus-window.png",
+      "path": "design/E-bus-window.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/README.md",
+      "path": "design/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/five-concepts.jpg",
+      "path": "design/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/prompts.md",
+      "path": "design/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v2/C-wenchang-music-v2.png",
+      "path": "design/v2/C-wenchang-music-v2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v2/CD-phone.jpg",
+      "path": "design/v2/CD-phone.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v2/D-hillside-sketch-v2.png",
+      "path": "design/v2/D-hillside-sketch-v2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v2/prompts.md",
+      "path": "design/v2/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v3/D-mountain-bridges-v3.png",
+      "path": "design/v3/D-mountain-bridges-v3.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v3/D-phone.jpg",
+      "path": "design/v3/D-phone.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v3/prompt.txt",
+      "path": "design/v3/prompt.txt"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v4/D-huaxi-embroidery-bridges.png",
+      "path": "design/v4/D-huaxi-embroidery-bridges.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v4/D-huaxi-grandmother-child-detail-source.png",
+      "path": "design/v4/D-huaxi-grandmother-child-detail-source.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v4/D-phone.jpg",
+      "path": "design/v4/D-phone.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v4/prompt.txt",
+      "path": "design/v4/prompt.txt"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/elements.json",
+      "path": "notes/annotated-points.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/group-plan.json",
+      "path": "config/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/annotated-map.png",
+      "path": "notes/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/prompt.txt",
+      "path": "notes/approved-prompt.txt"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/pixel-check.json",
+      "path": "review/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/guiyang-progress.mp4",
+      "path": "review/progression.mp4"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/contours.json",
+      "path": "authoring/contours.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/plates/clean-bare.png",
+      "path": "authoring/underpaint/clean-bare.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/plates/clean-city.png",
+      "path": "authoring/underpaint/clean-city.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/plates/clean-ridge.png",
+      "path": "authoring/underpaint/clean-ridge.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-guiyang-20261204/v5/production/progression/plates/clean-terrace.png",
+      "path": "authoring/underpaint/clean-terrace.png"
+    },
+    {
+      "source": "server/src/footprints-content/guiyang.json",
+      "path": "config/guiyang.json"
+    }
+  ]
+}

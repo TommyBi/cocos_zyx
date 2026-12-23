@@ -1,0 +1,187 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "guangzhou",
+    "name": "广州",
+    "region": "华南",
+    "caption": "嗰晚，我望住戏台，阿妈望住我。",
+    "completionQuote": "人一世，讲到尾，都系一个情字。\n慢慢嚟，听我讲落去。",
+    "shareFocus": 0.65,
+    "entryCost": 50,
+    "tier": "first",
+    "tierBudget": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "basePricing": {
+      "tier": "first",
+      "elementPrices": {
+        "tea-service": 3,
+        "lantern-boat": 7,
+        "peony-lantern": 2,
+        "pastry-plates": 5,
+        "lane-bicycle": 6,
+        "flowers-quay": 6,
+        "dessert-counter": 8,
+        "umbrella-walk": 2,
+        "tea-cups": 5,
+        "bridge-company": 5,
+        "round-tower-lights": 4,
+        "sesame-and-pudding": 5,
+        "stained-glass-light": 7,
+        "opera-case": 2,
+        "lit-windows": 5,
+        "canton-tower": 8,
+        "bridge-photographer": 2,
+        "tea-and-opera": 8
+      },
+      "videoElements": [
+        "peony-lantern",
+        "umbrella-walk",
+        "opera-case",
+        "bridge-photographer"
+      ],
+      "beanIncreases": {
+        "lantern-boat": 1,
+        "flowers-quay": 1,
+        "dessert-counter": 1,
+        "bridge-company": 1,
+        "sesame-and-pudding": 1,
+        "stained-glass-light": 1,
+        "canton-tower": 1,
+        "tea-and-opera": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "tea-service",
+        "label": "青花茶壶",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "lantern-boat",
+        "label": "水巷游船",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "peony-lantern",
+        "label": "檐下牡丹灯",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "pastry-plates",
+        "label": "一碟蛋挞",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "lane-bicycle",
+        "label": "岸边单车",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "flowers-quay",
+        "label": "岸边簕杜鹃",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "dessert-counter",
+        "label": "糖水档口",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      },
+      {
+        "id": "umbrella-walk",
+        "label": "巷口的花伞",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "tea-cups",
+        "label": "两盏热茶",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "bridge-company",
+        "label": "桥头避雨的街坊",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "round-tower-lights",
+        "label": "圆顶写字楼亮灯",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "sesame-and-pudding",
+        "label": "煎堆与双皮奶",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "stained-glass-light",
+        "label": "西关花窗暖灯",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "opera-case",
+        "label": "后台妆奁与团扇",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "lit-windows",
+        "label": "江畔高楼亮灯",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "canton-tower",
+        "label": "雨夜广州塔",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      },
+      {
+        "id": "bridge-photographer",
+        "label": "桥上取景人",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "tea-and-opera",
+        "label": "等你收腔",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      }
+    ]
+  },
+  "order": [
+    "tea-service",
+    "lantern-boat",
+    "peony-lantern",
+    "pastry-plates",
+    "lane-bicycle",
+    "flowers-quay",
+    "dessert-counter",
+    "umbrella-walk",
+    "tea-cups",
+    "bridge-company",
+    "round-tower-lights",
+    "sesame-and-pudding",
+    "stained-glass-light",
+    "opera-case",
+    "lit-windows",
+    "canton-tower",
+    "bridge-photographer",
+    "tea-and-opera"
+  ],
+  "orderKind": "game"
+}

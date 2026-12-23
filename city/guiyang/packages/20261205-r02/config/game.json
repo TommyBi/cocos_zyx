@@ -1,0 +1,191 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "guiyang",
+    "name": "贵阳",
+    "region": "西南",
+    "caption": "不要走太快，不然会错过太多美好",
+    "completionQuote": "饿时馒头贵，饱时玫瑰香，人生无常，珍惜碗中汤\n来贵阳吧，尝尝贵阳的酸汤鱼吧~",
+    "shareFocus": 0.5,
+    "entryCost": 50,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "elementPrices": {
+        "pencil-roll": 4,
+        "blue-bus": 5,
+        "persimmon-fruit": 3,
+        "sketch-thermos": 5,
+        "hill-walkers": 6,
+        "lane-lanterns": 3,
+        "overlook-friends": 7,
+        "balcony-laundry": 3,
+        "lakeside-blossoms": 6,
+        "jiaxiu-pavilion": 11,
+        "river-willows": 6,
+        "arts-center": 11,
+        "lake-twin-towers": 10,
+        "hillside-plumes": 3,
+        "distant-viaduct": 8,
+        "canyon-arch": 10,
+        "yachi-bridge": 13,
+        "family-sketch": 16
+      },
+      "videoElements": [
+        "persimmon-fruit",
+        "lane-lanterns",
+        "balcony-laundry",
+        "hillside-plumes"
+      ],
+      "beanIncreases": {
+        "blue-bus": 1,
+        "sketch-thermos": 1,
+        "hill-walkers": 1,
+        "overlook-friends": 1,
+        "lakeside-blossoms": 1,
+        "jiaxiu-pavilion": 1,
+        "river-willows": 1,
+        "arts-center": 1,
+        "lake-twin-towers": 1,
+        "distant-viaduct": 1,
+        "canyon-arch": 1,
+        "yachi-bridge": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "pencil-roll",
+        "label": "摊开的彩铅卷",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "blue-bus",
+        "label": "弯道上的蓝公交",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "persimmon-fruit",
+        "label": "枝头的秋柿",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "sketch-thermos",
+        "label": "山台上的保温壶",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "hill-walkers",
+        "label": "沿栏杆上山的人",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "lane-lanterns",
+        "label": "屋檐下的红灯笼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "overlook-friends",
+        "label": "步道上的三个朋友",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "balcony-laundry",
+        "label": "晾在阳台的衣服",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "lakeside-blossoms",
+        "label": "湖畔的一片花树",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "jiaxiu-pavilion",
+        "label": "甲秀楼",
+        "unlockMethod": "beans",
+        "beanCost": 12
+      },
+      {
+        "id": "river-willows",
+        "label": "红楼旁的垂柳",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "arts-center",
+        "label": "湖边的花果园艺术中心",
+        "unlockMethod": "beans",
+        "beanCost": 12
+      },
+      {
+        "id": "lake-twin-towers",
+        "label": "花果园双子塔",
+        "unlockMethod": "beans",
+        "beanCost": 11
+      },
+      {
+        "id": "hillside-plumes",
+        "label": "山风里的芒穗",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "distant-viaduct",
+        "label": "雾中的高架桥",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      },
+      {
+        "id": "canyon-arch",
+        "label": "峡谷中的拱桥",
+        "unlockMethod": "beans",
+        "beanCost": 11
+      },
+      {
+        "id": "yachi-bridge",
+        "label": "红色鸭池河大桥",
+        "unlockMethod": "beans",
+        "beanCost": 14
+      },
+      {
+        "id": "family-sketch",
+        "label": "祖孙山台写生",
+        "unlockMethod": "beans",
+        "beanCost": 16
+      }
+    ]
+  },
+  "order": [
+    "pencil-roll",
+    "blue-bus",
+    "persimmon-fruit",
+    "sketch-thermos",
+    "hill-walkers",
+    "lane-lanterns",
+    "overlook-friends",
+    "balcony-laundry",
+    "lakeside-blossoms",
+    "jiaxiu-pavilion",
+    "river-willows",
+    "arts-center",
+    "lake-twin-towers",
+    "hillside-plumes",
+    "distant-viaduct",
+    "canyon-arch",
+    "yachi-bridge",
+    "family-sketch"
+  ],
+  "orderKind": "game"
+}

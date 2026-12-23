@@ -1,0 +1,471 @@
+{
+  "cityId": "guangzhou",
+  "elements": [
+    {
+      "id": "tea-service",
+      "name": "青花茶壶",
+      "art": "layers/tea-service.png",
+      "marker": {
+        "x": 415,
+        "y": 1430
+      },
+      "placement": {
+        "x": 350,
+        "y": 1380,
+        "width": 131,
+        "height": 98
+      },
+      "paintOrder": 90,
+      "description": "小壶放在两盏茶中间，盖钮上方留出空隙，伸手就能再续一杯。",
+      "pointIds": [
+        "teapot"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": [
+        "tea-can-wait"
+      ]
+    },
+    {
+      "id": "lantern-boat",
+      "name": "水巷游船",
+      "art": "layers/lantern-boat.png",
+      "marker": {
+        "x": 674,
+        "y": 869
+      },
+      "placement": {
+        "x": 544,
+        "y": 789,
+        "width": 244,
+        "height": 231
+      },
+      "paintOrder": 34,
+      "description": "一圈小灯照亮了篷下的脸。岸上的店铺也跟着船窗缓缓掠过。 船尾那顶斗笠朝着巷子深处，和篷里坐着的客人隔着一排木栏。 水晃一下，船底的金色就碎成一小截一小截的亮纹。",
+      "pointIds": [
+        "boat-canopy",
+        "boat-stern",
+        "boat-ripples"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": [
+        "lights-on-water"
+      ]
+    },
+    {
+      "id": "peony-lantern",
+      "name": "檐下牡丹灯",
+      "art": "layers/peony-lantern.png",
+      "marker": {
+        "x": 881,
+        "y": 211
+      },
+      "placement": {
+        "x": 808,
+        "y": 0,
+        "width": 132,
+        "height": 520
+      },
+      "paintOrder": 76,
+      "description": "花瓣透着暖黄的光。往下看，花旦鬓边也开着一朵粉花。 两束长穗垂在檐内，雨线落在它们身后的蓝色夜空里。",
+      "pointIds": [
+        "lantern",
+        "tassel"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "pastry-plates",
+      "name": "一碟蛋挞",
+      "art": "layers/pastry-plates.png",
+      "marker": {
+        "x": 325,
+        "y": 1487
+      },
+      "placement": {
+        "x": 244,
+        "y": 1456,
+        "width": 151,
+        "height": 67
+      },
+      "paintOrder": 92,
+      "description": "靠妈妈一侧放着两只蛋挞。金黄的挞心和薄薄的酥边，在灯下分得清楚。",
+      "pointIds": [
+        "egg-tarts"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": [
+        "tea-can-wait"
+      ]
+    },
+    {
+      "id": "lane-bicycle",
+      "name": "岸边单车",
+      "art": "layers/lane-bicycle.png",
+      "marker": {
+        "x": 321,
+        "y": 932
+      },
+      "placement": {
+        "x": 256,
+        "y": 851,
+        "width": 128,
+        "height": 153
+      },
+      "paintOrder": 47,
+      "description": "黄车靠在岸边，前轮斜向水巷，湿石板上还留着一点轮影。",
+      "pointIds": [
+        "yellow-bike"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "flowers-quay",
+      "name": "岸边簕杜鹃",
+      "art": "layers/flowers-quay.png",
+      "marker": {
+        "x": 333,
+        "y": 825
+      },
+      "placement": {
+        "x": 222,
+        "y": 736,
+        "width": 253,
+        "height": 248
+      },
+      "paintOrder": 43,
+      "description": "亮粉花簇从石栏边探出来，垂枝一直落到单车上方。",
+      "pointIds": [
+        "quay-flowers"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "dessert-counter",
+      "name": "糖水档口",
+      "art": "layers/dessert-counter.png",
+      "marker": {
+        "x": 140,
+        "y": 783
+      },
+      "placement": {
+        "x": 68,
+        "y": 699,
+        "width": 178,
+        "height": 182
+      },
+      "paintOrder": 41,
+      "description": "雨落在檐外，店里的人把托盘送到柜前，碗口刚好到接手的高度。 一排小碗沿柜边摆好。目光再往近处走，茶桌上也有一碗甜品。",
+      "pointIds": [
+        "sugar-vendor",
+        "counter-bowls"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "umbrella-walk",
+      "name": "巷口的花伞",
+      "art": "layers/umbrella-walk.png",
+      "marker": {
+        "x": 552,
+        "y": 725
+      },
+      "placement": {
+        "x": 500,
+        "y": 690,
+        "width": 90,
+        "height": 126
+      },
+      "paintOrder": 31,
+      "description": "两个人挤在粉伞底下，顺着檐下的暖光往前走。",
+      "pointIds": [
+        "pink-umbrella"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "tea-cups",
+      "name": "两盏热茶",
+      "art": "layers/tea-cups.png",
+      "marker": {
+        "x": 512,
+        "y": 1451
+      },
+      "placement": {
+        "x": 248,
+        "y": 1421,
+        "width": 296,
+        "height": 55
+      },
+      "paintOrder": 91,
+      "description": "一盏挨着妈妈，另一盏在壶旁。两盏茶的热气朝雨夜轻轻散开。",
+      "pointIds": [
+        "teacups"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bridge-company",
+      "name": "桥头避雨的街坊",
+      "art": "layers/bridge-company.png",
+      "marker": {
+        "x": 865,
+        "y": 618
+      },
+      "placement": {
+        "x": 795,
+        "y": 564,
+        "width": 139,
+        "height": 112
+      },
+      "paintOrder": 33,
+      "description": "伞沿下露出几张侧脸，几个人挨着石栏停了一会儿。",
+      "pointIds": [
+        "bridge-umbrella"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "round-tower-lights",
+      "name": "圆顶写字楼亮灯",
+      "art": "layers/round-tower-lights.png",
+      "marker": {
+        "x": 604,
+        "y": 409
+      },
+      "placement": {
+        "x": 524,
+        "y": 347,
+        "width": 150,
+        "height": 165
+      },
+      "paintOrder": 8,
+      "description": "老屋背后，圆顶写字楼的灯一层一层亮起来，把视线引向广州塔。",
+      "pointIds": [
+        "round-tower-windows"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "sesame-and-pudding",
+      "name": "煎堆与双皮奶",
+      "art": "layers/sesame-and-pudding.png",
+      "marker": {
+        "x": 491,
+        "y": 1502
+      },
+      "placement": {
+        "x": 375,
+        "y": 1459,
+        "width": 199,
+        "height": 79
+      },
+      "paintOrder": 93,
+      "description": "两只圆圆的煎堆挨着摆，表面细小的芝麻把它们同旁边的蛋挞区分开。 小瓷匙斜搭在碗边，奶白的甜品接住了桌上最柔的一点灯光。",
+      "pointIds": [
+        "sesame-balls",
+        "milk-pudding"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "stained-glass-light",
+      "name": "西关花窗暖灯",
+      "art": "layers/stained-glass-light.png",
+      "marker": {
+        "x": 332,
+        "y": 457
+      },
+      "placement": {
+        "x": 234,
+        "y": 392,
+        "width": 186,
+        "height": 129
+      },
+      "paintOrder": 21,
+      "description": "暖光从绿边和琥珀色的玻璃间透出来，楼上也像有人等着开饭。",
+      "pointIds": [
+        "glass-pane"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "opera-case",
+      "name": "后台妆奁与团扇",
+      "art": "layers/opera-case.png",
+      "marker": {
+        "x": 226,
+        "y": 1627
+      },
+      "placement": {
+        "x": 0,
+        "y": 1528,
+        "width": 359,
+        "height": 144
+      },
+      "paintOrder": 96,
+      "description": "箱角有金属包边，粉色布料从敞开的箱口垂下。 团扇搁在台边，扇面的花色和衣袖上的花相呼应。",
+      "pointIds": [
+        "case",
+        "fan"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "lit-windows",
+      "name": "江畔高楼亮灯",
+      "art": "layers/lit-windows.png",
+      "marker": {
+        "x": 834,
+        "y": 446
+      },
+      "placement": {
+        "x": 720,
+        "y": 337,
+        "width": 186,
+        "height": 225
+      },
+      "paintOrder": 9,
+      "description": "窗灯的明暗疏密不同，老屋背后又展开了一座城。",
+      "pointIds": [
+        "skyline-windows"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "canton-tower",
+      "name": "雨夜广州塔",
+      "art": "layers/canton-tower.png",
+      "marker": {
+        "x": 693,
+        "y": 382
+      },
+      "placement": {
+        "x": 653,
+        "y": 209,
+        "width": 87,
+        "height": 870
+      },
+      "paintOrder": 10,
+      "description": "越过骑楼山花往上看，一点暖光把塔尖从夜空里勾了出来。 交叉的灯线在中段收窄，隔着水巷也能一眼认出广州塔。 游船旁有一小段粉紫的倒影，抬头就能找到同样颜色的塔身。",
+      "pointIds": [
+        "tower-tip",
+        "tower-waist",
+        "tower-water"
+      ],
+      "originalFiles": [
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": [
+        "lights-on-water"
+      ]
+    },
+    {
+      "id": "bridge-photographer",
+      "name": "桥上取景人",
+      "art": "layers/bridge-photographer.png",
+      "marker": {
+        "x": 756,
+        "y": 620
+      },
+      "placement": {
+        "x": 720,
+        "y": 576,
+        "width": 81,
+        "height": 103
+      },
+      "paintOrder": 32,
+      "description": "一位街坊举起手机，取景框朝向雨夜里的灯火。",
+      "pointIds": [
+        "bridge-camera"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "tea-and-opera",
+      "name": "等你收腔",
+      "art": "layers/tea-and-opera.png",
+      "marker": {
+        "x": 444,
+        "y": 1103
+      },
+      "placement": {
+        "x": 0,
+        "y": 694,
+        "width": 940,
+        "height": 978
+      },
+      "paintOrder": 70,
+      "description": "妈妈的手停在杯旁。女儿刚刚抬手，她已经笑了。 小姑娘仰头盯着花旦的手，像是在等老师慢一点，再做一次。 小手跟着向下弯，指尖还留着一点生疏。她已经抓住那个姿势了。 水袖往后落，腕和指尖轻轻送出去。花旦的脸也转向了孩子。 粉花、白珠和垂下来的珠串，衬着花旦侧脸细细的轮廓。 花枝沿粉色绣袍向上，到了手腕，就让位给垂下的素色长袖。",
+      "pointIds": [
+        "mother",
+        "girl-face",
+        "girl-hand",
+        "performer-hand",
+        "headdress",
+        "water-sleeve"
+      ],
+      "originalFiles": [
+        "originals/yongqing-opera-lane.png",
+        "originals/opera-tea-canton-tower-night.png"
+      ],
+      "storyIds": [
+        "tea-can-wait"
+      ]
+    }
+  ]
+}
