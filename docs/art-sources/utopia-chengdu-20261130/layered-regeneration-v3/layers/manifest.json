@@ -1,0 +1,721 @@
+{
+  "title": "锦江边的一碗茶",
+  "canvas": {
+    "width": 941,
+    "height": 1671
+  },
+  "windowCrop": {
+    "x": 48,
+    "y": 420,
+    "width": 844,
+    "height": 540,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 835
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 835,
+      "width": 941,
+      "height": 836
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "anshun-bridge",
+      "label": "锦江安顺廊桥",
+      "marker": {
+        "x": 823,
+        "y": 535
+      },
+      "paintOrder": 0,
+      "layer": {
+        "file": "anshun-bridge.png",
+        "x": 722,
+        "y": 475,
+        "width": 219,
+        "height": 101
+      }
+    },
+    {
+      "id": "street-link-walkers",
+      "label": "锦里与春熙路之间的行人",
+      "marker": {
+        "x": 430,
+        "y": 513
+      },
+      "paintOrder": 1,
+      "layer": {
+        "file": "street-link-walkers.png",
+        "x": 381,
+        "y": 361,
+        "width": 184,
+        "height": 164
+      }
+    },
+    {
+      "id": "jinli-houses-left",
+      "label": "锦里左侧街屋",
+      "marker": {
+        "x": 430,
+        "y": 637
+      },
+      "paintOrder": 2,
+      "layer": {
+        "file": "jinli-houses-left.png",
+        "x": 285,
+        "y": 548,
+        "width": 208,
+        "height": 191
+      }
+    },
+    {
+      "id": "wuhou-plaque",
+      "label": "武侯祠门楼和匾额",
+      "marker": {
+        "x": 233,
+        "y": 655
+      },
+      "paintOrder": 3,
+      "layer": {
+        "file": "wuhou-plaque.png",
+        "x": 16,
+        "y": 484,
+        "width": 365,
+        "height": 387
+      }
+    },
+    {
+      "id": "wuhou-red-wall",
+      "label": "武侯祠红墙",
+      "marker": {
+        "x": 391,
+        "y": 751
+      },
+      "paintOrder": 4,
+      "layer": {
+        "file": "wuhou-red-wall.png",
+        "x": 0,
+        "y": 679,
+        "width": 474,
+        "height": 198
+      }
+    },
+    {
+      "id": "jinli-plaque",
+      "label": "锦里牌楼和匾额",
+      "marker": {
+        "x": 579,
+        "y": 539
+      },
+      "paintOrder": 5,
+      "layer": {
+        "file": "jinli-plaque.png",
+        "x": 470,
+        "y": 484,
+        "width": 218,
+        "height": 196
+      }
+    },
+    {
+      "id": "jinli-houses-right",
+      "label": "锦里右侧街屋",
+      "marker": {
+        "x": 786,
+        "y": 701
+      },
+      "paintOrder": 6,
+      "layer": {
+        "file": "jinli-houses-right.png",
+        "x": 658,
+        "y": 555,
+        "width": 283,
+        "height": 399
+      }
+    },
+    {
+      "id": "dufu-cottage",
+      "label": "杜甫草堂茅屋",
+      "marker": {
+        "x": 128,
+        "y": 1167
+      },
+      "paintOrder": 7,
+      "layer": {
+        "file": "dufu-cottage.png",
+        "x": 0,
+        "y": 1045,
+        "width": 331,
+        "height": 247
+      }
+    },
+    {
+      "id": "opera-stage",
+      "label": "人民公园木戏台",
+      "marker": {
+        "x": 613,
+        "y": 1046
+      },
+      "paintOrder": 8,
+      "layer": {
+        "file": "opera-stage.png",
+        "x": 452,
+        "y": 1008,
+        "width": 333,
+        "height": 256
+      }
+    },
+    {
+      "id": "heming-teahouse",
+      "label": "人民公园鹤鸣茶社",
+      "marker": {
+        "x": 866,
+        "y": 1135
+      },
+      "paintOrder": 9,
+      "layer": {
+        "file": "heming-teahouse.png",
+        "x": 753,
+        "y": 1018,
+        "width": 188,
+        "height": 453
+      }
+    },
+    {
+      "id": "dufu-bamboo",
+      "label": "草堂前的一丛青竹",
+      "marker": {
+        "x": 77,
+        "y": 1250
+      },
+      "paintOrder": 10,
+      "layer": {
+        "file": "dufu-bamboo.png",
+        "x": 0,
+        "y": 1033,
+        "width": 138,
+        "height": 411
+      }
+    },
+    {
+      "id": "pink-city-tree",
+      "label": "沿江花树",
+      "marker": {
+        "x": 895,
+        "y": 941
+      },
+      "paintOrder": 11,
+      "layer": {
+        "file": "pink-city-tree.png",
+        "x": 794,
+        "y": 818,
+        "width": 147,
+        "height": 213
+      }
+    },
+    {
+      "id": "ifs-panda",
+      "label": "IFS 爬楼熊猫",
+      "marker": {
+        "x": 727,
+        "y": 151
+      },
+      "paintOrder": 12,
+      "layer": {
+        "file": "ifs-panda.png",
+        "x": 656,
+        "y": 85,
+        "width": 135,
+        "height": 151
+      }
+    },
+    {
+      "id": "left-tree",
+      "label": "春熙路左侧大树",
+      "marker": {
+        "x": 129,
+        "y": 172
+      },
+      "paintOrder": 13,
+      "layer": {
+        "file": "left-tree.png",
+        "x": 0,
+        "y": 0,
+        "width": 427,
+        "height": 329
+      }
+    },
+    {
+      "id": "east-plaza-far",
+      "label": "商场东侧橱窗前的人群",
+      "marker": {
+        "x": 872,
+        "y": 383
+      },
+      "paintOrder": 14,
+      "layer": {
+        "file": "east-plaza-far.png",
+        "x": 587,
+        "y": 361,
+        "width": 324,
+        "height": 36
+      }
+    },
+    {
+      "id": "west-plaza-walkers",
+      "label": "树荫下逛街的人群",
+      "marker": {
+        "x": 180,
+        "y": 385
+      },
+      "paintOrder": 15,
+      "layer": {
+        "file": "west-plaza-walkers.png",
+        "x": 72,
+        "y": 369,
+        "width": 155,
+        "height": 40
+      }
+    },
+    {
+      "id": "east-plaza-walkers",
+      "label": "春熙路东侧过街客",
+      "marker": {
+        "x": 767,
+        "y": 402
+      },
+      "paintOrder": 16,
+      "layer": {
+        "file": "east-plaza-walkers.png",
+        "x": 722,
+        "y": 388,
+        "width": 117,
+        "height": 54
+      }
+    },
+    {
+      "id": "central-plaza-left",
+      "label": "广场左侧结伴逛街",
+      "marker": {
+        "x": 406,
+        "y": 370
+      },
+      "paintOrder": 17,
+      "layer": {
+        "file": "central-plaza-left.png",
+        "x": 313,
+        "y": 352,
+        "width": 188,
+        "height": 20
+      }
+    },
+    {
+      "id": "central-plaza-right",
+      "label": "广场近侧提袋行人",
+      "marker": {
+        "x": 603,
+        "y": 426
+      },
+      "paintOrder": 18,
+      "layer": {
+        "file": "central-plaza-right.png",
+        "x": 506,
+        "y": 399,
+        "width": 142,
+        "height": 54
+      }
+    },
+    {
+      "id": "chunxi-sign",
+      "label": "春熙路街牌",
+      "marker": {
+        "x": 652,
+        "y": 351
+      },
+      "paintOrder": 19,
+      "layer": {
+        "file": "chunxi-sign.png",
+        "x": 615,
+        "y": 340,
+        "width": 72,
+        "height": 102
+      }
+    },
+    {
+      "id": "gateway-lanterns",
+      "label": "锦里牌楼两侧灯笼",
+      "marker": {
+        "x": 639,
+        "y": 567
+      },
+      "paintOrder": 20,
+      "layer": {
+        "file": "gateway-lanterns.png",
+        "x": 509,
+        "y": 543,
+        "width": 136,
+        "height": 66
+      }
+    },
+    {
+      "id": "jinli-distant-walkers",
+      "label": "锦里内巷远处人流",
+      "marker": {
+        "x": 590,
+        "y": 629
+      },
+      "paintOrder": 21,
+      "layer": {
+        "file": "jinli-distant-walkers.png",
+        "x": 535,
+        "y": 600,
+        "width": 85,
+        "height": 119
+      }
+    },
+    {
+      "id": "jinli-middle-walkers",
+      "label": "锦里中段结伴游客",
+      "marker": {
+        "x": 572,
+        "y": 731
+      },
+      "paintOrder": 22,
+      "layer": {
+        "file": "jinli-middle-walkers.png",
+        "x": 521,
+        "y": 695,
+        "width": 98,
+        "height": 129
+      }
+    },
+    {
+      "id": "jinli-west-walkers",
+      "label": "红墙转角的游客",
+      "marker": {
+        "x": 473,
+        "y": 772
+      },
+      "paintOrder": 23,
+      "layer": {
+        "file": "jinli-west-walkers.png",
+        "x": 435,
+        "y": 720,
+        "width": 72,
+        "height": 112
+      }
+    },
+    {
+      "id": "shop-lanterns",
+      "label": "小吃铺檐下的灯笼",
+      "marker": {
+        "x": 740,
+        "y": 716
+      },
+      "paintOrder": 24,
+      "layer": {
+        "file": "shop-lanterns.png",
+        "x": 669,
+        "y": 612,
+        "width": 189,
+        "height": 181
+      }
+    },
+    {
+      "id": "shop-browsers",
+      "label": "巷口看店的游客",
+      "marker": {
+        "x": 625,
+        "y": 805
+      },
+      "paintOrder": 25,
+      "layer": {
+        "file": "shop-browsers.png",
+        "x": 597,
+        "y": 760,
+        "width": 94,
+        "height": 114
+      }
+    },
+    {
+      "id": "steamer-stall",
+      "label": "蒸点心的店员、客人与热气",
+      "marker": {
+        "x": 795,
+        "y": 823
+      },
+      "paintOrder": 26,
+      "layer": {
+        "file": "steamer-stall.png",
+        "x": 733,
+        "y": 785,
+        "width": 118,
+        "height": 118
+      }
+    },
+    {
+      "id": "jinli-near-pair",
+      "label": "锦里口并肩散步的一对",
+      "marker": {
+        "x": 520,
+        "y": 850
+      },
+      "paintOrder": 27,
+      "layer": {
+        "file": "jinli-near-pair.png",
+        "x": 465,
+        "y": 819,
+        "width": 91,
+        "height": 124
+      }
+    },
+    {
+      "id": "shrine-lions",
+      "label": "祠门两侧石狮",
+      "marker": {
+        "x": 337,
+        "y": 767
+      },
+      "paintOrder": 28,
+      "layer": {
+        "file": "shrine-lions.png",
+        "x": 141,
+        "y": 751,
+        "width": 223,
+        "height": 120
+      }
+    },
+    {
+      "id": "shrine-gate-visitors",
+      "label": "进祠门的两位游客",
+      "marker": {
+        "x": 252,
+        "y": 784
+      },
+      "paintOrder": 29,
+      "layer": {
+        "file": "shrine-gate-visitors.png",
+        "x": 204,
+        "y": 733,
+        "width": 59,
+        "height": 97
+      }
+    },
+    {
+      "id": "shrine-wall-visitors",
+      "label": "武侯祠红墙边的游客",
+      "marker": {
+        "x": 398,
+        "y": 806
+      },
+      "paintOrder": 30,
+      "layer": {
+        "file": "shrine-wall-visitors.png",
+        "x": 358,
+        "y": 754,
+        "width": 63,
+        "height": 98
+      }
+    },
+    {
+      "id": "shrine-backpacker",
+      "label": "迎院而行的背包游客",
+      "marker": {
+        "x": 429,
+        "y": 886
+      },
+      "paintOrder": 31,
+      "layer": {
+        "file": "shrine-backpacker.png",
+        "x": 403,
+        "y": 842,
+        "width": 56,
+        "height": 136
+      }
+    },
+    {
+      "id": "shrine-near-couple",
+      "label": "武侯祠前聊天的两人",
+      "marker": {
+        "x": 330,
+        "y": 877
+      },
+      "paintOrder": 32,
+      "layer": {
+        "file": "shrine-near-couple.png",
+        "x": 270,
+        "y": 837,
+        "width": 112,
+        "height": 152
+      }
+    },
+    {
+      "id": "sugar-art-stall",
+      "label": "糖画摊、蝴蝶糖画及摊前客人",
+      "marker": {
+        "x": 679,
+        "y": 912
+      },
+      "paintOrder": 33,
+      "layer": {
+        "file": "sugar-art-stall.png",
+        "x": 581,
+        "y": 837,
+        "width": 207,
+        "height": 159
+      }
+    },
+    {
+      "id": "cottage-walkers",
+      "label": "草堂小径上的两位游客",
+      "marker": {
+        "x": 287,
+        "y": 1297
+      },
+      "paintOrder": 34,
+      "layer": {
+        "file": "cottage-walkers.png",
+        "x": 239,
+        "y": 1236,
+        "width": 94,
+        "height": 158
+      }
+    },
+    {
+      "id": "opera-lanterns",
+      "label": "戏台两侧红灯笼",
+      "marker": {
+        "x": 724,
+        "y": 1114
+      },
+      "paintOrder": 35,
+      "layer": {
+        "file": "opera-lanterns.png",
+        "x": 511,
+        "y": 1102,
+        "width": 226,
+        "height": 38
+      }
+    },
+    {
+      "id": "opera-performer",
+      "label": "川剧变脸演员与披风",
+      "marker": {
+        "x": 620,
+        "y": 1154
+      },
+      "paintOrder": 36,
+      "layer": {
+        "file": "opera-performer.png",
+        "x": 563,
+        "y": 1104,
+        "width": 114,
+        "height": 119
+      }
+    },
+    {
+      "id": "opera-tea-back",
+      "label": "戏台左后桌茶客、竹椅和茶具",
+      "marker": {
+        "x": 412,
+        "y": 1262
+      },
+      "paintOrder": 37,
+      "layer": {
+        "file": "opera-tea-back.png",
+        "x": 350,
+        "y": 1217,
+        "width": 124,
+        "height": 89
+      }
+    },
+    {
+      "id": "mahjong-table",
+      "label": "四位牌友、麻将桌及四把椅子",
+      "marker": {
+        "x": 646,
+        "y": 1320
+      },
+      "paintOrder": 38,
+      "layer": {
+        "file": "mahjong-table.png",
+        "x": 572,
+        "y": 1266,
+        "width": 146,
+        "height": 114
+      }
+    },
+    {
+      "id": "opera-tea-right",
+      "label": "戏台前排右桌茶客、竹椅和茶具",
+      "marker": {
+        "x": 513,
+        "y": 1344
+      },
+      "paintOrder": 39,
+      "layer": {
+        "file": "opera-tea-right.png",
+        "x": 451,
+        "y": 1290,
+        "width": 124,
+        "height": 110
+      }
+    },
+    {
+      "id": "opera-tea-left",
+      "label": "戏台前排左桌大人与孩子",
+      "marker": {
+        "x": 390,
+        "y": 1377
+      },
+      "paintOrder": 40,
+      "layer": {
+        "file": "opera-tea-left.png",
+        "x": 324,
+        "y": 1322,
+        "width": 131,
+        "height": 105
+      }
+    },
+    {
+      "id": "foreground-tea",
+      "label": "近景完整添茶、盖碗、点心与竹椅",
+      "marker": {
+        "x": 744,
+        "y": 1541
+      },
+      "paintOrder": 41,
+      "layer": {
+        "file": "foreground-tea.png",
+        "x": 514,
+        "y": 1342,
+        "width": 427,
+        "height": 329
+      }
+    },
+    {
+      "id": "park-wayfinding",
+      "label": "草堂和人民公园的双向路标",
+      "marker": {
+        "x": 424,
+        "y": 1553
+      },
+      "paintOrder": 42,
+      "layer": {
+        "file": "park-wayfinding.png",
+        "x": 323,
+        "y": 1521,
+        "width": 203,
+        "height": 112
+      }
+    }
+  ]
+}

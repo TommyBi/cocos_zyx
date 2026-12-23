@@ -1,0 +1,22 @@
+{
+  "masterSha256": "db3473fbf9de871d72e77d65324a88aafb04bb8c18068a26d8adc709ea6a108d",
+  "width": 918,
+  "height": 1632,
+  "pixels": 1498176,
+  "different": 0,
+  "layers": 43,
+  "partialIds": [
+    "jinli-plaque",
+    "left-tree",
+    "dufu-cottage",
+    "opera-stage",
+    "ifs-panda",
+    "wuhou-red-wall",
+    "jinli-houses-left",
+    "jinli-houses-right",
+    "wuhou-plaque",
+    "dufu-bamboo",
+    "heming-teahouse",
+    "anshun-bridge"
+  ]
+}

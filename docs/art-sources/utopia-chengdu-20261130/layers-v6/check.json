@@ -1,0 +1,30 @@
+{
+  "canvas": {
+    "width": 942,
+    "height": 1670
+  },
+  "unlockCount": 32,
+  "byZone": {
+    "春熙路": 8,
+    "锦里": 10,
+    "武侯祠": 6,
+    "杜甫草堂": 1,
+    "人民公园": 7
+  },
+  "recomposedPixels": 1573140,
+  "differentPixels": 0,
+  "partial": [
+    "ifs-panda",
+    "chunxi-sign",
+    "jinli-plaque",
+    "sugar-art-stall",
+    "shrine-lions",
+    "wuhou-plaque",
+    "cottage-walkers",
+    "opera-performer",
+    "opera-tea-back",
+    "opera-tea-left",
+    "mahjong-table",
+    "foreground-tea"
+  ]
+}

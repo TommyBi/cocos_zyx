@@ -1,0 +1,490 @@
+{
+  "uniquePeople": 42,
+  "uniqueSourceRegions": 22,
+  "byGroup": {
+    "jinli-distant-walkers": {
+      "count": 18,
+      "bounds": [
+        537,
+        602,
+        81,
+        115
+      ]
+    },
+    "jinli-middle-walkers": {
+      "count": 7,
+      "bounds": [
+        523,
+        697,
+        94,
+        125
+      ]
+    },
+    "jinli-west-walkers": {
+      "count": 4,
+      "bounds": [
+        437,
+        722,
+        68,
+        108
+      ]
+    },
+    "shop-browsers": {
+      "count": 4,
+      "bounds": [
+        599,
+        762,
+        90,
+        110
+      ]
+    },
+    "jinli-near-pair": {
+      "count": 2,
+      "bounds": [
+        467,
+        821,
+        87,
+        120
+      ]
+    },
+    "shrine-gate-visitors": {
+      "count": 2,
+      "bounds": [
+        206,
+        735,
+        55,
+        93
+      ]
+    },
+    "shrine-wall-visitors": {
+      "count": 2,
+      "bounds": [
+        360,
+        756,
+        59,
+        94
+      ]
+    },
+    "shrine-backpacker": {
+      "count": 1,
+      "bounds": [
+        405,
+        844,
+        52,
+        132
+      ]
+    },
+    "shrine-near-couple": {
+      "count": 2,
+      "bounds": [
+        272,
+        839,
+        108,
+        148
+      ]
+    }
+  },
+  "atlasSources": [
+    "source/arch-alpha.png",
+    "source/lane-alpha.png",
+    "source/forecourt.png"
+  ],
+  "roster": [
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a1",
+      "sourceBox": [
+        45,
+        56,
+        415,
+        425
+      ],
+      "x": 564,
+      "y": 604,
+      "width": 19,
+      "height": 19,
+      "feet": 623,
+      "count": 3,
+      "description": "Sand overshirt back, lavender coat front, child in warm orange",
+      "sha256": "6bb27aefa7be6bf7c8b3f8acad3a2ed4f4310e2c7160dc4adfacf919c33664aa"
+    },
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a2",
+      "sourceBox": [
+        530,
+        49,
+        481,
+        441
+      ],
+      "x": 585,
+      "y": 616,
+      "width": 25,
+      "height": 23,
+      "feet": 639,
+      "count": 3,
+      "description": "Silver-bob wine blouse, pistachio hood and ivory pack, blue shirt profile",
+      "sha256": "f88a569e4793e40a2421fc036d8549abf0e1b3bb8461ca3622fde000c0149654"
+    },
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a3",
+      "sourceBox": [
+        20,
+        562,
+        453,
+        446
+      ],
+      "x": 551,
+      "y": 627,
+      "width": 27,
+      "height": 27,
+      "feet": 654,
+      "count": 3,
+      "description": "Slate check with braid, melon dress with purse, ivory sweater vest",
+      "sha256": "6ec3f24f21af2106ed90c6afd3dd0b69743ef16538556ff1b1eed8763eb28951"
+    },
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a4",
+      "sourceBox": [
+        542,
+        555,
+        460,
+        458
+      ],
+      "x": 581,
+      "y": 642,
+      "width": 31,
+      "height": 31,
+      "feet": 673,
+      "count": 3,
+      "description": "Navy tracksuit, rust vest and linen dress, plum sweater silver hair",
+      "sha256": "7cd710b959133adf056f5d959846553dbf2cb556ed8c6732afee8c37ad0e00fe"
+    },
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a5",
+      "sourceBox": [
+        12,
+        1070,
+        485,
+        451
+      ],
+      "x": 539,
+      "y": 659,
+      "width": 38,
+      "height": 35,
+      "feet": 694,
+      "count": 3,
+      "description": "Navy skirt and shawl, peach backpack, balding oatmeal collar",
+      "sha256": "c84e32f4fe8ad581ab60321e8f4c92f07d5041697ec0a150e91b764fcfcf5893"
+    },
+    {
+      "group": "jinli-distant-walkers",
+      "source": "a6",
+      "sourceBox": [
+        529,
+        1052,
+        473,
+        468
+      ],
+      "x": 577,
+      "y": 676,
+      "width": 39,
+      "height": 39,
+      "feet": 715,
+      "count": 3,
+      "description": "Rust plaid backpack, forest jacket and wide pants, steel blue turning",
+      "sha256": "4f104e9c4fed18f766e2a85f9f05e79b1e3ce8bf483eadd4907d328adf3f3eb9"
+    },
+    {
+      "group": "jinli-middle-walkers",
+      "source": "l22",
+      "sourceBox": [
+        790,
+        28,
+        182,
+        483
+      ],
+      "x": 597,
+      "y": 699,
+      "width": 18,
+      "height": 48,
+      "feet": 747,
+      "count": 1,
+      "description": "Indigo belted jumpsuit and shopping tote",
+      "sha256": "9bdfe21058dd3ff211db887ff015f8fa5a9c49733adabb897814cac811ed9205"
+    },
+    {
+      "group": "jinli-middle-walkers",
+      "source": "l1",
+      "sourceBox": [
+        43,
+        29,
+        424,
+        482
+      ],
+      "x": 525,
+      "y": 717,
+      "width": 49,
+      "height": 56,
+      "feet": 773,
+      "count": 3,
+      "description": "Teal windbreaker father, orange-quilted girl, pewter shell traveler",
+      "sha256": "db272afd3f4a52528d69299b668954363f9a5d717891c3e811cb9baabe736587"
+    },
+    {
+      "group": "jinli-middle-walkers",
+      "source": "l4",
+      "sourceBox": [
+        547,
+        525,
+        447,
+        490
+      ],
+      "x": 552,
+      "y": 753,
+      "width": 61,
+      "height": 67,
+      "feet": 820,
+      "count": 3,
+      "description": "Mint and utility jeans, orange camera visitor, graphite stripes",
+      "sha256": "f141b7f227481b9a7a5601fff11c63541c1cc8c11812bf9438c7932cb45f70eb"
+    },
+    {
+      "group": "jinli-west-walkers",
+      "source": "l21",
+      "sourceBox": [
+        579,
+        53,
+        172,
+        458
+      ],
+      "x": 469,
+      "y": 724,
+      "width": 20,
+      "height": 52,
+      "feet": 776,
+      "count": 1,
+      "description": "Cinnamon cropped coat and olive trousers, short bob",
+      "sha256": "aed4669536895bf932d0ebf4b7fbee39346ac44a3b07f04709e6d405890a166c"
+    },
+    {
+      "group": "jinli-west-walkers",
+      "source": "l3",
+      "sourceBox": [
+        28,
+        538,
+        460,
+        476
+      ],
+      "x": 439,
+      "y": 762,
+      "width": 64,
+      "height": 66,
+      "feet": 828,
+      "count": 3,
+      "description": "Ochre fedora grandfather, lavender floral tote, forest quilted vest",
+      "sha256": "792ac8069f84be4f03280e3da156ef7e24cf7ebf2c1bec8b4ef2dcd58ecfa40d"
+    },
+    {
+      "group": "shop-browsers",
+      "source": "l5",
+      "sourceBox": [
+        22,
+        1041,
+        489,
+        492
+      ],
+      "x": 601,
+      "y": 764,
+      "width": 72,
+      "height": 72,
+      "feet": 836,
+      "count": 3,
+      "description": "Khaki jacket skirt with a drink, green knit man with snack, indigo shirt carrying a paper bag",
+      "sha256": "c2a5a125365a6a6be5731e4634ad871b986c04e2e17a0b3b69f34307c8b9f5af"
+    },
+    {
+      "group": "shop-browsers",
+      "source": "l6",
+      "sourceBox": [
+        677,
+        1049,
+        184,
+        487
+      ],
+      "x": 655,
+      "y": 784,
+      "width": 32,
+      "height": 86,
+      "feet": 870,
+      "count": 1,
+      "description": "Teal scarf, eggplant crossbody bag and apricot windbreaker",
+      "sha256": "40c1e285deb521ad09617698fc23fd5e08f40a26d17c348b20a35ced3089ffed"
+    },
+    {
+      "group": "jinli-near-pair",
+      "source": "f11",
+      "sourceBox": [
+        93,
+        19,
+        178,
+        476
+      ],
+      "x": 469,
+      "y": 823,
+      "width": 39,
+      "height": 104,
+      "feet": 927,
+      "count": 1,
+      "description": "Terracotta bomber, dark shoulder bag, charcoal loafers",
+      "sha256": "23636d50d55acac4b1a1c0fb4cd2b873d6ae4b498aefdc8acb5fb57a6339553e"
+    },
+    {
+      "group": "jinli-near-pair",
+      "source": "f12",
+      "sourceBox": [
+        279,
+        54,
+        160,
+        441
+      ],
+      "x": 512,
+      "y": 830,
+      "width": 40,
+      "height": 109,
+      "feet": 939,
+      "count": 1,
+      "description": "Moss cowl, dark teal long skirt, clay-pink bucket bag",
+      "sha256": "a434b8136cccbe5d28e53ec21a13647e1b6f3f8f1ce545fc28080f899e08925e"
+    },
+    {
+      "group": "shrine-gate-visitors",
+      "source": "f22",
+      "sourceBox": [
+        775,
+        24,
+        147,
+        476
+      ],
+      "x": 237,
+      "y": 737,
+      "width": 22,
+      "height": 72,
+      "feet": 809,
+      "count": 1,
+      "description": "Older visitor fog blue shirt and hands joined behind back",
+      "sha256": "668cf198e748a63201e665ff786458c345f38e0e4a0f8b1c173d0d1db60c09af"
+    },
+    {
+      "group": "shrine-gate-visitors",
+      "source": "f21",
+      "sourceBox": [
+        587,
+        67,
+        171,
+        433
+      ],
+      "x": 208,
+      "y": 751,
+      "width": 30,
+      "height": 75,
+      "feet": 826,
+      "count": 1,
+      "description": "Citrine jacket and blue folded fan, lavender trousers",
+      "sha256": "337985746a498f8085eb420e80db96d5118f629328db4f795107d9fc74b83f38"
+    },
+    {
+      "group": "shrine-wall-visitors",
+      "source": "f32",
+      "sourceBox": [
+        273,
+        523,
+        172,
+        495
+      ],
+      "x": 390,
+      "y": 758,
+      "width": 27,
+      "height": 79,
+      "feet": 837,
+      "count": 1,
+      "description": "Dark forest vest, canvas tote, teal pants",
+      "sha256": "ae16ef1f44f71db16f721db9fc589e0a47c13c77c7cec0224195e69cbc6c6d53"
+    },
+    {
+      "group": "shrine-wall-visitors",
+      "source": "f31",
+      "sourceBox": [
+        73,
+        581,
+        188,
+        436
+      ],
+      "x": 362,
+      "y": 773,
+      "width": 32,
+      "height": 75,
+      "feet": 848,
+      "count": 1,
+      "description": "Plum collarless jacket, cane and warm taupe trousers",
+      "sha256": "792ec9aca642750bdba65d565139b2ecb82ab90e50d4906be9df482e1c9b7b08"
+    },
+    {
+      "group": "shrine-backpacker",
+      "source": "f4",
+      "sourceBox": [
+        675,
+        537,
+        180,
+        479
+      ],
+      "x": 407,
+      "y": 846,
+      "width": 48,
+      "height": 128,
+      "feet": 974,
+      "count": 1,
+      "description": "Navy and terracotta windbreaker with a sage backpack strap",
+      "sha256": "1a8050f9f9391e4c7d694add33a5f273adfcde218ca594c2e4816a05e1bd8fb3"
+    },
+    {
+      "group": "shrine-near-couple",
+      "source": "f51",
+      "sourceBox": [
+        79,
+        1036,
+        192,
+        493
+      ],
+      "x": 274,
+      "y": 841,
+      "width": 54,
+      "height": 139,
+      "feet": 980,
+      "count": 1,
+      "description": "Pale stone bomber, wine polo, teal book",
+      "sha256": "746049845905b83cc657807c0fa6651f6149c2682f191f69e2d610958b5c91de"
+    },
+    {
+      "group": "shrine-near-couple",
+      "source": "f52",
+      "sourceBox": [
+        280,
+        1083,
+        168,
+        447
+      ],
+      "x": 328,
+      "y": 851,
+      "width": 50,
+      "height": 134,
+      "feet": 985,
+      "count": 1,
+      "description": "Cornflower shirt, sand trousers, short bob and blush tote",
+      "sha256": "816e7dcb58c4752a66a015ef761ba028419dcf88e0c7451a5d8d1a14ab51a66b"
+    }
+  ]
+}

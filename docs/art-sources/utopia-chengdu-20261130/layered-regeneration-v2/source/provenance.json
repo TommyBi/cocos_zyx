@@ -1,0 +1,67 @@
+{
+  "background": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-acbb0928-fe44-443f-bc6c-aecb0578f489.png",
+  "anshun-bridge": [
+    "/private/tmp/chengdu-regenerated/architecture/anshun-bridge.png"
+  ],
+  "jinli-houses-left": [
+    "/Users/liuyang/.codex/generated_images/01a22c9d-bf1f-71a3-a008-5e0e777e1253/exec-8592811c-2b60-40e1-a720-262b9143a9a2.png",
+    "/Users/liuyang/.codex/generated_images/01a22c9d-bf1f-71a3-a008-5e0e777e1253/exec-51c0fecb-4fec-4bc9-ae2c-533adba96a84.png"
+  ],
+  "wuhou-red-wall": [
+    "/private/tmp/chengdu-regenerated/architecture/wuhou-red-wall.png",
+    "/private/tmp/chengdu-regenerated/architecture/wuhou-red-wall.png"
+  ],
+  "wuhou-plaque": "/private/tmp/chengdu-depth-1201/architecture/gate-direct.png",
+  "jinli-plaque": [
+    "/private/tmp/chengdu-regenerated/architecture/jinli-plaque.png"
+  ],
+  "jinli-houses-right": [
+    "/private/tmp/chengdu-regenerated/architecture/right-facing-variant.png"
+  ],
+  "dufu-cottage": [
+    "/private/tmp/chengdu-regenerated/architecture/dufu-cottage.png"
+  ],
+  "opera-stage": [
+    "/private/tmp/chengdu-regenerated/architecture/opera-stage.png"
+  ],
+  "heming-teahouse": [
+    "/private/tmp/chengdu-regenerated/architecture/heming-teahouse.png"
+  ],
+  "opera-performer": "/private/tmp/chengdu-regenerated/park/opera-performer.png",
+  "opera-lanterns": "/private/tmp/chengdu-regenerated/park/opera-lanterns.png",
+  "opera-tea-back": "/private/tmp/chengdu-regenerated/park/opera-tea-back.png",
+  "opera-tea-right": "/private/tmp/chengdu-regenerated/park/opera-tea-right.png",
+  "opera-tea-left": "/private/tmp/chengdu-regenerated/park/opera-tea-left.png",
+  "mahjong-table": "/private/tmp/chengdu-regenerated/park/mahjong-table.png",
+  "foreground-tea": "/private/tmp/chengdu-regenerated/park/foreground-tea.png",
+  "park-wayfinding": "/private/tmp/chengdu-regenerated/park/park-wayfinding.png",
+  "cottage-walkers": "/private/tmp/chengdu-regenerated/park/cottage-walkers.png",
+  "sugar-art-stall": "/private/tmp/chengdu-regenerated/park/sugar-art-stall.png",
+  "steamer-stall": "/private/tmp/chengdu-regenerated/park/steamer-stall.png",
+  "east-plaza-far": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-ce0d0ead-91c1-41d1-8f7a-65e12c736b32.png",
+  "west-plaza-walkers": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-866093ef-0d25-4c78-bff3-bb74a421f4bc.png",
+  "east-plaza-walkers": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-d939551e-ed4a-41a6-b747-0bdcc04ddf9a.png",
+  "central-plaza-left": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-917de5d0-451d-44f5-9235-9ccd29d7e5f1.png",
+  "central-plaza-right": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-6ebbe100-1d7c-44bc-91f7-7def467f666e.png",
+  "street-link-walkers": [
+    "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-f7f7c983-9e72-407d-8e4e-f8f25943d48b.png",
+    "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-e27dcd2a-1ddc-4c37-a9d6-39131ae2836b.png"
+  ],
+  "jinli-distant-walkers": "midground-roster.json",
+  "jinli-middle-walkers": "midground-roster.json",
+  "jinli-west-walkers": "midground-roster.json",
+  "shop-browsers": "midground-roster.json",
+  "jinli-near-pair": "midground-roster.json",
+  "shrine-gate-visitors": "midground-roster.json",
+  "shrine-wall-visitors": "midground-roster.json",
+  "shrine-backpacker": "midground-roster.json",
+  "shrine-near-couple": "midground-roster.json",
+  "dufu-bamboo": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-45b2300f-38e5-49e6-bc67-edf5de139a3e.png",
+  "pink-city-tree": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-15b254f4-3e01-46dc-b5de-b9ae18ebf518.png",
+  "ifs-panda": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-59f14a4f-13cb-4e4d-a94a-c72f99e8f5f4.png",
+  "left-tree": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-6bb7228e-d82a-4cde-9e1e-34f975a81a34.png",
+  "chunxi-sign": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-aeb4f570-1a5f-43bd-8755-84561ae6470e.png",
+  "gateway-lanterns": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-44d01f01-6143-4fc9-b781-0852d22165dd.png",
+  "shop-lanterns": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-74abf557-5713-4d7b-864b-333d99ab9d74.png",
+  "shrine-lions": "/Users/liuyang/.codex/generated_images/01a22a5d-519e-7531-88fa-f18a7a65f133/exec-7950c953-8fe0-4598-9a8c-6925704e5502.png"
+}

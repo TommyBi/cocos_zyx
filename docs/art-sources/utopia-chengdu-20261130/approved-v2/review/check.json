@@ -1,0 +1,244 @@
+{
+  "approvedHash": "c65720c65f47046d3243166799af3fbe573b907c066c762505198f490ab493e8",
+  "pixels": 1572411,
+  "differentFullPixels": 0,
+  "registered": {
+    "maj": {
+      "dx": 0,
+      "dy": 0
+    },
+    "teastage": {
+      "dx": 0,
+      "dy": 0
+    },
+    "market": {
+      "dx": 0,
+      "dy": 0
+    },
+    "plaza": {
+      "dx": 0,
+      "dy": 0
+    },
+    "walk": {
+      "dx": -1,
+      "dy": -1
+    }
+  },
+  "layers": [
+    {
+      "id": "anshun-bridge",
+      "visible": 26702,
+      "completed": 0
+    },
+    {
+      "id": "jinli-houses-left",
+      "visible": 42556,
+      "completed": 7369
+    },
+    {
+      "id": "jinli-houses-right",
+      "visible": 74908,
+      "completed": 28512
+    },
+    {
+      "id": "wuhou-red-wall",
+      "visible": 40486,
+      "completed": 8513
+    },
+    {
+      "id": "wuhou-plaque",
+      "visible": 94371,
+      "completed": 14646
+    },
+    {
+      "id": "jinli-plaque",
+      "visible": 31496,
+      "completed": 13099
+    },
+    {
+      "id": "dufu-cottage",
+      "visible": 70268,
+      "completed": 3406
+    },
+    {
+      "id": "opera-stage",
+      "visible": 89223,
+      "completed": 19997
+    },
+    {
+      "id": "heming-teahouse",
+      "visible": 68476,
+      "completed": 8500
+    },
+    {
+      "id": "dufu-bamboo",
+      "visible": 39800,
+      "completed": 0
+    },
+    {
+      "id": "pink-city-tree",
+      "visible": 22914,
+      "completed": 720
+    },
+    {
+      "id": "ifs-panda",
+      "visible": 11593,
+      "completed": 0
+    },
+    {
+      "id": "left-tree",
+      "visible": 68446,
+      "completed": 0
+    },
+    {
+      "id": "east-plaza-far",
+      "visible": 6264,
+      "completed": 0
+    },
+    {
+      "id": "west-plaza-walkers",
+      "visible": 8276,
+      "completed": 0
+    },
+    {
+      "id": "east-plaza-walkers",
+      "visible": 7383,
+      "completed": 0
+    },
+    {
+      "id": "central-plaza-left",
+      "visible": 6334,
+      "completed": 0
+    },
+    {
+      "id": "central-plaza-right",
+      "visible": 5956,
+      "completed": 132
+    },
+    {
+      "id": "chunxi-sign",
+      "visible": 4715,
+      "completed": 0
+    },
+    {
+      "id": "street-link-walkers",
+      "visible": 12017,
+      "completed": 0
+    },
+    {
+      "id": "gateway-lanterns",
+      "visible": 3632,
+      "completed": 0
+    },
+    {
+      "id": "jinli-distant-walkers",
+      "visible": 15938,
+      "completed": 0
+    },
+    {
+      "id": "jinli-middle-walkers",
+      "visible": 9761,
+      "completed": 537
+    },
+    {
+      "id": "jinli-west-walkers",
+      "visible": 4860,
+      "completed": 257
+    },
+    {
+      "id": "shop-lanterns",
+      "visible": 6551,
+      "completed": 0
+    },
+    {
+      "id": "shop-browsers",
+      "visible": 10591,
+      "completed": 739
+    },
+    {
+      "id": "steamer-stall",
+      "visible": 19512,
+      "completed": 793
+    },
+    {
+      "id": "jinli-near-pair",
+      "visible": 14687,
+      "completed": 0
+    },
+    {
+      "id": "shrine-lions",
+      "visible": 7053,
+      "completed": 0
+    },
+    {
+      "id": "shrine-gate-visitors",
+      "visible": 7096,
+      "completed": 0
+    },
+    {
+      "id": "shrine-wall-visitors",
+      "visible": 4767,
+      "completed": 0
+    },
+    {
+      "id": "shrine-backpacker",
+      "visible": 11639,
+      "completed": 0
+    },
+    {
+      "id": "shrine-near-couple",
+      "visible": 21110,
+      "completed": 0
+    },
+    {
+      "id": "sugar-art-stall",
+      "visible": 24260,
+      "completed": 0
+    },
+    {
+      "id": "cottage-walkers",
+      "visible": 18410,
+      "completed": 0
+    },
+    {
+      "id": "opera-lanterns",
+      "visible": 3164,
+      "completed": 0
+    },
+    {
+      "id": "opera-performer",
+      "visible": 13172,
+      "completed": 0
+    },
+    {
+      "id": "opera-tea-back",
+      "visible": 10260,
+      "completed": 0
+    },
+    {
+      "id": "mahjong-table",
+      "visible": 22658,
+      "completed": 5184
+    },
+    {
+      "id": "opera-tea-right",
+      "visible": 17777,
+      "completed": 42
+    },
+    {
+      "id": "opera-tea-left",
+      "visible": 15593,
+      "completed": 119
+    },
+    {
+      "id": "foreground-tea",
+      "visible": 108310,
+      "completed": 0
+    },
+    {
+      "id": "park-wayfinding",
+      "visible": 11852,
+      "completed": 0
+    }
+  ]
+}

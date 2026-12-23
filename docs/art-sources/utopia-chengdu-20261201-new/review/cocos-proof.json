@@ -1,0 +1,100 @@
+{
+  "sourceSha256": "e73ea4071cf4a7c457b5fc4c942d68bd2ecc3183944ddeb65bc7f136e2630459",
+  "master": {
+    "width": 918,
+    "height": 1632
+  },
+  "crop": {
+    "x": 230,
+    "y": 550,
+    "width": 680,
+    "height": 436
+  },
+  "source": "single candidate artwork, actual Cocos WebGL city and home; temporary database and responses",
+  "results": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "dpr": 2,
+      "home": {
+        "initial": [
+          16,
+          7,
+          17
+        ],
+        "next": [
+          15.673248913300464,
+          6.857046399568953,
+          16.826413485190873
+        ],
+        "clip": {
+          "x": 67,
+          "y": 312,
+          "width": 186,
+          "height": 111
+        },
+        "webgl": true
+      },
+      "bounds": {
+        "size": [
+          918,
+          1632
+        ],
+        "scale": 0.8272107843137255,
+        "topLeft": [
+          -1.6669999999999923,
+          -3.408000000000003
+        ],
+        "bottomRight": [
+          321.667,
+          571.408
+        ]
+      },
+      "interceptedConceptTextures": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "home": {
+        "initial": [
+          16,
+          7,
+          17
+        ],
+        "next": [
+          15.67311414500088,
+          6.856987438437885,
+          16.82634188953172
+        ],
+        "clip": {
+          "x": 82,
+          "y": 470,
+          "width": 226,
+          "height": 135
+        },
+        "webgl": true
+      },
+      "bounds": {
+        "size": [
+          918,
+          1632
+        ],
+        "scale": 0.826797385620915,
+        "topLeft": [
+          -2.34,
+          71.17333333333335
+        ],
+        "bottomRight": [
+          392.34,
+          772.8266666666667
+        ]
+      },
+      "interceptedConceptTextures": 6
+    }
+  ]
+}
