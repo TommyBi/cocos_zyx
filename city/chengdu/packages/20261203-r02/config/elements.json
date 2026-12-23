@@ -1,0 +1,1112 @@
+{
+  "cityId": "chengdu",
+  "elements": [
+    {
+      "id": "anshun-bridge",
+      "name": "春熙路远楼",
+      "art": "layers/anshun-bridge.png",
+      "marker": {
+        "x": 546,
+        "y": 221
+      },
+      "placement": {
+        "x": 315,
+        "y": 96,
+        "width": 337,
+        "height": 269
+      },
+      "paintOrder": 0,
+      "description": "春熙路的当代楼宇落在远景，隔着旧街的屋檐仍然可见。",
+      "pointIds": [
+        "anshun-bridge"
+      ],
+      "originalFiles": [
+        "originals/skyline-a.png",
+        "originals/skyline-b.png",
+        "originals/skyline-c.png",
+        "originals/skyline-d.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "chunxi-sign",
+      "name": "商街暖橱窗",
+      "art": "layers/chunxi-sign.png",
+      "marker": {
+        "x": 633,
+        "y": 268
+      },
+      "placement": {
+        "x": 567,
+        "y": 214,
+        "width": 87,
+        "height": 131
+      },
+      "paintOrder": 1,
+      "description": "商街的暖橱窗把远处的街道点亮，也给近处引了一条路。",
+      "pointIds": [
+        "chunxi-sign"
+      ],
+      "originalFiles": [
+        "originals/skyline-a.png",
+        "originals/skyline-b.png",
+        "originals/skyline-c.png",
+        "originals/skyline-d.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "ifs-panda",
+      "name": "IFS 爬楼熊猫",
+      "art": "layers/ifs-panda.png",
+      "marker": {
+        "x": 776,
+        "y": 141
+      },
+      "placement": {
+        "x": 701,
+        "y": 77,
+        "width": 157,
+        "height": 154
+      },
+      "paintOrder": 2,
+      "description": "黑白熊猫攀在 IFS 的楼面，背影是远景里的辨认点。",
+      "pointIds": [
+        "ifs-panda"
+      ],
+      "originalFiles": [
+        "originals/composition-study-a.png",
+        "originals/composition-study-b.png",
+        "originals/uncropped-city-master.png",
+        "originals/skyline-a.png",
+        "originals/skyline-b.png",
+        "originals/skyline-c.png",
+        "originals/skyline-d.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "left-tree",
+      "name": "芙蓉枝冠",
+      "art": "layers/left-tree.png",
+      "marker": {
+        "x": 202,
+        "y": 50
+      },
+      "placement": {
+        "x": 0,
+        "y": 0,
+        "width": 458,
+        "height": 290
+      },
+      "paintOrder": 3,
+      "description": "芙蓉枝冠从画边伸出，叶影遮住一部分远楼。",
+      "pointIds": [
+        "left-tree"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "east-plaza-far",
+      "name": "秋日金枝",
+      "art": "layers/east-plaza-far.png",
+      "marker": {
+        "x": 787,
+        "y": 43
+      },
+      "placement": {
+        "x": 418,
+        "y": 0,
+        "width": 500,
+        "height": 116
+      },
+      "paintOrder": 4,
+      "description": "秋日金枝在远处接住阳光，让城市天际线也带上秋色。",
+      "pointIds": [
+        "east-plaza-far"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "wuhou-red-wall",
+      "name": "武侯祠红墙庭院",
+      "art": "layers/wuhou-red-wall.png",
+      "marker": {
+        "x": 108,
+        "y": 471
+      },
+      "placement": {
+        "x": 0,
+        "y": 197,
+        "width": 620,
+        "height": 545
+      },
+      "paintOrder": 5,
+      "description": "武侯祠的红墙转折入林，墙脚接着能停步的街面。",
+      "pointIds": [
+        "wuhou-red-wall"
+      ],
+      "originalFiles": [
+        "originals/temple-lane.png",
+        "originals/wuhou-street.png",
+        "originals/wuhou-tree-line.png",
+        "originals/wuhou-wall.png",
+        "originals/temple-lions.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "jinli-houses-left",
+      "name": "锦里深巷木铺",
+      "art": "layers/jinli-houses-left.png",
+      "marker": {
+        "x": 602,
+        "y": 420
+      },
+      "placement": {
+        "x": 435,
+        "y": 304,
+        "width": 259,
+        "height": 365
+      },
+      "paintOrder": 6,
+      "description": "深巷木铺一间挨着一间，屋瓦顺街道的方向排开。",
+      "pointIds": [
+        "jinli-houses-left"
+      ],
+      "originalFiles": [
+        "originals/wooden-shops-study.png",
+        "originals/street-architecture.png",
+        "originals/street-ground.png",
+        "originals/closed-counter.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "wuhou-plaque",
+      "name": "武侯祠门楼与匾额",
+      "art": "layers/wuhou-plaque.png",
+      "marker": {
+        "x": 305,
+        "y": 389
+      },
+      "placement": {
+        "x": 136,
+        "y": 250,
+        "width": 290,
+        "height": 348
+      },
+      "paintOrder": 7,
+      "description": "匾额和门楼一起出现，游客从祠门前的石阶进出。",
+      "pointIds": [
+        "wuhou-plaque"
+      ],
+      "originalFiles": [
+        "originals/temple-lane.png",
+        "originals/wuhou-street.png",
+        "originals/wuhou-tree-line.png",
+        "originals/wuhou-wall.png",
+        "originals/temple-lions.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "jinli-houses-right",
+      "name": "锦里临街楼廊",
+      "art": "layers/jinli-houses-right.png",
+      "marker": {
+        "x": 853,
+        "y": 383
+      },
+      "placement": {
+        "x": 571,
+        "y": 157,
+        "width": 347,
+        "height": 554
+      },
+      "paintOrder": 8,
+      "description": "临街楼廊沿锦里展开，出檐给步行的人留了一片阴影。",
+      "pointIds": [
+        "jinli-houses-right"
+      ],
+      "originalFiles": [
+        "originals/wooden-shops-study.png",
+        "originals/street-architecture.png",
+        "originals/street-ground.png",
+        "originals/closed-counter.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "jinli-plaque",
+      "name": "锦里木牌坊",
+      "art": "layers/jinli-plaque.png",
+      "marker": {
+        "x": 504,
+        "y": 399
+      },
+      "placement": {
+        "x": 410,
+        "y": 344,
+        "width": 190,
+        "height": 212
+      },
+      "paintOrder": 9,
+      "description": "题着锦里的木牌坊跨过街口，两根柱子落在各自的石础上。",
+      "pointIds": [
+        "jinli-plaque"
+      ],
+      "originalFiles": [
+        "originals/gateway-study.png",
+        "originals/composition-study-a.png",
+        "originals/composition-study-b.png",
+        "originals/uncropped-city-master.png",
+        "originals/gateway-plaque-grain.png",
+        "originals/jinli-gateway.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "shrine-lions",
+      "name": "祠门石狮一对",
+      "art": "layers/shrine-lions.png",
+      "marker": {
+        "x": 375,
+        "y": 501
+      },
+      "placement": {
+        "x": 239,
+        "y": 472,
+        "width": 166,
+        "height": 76
+      },
+      "paintOrder": 10,
+      "description": "一对石狮守着祠门，石座同门前的地面相接。",
+      "pointIds": [
+        "shrine-lions"
+      ],
+      "originalFiles": [
+        "originals/temple-lane.png",
+        "originals/wuhou-street.png",
+        "originals/wuhou-tree-line.png",
+        "originals/wuhou-wall.png",
+        "originals/temple-lions.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "jinli-distant-walkers",
+      "name": "巷尾行人",
+      "art": "layers/jinli-distant-walkers.png",
+      "marker": {
+        "x": 535,
+        "y": 483
+      },
+      "placement": {
+        "x": 507,
+        "y": 436,
+        "width": 54,
+        "height": 74
+      },
+      "paintOrder": 11,
+      "description": "巷尾的人走在更远的街面上，步幅和身形都收得很小。",
+      "pointIds": [
+        "jinli-distant-walkers"
+      ],
+      "originalFiles": [
+        "originals/pedestrian-lane.png",
+        "originals/empty-stone-lane.png",
+        "originals/street-crossing.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "gateway-lanterns",
+      "name": "树间暖灯长索",
+      "art": "layers/gateway-lanterns.png",
+      "marker": {
+        "x": 732,
+        "y": 354
+      },
+      "placement": {
+        "x": 596,
+        "y": 274,
+        "width": 265,
+        "height": 121
+      },
+      "paintOrder": 12,
+      "description": "树间的一串暖灯垂在长索上，灯与灯之间的弧度清晰可见。",
+      "pointIds": [
+        "gateway-lanterns"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shop-lanterns",
+      "name": "铺前挂灯木架",
+      "art": "layers/shop-lanterns.png",
+      "marker": {
+        "x": 753,
+        "y": 484
+      },
+      "placement": {
+        "x": 561,
+        "y": 426,
+        "width": 216,
+        "height": 146
+      },
+      "paintOrder": 13,
+      "description": "木架从铺前伸出，小灯沿同一处檐口挂起。",
+      "pointIds": [
+        "shop-lanterns"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shrine-wall-visitors",
+      "name": "红墙边的访客",
+      "art": "layers/shrine-wall-visitors.png",
+      "marker": {
+        "x": 424,
+        "y": 514
+      },
+      "placement": {
+        "x": 401,
+        "y": 489,
+        "width": 43,
+        "height": 57
+      },
+      "paintOrder": 14,
+      "description": "红墙边的访客放慢脚步，给巷子留出了通行的空隙。",
+      "pointIds": [
+        "shrine-wall-visitors"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shrine-gate-visitors",
+      "name": "锦里巷口同行人",
+      "art": "layers/shrine-gate-visitors.png",
+      "marker": {
+        "x": 508,
+        "y": 519
+      },
+      "placement": {
+        "x": 466,
+        "y": 490,
+        "width": 76,
+        "height": 71
+      },
+      "paintOrder": 15,
+      "description": "两个人从锦里巷口一同走来，身后的街屋一层层退远。",
+      "pointIds": [
+        "shrine-gate-visitors"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shop-browsers",
+      "name": "蒸坊门前的食客",
+      "art": "layers/shop-browsers.png",
+      "marker": {
+        "x": 675,
+        "y": 518
+      },
+      "placement": {
+        "x": 656,
+        "y": 487,
+        "width": 60,
+        "height": 81
+      },
+      "paintOrder": 16,
+      "description": "食客聚在写着蒸坊的铺子前，等着刚出笼的点心。",
+      "pointIds": [
+        "shop-browsers"
+      ],
+      "originalFiles": [
+        "originals/wooden-shops-study.png",
+        "originals/street-architecture.png",
+        "originals/street-ground.png",
+        "originals/steamer-stall.png",
+        "originals/closed-counter.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "steamer-stall",
+      "name": "蒸笼点心摊",
+      "art": "layers/steamer-stall.png",
+      "marker": {
+        "x": 854,
+        "y": 543
+      },
+      "placement": {
+        "x": 769,
+        "y": 473,
+        "width": 149,
+        "height": 190
+      },
+      "paintOrder": 17,
+      "description": "摊前一层层蒸笼叠起，淡淡的热气衬着暗色柜面。",
+      "pointIds": [
+        "steamer-stall"
+      ],
+      "originalFiles": [
+        "originals/steamer-stall.png"
+      ],
+      "storyIds": [
+        "butterfly"
+      ]
+    },
+    {
+      "id": "street-link-walkers",
+      "name": "石板街散步的两人",
+      "art": "layers/street-link-walkers.png",
+      "marker": {
+        "x": 424,
+        "y": 601
+      },
+      "placement": {
+        "x": 372,
+        "y": 555,
+        "width": 76,
+        "height": 90
+      },
+      "paintOrder": 18,
+      "description": "两个人在石板街上散步，脚步衔接了祠门和茶园。",
+      "pointIds": [
+        "street-link-walkers"
+      ],
+      "originalFiles": [
+        "originals/pedestrian-lane.png",
+        "originals/empty-stone-lane.png",
+        "originals/street-crossing.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "shrine-backpacker",
+      "name": "挂相机的背包客",
+      "art": "layers/shrine-backpacker.png",
+      "marker": {
+        "x": 372,
+        "y": 603
+      },
+      "placement": {
+        "x": 337,
+        "y": 560,
+        "width": 58,
+        "height": 94
+      },
+      "paintOrder": 19,
+      "description": "挂着相机的背包客走到巷口，正好可以回望来路。",
+      "pointIds": [
+        "shrine-backpacker"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "sugar-art-stall",
+      "name": "蝴蝶糖画摊",
+      "art": "layers/sugar-art-stall.png",
+      "marker": {
+        "x": 733,
+        "y": 578
+      },
+      "placement": {
+        "x": 666,
+        "y": 535,
+        "width": 122,
+        "height": 128
+      },
+      "paintOrder": 20,
+      "description": "师傅在摊上画出糖做的蝴蝶，细细的竹签托着它。",
+      "pointIds": [
+        "sugar-art-stall"
+      ],
+      "originalFiles": [
+        "originals/sugar-painter.png"
+      ],
+      "storyIds": [
+        "butterfly"
+      ]
+    },
+    {
+      "id": "jinli-near-pair",
+      "name": "看糖画的母女",
+      "art": "layers/jinli-near-pair.png",
+      "marker": {
+        "x": 635,
+        "y": 573
+      },
+      "placement": {
+        "x": 602,
+        "y": 525,
+        "width": 85,
+        "height": 111
+      },
+      "paintOrder": 21,
+      "description": "母女停在摊前看糖画，街上的脚步有了片刻停顿。",
+      "pointIds": [
+        "jinli-near-pair"
+      ],
+      "originalFiles": [
+        "originals/sugar-painter.png"
+      ],
+      "storyIds": [
+        "butterfly"
+      ]
+    },
+    {
+      "id": "jinli-middle-walkers",
+      "name": "街角的竹篱小花圃",
+      "art": "layers/jinli-middle-walkers.png",
+      "marker": {
+        "x": 576,
+        "y": 603
+      },
+      "placement": {
+        "x": 510,
+        "y": 566,
+        "width": 117,
+        "height": 84
+      },
+      "paintOrder": 22,
+      "description": "竹篱围住街角的小花圃，给石板路留了一道柔和的边。",
+      "pointIds": [
+        "jinli-middle-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "jinli-west-walkers",
+      "name": "祠墙前的芙蓉花树",
+      "art": "layers/jinli-west-walkers.png",
+      "marker": {
+        "x": 146,
+        "y": 553
+      },
+      "placement": {
+        "x": 0,
+        "y": 477,
+        "width": 344,
+        "height": 185
+      },
+      "paintOrder": 23,
+      "description": "芙蓉花树依着祠墙生长，花枝伸向通行的石板路。",
+      "pointIds": [
+        "jinli-west-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "central-plaza-right",
+      "name": "戏台左边的花径",
+      "art": "layers/central-plaza-right.png",
+      "marker": {
+        "x": 457,
+        "y": 738
+      },
+      "placement": {
+        "x": 412,
+        "y": 561,
+        "width": 184,
+        "height": 256
+      },
+      "paintOrder": 24,
+      "description": "戏台左边的花径绕过园石，把人引向竹椅所在的茶园。",
+      "pointIds": [
+        "central-plaza-right"
+      ],
+      "originalFiles": [
+        "originals/teahouse-footing.png",
+        "originals/garden-edge.png",
+        "originals/garden-paving.png",
+        "originals/stone-paving.png",
+        "originals/teahouse-flowerbed.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "dufu-bamboo",
+      "name": "草堂竹径",
+      "art": "layers/dufu-bamboo.png",
+      "marker": {
+        "x": 260,
+        "y": 705
+      },
+      "placement": {
+        "x": 0,
+        "y": 562,
+        "width": 360,
+        "height": 482
+      },
+      "paintOrder": 25,
+      "description": "竹竿沿草堂小径立起，树影落在转弯处的石板上。",
+      "pointIds": [
+        "dufu-bamboo"
+      ],
+      "originalFiles": [
+        "originals/cottage-window.png",
+        "originals/garden-path.png",
+        "originals/cottage-bamboo.png",
+        "originals/garden-stones.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "opera-stage",
+      "name": "川剧彩台与花幕",
+      "art": "layers/opera-stage.png",
+      "marker": {
+        "x": 727,
+        "y": 727
+      },
+      "placement": {
+        "x": 424,
+        "y": 561,
+        "width": 494,
+        "height": 291
+      },
+      "paintOrder": 26,
+      "description": "彩台有自己的台口、台板和花幕，演员可以在这里登场。",
+      "pointIds": [
+        "opera-stage"
+      ],
+      "originalFiles": [
+        "originals/empty-stage-side.png",
+        "originals/opera-stage-curtain.png",
+        "originals/opera-stage-open.png",
+        "originals/opera-stage-front.png",
+        "originals/opera-stage-empty.png",
+        "originals/opera-stage.png"
+      ],
+      "storyIds": [
+        "first-note"
+      ]
+    },
+    {
+      "id": "heming-teahouse",
+      "name": "临台茶园木花栏",
+      "art": "layers/heming-teahouse.png",
+      "marker": {
+        "x": 548,
+        "y": 818
+      },
+      "placement": {
+        "x": 454,
+        "y": 786,
+        "width": 177,
+        "height": 94
+      },
+      "paintOrder": 27,
+      "description": "木花栏围着临台茶园，坐着喝茶的人抬眼就能看戏。",
+      "pointIds": [
+        "heming-teahouse"
+      ],
+      "originalFiles": [
+        "originals/photographer-at-fence.png",
+        "originals/empty-stage-side.png",
+        "originals/opera-stage-open.png",
+        "originals/tea-seat-back.png",
+        "originals/opera-stage-empty.png"
+      ],
+      "storyIds": [
+        "second-cup"
+      ]
+    },
+    {
+      "id": "dufu-cottage",
+      "name": "草堂茅舍",
+      "art": "layers/dufu-cottage.png",
+      "marker": {
+        "x": 119,
+        "y": 851
+      },
+      "placement": {
+        "x": 0,
+        "y": 657,
+        "width": 296,
+        "height": 402
+      },
+      "paintOrder": 28,
+      "description": "低茅檐落在左侧草堂的墙面上，小径从竹影中出来。",
+      "pointIds": [
+        "dufu-cottage"
+      ],
+      "originalFiles": [
+        "originals/cottage-window.png",
+        "originals/garden-path.png",
+        "originals/cottage-bamboo.png",
+        "originals/garden-stones.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "opera-lanterns",
+      "name": "戏台三盏灯",
+      "art": "layers/opera-lanterns.png",
+      "marker": {
+        "x": 617,
+        "y": 707
+      },
+      "placement": {
+        "x": 507,
+        "y": 661,
+        "width": 363,
+        "height": 101
+      },
+      "paintOrder": 29,
+      "description": "三盏暖灯顺着戏台的檐口排列，灯绳连到木梁。",
+      "pointIds": [
+        "opera-lanterns"
+      ],
+      "originalFiles": [
+        "originals/opera-stage-curtain.png",
+        "originals/opera-stage-front.png",
+        "originals/opera-stage.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "cottage-walkers",
+      "name": "竹径散步与推车母女",
+      "art": "layers/cottage-walkers.png",
+      "marker": {
+        "x": 360,
+        "y": 896
+      },
+      "placement": {
+        "x": 323,
+        "y": 690,
+        "width": 81,
+        "height": 268
+      },
+      "paintOrder": 30,
+      "description": "散步的人和推车的母女沿竹径经过，给草堂添了日常人声。",
+      "pointIds": [
+        "cottage-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shrine-near-couple",
+      "name": "茶园前的结伴行人",
+      "art": "layers/shrine-near-couple.png",
+      "marker": {
+        "x": 461,
+        "y": 865
+      },
+      "placement": {
+        "x": 433,
+        "y": 804,
+        "width": 62,
+        "height": 115
+      },
+      "paintOrder": 31,
+      "description": "茶园前的行人结伴而行，从坐着喝茶的人身边走过。",
+      "pointIds": [
+        "shrine-near-couple"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "opera-performer",
+      "name": "川剧折扇与变脸",
+      "art": "layers/opera-performer.png",
+      "marker": {
+        "x": 768,
+        "y": 764
+      },
+      "placement": {
+        "x": 680,
+        "y": 701,
+        "width": 165,
+        "height": 161
+      },
+      "paintOrder": 32,
+      "description": "戏台上的演员抬起折扇，脸谱与披风勾出表演的身段。",
+      "pointIds": [
+        "opera-performer"
+      ],
+      "originalFiles": [
+        "originals/opera-performer.png"
+      ],
+      "storyIds": [
+        "first-note"
+      ]
+    },
+    {
+      "id": "opera-tea-back",
+      "name": "戏迷后排三人茶席",
+      "art": "layers/opera-tea-back.png",
+      "marker": {
+        "x": 650,
+        "y": 857
+      },
+      "placement": {
+        "x": 537,
+        "y": 816,
+        "width": 239,
+        "height": 190
+      },
+      "paintOrder": 33,
+      "description": "后排三位戏迷坐在竹椅上，一桌茶朝着同一个戏台。",
+      "pointIds": [
+        "opera-tea-back"
+      ],
+      "originalFiles": [
+        "originals/teahouse-back-row.png",
+        "originals/teahouse-rear-seats.png"
+      ],
+      "storyIds": [
+        "first-note"
+      ]
+    },
+    {
+      "id": "opera-tea-left",
+      "name": "举相机的看戏茶客",
+      "art": "layers/opera-tea-left.png",
+      "marker": {
+        "x": 516,
+        "y": 879
+      },
+      "placement": {
+        "x": 481,
+        "y": 817,
+        "width": 117,
+        "height": 178
+      },
+      "paintOrder": 34,
+      "description": "茶客从竹椅上举起相机，想把台上的身段留住。",
+      "pointIds": [
+        "opera-tea-left"
+      ],
+      "originalFiles": [
+        "originals/photographer-at-fence.png",
+        "originals/tea-seat-back.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "central-plaza-left",
+      "name": "竹径旁的园石",
+      "art": "layers/central-plaza-left.png",
+      "marker": {
+        "x": 142,
+        "y": 1129
+      },
+      "placement": {
+        "x": 73,
+        "y": 1077,
+        "width": 118,
+        "height": 90
+      },
+      "paintOrder": 35,
+      "description": "一块园石安在竹径旁，走路的人从它身边绕过去。",
+      "pointIds": [
+        "central-plaza-left"
+      ],
+      "originalFiles": [
+        "originals/teahouse-footing.png",
+        "originals/garden-edge.png",
+        "originals/garden-paving.png",
+        "originals/stone-paving.png",
+        "originals/teahouse-flowerbed.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "opera-tea-right",
+      "name": "听戏的紫衫茶客",
+      "art": "layers/opera-tea-right.png",
+      "marker": {
+        "x": 589,
+        "y": 895
+      },
+      "placement": {
+        "x": 540,
+        "y": 843,
+        "width": 107,
+        "height": 141
+      },
+      "paintOrder": 36,
+      "description": "穿紫衫的茶客坐稳了听戏，茶碗就在伸手可及的地方。",
+      "pointIds": [
+        "opera-tea-right"
+      ],
+      "originalFiles": [
+        "originals/teahouse-back-row.png",
+        "originals/teahouse-rear-seats.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "park-wayfinding",
+      "name": "草堂与茶园指路牌",
+      "art": "layers/park-wayfinding.png",
+      "marker": {
+        "x": 303,
+        "y": 1063
+      },
+      "placement": {
+        "x": 219,
+        "y": 995,
+        "width": 165,
+        "height": 208
+      },
+      "paintOrder": 37,
+      "description": "岔口木牌分别指向草堂和茶园，两条路都有去处。",
+      "pointIds": [
+        "park-wayfinding"
+      ],
+      "originalFiles": [
+        "originals/cottage-window.png",
+        "originals/garden-path.png",
+        "originals/cottage-bamboo.png",
+        "originals/garden-stones.png",
+        "originals/park-sign.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "west-plaza-walkers",
+      "name": "草堂窗前的庭树",
+      "art": "layers/west-plaza-walkers.png",
+      "marker": {
+        "x": 55,
+        "y": 942
+      },
+      "placement": {
+        "x": 0,
+        "y": 798,
+        "width": 181,
+        "height": 379
+      },
+      "paintOrder": 38,
+      "description": "庭树长在草堂窗前，把斑驳的树影投到步道边。",
+      "pointIds": [
+        "west-plaza-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "mahjong-table",
+      "name": "四方麻将与四位牌友",
+      "art": "layers/mahjong-table.png",
+      "marker": {
+        "x": 691,
+        "y": 984
+      },
+      "placement": {
+        "x": 539,
+        "y": 865,
+        "width": 336,
+        "height": 272
+      },
+      "paintOrder": 39,
+      "description": "四位牌友围着一张方桌，摸牌、理牌的手势各不相同。",
+      "pointIds": [
+        "mahjong-table"
+      ],
+      "originalFiles": [
+        "originals/mahjong-study-a.png",
+        "originals/mahjong-table.png"
+      ],
+      "storyIds": [
+        "second-cup"
+      ]
+    },
+    {
+      "id": "east-plaza-walkers",
+      "name": "石板路上的金黄银杏叶",
+      "art": "layers/east-plaza-walkers.png",
+      "marker": {
+        "x": 84,
+        "y": 1334
+      },
+      "placement": {
+        "x": 0,
+        "y": 1241,
+        "width": 216,
+        "height": 391
+      },
+      "paintOrder": 40,
+      "description": "金黄银杏叶散落在石板路上，脚边就能读出季节。",
+      "pointIds": [
+        "east-plaza-walkers"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "foreground-tea",
+      "name": "银杏下两代添茶",
+      "art": "layers/foreground-tea.png",
+      "marker": {
+        "x": 560,
+        "y": 1233
+      },
+      "placement": {
+        "x": 282,
+        "y": 1023,
+        "width": 600,
+        "height": 469
+      },
+      "paintOrder": 41,
+      "description": "年轻人给长者续茶，壶嘴、细水和盖碗连成一个动作。",
+      "pointIds": [
+        "foreground-tea"
+      ],
+      "originalFiles": [
+        "originals/composition-study-a.png",
+        "originals/composition-study-b.png",
+        "originals/uncropped-city-master.png",
+        "originals/tea-companions.png"
+      ],
+      "storyIds": [
+        "second-cup"
+      ]
+    },
+    {
+      "id": "pink-city-tree",
+      "name": "近景石边的粉花",
+      "art": "layers/pink-city-tree.png",
+      "marker": {
+        "x": 860,
+        "y": 1554
+      },
+      "placement": {
+        "x": 668,
+        "y": 1411,
+        "width": 250,
+        "height": 221
+      },
+      "paintOrder": 42,
+      "description": "近景的粉花从石边生出，花瓣把画面的硬边柔和下来。",
+      "pointIds": [
+        "pink-city-tree"
+      ],
+      "originalFiles": [
+        "originals/teahouse-footing.png",
+        "originals/garden-edge.png",
+        "originals/garden-paving.png",
+        "originals/stone-paving.png",
+        "originals/teahouse-flowerbed.png"
+      ],
+      "storyIds": []
+    }
+  ]
+}

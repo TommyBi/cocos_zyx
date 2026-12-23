@@ -1,0 +1,312 @@
+{
+  "revision": "hutong-to-guomao-v10",
+  "source": "annotations.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "ginkgo-crown",
+      "name": "一树金扇",
+      "owner": "ginkgo-sky"
+    },
+    {
+      "number": 2,
+      "id": "flying-leaf",
+      "name": "飞过高楼的一片叶",
+      "owner": "ginkgo-sky"
+    },
+    {
+      "number": 3,
+      "id": "autumn-cloud",
+      "name": "一笔薄云",
+      "owner": "autumn-clouds"
+    },
+    {
+      "number": 4,
+      "id": "west-windows",
+      "name": "窗格里的天光",
+      "owner": "west-office"
+    },
+    {
+      "number": 5,
+      "id": "angled-loop",
+      "name": "央视总部的空中一角",
+      "owner": "cctv"
+    },
+    {
+      "number": 6,
+      "id": "tower-waist",
+      "name": "中国尊的收腰",
+      "owner": "china-zun"
+    },
+    {
+      "number": 7,
+      "id": "warm-crown",
+      "name": "楼顶的一线金色",
+      "owner": "east-tower"
+    },
+    {
+      "number": 8,
+      "id": "east-glass-wall",
+      "name": "最东边的玻璃楼",
+      "owner": "east-glass"
+    },
+    {
+      "number": 9,
+      "id": "temple-eaves",
+      "name": "祈年殿的三重蓝檐",
+      "owner": "temple-of-heaven"
+    },
+    {
+      "number": 10,
+      "id": "white-terrace",
+      "name": "白石圆台",
+      "owner": "temple-of-heaven"
+    },
+    {
+      "number": 11,
+      "id": "park-trees",
+      "name": "殿前的整片树林",
+      "owner": "base"
+    },
+    {
+      "number": 12,
+      "id": "vermilion-wall",
+      "name": "林隙中的红墙",
+      "owner": "base"
+    },
+    {
+      "number": 13,
+      "id": "canal-bend",
+      "name": "楼群间的水道",
+      "owner": "base"
+    },
+    {
+      "number": 14,
+      "id": "carriage",
+      "name": "地铁车厢里的乘客",
+      "owner": "subway"
+    },
+    {
+      "number": 15,
+      "id": "train-head",
+      "name": "弯道上的车头",
+      "owner": "subway"
+    },
+    {
+      "number": 16,
+      "id": "viaduct",
+      "name": "桥墩之间的空隙",
+      "owner": "base"
+    },
+    {
+      "number": 17,
+      "id": "west-cars",
+      "name": "桥头一前一后的小车",
+      "owner": "west-taxi"
+    },
+    {
+      "number": 18,
+      "id": "white-sedan",
+      "name": "白色小轿车",
+      "owner": "white-car"
+    },
+    {
+      "number": 19,
+      "id": "east-cab",
+      "name": "快追上公交车的出租车",
+      "owner": "east-taxi"
+    },
+    {
+      "number": 20,
+      "id": "blue-bus",
+      "name": "蓝白公交车",
+      "owner": "city-bus"
+    },
+    {
+      "number": 21,
+      "id": "arches",
+      "name": "桥洞下的散步道",
+      "owner": "base"
+    },
+    {
+      "number": 22,
+      "id": "canal-boat",
+      "name": "红白游船",
+      "owner": "canal-ferry"
+    },
+    {
+      "number": 23,
+      "id": "boat-reflection",
+      "name": "船尾的亮纹",
+      "owner": "canal-ferry"
+    },
+    {
+      "number": 24,
+      "id": "gray-tiles",
+      "name": "灰瓦的弧线",
+      "owner": "base"
+    },
+    {
+      "number": 25,
+      "id": "branch-at-eaves",
+      "name": "贴着瓦檐的银杏",
+      "owner": "eaves-ginkgo"
+    },
+    {
+      "number": 26,
+      "id": "gate-color",
+      "name": "垂花门上的彩画",
+      "owner": "painted-gate"
+    },
+    {
+      "number": 27,
+      "id": "falling-gold",
+      "name": "风穿过门洞",
+      "owner": "door-leaves"
+    },
+    {
+      "number": 28,
+      "id": "flower-carving",
+      "name": "青砖上的卷叶纹",
+      "owner": "brick-carving"
+    },
+    {
+      "number": 29,
+      "id": "stone-drum",
+      "name": "门边的抱鼓石",
+      "owner": "drum-stone"
+    },
+    {
+      "number": 30,
+      "id": "chrysanthemums",
+      "name": "墙边一盆秋菊",
+      "owner": "flowerpots"
+    },
+    {
+      "number": 31,
+      "id": "bakery-window",
+      "name": "刚打开的木窗",
+      "owner": "shop-open"
+    },
+    {
+      "number": 32,
+      "id": "baker",
+      "name": "低头忙活的师傅",
+      "owner": "shaobing"
+    },
+    {
+      "number": 33,
+      "id": "sesame-roll",
+      "name": "一筐芝麻烧饼",
+      "owner": "shaobing"
+    },
+    {
+      "number": 34,
+      "id": "steam",
+      "name": "杯口的热气",
+      "owner": "shaobing"
+    },
+    {
+      "number": 35,
+      "id": "stone-rail",
+      "name": "沿水伸远的石栏",
+      "owner": "base"
+    },
+    {
+      "number": 36,
+      "id": "friends-on-path",
+      "name": "树下相遇的两拨人",
+      "owner": "promenade"
+    },
+    {
+      "number": 37,
+      "id": "scarf",
+      "name": "驼色外套和红围巾",
+      "owner": "red-scarf"
+    },
+    {
+      "number": 38,
+      "id": "walking-pair",
+      "name": "并肩往回走",
+      "owner": "river-date"
+    },
+    {
+      "number": 39,
+      "id": "olive-jacket",
+      "name": "橄榄绿外套和帆布袋",
+      "owner": "canvas-tote"
+    },
+    {
+      "number": 40,
+      "id": "photo-trio",
+      "name": "河岸三人的秋装",
+      "owner": "canal-photo"
+    },
+    {
+      "number": 41,
+      "id": "raised-phone",
+      "name": "蝴蝶结旁的手机",
+      "owner": "canal-photo"
+    },
+    {
+      "number": 42,
+      "id": "rickshaw-canopy",
+      "name": "暗红色的车篷",
+      "owner": "hutong-rickshaw"
+    },
+    {
+      "number": 43,
+      "id": "guide",
+      "name": "师傅指的方向",
+      "owner": "hutong-rickshaw"
+    },
+    {
+      "number": 44,
+      "id": "visitor",
+      "name": "听讲解的乘客",
+      "owner": "hutong-rickshaw"
+    },
+    {
+      "number": 45,
+      "id": "coffee",
+      "name": "留在膝边的咖啡",
+      "owner": "hutong-rickshaw"
+    },
+    {
+      "number": 46,
+      "id": "rickshaw-wheel",
+      "name": "车轮和倒影",
+      "owner": "hutong-rickshaw"
+    },
+    {
+      "number": 47,
+      "id": "turn-in-lane",
+      "name": "会拐弯的石路",
+      "owner": "base"
+    },
+    {
+      "number": 48,
+      "id": "leaf-on-stone",
+      "name": "落在脚边的金扇子",
+      "owner": "paving-leaves"
+    },
+    {
+      "number": 49,
+      "id": "laughing-friend",
+      "name": "笑得眯起眼的朋友",
+      "owner": "photo-friends"
+    },
+    {
+      "number": 50,
+      "id": "hand-over-mouth",
+      "name": "忍不住的笑",
+      "owner": "photo-friends"
+    },
+    {
+      "number": 51,
+      "id": "phone-screen",
+      "name": "两个人的手机相册",
+      "owner": "photo-friends"
+    }
+  ]
+}

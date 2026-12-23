@@ -1,0 +1,39 @@
+{
+  "cityId": "chongqing",
+  "name": "重庆",
+  "title": "朝天门的傍晚",
+  "stage": "review-candidate",
+  "revision": "20261203-r02",
+  "archive": "chongqing-20261203-r02.zip",
+  "assets": 166,
+  "elements": 48,
+  "points": 48,
+  "originals": 20,
+  "stories": 3,
+  "files": {
+    "chongqing-20261203-r02.zip": {
+      "bytes": 116530843,
+      "sha256": "0bd94b6b2030991d695ab53b48d142919536cf465197a4ec45969a581833d3fe"
+    },
+    "config/city.json": {
+      "bytes": 717,
+      "sha256": "705e0860e7a8a4bc79d79af0fa95573427ed8cfe6b6a8d52d12399bfb8987f61"
+    },
+    "config/elements.json": {
+      "bytes": 27289,
+      "sha256": "f608e6731083653f2ec2cc216eba0edacdbb17e2546f641773e8ef550a3f1456"
+    },
+    "config/game.json": {
+      "bytes": 10515,
+      "sha256": "fecbeb3a3a57ef5c49307808f075d495cc3a7e4e0738f331fe3d6a2907216f14"
+    },
+    "config/stories.json": {
+      "bytes": 1189,
+      "sha256": "00b7dd15c934428735ae4ce791971200cfab0371912247faf03179cbacdbee76"
+    },
+    "inventory.json": {
+      "bytes": 25998,
+      "sha256": "8d3194e8d0599a3c08662c52711bebc74850cf8b8dfe4ec47ec8ff6553e55c3a"
+    }
+  }
+}

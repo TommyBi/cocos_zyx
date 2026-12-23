@@ -1,0 +1,1160 @@
+{
+  "cityId": "chongqing",
+  "elements": [
+    {
+      "id": "upper-branches",
+      "name": "上方的秋叶树冠",
+      "art": "layers/upper-branches.png",
+      "marker": {
+        "x": 1558,
+        "y": 236
+      },
+      "placement": {
+        "x": 652,
+        "y": 0,
+        "width": 1230,
+        "height": 740
+      },
+      "paintOrder": 0,
+      "description": "树冠从画框上沿探出，秋叶把视线引到更远的江岸。",
+      "pointIds": [
+        "upper-branches"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "airplane",
+      "name": "暮色里的飞机",
+      "art": "layers/airplane.png",
+      "marker": {
+        "x": 1206,
+        "y": 654
+      },
+      "placement": {
+        "x": 1114,
+        "y": 612,
+        "width": 198,
+        "height": 92
+      },
+      "paintOrder": 1,
+      "description": "小飞机掠过暮色，越过层层楼影。",
+      "pointIds": [
+        "airplane"
+      ],
+      "originalFiles": [
+        "originals/sky-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "gondola",
+      "name": "长江索道车厢",
+      "art": "layers/gondola.png",
+      "marker": {
+        "x": 1482,
+        "y": 832
+      },
+      "placement": {
+        "x": 1382,
+        "y": 688,
+        "width": 188,
+        "height": 210
+      },
+      "paintOrder": 2,
+      "description": "索道吊厢悬在江面上，两岸在这一趟路里相连。",
+      "pointIds": [
+        "gondola"
+      ],
+      "originalFiles": [
+        "originals/sky-clean.png"
+      ],
+      "storyIds": [
+        "last-crossing"
+      ]
+    },
+    {
+      "id": "raffles",
+      "name": "来福士与水晶连廊",
+      "art": "layers/raffles.png",
+      "marker": {
+        "x": 1180,
+        "y": 1058
+      },
+      "placement": {
+        "x": 968,
+        "y": 840,
+        "width": 416,
+        "height": 376
+      },
+      "paintOrder": 3,
+      "description": "来福士的塔楼和水晶连廊立在江岸天际线上。",
+      "pointIds": [
+        "raffles"
+      ],
+      "originalFiles": [
+        "originals/sky-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bridge",
+      "name": "东水门长江大桥",
+      "art": "layers/bridge.png",
+      "marker": {
+        "x": 1622,
+        "y": 1156
+      },
+      "placement": {
+        "x": 1350,
+        "y": 1026,
+        "width": 472,
+        "height": 354
+      },
+      "paintOrder": 4,
+      "description": "红色桥面穿过两座桥塔，斜拉索沿江面展开。",
+      "pointIds": [
+        "bridge"
+      ],
+      "originalFiles": [
+        "originals/bridge-frame.png",
+        "originals/bridge-alignment.png",
+        "originals/bridge-piers.png",
+        "originals/river-clean.png"
+      ],
+      "storyIds": [
+        "last-crossing"
+      ]
+    },
+    {
+      "id": "ferry",
+      "name": "江上游轮",
+      "art": "layers/ferry.png",
+      "marker": {
+        "x": 1212,
+        "y": 1458
+      },
+      "placement": {
+        "x": 1026,
+        "y": 1340,
+        "width": 326,
+        "height": 260
+      },
+      "paintOrder": 5,
+      "description": "游轮舷窗亮起，水面接住一串零碎灯影。",
+      "pointIds": [
+        "ferry"
+      ],
+      "originalFiles": [
+        "originals/bridge-frame.png",
+        "originals/bridge-alignment.png",
+        "originals/bridge-piers.png",
+        "originals/river-clean.png"
+      ],
+      "storyIds": [
+        "last-crossing"
+      ]
+    },
+    {
+      "id": "cargo-boat",
+      "name": "江上的货船",
+      "art": "layers/cargo-boat.png",
+      "marker": {
+        "x": 1504,
+        "y": 1414
+      },
+      "placement": {
+        "x": 1364,
+        "y": 1350,
+        "width": 284,
+        "height": 190
+      },
+      "paintOrder": 6,
+      "description": "货船沿着江面走，低低的船身衬出岸上的高楼。",
+      "pointIds": [
+        "cargo-boat"
+      ],
+      "originalFiles": [
+        "originals/bridge-frame.png",
+        "originals/bridge-alignment.png",
+        "originals/bridge-piers.png",
+        "originals/river-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "dock",
+      "name": "码头和靠岸小船",
+      "art": "layers/dock.png",
+      "marker": {
+        "x": 1180,
+        "y": 1672
+      },
+      "placement": {
+        "x": 972,
+        "y": 1578,
+        "width": 394,
+        "height": 254
+      },
+      "paintOrder": 7,
+      "description": "码头与靠岸的小船连在一起，让江边有了停靠处。",
+      "pointIds": [
+        "dock"
+      ],
+      "originalFiles": [
+        "originals/bridge-frame.png",
+        "originals/bridge-alignment.png",
+        "originals/bridge-piers.png",
+        "originals/river-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "balcony-laundry",
+      "name": "阳台上的晾衣",
+      "art": "layers/balcony-laundry.png",
+      "marker": {
+        "x": 460,
+        "y": 886
+      },
+      "placement": {
+        "x": 376,
+        "y": 806,
+        "width": 164,
+        "height": 174
+      },
+      "paintOrder": 8,
+      "description": "晾在阳台上的衣物，把江景拉回了一户人家的日常。",
+      "pointIds": [
+        "balcony-laundry"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "pink-wall-vines",
+      "name": "石墙上的粉色花藤",
+      "art": "layers/pink-wall-vines.png",
+      "marker": {
+        "x": 494,
+        "y": 1124
+      },
+      "placement": {
+        "x": 338,
+        "y": 936,
+        "width": 268,
+        "height": 450
+      },
+      "paintOrder": 9,
+      "description": "粉花贴着石墙生长，也顺着台阶转了个弯。",
+      "pointIds": [
+        "pink-wall-vines"
+      ],
+      "originalFiles": [
+        "originals/wall-vines.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "steps-neighbours",
+      "name": "高阶上的行人",
+      "art": "layers/steps-neighbours.png",
+      "marker": {
+        "x": 643,
+        "y": 1194
+      },
+      "placement": {
+        "x": 607,
+        "y": 1114,
+        "width": 90,
+        "height": 176
+      },
+      "paintOrder": 10,
+      "description": "高处的石阶上有人并肩经过，身后的屋檐一层低过一层。",
+      "pointIds": [
+        "steps-neighbours"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "stairs-black-pants",
+      "name": "橙色背包的青年",
+      "art": "layers/stairs-black-pants.png",
+      "marker": {
+        "x": 751,
+        "y": 1330
+      },
+      "placement": {
+        "x": 707,
+        "y": 1236,
+        "width": 88,
+        "height": 178
+      },
+      "paintOrder": 11,
+      "description": "橙色背包在人群里很显眼，青年正沿台阶往上走。",
+      "pointIds": [
+        "stairs-black-pants"
+      ],
+      "originalFiles": [
+        "originals/stairs-livestream.png",
+        "originals/stairs-livestream-revision.png",
+        "originals/stairs-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "livestreamer",
+      "name": "直播女孩与补光灯",
+      "art": "layers/livestreamer.png",
+      "marker": {
+        "x": 647,
+        "y": 1430
+      },
+      "placement": {
+        "x": 563,
+        "y": 1342,
+        "width": 172,
+        "height": 166
+      },
+      "paintOrder": 12,
+      "description": "女孩在补光灯旁对着手机直播，身后仍有行人经过。",
+      "pointIds": [
+        "livestreamer"
+      ],
+      "originalFiles": [
+        "originals/stairs-livestream.png",
+        "originals/stairs-livestream-revision.png",
+        "originals/stairs-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "stairs-blue-backpack",
+      "name": "蓝背包的登阶人",
+      "art": "layers/stairs-blue-backpack.png",
+      "marker": {
+        "x": 829,
+        "y": 1516
+      },
+      "placement": {
+        "x": 769,
+        "y": 1416,
+        "width": 106,
+        "height": 202
+      },
+      "paintOrder": 13,
+      "description": "背蓝包的人正在登阶，和前方的路人错开一步。",
+      "pointIds": [
+        "stairs-blue-backpack"
+      ],
+      "originalFiles": [
+        "originals/stairs-livestream.png",
+        "originals/stairs-livestream-revision.png",
+        "originals/stairs-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "metro-wayfinding",
+      "name": "重庆轨道交通指引牌",
+      "art": "layers/metro-wayfinding.png",
+      "marker": {
+        "x": 957,
+        "y": 1784
+      },
+      "placement": {
+        "x": 899,
+        "y": 1746,
+        "width": 128,
+        "height": 108
+      },
+      "paintOrder": 14,
+      "description": "绿色轨道交通指引牌给上行台阶标了个方向。",
+      "pointIds": [
+        "metro-wayfinding"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "roof-cats",
+      "name": "瓦顶的两只猫",
+      "art": "layers/roof-cats.png",
+      "marker": {
+        "x": 341,
+        "y": 1436
+      },
+      "placement": {
+        "x": 261,
+        "y": 1366,
+        "width": 158,
+        "height": 106
+      },
+      "paintOrder": 15,
+      "description": "两只猫占了屋瓦的高处，一只橘色，一只黑白相间。",
+      "pointIds": [
+        "roof-cats"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shop-lantern-left",
+      "name": "楼上左灯笼",
+      "art": "layers/shop-lantern-left.png",
+      "marker": {
+        "x": 211,
+        "y": 1556
+      },
+      "placement": {
+        "x": 181,
+        "y": 1516,
+        "width": 66,
+        "height": 106
+      },
+      "paintOrder": 16,
+      "description": "左侧灯笼挂在楼上檐下，给靠窗的食客添了一点暖光。",
+      "pointIds": [
+        "shop-lantern-left"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lantern-upper-middle",
+      "name": "楼上中间灯笼",
+      "art": "layers/lantern-upper-middle.png",
+      "marker": {
+        "x": 433,
+        "y": 1582
+      },
+      "placement": {
+        "x": 403,
+        "y": 1542,
+        "width": 70,
+        "height": 96
+      },
+      "paintOrder": 17,
+      "description": "中间的灯笼接住深色木梁，也让人看清二楼店面的层次。",
+      "pointIds": [
+        "lantern-upper-middle"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lantern-upper-right",
+      "name": "楼上右灯笼",
+      "art": "layers/lantern-upper-right.png",
+      "marker": {
+        "x": 651,
+        "y": 1606
+      },
+      "placement": {
+        "x": 615,
+        "y": 1568,
+        "width": 70,
+        "height": 76
+      },
+      "paintOrder": 18,
+      "description": "右侧灯笼照着栏杆，把二楼用餐处和远处街景分开。",
+      "pointIds": [
+        "lantern-upper-right"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "upper-table-left",
+      "name": "二楼左桌食客",
+      "art": "layers/upper-table-left.png",
+      "marker": {
+        "x": 279,
+        "y": 1688
+      },
+      "placement": {
+        "x": 199,
+        "y": 1602,
+        "width": 176,
+        "height": 154
+      },
+      "paintOrder": 19,
+      "description": "二楼左桌的客人围着锅坐下，从栏杆缝里能看见桌面。",
+      "pointIds": [
+        "upper-table-left"
+      ],
+      "originalFiles": [],
+      "storyIds": [
+        "window-table"
+      ]
+    },
+    {
+      "id": "upper-table-middle",
+      "name": "二楼中桌食客",
+      "art": "layers/upper-table-middle.png",
+      "marker": {
+        "x": 513,
+        "y": 1698
+      },
+      "placement": {
+        "x": 417,
+        "y": 1624,
+        "width": 196,
+        "height": 142
+      },
+      "paintOrder": 20,
+      "description": "中桌食客挤在一起聊天，锅里还冒着细细的热气。",
+      "pointIds": [
+        "upper-table-middle"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "upper-table-right",
+      "name": "二楼右桌食客",
+      "art": "layers/upper-table-right.png",
+      "marker": {
+        "x": 707,
+        "y": 1708
+      },
+      "placement": {
+        "x": 631,
+        "y": 1630,
+        "width": 156,
+        "height": 160
+      },
+      "paintOrder": 21,
+      "description": "右桌靠着栏杆，吃饭的人也能看见坡道上的车流。",
+      "pointIds": [
+        "upper-table-right"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "restaurant-sign",
+      "name": "重庆火锅招牌",
+      "art": "layers/restaurant-sign.png",
+      "marker": {
+        "x": 505,
+        "y": 1876
+      },
+      "placement": {
+        "x": 325,
+        "y": 1822,
+        "width": 352,
+        "height": 116
+      },
+      "paintOrder": 22,
+      "description": "重庆火锅的招牌挂在店面上，让走下石阶的人一眼认出晚饭去处。",
+      "pointIds": [
+        "restaurant-sign"
+      ],
+      "originalFiles": [
+        "originals/hotpot-facade.png",
+        "originals/shop-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "restaurant-side-sign",
+      "name": "烤鱼和串串侧招牌",
+      "art": "layers/restaurant-side-sign.png",
+      "marker": {
+        "x": 893,
+        "y": 1908
+      },
+      "placement": {
+        "x": 791,
+        "y": 1818,
+        "width": 166,
+        "height": 180
+      },
+      "paintOrder": 23,
+      "description": "烤鱼和串串的侧招牌朝向街道，在坡上也能看见。",
+      "pointIds": [
+        "restaurant-side-sign"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "shop-lantern-right",
+      "name": "楼下左灯笼",
+      "art": "layers/shop-lantern-right.png",
+      "marker": {
+        "x": 231,
+        "y": 1938
+      },
+      "placement": {
+        "x": 187,
+        "y": 1890,
+        "width": 92,
+        "height": 128
+      },
+      "paintOrder": 24,
+      "description": "楼下左侧的灯笼压低了灯光，店里的桌椅显得更近。",
+      "pointIds": [
+        "shop-lantern-right"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lantern-lower-middle",
+      "name": "楼下中间灯笼",
+      "art": "layers/lantern-lower-middle.png",
+      "marker": {
+        "x": 599,
+        "y": 1946
+      },
+      "placement": {
+        "x": 557,
+        "y": 1912,
+        "width": 78,
+        "height": 110
+      },
+      "paintOrder": 25,
+      "description": "一楼中灯挂在桌子前上方，暖色落在门口。",
+      "pointIds": [
+        "lantern-lower-middle"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "lantern-lower-right",
+      "name": "楼下右灯笼",
+      "art": "layers/lantern-lower-right.png",
+      "marker": {
+        "x": 777,
+        "y": 1940
+      },
+      "placement": {
+        "x": 739,
+        "y": 1888,
+        "width": 86,
+        "height": 134
+      },
+      "paintOrder": 26,
+      "description": "楼下右灯笼收住檐口的一角，和上层的灯光相呼应。",
+      "pointIds": [
+        "lantern-lower-right"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "hotpot-table",
+      "name": "一楼左桌火锅",
+      "art": "layers/hotpot-table.png",
+      "marker": {
+        "x": 293,
+        "y": 2076
+      },
+      "placement": {
+        "x": 187,
+        "y": 1962,
+        "width": 224,
+        "height": 268
+      },
+      "paintOrder": 27,
+      "description": "近处左桌的锅已经上桌，路边也闻得到晚饭的热闹。",
+      "pointIds": [
+        "hotpot-table"
+      ],
+      "originalFiles": [
+        "originals/hotpot-facade.png",
+        "originals/shop-clean.png"
+      ],
+      "storyIds": [
+        "window-table"
+      ]
+    },
+    {
+      "id": "ground-table-middle",
+      "name": "一楼中桌火锅",
+      "art": "layers/ground-table-middle.png",
+      "marker": {
+        "x": 493,
+        "y": 2086
+      },
+      "placement": {
+        "x": 411,
+        "y": 1976,
+        "width": 168,
+        "height": 248
+      },
+      "paintOrder": 28,
+      "description": "中间一桌围坐得紧，桌边还留着过人的地方。",
+      "pointIds": [
+        "ground-table-middle"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "skewer-table",
+      "name": "一楼右桌与食客",
+      "art": "layers/skewer-table.png",
+      "marker": {
+        "x": 677,
+        "y": 2094
+      },
+      "placement": {
+        "x": 585,
+        "y": 1950,
+        "width": 200,
+        "height": 254
+      },
+      "paintOrder": 29,
+      "description": "右桌食客在店口吃串，和身旁经过的街坊同在一幅画里。",
+      "pointIds": [
+        "skewer-table"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "restaurant-food-rack",
+      "name": "店门口的食材架",
+      "art": "layers/restaurant-food-rack.png",
+      "marker": {
+        "x": 817,
+        "y": 2146
+      },
+      "placement": {
+        "x": 761,
+        "y": 2060,
+        "width": 118,
+        "height": 138
+      },
+      "paintOrder": 30,
+      "description": "食材架摆在铺门口，晚市的忙碌从这里开始。",
+      "pointIds": [
+        "restaurant-food-rack"
+      ],
+      "originalFiles": [
+        "originals/hotpot-facade.png",
+        "originals/shop-clean.png"
+      ],
+      "storyIds": [
+        "window-table"
+      ]
+    },
+    {
+      "id": "flowers-shop",
+      "name": "石阶前的粉花盆栽",
+      "art": "layers/flowers-shop.png",
+      "marker": {
+        "x": 625,
+        "y": 2218
+      },
+      "placement": {
+        "x": 547,
+        "y": 2132,
+        "width": 150,
+        "height": 132
+      },
+      "paintOrder": 31,
+      "description": "粉花盆栽挨着石阶，给一片灰石添了柔软的颜色。",
+      "pointIds": [
+        "flowers-shop"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "double-decker",
+      "name": "T888双层巴士",
+      "art": "layers/double-decker.png",
+      "marker": {
+        "x": 1176,
+        "y": 1894
+      },
+      "placement": {
+        "x": 1084,
+        "y": 1804,
+        "width": 182,
+        "height": 182
+      },
+      "paintOrder": 32,
+      "description": "橙色双层巴士绕进远处弯道，车头标着 T888。",
+      "pointIds": [
+        "double-decker"
+      ],
+      "originalFiles": [
+        "originals/road-turn.png",
+        "originals/street-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "distant-walk",
+      "name": "弯道远处的两位行人",
+      "art": "layers/distant-walk.png",
+      "marker": {
+        "x": 1122,
+        "y": 2052
+      },
+      "placement": {
+        "x": 1078,
+        "y": 1992,
+        "width": 94,
+        "height": 128
+      },
+      "paintOrder": 33,
+      "description": "两位路人沿着远弯的内侧走，身影比街口的人小了一圈。",
+      "pointIds": [
+        "distant-walk"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "evening-neighbours",
+      "name": "阶下并肩的街坊",
+      "art": "layers/evening-neighbours.png",
+      "marker": {
+        "x": 994,
+        "y": 2154
+      },
+      "placement": {
+        "x": 934,
+        "y": 2086,
+        "width": 122,
+        "height": 160
+      },
+      "paintOrder": 34,
+      "description": "阶下两位街坊并肩走着，脚步已经慢下来。",
+      "pointIds": [
+        "evening-neighbours"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "teal-car",
+      "name": "青蓝小汽车",
+      "art": "layers/teal-car.png",
+      "marker": {
+        "x": 1304,
+        "y": 2198
+      },
+      "placement": {
+        "x": 1208,
+        "y": 2112,
+        "width": 182,
+        "height": 172
+      },
+      "paintOrder": 35,
+      "description": "青蓝小车沿着弯路向远处开去，浅色路面托出车身轮廓。",
+      "pointIds": [
+        "teal-car"
+      ],
+      "originalFiles": [
+        "originals/road-turn.png",
+        "originals/blue-car.png",
+        "originals/street-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "left-couple",
+      "name": "左侧散步的情侣",
+      "art": "layers/left-couple.png",
+      "marker": {
+        "x": 392,
+        "y": 2392
+      },
+      "placement": {
+        "x": 290,
+        "y": 2256,
+        "width": 174,
+        "height": 272
+      },
+      "paintOrder": 36,
+      "description": "情侣顺着左侧人行道散步，和马路上的车流各行其道。",
+      "pointIds": [
+        "left-couple"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "office-walker",
+      "name": "提公文包的下班人",
+      "art": "layers/office-walker.png",
+      "marker": {
+        "x": 170,
+        "y": 2570
+      },
+      "placement": {
+        "x": 58,
+        "y": 2408,
+        "width": 216,
+        "height": 398
+      },
+      "paintOrder": 37,
+      "description": "拿公文包的人走向街边，天色已到下班时候。",
+      "pointIds": [
+        "office-walker"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "motor-scooter",
+      "name": "踏板摩托与骑手",
+      "art": "layers/motor-scooter.png",
+      "marker": {
+        "x": 790,
+        "y": 2452
+      },
+      "placement": {
+        "x": 694,
+        "y": 2338,
+        "width": 182,
+        "height": 282
+      },
+      "paintOrder": 38,
+      "description": "踏板摩托和骑手一同转进近处车道。",
+      "pointIds": [
+        "motor-scooter"
+      ],
+      "originalFiles": [
+        "originals/road-turn.png",
+        "originals/street-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "headphone-cyclist",
+      "name": "戴耳机的骑车女孩",
+      "art": "layers/headphone-cyclist.png",
+      "marker": {
+        "x": 1150,
+        "y": 2478
+      },
+      "placement": {
+        "x": 1072,
+        "y": 2354,
+        "width": 148,
+        "height": 282
+      },
+      "paintOrder": 39,
+      "description": "戴耳机的女孩骑着自行车向远处走，车轮贴着弯道路面。",
+      "pointIds": [
+        "headphone-cyclist"
+      ],
+      "originalFiles": [
+        "originals/road-turn.png",
+        "originals/street-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "yellow-taxi",
+      "name": "重庆黄色出租车",
+      "art": "layers/yellow-taxi.png",
+      "marker": {
+        "x": 544,
+        "y": 2801
+      },
+      "placement": {
+        "x": 312,
+        "y": 2559,
+        "width": 528,
+        "height": 476
+      },
+      "paintOrder": 40,
+      "description": "黄色出租车迎面驶来，车顶的 TAXI 灯在傍晚格外显眼。",
+      "pointIds": [
+        "yellow-taxi"
+      ],
+      "originalFiles": [
+        "originals/taxi-front.png",
+        "originals/taxi-clean.png"
+      ],
+      "storyIds": [
+        "homeward-bend"
+      ]
+    },
+    {
+      "id": "bus-stop-sign",
+      "name": "公交站牌",
+      "art": "layers/bus-stop-sign.png",
+      "marker": {
+        "x": 1515,
+        "y": 1871
+      },
+      "placement": {
+        "x": 1475,
+        "y": 1825,
+        "width": 90,
+        "height": 184
+      },
+      "paintOrder": 41,
+      "description": "蓝色公交站牌立在路缘旁，等车的人在这里认方向。",
+      "pointIds": [
+        "bus-stop-sign"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "bus-stop",
+      "name": "候车亭和三位等车人",
+      "art": "layers/bus-stop.png",
+      "marker": {
+        "x": 1669,
+        "y": 1945
+      },
+      "placement": {
+        "x": 1561,
+        "y": 1849,
+        "width": 238,
+        "height": 260
+      },
+      "paintOrder": 42,
+      "description": "三位乘客坐在候车亭里，目光望向来车的弯道。",
+      "pointIds": [
+        "bus-stop"
+      ],
+      "originalFiles": [
+        "originals/waiting-area.png",
+        "originals/bus-shelter.png",
+        "originals/right-clean.png"
+      ],
+      "storyIds": [
+        "homeward-bend"
+      ]
+    },
+    {
+      "id": "stroller-family",
+      "name": "推婴儿车的一家",
+      "art": "layers/stroller-family.png",
+      "marker": {
+        "x": 1507,
+        "y": 2059
+      },
+      "placement": {
+        "x": 1439,
+        "y": 1981,
+        "width": 130,
+        "height": 194
+      },
+      "paintOrder": 43,
+      "description": "一家人推着婴儿车走在人行道内侧，慢慢经过车站。",
+      "pointIds": [
+        "stroller-family"
+      ],
+      "originalFiles": [
+        "originals/waiting-area.png",
+        "originals/bus-shelter.png",
+        "originals/right-clean.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "photographers",
+      "name": "拍照和拿冰淇淋的朋友",
+      "art": "layers/photographers.png",
+      "marker": {
+        "x": 1573,
+        "y": 2291
+      },
+      "placement": {
+        "x": 1489,
+        "y": 2171,
+        "width": 184,
+        "height": 252
+      },
+      "paintOrder": 44,
+      "description": "一位朋友举起相机，另一位还拿着冰淇淋。",
+      "pointIds": [
+        "photographers"
+      ],
+      "originalFiles": [
+        "originals/cat-at-curb.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bench-cat",
+      "name": "路边舔爪的小猫",
+      "art": "layers/bench-cat.png",
+      "marker": {
+        "x": 1757,
+        "y": 2239
+      },
+      "placement": {
+        "x": 1703,
+        "y": 2193,
+        "width": 96,
+        "height": 90
+      },
+      "paintOrder": 45,
+      "description": "橘白猫坐在路边抬起一只前爪，低头舔了起来。",
+      "pointIds": [
+        "bench-cat"
+      ],
+      "originalFiles": [
+        "originals/cat-at-curb.png"
+      ],
+      "storyIds": [
+        "homeward-bend"
+      ]
+    },
+    {
+      "id": "flowers-right",
+      "name": "右侧大盆花",
+      "art": "layers/flowers-right.png",
+      "marker": {
+        "x": 1825,
+        "y": 2411
+      },
+      "placement": {
+        "x": 1697,
+        "y": 2245,
+        "width": 185,
+        "height": 454
+      },
+      "paintOrder": 46,
+      "description": "路边的大盆花从右侧探进画面，把候车处和近景接起来。",
+      "pointIds": [
+        "flowers-right"
+      ],
+      "originalFiles": [],
+      "storyIds": []
+    },
+    {
+      "id": "school-friends",
+      "name": "背书包的两位学生",
+      "art": "layers/school-friends.png",
+      "marker": {
+        "x": 1663,
+        "y": 2655
+      },
+      "placement": {
+        "x": 1515,
+        "y": 2477,
+        "width": 294,
+        "height": 420
+      },
+      "paintOrder": 47,
+      "description": "两个学生背着书包一同回家，沿着晚霞里的粉色铺砖往前走。",
+      "pointIds": [
+        "school-friends"
+      ],
+      "originalFiles": [
+        "originals/waiting-area.png",
+        "originals/bus-shelter.png",
+        "originals/right-clean.png"
+      ],
+      "storyIds": []
+    }
+  ]
+}

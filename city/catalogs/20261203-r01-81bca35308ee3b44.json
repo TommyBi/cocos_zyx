@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "bucket": "tcjstory-cocos-zyx",
+  "prefix": "cocos-zyx/city",
+  "cities": [
+    {
+      "cityId": "chengdu",
+      "name": "成都",
+      "title": "茶暖戏正好",
+      "stage": "production",
+      "revision": "20261203-r01",
+      "elements": 43,
+      "points": 43,
+      "originals": 48,
+      "stories": 3,
+      "local": "chengdu/packages/20261203-r01/chengdu-20261203-r01.zip",
+      "objectKey": "cocos-zyx/city/chengdu/20261203-r01/chengdu-20261203-r01.zip",
+      "archiveSha256": "4500a7b9ffc27706efabc89c49560a15fc773bd921989e5f94c8fb3ba94cf93d",
+      "bytes": 184849011,
+      "manifestKey": "cocos-zyx/city/chengdu/20261203-r01/archive.json",
+      "manifestSha256": "5b2a9ee4e531a668ca20590701ce624e2e7e5308a1d1ee417854ccda5cf788a9"
+    },
+    {
+      "cityId": "chongqing",
+      "name": "重庆",
+      "title": "朝天门的傍晚",
+      "stage": "production",
+      "revision": "20261203-r01",
+      "elements": 48,
+      "points": 48,
+      "originals": 20,
+      "stories": 3,
+      "local": "chongqing/packages/20261203-r01/chongqing-20261203-r01.zip",
+      "objectKey": "cocos-zyx/city/chongqing/20261203-r01/chongqing-20261203-r01.zip",
+      "archiveSha256": "3af316d946520c04ddfd25046410d66c350bb50221f6acc239c2dddcb008888b",
+      "bytes": 116530791,
+      "manifestKey": "cocos-zyx/city/chongqing/20261203-r01/archive.json",
+      "manifestSha256": "d89d680b1b2f63ada80f1b14ed9d17cd81203dbba369f786c5ba668975312b1e"
+    },
+    {
+      "cityId": "kunming",
+      "name": "昆明",
+      "title": "春城赶早",
+      "stage": "design-approved",
+      "revision": "20261203-r01",
+      "elements": 32,
+      "points": 63,
+      "originals": 9,
+      "stories": 4,
+      "local": "kunming/packages/20261203-r01/kunming-20261203-r01.zip",
+      "objectKey": "cocos-zyx/city/kunming/20261203-r01/kunming-20261203-r01.zip",
+      "archiveSha256": "c29e8b7234fb7f768794a72ac9a473577e496659cc9973c856d874b66aa25fbb",
+      "bytes": 59030919,
+      "manifestKey": "cocos-zyx/city/kunming/20261203-r01/archive.json",
+      "manifestSha256": "ff4ec46e3c1d04f2bda4dc0633aac9346137c8892ac9d057bb267bdded64eb15"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "cityId": "chongqing",
+  "name": "重庆",
+  "title": "朝天门的傍晚",
+  "revision": "20261203-r01",
+  "stage": "production",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 48,
+  "pointCount": 48,
+  "synopsis": "沿朝天门的坡道走下去，江上的船灯、台阶上的邻居和火锅店里等人的那张桌子，把山城的傍晚连在一起。",
+  "config": [
+    "config/elements.json",
+    "config/game.json",
+    "config/stories.json"
+  ]
+}

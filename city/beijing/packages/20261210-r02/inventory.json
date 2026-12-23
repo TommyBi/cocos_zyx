@@ -1,0 +1,721 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "README.md": {
+      "bytes": 987,
+      "sha256": "15c42164206195519aa7a49f574cb4f49826067548b3ed1a8e04b089b162239a"
+    },
+    "authoring/v10-originals.json": {
+      "bytes": 2389,
+      "sha256": "a685891b3b3b7786374be91d252ce54bfe529ce005d0dbc1eb2ca224270db8d4"
+    },
+    "authoring/v11-assemble.cjs": {
+      "bytes": 9516,
+      "sha256": "c9536777bae16845bf2981a76c8f2eef0f7e3175f1be431604f47e9b758dd865"
+    },
+    "authoring/v11-index.json": {
+      "bytes": 969,
+      "sha256": "8a1eb6b3d65878491747a318e7a011410de841b1b32abaaa4371c59b7d2e366c"
+    },
+    "authoring/v11-prompts.json": {
+      "bytes": 6621,
+      "sha256": "0e0996f87556f64d9c54ed4b0a170d734845384bd00f4827b1e32045d966f21b"
+    },
+    "authoring/v12-assemble.cjs": {
+      "bytes": 10249,
+      "sha256": "70182c5ca7fe7d9b1ac72777ce9fae336c3eef587fd74eee5dd46402ccfcddfa"
+    },
+    "authoring/v12-index.json": {
+      "bytes": 1262,
+      "sha256": "79179195017bd01767c7b1b6c5f5d82e70382eb9d0e1065cf8049cf902894691"
+    },
+    "authoring/v12-prompts.json": {
+      "bytes": 6979,
+      "sha256": "f85b7d97dba2a3ef09626026bc708ad8cb47dedc7f8a1f1f49a1d004d5d0322b"
+    },
+    "authoring/v9-base.png": {
+      "bytes": 12355040,
+      "sha256": "ead2a48c8688f4d3b33258c2e2c09f2ca8cbf8e684c383f34f13d8dcc204be4a"
+    },
+    "authoring/v9-originals.json": {
+      "bytes": 1808,
+      "sha256": "e64353095d8b5df78bf722a5da50ca067b5971345d606a7e8abc9c41b4ee53ae"
+    },
+    "config/annotations.json": {
+      "bytes": 36170,
+      "sha256": "5efc9318d7f4a2fa27481f193038954057d42b2c0305e034ecb9c04e6e876003"
+    },
+    "config/city.json": {
+      "bytes": 849,
+      "sha256": "a8972d6dffe0df91cd83228f0b3ba22105bb1765bce64deb1c77cc5449530303"
+    },
+    "config/element-owners.json": {
+      "bytes": 6484,
+      "sha256": "c902218210e4e1b3b3332fbb6f06a68243961a2b511c458e90105e1832931526"
+    },
+    "config/elements.json": {
+      "bytes": 22407,
+      "sha256": "e921cabca5b6dc16196d960c6b6c3904be3c5deffc9721df78f25903b7b6fe94"
+    },
+    "config/game.json": {
+      "bytes": 6969,
+      "sha256": "7745a3c8ac2bd3b242562aa174287e742bd30ce7160480db064c7cf0fd6da8eb"
+    },
+    "config/group-plan.json": {
+      "bytes": 15703,
+      "sha256": "9ec4b74c5c235c710a84a79764f4054e845c0419f944a26d756eb115a15bd798"
+    },
+    "config/stories.json": {
+      "bytes": 1737,
+      "sha256": "70238f4a78eb92b0bb3ca70d1617191a19481b75aa09deb88929b3eb5b817802"
+    },
+    "design/v1/A-jingshan-axis.png": {
+      "bytes": 3206901,
+      "sha256": "c3c9444ebe1e31fcf3f5bf20cf515ec863c9c15d225d4ba86e91875039bb26ce"
+    },
+    "design/v1/B-shichahai-ice.png": {
+      "bytes": 3123730,
+      "sha256": "2420f4574f8cc94f35039c77a6c56ec8e65be7f1509622e13f7df1078851f3ce"
+    },
+    "design/v1/C-gulou-breakfast.png": {
+      "bytes": 3381570,
+      "sha256": "502e83a88dbd8f74fce820c5f7606fd5d4ae3ae362f23e32881a0d9b0c4dd88e"
+    },
+    "design/v1/D-tiantan-shuttlecock.png": {
+      "bytes": 3229711,
+      "sha256": "7be07cc82036f5d1c096c220d791cac68300234bfed062ac8e4b2e5e1d47caa4"
+    },
+    "design/v1/E-shougang-icepop.png": {
+      "bytes": 3360909,
+      "sha256": "f996336b373002a431dd1ea6eb418686210fb76b439dc8f336eec16b2c8f5c5d"
+    },
+    "design/v1/README.md": {
+      "bytes": 3031,
+      "sha256": "c66b047b54b7c92c310a404069edd3f0e4931fcf1abe5e6effcc4bb1ded41019"
+    },
+    "design/v1/five-concepts.jpg": {
+      "bytes": 501365,
+      "sha256": "923d2306ca7db07d168ccccb9dfd5b23f3b5bc808ae673a5fda8ff4c0e31774e"
+    },
+    "design/v1/prompts.md": {
+      "bytes": 6852,
+      "sha256": "b17b96c86856e3c8931d9fcf0da9730b8c91c343405375594765c73c1378282e"
+    },
+    "design/v10/hutong-to-guomao.png": {
+      "bytes": 14307827,
+      "sha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074"
+    },
+    "design/v11/hutong-to-guomao.png": {
+      "bytes": 14300710,
+      "sha256": "84bc91fe5bc5b4aed979db134fb72be8cceca2b2fa682a2c09370c04eafbde5a"
+    },
+    "design/v2/A-dongbianmen-train.png": {
+      "bytes": 2949265,
+      "sha256": "0999461a974a9c8525b7d48375a4ffadc35c1d3c7f0bfaa695f157718c78df97"
+    },
+    "design/v2/B-qianmen-evening.png": {
+      "bytes": 3218226,
+      "sha256": "aa7687c5cc03e1bb20bfe72585d7b41702bfc3485ededdd5717482002a19d7b7"
+    },
+    "design/v2/C-chaoyangmen-kite.png": {
+      "bytes": 2481478,
+      "sha256": "44e0fcfb455be784c197c0c144fa084a5fccfdd6767c9e63f60a45a3423fb232"
+    },
+    "design/v2/D-xijiao-spring-tram.png": {
+      "bytes": 3264271,
+      "sha256": "20ab7643bf0e281db02b98eb1aa08a3f6ba60688be77023a49c25e8336e61454"
+    },
+    "design/v2/E-tongzhou-river-library.png": {
+      "bytes": 2789960,
+      "sha256": "4f3e16a7ac14dad5df36a086205990f8221de45a26752b26e7e781e531affdc3"
+    },
+    "design/v2/README.md": {
+      "bytes": 2852,
+      "sha256": "e9eb819df78872cb4f9841fb1f8301611ebf69ba25852dc80d8e86dba35ed84a"
+    },
+    "design/v2/five-concepts.jpg": {
+      "bytes": 561111,
+      "sha256": "c2522aeb152e422c954efba98e302bcbedfa6f9d688dd91dbc5b9c81b38db187"
+    },
+    "design/v2/prompts.md": {
+      "bytes": 10882,
+      "sha256": "b97b48f2a1dc44e12188eb04b66cc251ca44e4709853cb825964ca4e15980be0"
+    },
+    "design/v3/A-tiananmen-changan.png": {
+      "bytes": 2604483,
+      "sha256": "c69af712ae36f528cec4e58b5c26aeac1e4ed0ef28228febf9466be76eac7bd1"
+    },
+    "design/v3/README.md": {
+      "bytes": 5474,
+      "sha256": "bfed83cc3ff19dc3bcc4d2bbc855febe5b5ac4e99db3ff3a8255cc8ece0f7509"
+    },
+    "design/v4/README.md": {
+      "bytes": 7823,
+      "sha256": "959bfd64fdbc759014cd1391196f0e5c941e0252bdea491bc7bb38fca17e2d32"
+    },
+    "design/v4/hutong-to-guomao.png": {
+      "bytes": 3364441,
+      "sha256": "bc316026310f27a1c393887f9d9f979a214b7eb993a773587ea8494e6d109b14"
+    },
+    "design/v4/jingshan-palace-axis.png": {
+      "bytes": 2903905,
+      "sha256": "4e0d65f78e204a8dd2543f32ff099b9a00c0e495d7eab81eea2b412cdfc94f94"
+    },
+    "design/v4/phone-comparison.jpg": {
+      "bytes": 293250,
+      "sha256": "67ebaa6a163c6a7180cc772d15208144d1a493d32166c0eff3d63f302c62badf"
+    },
+    "design/v5/README.md": {
+      "bytes": 4554,
+      "sha256": "af3a1bbb92b6f267e2fe1c5ec263f85337cbec81c25216e1ee327a723ebf0b5a"
+    },
+    "design/v5/comparison.jpg": {
+      "bytes": 332214,
+      "sha256": "0f59d24cebbdec2f7df5a5fd41f868265476ca298c95c2b7cff22157fe3528fa"
+    },
+    "design/v5/hutong-to-guomao.png": {
+      "bytes": 3137395,
+      "sha256": "65ba490efa54a53012829977b3dbc49fcbdf8e8a7d138f9cc6f83edddcf22ad7"
+    },
+    "design/v6/README.md": {
+      "bytes": 4496,
+      "sha256": "f77ec041a3a907a64a26de22461a317c419946817b83b0e9a124f09d0b1c545d"
+    },
+    "design/v6/hutong-to-guomao.png": {
+      "bytes": 3318981,
+      "sha256": "d608b8d99fcd396b9a15c301ae7f21233e8c39aeb19c132260a08cdcaf07372c"
+    },
+    "design/v7/README.md": {
+      "bytes": 13720,
+      "sha256": "88dab46a6cdea04267da5555bc08ec4c83eebbb4db849da43747047fe8928357"
+    },
+    "design/v7/hutong-to-guomao.png": {
+      "bytes": 12184583,
+      "sha256": "3322997561c114d3f724f9d93183d8e229d48c8bbb424961e8d543042134c1e7"
+    },
+    "design/v8/README.md": {
+      "bytes": 13593,
+      "sha256": "bc5ab0a5cbc2b7d24282118244e28aaa3ef4b215daff62341f3fe6bedd659608"
+    },
+    "design/v8/hutong-to-guomao.png": {
+      "bytes": 13946992,
+      "sha256": "ba37083d7d05798e0577eae69f15f061403ddb28a610ccfadfaa6c83ef7c2126"
+    },
+    "guomao.png": {
+      "bytes": 1544969,
+      "sha256": "403151a6910d92c105c63c1ccc2f5a282f89dc6fb5bd319b1133118c1a4e06bc"
+    },
+    "index.html": {
+      "bytes": 49981,
+      "sha256": "55fe1708558555349de11302171a1e7fdadea1eb877185e82577715951f06332"
+    },
+    "layers/autumn-clouds.png": {
+      "bytes": 291068,
+      "sha256": "fe63df2a2b9a9e52866819bf29b63d5ddbb38c350b76f8f84f440decbd74217c"
+    },
+    "layers/base-1.png": {
+      "bytes": 6537748,
+      "sha256": "830f1b3570f33912553c8e19243c0f64da96ede4256698805a46d620421bbac9"
+    },
+    "layers/base-2.png": {
+      "bytes": 5955811,
+      "sha256": "8ff5f0008968640a93d55e5576302e45ad460fb89867897aa0fbdf85d4641a16"
+    },
+    "layers/brick-carving.png": {
+      "bytes": 97651,
+      "sha256": "9b1f4a54419850460652045678c776d7a348d64c9a16e130f462964bd131a3ff"
+    },
+    "layers/canal-ferry.png": {
+      "bytes": 180112,
+      "sha256": "c492ab00699af3b41b925d7e6c159071f7ee0720d4aa8431a9eee8d5d46b5443"
+    },
+    "layers/canal-photo.png": {
+      "bytes": 184200,
+      "sha256": "e41b5fbc36d5370751d84dd9734320e2383c01db9b8c861a5f081d4b0a7e3d04"
+    },
+    "layers/canvas-tote.png": {
+      "bytes": 22942,
+      "sha256": "eb7aff9b437bc4a054a3371ebcbc67e6ccb233c5d9c4d0ee26ef10b6458da721"
+    },
+    "layers/cctv.png": {
+      "bytes": 254439,
+      "sha256": "ee7440af3b56d7460bdfe449b6105cbf21df737690936d747017f7e277d63371"
+    },
+    "layers/china-zun.png": {
+      "bytes": 196149,
+      "sha256": "2c50e9118ca0eded584fbdccd9bd867f5ad5aeedb0661a179615e8236e741b00"
+    },
+    "layers/city-bus.png": {
+      "bytes": 133912,
+      "sha256": "dc9a4dfa441d794b38a61978c7dec981c037cafde33e01b0e1b7b3cfff65bacd"
+    },
+    "layers/door-leaves.png": {
+      "bytes": 88480,
+      "sha256": "63a43b1786943c03235613ff3932ef60ed15bc3fbf5b91487be5136e33519300"
+    },
+    "layers/drum-stone.png": {
+      "bytes": 90549,
+      "sha256": "67af4a36567513aa5d6e4a607ed4d568a5cb3e7b83f5f882682c857acbdbc3e3"
+    },
+    "layers/east-glass.png": {
+      "bytes": 322926,
+      "sha256": "ad09401353f6ea0319ec43894e36acb856a79cb04b7ed4201be66d772a45abf7"
+    },
+    "layers/east-taxi.png": {
+      "bytes": 45916,
+      "sha256": "0d7332eb04ea1dace810c70a2287acfaadac579b4ac7e296c1c96c371096efb2"
+    },
+    "layers/east-tower.png": {
+      "bytes": 64704,
+      "sha256": "82d7b3544f4ad5ea9f130909adb1255d8efcd30773a7063a505309f018c954df"
+    },
+    "layers/eaves-ginkgo.png": {
+      "bytes": 761251,
+      "sha256": "c80f6f36752cbeb8a93c60dc710877279539127009dbce0a856589356c964ffd"
+    },
+    "layers/flowerpots.png": {
+      "bytes": 124361,
+      "sha256": "700b6ee8698568276127ba6e5c3a9c3a7c4e255d00b3dbad3cb90c21dfc656ec"
+    },
+    "layers/ginkgo-sky.png": {
+      "bytes": 960100,
+      "sha256": "c7f85764801bba55924887613a9c014fe9a18350694e7352ab902309fd57f73f"
+    },
+    "layers/hutong-rickshaw.png": {
+      "bytes": 1380770,
+      "sha256": "7dbd2f24c45c7c69e471a1e8af3c19492729b8c9d1aa3e819618bd4bab9b513b"
+    },
+    "layers/manifest.json": {
+      "bytes": 10213,
+      "sha256": "04c7c1b966580347a600e51091845636d21471d0c933f94e05e0ef10855588f0"
+    },
+    "layers/painted-gate.png": {
+      "bytes": 196938,
+      "sha256": "d59eab30409726ab91585a4bb5860738d5f89dbc3eee9849139fc5c5a17aa486"
+    },
+    "layers/paving-leaves.png": {
+      "bytes": 614215,
+      "sha256": "87f6734028542855ec977e6594451b8978b5b770a85b8ac7a4bef28885e03b3d"
+    },
+    "layers/photo-friends.png": {
+      "bytes": 2821109,
+      "sha256": "599967e273ef37e1b8c0b90b80b99681a35c71f92f7e2c4bd9f56647e2b0e086"
+    },
+    "layers/promenade.png": {
+      "bytes": 99796,
+      "sha256": "88f3c235792b9fe2cf96f30cfccfec051e37dade54a4b0069cf2057fdf0e12f5"
+    },
+    "layers/red-scarf.png": {
+      "bytes": 36259,
+      "sha256": "ff36e48209539d43ff6eebfb48aada15753cd32d2931e2d52a038cf088ac925f"
+    },
+    "layers/river-date.png": {
+      "bytes": 30375,
+      "sha256": "075f4947f5933071b5e4be32b335f8281568bce58a0b0fc5041d4fb33cd0ff88"
+    },
+    "layers/shaobing.png": {
+      "bytes": 312625,
+      "sha256": "5bb97f6c6c7f87574f63362122bc42b7d738e29bf2570d23036a7c1d83d79fe6"
+    },
+    "layers/shop-open.png": {
+      "bytes": 405367,
+      "sha256": "958cb7eabc121e47b82ec00ceb14b83c8d79f354091ba972151f2d87d23ef034"
+    },
+    "layers/subway.png": {
+      "bytes": 557209,
+      "sha256": "e4fc27fccb4637bc52409ab2fd614f662d819af4a9b4820dc0c4d8cd431cc5f4"
+    },
+    "layers/temple-of-heaven.png": {
+      "bytes": 115686,
+      "sha256": "29e791d08883b2e0a45bb813cbc70a69dcce420814a48b11e4c5c26d93f0116f"
+    },
+    "layers/west-office.png": {
+      "bytes": 45157,
+      "sha256": "be863b477dd0a03b7959ebacaf77d6a3d35bf3f15203df5ffa59c56221e1f6e0"
+    },
+    "layers/west-taxi.png": {
+      "bytes": 44405,
+      "sha256": "7955ad8db42126043195a20e7611532e69605af14e5b6e7cb3aad82a63c4e009"
+    },
+    "layers/white-car.png": {
+      "bytes": 62676,
+      "sha256": "41ef9ac07a27e2aba1b2eead1c74091c80960d9b4abec076d4171019ff806f4e"
+    },
+    "master/scene.png": {
+      "bytes": 14306820,
+      "sha256": "a9751b96901ad6e15c1bc319cf91782ab51bbda310096182e3efe96bc72dbb93"
+    },
+    "notes/complete-390.png": {
+      "bytes": 2332103,
+      "sha256": "184ed2a6b4065b124659cade51d19ab9c35f398f109059fa38b4bbd3d121eb2c"
+    },
+    "notes/motion-320.json": {
+      "bytes": 477,
+      "sha256": "93ed548825c25d59495cf3c0a773f5c8d63915f02c7eca841136e7f03c18ffc2"
+    },
+    "notes/motion-390.json": {
+      "bytes": 477,
+      "sha256": "3e404c9680651cab76197319051aece77fae0d23adae90927838b23d00aef557"
+    },
+    "notes/pixels.json": {
+      "bytes": 484,
+      "sha256": "3aae12b652aa9397cdab44eab219f4203891ca6723ba1689cd2a524639135c1e"
+    },
+    "notes/play-large.json": {
+      "bytes": 875,
+      "sha256": "7d57412cf3b3d4442820296cfb0fc30acd3d5cc5ff42f6c9a34a6bdf7e93585d"
+    },
+    "notes/play-small.json": {
+      "bytes": 875,
+      "sha256": "8336050bb270b2ccc0da110e6549f9a18fd64c525846b96bfca0bbcc5e3de86a"
+    },
+    "notes/preview-check.json": {
+      "bytes": 1465,
+      "sha256": "fd6b5ebb65846be065e0389b5f7a125c93fce0f42b4a452fd5a54d7bb70d8f81"
+    },
+    "notes/prompts-v10.md": {
+      "bytes": 15775,
+      "sha256": "dad8dd3d00c838bdcfe925fe3e47f3f74ccf72d71976ae7b86e606a3ca028e2f"
+    },
+    "notes/prompts-v9.md": {
+      "bytes": 18881,
+      "sha256": "32be445fcd80ae710669d6133d6c1de84b3a0c25fefc22f1096a121705e2b253"
+    },
+    "notes/results.json": {
+      "bytes": 40160,
+      "sha256": "20d6ba7c78bdb42ba054bea754af1f0f546ab8590de0298508c3aa2f78e0a130"
+    },
+    "notes/share-390.jpg": {
+      "bytes": 88607,
+      "sha256": "a66d87980fc0f8743a190a11b8d2715e8a23ac8ea01ec406388af7af78585046"
+    },
+    "notes/source-verified.json": {
+      "bytes": 208,
+      "sha256": "840dea6431d0702439c667c222fa474c24e98aca7279da2f337a37fc5e351691"
+    },
+    "notes/station-320.png": {
+      "bytes": 305486,
+      "sha256": "4669a784b58d50a4b44c62ffa25d6a16c6ae5d4c0f3ef6375ece31b19c4244f6"
+    },
+    "notes/transition.json": {
+      "bytes": 380,
+      "sha256": "cae521590b4d1e86ce97c278242f83636503e0d39b42ccb5ae834723ded8ad6a"
+    },
+    "olympic-green.png": {
+      "bytes": 699226,
+      "sha256": "bb49a97f33cd02776a6ee71468ac5ac643080bf630aca3f97ef91c0dcb28fe44"
+    },
+    "originals/beijing-observation-towers.png": {
+      "bytes": 2319292,
+      "sha256": "06990852c8082e3ca3722ea377fa15698a1a9b6b1963c1b1961afc535b71ecb8"
+    },
+    "originals/canal-promenade.png": {
+      "bytes": 3142059,
+      "sha256": "eb510f903e2175711455790cf9be0d19c4ecf56357975b7bb1407f6da7c81b83"
+    },
+    "originals/china-world.png": {
+      "bytes": 2835800,
+      "sha256": "22b3feb334a8da4ebd1e49e0b3fe43230cbbf83a22fd22302d93a31f3357b13e"
+    },
+    "originals/city-composition.png": {
+      "bytes": 3523900,
+      "sha256": "b1f46e834592f88cb702adf8f03bfffd0e03dc588e3d2c2fe2ac2d6776fab46e"
+    },
+    "originals/clean-bridge.png": {
+      "bytes": 3253069,
+      "sha256": "062fe327ee589b1347c2bf60bf965ea0379532ccdd7f4b354084dca62a355878"
+    },
+    "originals/clean-city.png": {
+      "bytes": 2834334,
+      "sha256": "9396b483dd76f2e88cba42138987e822b60597e136fa9293fe46345b28e08317"
+    },
+    "originals/clean-door.png": {
+      "bytes": 3200983,
+      "sha256": "3130251f73bdfe248b5580fea371e5efdcd797bd21d3651da1df91cfc9bfd975"
+    },
+    "originals/clean-lane.png": {
+      "bytes": 3037714,
+      "sha256": "833eeb4003313fa60ccda362499fd4bbb7388bcdf0887fe0a18cf173f5d09ce7"
+    },
+    "originals/friends-underpaint.png": {
+      "bytes": 2935283,
+      "sha256": "4d85bae27a8b5890c68d2bfbba91900e8088a4d417f034834f447da919a43d30"
+    },
+    "originals/guomao-bronze-towers.png": {
+      "bytes": 2759295,
+      "sha256": "dfa9e49eeea2013f8a6ab1455598129dddc7b116f7a61fdc9d5987918dcf5720"
+    },
+    "originals/hutong-breakfast.png": {
+      "bytes": 3474412,
+      "sha256": "4f64f2591653b02cb65ab5f528c417396bc68b2abedd96591667526cb1e671ed"
+    },
+    "originals/hutong-rickshaw.png": {
+      "bytes": 2789840,
+      "sha256": "9fc68c020bca1ffa4ef166b189841b6545e399e6ee6a7ab59d5daabaa74daf8f"
+    },
+    "originals/index.json": {
+      "bytes": 9283,
+      "sha256": "c0aa0894a322b3e35bd62106ed2c17a77003f21d880db023191c45ee2b545dfd"
+    },
+    "originals/olympic-green.png": {
+      "bytes": 2611851,
+      "sha256": "643088b98bf4fe6361196212e0d4ce756f7c7d08a8bd2127c0b05a906ef07ce8"
+    },
+    "originals/park-and-city.png": {
+      "bytes": 3414317,
+      "sha256": "4109696e535d537a2a0e58eb38883bd3e5677b87a755aeb2d0283d81cd7e3dca"
+    },
+    "originals/people-at-gate.png": {
+      "bytes": 3331837,
+      "sha256": "c27aac008c7b6ef07280a9963008f578b25d380cd71b40294cfbcfb5e1d15482"
+    },
+    "originals/photo-trio-underpaint.png": {
+      "bytes": 2560660,
+      "sha256": "4bb78874ff719f05a70f03af0126be2937e4ecc29e6933e8d66a6b2486b5ec5d"
+    },
+    "originals/promenade-fashion.png": {
+      "bytes": 2807791,
+      "sha256": "70fc3776b29fdd2812b7c341b1253510561b66d5f1d065f34590c03552fd32dd"
+    },
+    "originals/promenade-underpaint.png": {
+      "bytes": 2732314,
+      "sha256": "a306691ba79752e61002e28c1d1fe88060dae752c3890ec1841e05a4e3e010d5"
+    },
+    "originals/rickshaw-underpaint.png": {
+      "bytes": 2723359,
+      "sha256": "edd2b7a0ebe4a779bb623d6d8d421c1f2507122e463556147182e462f50b4f7f"
+    },
+    "originals/train-and-road.png": {
+      "bytes": 3504924,
+      "sha256": "5d3e94e84dac5774e6137fc6bc0263109c605f842d1002b0d7ce2c9164ff3316"
+    },
+    "phone.png": {
+      "bytes": 678150,
+      "sha256": "dc7336478b41a020d833fd446d79799284d7ee1096cb9441fa2131142d8f3d56"
+    },
+    "production/progression/index.html": {
+      "bytes": 7979,
+      "sha256": "40959b39a6545db612dc55eaf01a114242e05723900b13018274a6cdab1fcca0"
+    },
+    "production/progression/manifest.js": {
+      "bytes": 6472,
+      "sha256": "17e7fc350abf0d1bc2710d7aa0f17b4ea391e42805a619b2759a38e2e7565953"
+    },
+    "production/progression/player.js": {
+      "bytes": 8529,
+      "sha256": "9fb2ddf26dc9f428469c01e2299573a308d86b0671341a0fe125ca52e80dd4df"
+    },
+    "promenade.png": {
+      "bytes": 1039633,
+      "sha256": "1369334bf6c70bfa8cbb1aa30b174b5bc4709c568191b95c27701935b70498e1"
+    },
+    "runtime/autumn-clouds.ca975a13f316a82d.png": {
+      "bytes": 312298,
+      "sha256": "ca975a13f316a82d7032e0be39a7a1a1755a19377462e628a33a3fcbf47177f7"
+    },
+    "runtime/base-1.43f2edc4ca8b292c.jpg": {
+      "bytes": 979239,
+      "sha256": "43f2edc4ca8b292c01a34bc413854d19be9334cadc8dd808598b4623141e6def"
+    },
+    "runtime/base-2.ecc9560ad44ab564.jpg": {
+      "bytes": 653519,
+      "sha256": "ecc9560ad44ab56435c1a179276b5a145366f16d675b478edd971ba2f82063dd"
+    },
+    "runtime/brick-carving.9b1f4a5441985046.png": {
+      "bytes": 97651,
+      "sha256": "9b1f4a54419850460652045678c776d7a348d64c9a16e130f462964bd131a3ff"
+    },
+    "runtime/canal-ferry.c492ab00699af3b4.png": {
+      "bytes": 180112,
+      "sha256": "c492ab00699af3b41b925d7e6c159071f7ee0720d4aa8431a9eee8d5d46b5443"
+    },
+    "runtime/canal-photo.e41b5fbc36d53707.png": {
+      "bytes": 184200,
+      "sha256": "e41b5fbc36d5370751d84dd9734320e2383c01db9b8c861a5f081d4b0a7e3d04"
+    },
+    "runtime/canvas-tote.eb7aff9b437bc4a0.png": {
+      "bytes": 22942,
+      "sha256": "eb7aff9b437bc4a054a3371ebcbc67e6ccb233c5d9c4d0ee26ef10b6458da721"
+    },
+    "runtime/cctv.ee7440af3b56d746.png": {
+      "bytes": 254439,
+      "sha256": "ee7440af3b56d7460bdfe449b6105cbf21df737690936d747017f7e277d63371"
+    },
+    "runtime/china-zun.af4adf929dc2dc96.png": {
+      "bytes": 198133,
+      "sha256": "af4adf929dc2dc96b043c830358ac2a9e66c702a31bfa70874fa100c0d6eb71d"
+    },
+    "runtime/city-bus.dc9a4dfa441d794b.png": {
+      "bytes": 133912,
+      "sha256": "dc9a4dfa441d794b38a61978c7dec981c037cafde33e01b0e1b7b3cfff65bacd"
+    },
+    "runtime/door-leaves.63a43b1786943c03.png": {
+      "bytes": 88480,
+      "sha256": "63a43b1786943c03235613ff3932ef60ed15bc3fbf5b91487be5136e33519300"
+    },
+    "runtime/drum-stone.67af4a36567513aa.png": {
+      "bytes": 90549,
+      "sha256": "67af4a36567513aa5d6e4a607ed4d568a5cb3e7b83f5f882682c857acbdbc3e3"
+    },
+    "runtime/east-glass.ad09401353f6ea03.png": {
+      "bytes": 322926,
+      "sha256": "ad09401353f6ea0319ec43894e36acb856a79cb04b7ed4201be66d772a45abf7"
+    },
+    "runtime/east-taxi.0d7332eb04ea1dac.png": {
+      "bytes": 45916,
+      "sha256": "0d7332eb04ea1dace810c70a2287acfaadac579b4ac7e296c1c96c371096efb2"
+    },
+    "runtime/east-tower.82d7b3544f4ad5ea.png": {
+      "bytes": 64704,
+      "sha256": "82d7b3544f4ad5ea9f130909adb1255d8efcd30773a7063a505309f018c954df"
+    },
+    "runtime/eaves-ginkgo.c80f6f36752cbeb8.png": {
+      "bytes": 761251,
+      "sha256": "c80f6f36752cbeb8a93c60dc710877279539127009dbce0a856589356c964ffd"
+    },
+    "runtime/flowerpots.700b6ee869856827.png": {
+      "bytes": 124361,
+      "sha256": "700b6ee8698568276127ba6e5c3a9c3a7c4e255d00b3dbad3cb90c21dfc656ec"
+    },
+    "runtime/ginkgo-sky.a0214ca57e0e1b29.png": {
+      "bytes": 998470,
+      "sha256": "a0214ca57e0e1b29ba0da17ce321b3796d9a2f783cf8b959a39f910aa88563b9"
+    },
+    "runtime/glass.c294e3910dbf0366.jpg": {
+      "bytes": 4418,
+      "sha256": "c294e3910dbf0366969d5007c687e9abc1abda96d8864df7c524e90890e8c2fe"
+    },
+    "runtime/hutong-rickshaw.7dbd2f24c45c7c69.png": {
+      "bytes": 1380770,
+      "sha256": "7dbd2f24c45c7c69e471a1e8af3c19492729b8c9d1aa3e819618bd4bab9b513b"
+    },
+    "runtime/manifest.json": {
+      "bytes": 21189,
+      "sha256": "a295e442deced35fa1cedb836127a6017be273181d8c65876768cdf43408520b"
+    },
+    "runtime/painted-gate.d59eab30409726ab.png": {
+      "bytes": 196938,
+      "sha256": "d59eab30409726ab91585a4bb5860738d5f89dbc3eee9849139fc5c5a17aa486"
+    },
+    "runtime/paving-leaves.b12e9d63ac21d932.png": {
+      "bytes": 613986,
+      "sha256": "b12e9d63ac21d9328295c90e36d42b1bf777964345fd94f92be23b01e697aa3b"
+    },
+    "runtime/photo-friends.51a0bff467b951d5.png": {
+      "bytes": 2855989,
+      "sha256": "51a0bff467b951d5de01385c240a5bd43783b665debd92af3062fafce6916ed8"
+    },
+    "runtime/promenade.88f3c235792b9fe2.png": {
+      "bytes": 99796,
+      "sha256": "88f3c235792b9fe2cf96f30cfccfec051e37dade54a4b0069cf2057fdf0e12f5"
+    },
+    "runtime/red-scarf.ff36e48209539d43.png": {
+      "bytes": 36259,
+      "sha256": "ff36e48209539d43ff6eebfb48aada15753cd32d2931e2d52a038cf088ac925f"
+    },
+    "runtime/rim-bottom.4a781d168ba0361b.png": {
+      "bytes": 119424,
+      "sha256": "4a781d168ba0361bc950dc8ed84c5855c779d5fb80d4625256347bceb81875f5"
+    },
+    "runtime/rim-top.62bcd8efb0c9036d.png": {
+      "bytes": 91533,
+      "sha256": "62bcd8efb0c9036da80d108f9c733e0c7a1802815a04605de1344b5ccaa8d7a3"
+    },
+    "runtime/river-date.075f4947f5933071.png": {
+      "bytes": 30375,
+      "sha256": "075f4947f5933071b5e4be32b335f8281568bce58a0b0fc5041d4fb33cd0ff88"
+    },
+    "runtime/shaobing.5bb97f6c6c7f8757.png": {
+      "bytes": 312625,
+      "sha256": "5bb97f6c6c7f87574f63362122bc42b7d738e29bf2570d23036a7c1d83d79fe6"
+    },
+    "runtime/shop-open.958cb7eabc121e47.png": {
+      "bytes": 405367,
+      "sha256": "958cb7eabc121e47b82ec00ceb14b83c8d79f354091ba972151f2d87d23ef034"
+    },
+    "runtime/subway.e4fc27fccb4637bc.png": {
+      "bytes": 557209,
+      "sha256": "e4fc27fccb4637bc52409ab2fd614f662d819af4a9b4820dc0c4d8cd431cc5f4"
+    },
+    "runtime/temple-of-heaven.29e791d08883b2e0.png": {
+      "bytes": 115686,
+      "sha256": "29e791d08883b2e0a45bb813cbc70a69dcce420814a48b11e4c5c26d93f0116f"
+    },
+    "runtime/west-office.be863b477dd0a03b.png": {
+      "bytes": 45157,
+      "sha256": "be863b477dd0a03b7959ebacaf77d6a3d35bf3f15203df5ffa59c56221e1f6e0"
+    },
+    "runtime/west-taxi.7955ad8db4212604.png": {
+      "bytes": 44405,
+      "sha256": "7955ad8db42126043195a20e7611532e69605af14e5b6e7cb3aad82a63c4e009"
+    },
+    "runtime/white-car.41ef9ac07a27e2ab.png": {
+      "bytes": 62676,
+      "sha256": "41ef9ac07a27e2aba1b2eead1c74091c80960d9b4abec076d4171019ff806f4e"
+    },
+    "runtime/window-autumn-clouds.699de0c6063fe74c.png": {
+      "bytes": 16136,
+      "sha256": "699de0c6063fe74cf65d4caf72e01201f7bbdbdc10d62e8b8da9455714d0edf6"
+    },
+    "runtime/window-cctv.996792031debb00e.png": {
+      "bytes": 17873,
+      "sha256": "996792031debb00e4a3ab68dd6a4ba668408eda65299d43311d763570e0801f6"
+    },
+    "runtime/window-china-zun.fb9296462fbf8d47.png": {
+      "bytes": 9726,
+      "sha256": "fb9296462fbf8d47cac1c108822f431594dcfa69c01097988d6b431dc7ccc54f"
+    },
+    "runtime/window-city-bus.79690cbf57ebbdfc.png": {
+      "bytes": 11150,
+      "sha256": "79690cbf57ebbdfc04a7299ca4be25be5f618adc05067b098611e7332446b7e8"
+    },
+    "runtime/window-east-glass.4bd97291e76bd125.png": {
+      "bytes": 25160,
+      "sha256": "4bd97291e76bd1258a716c8a7187e0cef56e6faa9f70bfeecbee99afb182ad87"
+    },
+    "runtime/window-east-taxi.c4a7e31866dfb82e.png": {
+      "bytes": 4519,
+      "sha256": "c4a7e31866dfb82efd770551e44c2b7a596f7f71bdf64f9b9e3800104cb36391"
+    },
+    "runtime/window-east-tower.2ab03e1a8bd97319.png": {
+      "bytes": 6309,
+      "sha256": "2ab03e1a8bd97319b26be5c9b5db418f0dd83914c6b6b608d496cdb6b896d6fa"
+    },
+    "runtime/window-eaves-ginkgo.d45d49182707f5a5.png": {
+      "bytes": 27981,
+      "sha256": "d45d49182707f5a5cb3e0195fc7bcd1065f940481cb1442041c59089a4db7af8"
+    },
+    "runtime/window-ginkgo-sky.50d51cb66f2b59f1.png": {
+      "bytes": 26099,
+      "sha256": "50d51cb66f2b59f13c4c63d8ccfd780cd7b6d65201c86618eeb588ee4d07d696"
+    },
+    "runtime/window-subway.f0ed908f2fe383c9.png": {
+      "bytes": 41461,
+      "sha256": "f0ed908f2fe383c9bc4f4905a2075bbd0a7507ca9d8dde8863a58a072f73977e"
+    },
+    "runtime/window-temple-of-heaven.214a28b720994991.png": {
+      "bytes": 9661,
+      "sha256": "214a28b720994991ca414f818d30c0221da028292a5610fc9d72c9d6f15b5389"
+    },
+    "runtime/window-west-office.728f36d9bb440739.png": {
+      "bytes": 5206,
+      "sha256": "728f36d9bb4407395e5b987ebd1ba556ecc453552a1ef2c780015ffa7076f45a"
+    },
+    "runtime/window-west-taxi.967669d180055e8b.png": {
+      "bytes": 4481,
+      "sha256": "967669d180055e8be27a6938f10eb8f0f3419cc274ee0bfa3e5ae0b0c2506d22"
+    },
+    "runtime/window-white-car.744b95694848bd18.png": {
+      "bytes": 5610,
+      "sha256": "744b95694848bd1897652fd44a7171993b6b14f7a26a0c9394ebf41e838cca12"
+    },
+    "runtime/window.3e7b5049bd115e00.jpg": {
+      "bytes": 81736,
+      "sha256": "3e7b5049bd115e00b263503186a89a8f0e7fa4d9cb68f906edff71d43e5483af"
+    },
+    "skyline.png": {
+      "bytes": 3935806,
+      "sha256": "48313b59306648ae17062e9aae2f13ab4399aaa16b5b23c66fc640017496156f"
+    }
+  }
+}

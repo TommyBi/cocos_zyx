@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "cityId": "chengdu",
+  "name": "成都",
+  "title": "茶暖戏正好",
+  "revision": "20261203-r02",
+  "stage": "review-candidate",
+  "canvas": {
+    "width": 918,
+    "height": 1632
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 43,
+  "pointCount": 43,
+  "synopsis": "从春熙路的橱窗走回灰瓦街巷，路过糖画与蒸笼，落脚在川剧台前的一张竹椅上。",
+  "config": [
+    "config/elements.json",
+    "config/game.json",
+    "config/stories.json"
+  ]
+}

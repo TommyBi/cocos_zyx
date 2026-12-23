@@ -1,0 +1,302 @@
+{
+  "stage": "review-candidate",
+  "game": {
+    "id": "beijing",
+    "name": "北京",
+    "region": "华北",
+    "caption": "走，带您逛逛北京城！",
+    "completionQuote": "胡同里的风不急，\n咱们慢慢逛。",
+    "shareFocus": 0.69,
+    "entryCost": 50,
+    "tier": "first",
+    "tierBudget": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "basePricing": {
+      "tier": "first",
+      "videoFraction": "1/3",
+      "elementPrices": {
+        "canal-ferry": 4,
+        "door-leaves": 2,
+        "east-glass": 3,
+        "canal-photo": 4,
+        "west-taxi": 2,
+        "temple-of-heaven": 4,
+        "shop-open": 3,
+        "autumn-clouds": 2,
+        "city-bus": 3,
+        "painted-gate": 3,
+        "red-scarf": 2,
+        "ginkgo-sky": 4,
+        "flowerpots": 3,
+        "west-office": 2,
+        "subway": 4,
+        "promenade": 3,
+        "east-taxi": 2,
+        "shaobing": 4,
+        "eaves-ginkgo": 3,
+        "brick-carving": 2,
+        "cctv": 4,
+        "canvas-tote": 3,
+        "white-car": 2,
+        "china-zun": 4,
+        "paving-leaves": 3,
+        "drum-stone": 2,
+        "hutong-rickshaw": 4,
+        "river-date": 3,
+        "east-tower": 2,
+        "photo-friends": 4
+      },
+      "videoElements": [
+        "door-leaves",
+        "west-taxi",
+        "autumn-clouds",
+        "red-scarf",
+        "west-office",
+        "east-taxi",
+        "brick-carving",
+        "white-car",
+        "drum-stone",
+        "east-tower"
+      ],
+      "beanIncreases": {
+        "canal-ferry": 1,
+        "east-glass": 1,
+        "canal-photo": 1,
+        "temple-of-heaven": 1,
+        "shop-open": 1,
+        "city-bus": 1,
+        "painted-gate": 1,
+        "ginkgo-sky": 1,
+        "flowerpots": 1,
+        "subway": 1,
+        "promenade": 1,
+        "shaobing": 1,
+        "eaves-ginkgo": 1,
+        "cctv": 1,
+        "canvas-tote": 1,
+        "china-zun": 1,
+        "paving-leaves": 1,
+        "hutong-rickshaw": 1,
+        "river-date": 1,
+        "photo-friends": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "canal-ferry",
+        "label": "运河上的红白游船",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "door-leaves",
+        "label": "风吹过朱门",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "east-glass",
+        "label": "东边的玻璃楼",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "canal-photo",
+        "label": "一起拍张秋日照",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "west-taxi",
+        "label": "桥头的两辆小车",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "temple-of-heaven",
+        "label": "银杏林里的祈年殿",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "shop-open",
+        "label": "推开早点铺的窗",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "autumn-clouds",
+        "label": "高楼间的薄云",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "city-bus",
+        "label": "蓝白公交车",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "painted-gate",
+        "label": "垂花门上的彩画",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "red-scarf",
+        "label": "栏边的红围巾",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "ginkgo-sky",
+        "label": "伸进蓝天的银杏",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "flowerpots",
+        "label": "门边的金黄秋菊",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "west-office",
+        "label": "暮蓝色的写字楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "subway",
+        "label": "高架上的地铁",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "promenade",
+        "label": "树下的街坊",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "east-taxi",
+        "label": "黄车穿过拱桥",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "shaobing",
+        "label": "刚出炉的芝麻烧饼",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "eaves-ginkgo",
+        "label": "瓦檐前的一枝金黄",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "brick-carving",
+        "label": "胡同砖雕",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "cctv",
+        "label": "央视总部大楼",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "canvas-tote",
+        "label": "帆布袋与橄榄绿外套",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "white-car",
+        "label": "白色小轿车",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "china-zun",
+        "label": "中国尊",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "paving-leaves",
+        "label": "青石路上的金扇子",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "drum-stone",
+        "label": "门前抱鼓石",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "hutong-rickshaw",
+        "label": "师傅，您讲到哪儿了？",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "river-date",
+        "label": "沿河散步的两个人",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "east-tower",
+        "label": "楼顶的秋光",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "photo-friends",
+        "label": "这张拍得真好",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      }
+    ]
+  },
+  "order": [
+    "canal-ferry",
+    "door-leaves",
+    "east-glass",
+    "canal-photo",
+    "west-taxi",
+    "temple-of-heaven",
+    "shop-open",
+    "autumn-clouds",
+    "city-bus",
+    "painted-gate",
+    "red-scarf",
+    "ginkgo-sky",
+    "flowerpots",
+    "west-office",
+    "subway",
+    "promenade",
+    "east-taxi",
+    "shaobing",
+    "eaves-ginkgo",
+    "brick-carving",
+    "cctv",
+    "canvas-tote",
+    "white-car",
+    "china-zun",
+    "paving-leaves",
+    "drum-stone",
+    "hutong-rickshaw",
+    "river-date",
+    "east-tower",
+    "photo-friends"
+  ],
+  "orderKind": "game"
+}

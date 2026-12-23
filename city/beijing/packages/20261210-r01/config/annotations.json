@@ -1,0 +1,1455 @@
+{
+  "cityId": "beijing",
+  "revision": "hutong-to-guomao-v10",
+  "title": "胡同望国贸",
+  "image": "../master/scene.png",
+  "approval": {
+    "date": "2026-12-10",
+    "version": "v10",
+    "stage": "母图与 30 组点亮确认，本地候选版"
+  },
+  "imageSha256": "e6cf562db7df098951d846a8de3e781b2170260e0f67da4fb4bedc0adfdfc074",
+  "canvas": {
+    "width": 1882,
+    "height": 3344,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "usage": "讲解编号沿画面从上到下。点亮按独立分组计星，天坛、国贸与运河采用艺术合景。",
+  "zones": [
+    {
+      "id": "sky",
+      "name": "从银杏枝头望国贸"
+    },
+    {
+      "id": "park",
+      "name": "林中的天坛与水道"
+    },
+    {
+      "id": "crossing",
+      "name": "列车、车流与游船"
+    },
+    {
+      "id": "lane",
+      "name": "胡同里的早点铺"
+    },
+    {
+      "id": "bank",
+      "name": "河岸上的秋装"
+    },
+    {
+      "id": "friends",
+      "name": "人力车和镜头里的人"
+    }
+  ],
+  "sources": {
+    "tiantan": {
+      "title": "北京市公园管理中心 · 祈年殿",
+      "url": "https://gygl.beijing.gov.cn/mlgy/mlgy_gyjg01/201912/t20191211_1048233.html"
+    },
+    "canal": {
+      "title": "首都之窗 · 通惠河的两段遗产",
+      "url": "https://www.beijing.gov.cn/renwen/zt/2020dyhwhj/yhzds/202011/t20201105_2129506.html"
+    },
+    "ferry": {
+      "title": "首都之窗 · 通州北运河游船",
+      "url": "https://www.beijing.gov.cn/renwen/whrl/rdtj/202108/t20210824_2475306.html"
+    },
+    "cctv": {
+      "title": "OMA · 央视总部大楼",
+      "url": "https://www.oma.com/projects/cctv-headquarters"
+    },
+    "zun": {
+      "title": "KPF · 中国尊的建筑设计",
+      "url": "https://www.kpf.com/project/citic-tower-china-zun"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "ginkgo-crown",
+      "zone": "sky",
+      "name": "一树金扇",
+      "anchor": [
+        298,
+        152
+      ],
+      "bounds": [
+        0,
+        0,
+        810,
+        438
+      ],
+      "owner": "ginkgo-sky",
+      "includes": "一树金扇",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "从画面左上角伸进来的一树银杏，叶柄小得像线，扇缘却挨得密密的。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "flying-leaf",
+        "leaf-on-stone"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "flying-leaf",
+      "zone": "sky",
+      "name": "飞过高楼的一片叶",
+      "anchor": [
+        1096,
+        190
+      ],
+      "bounds": [
+        1030,
+        140,
+        1176,
+        250
+      ],
+      "owner": "ginkgo-sky",
+      "includes": "飞过高楼的一片叶",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "有一片叶子先离开枝头，正好飘到最高的楼旁。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 3,
+      "id": "autumn-cloud",
+      "zone": "sky",
+      "name": "一笔薄云",
+      "anchor": [
+        924,
+        296
+      ],
+      "bounds": [
+        718,
+        230,
+        1254,
+        374
+      ],
+      "owner": "autumn-clouds",
+      "includes": "一笔薄云",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "远处只留一小排浅云。顺着云底往右看，楼顶朝阳的一面也亮了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 4,
+      "id": "west-windows",
+      "zone": "sky",
+      "name": "窗格里的天光",
+      "anchor": [
+        808,
+        522
+      ],
+      "bounds": [
+        736,
+        416,
+        882,
+        648
+      ],
+      "owner": "west-office",
+      "includes": "窗格里的天光",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "蓝灰色的玻璃上，一层层窄窗把天空切成长短不同的细条。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 5,
+      "id": "angled-loop",
+      "zone": "sky",
+      "name": "央视总部的空中一角",
+      "anchor": [
+        1028,
+        456
+      ],
+      "bounds": [
+        872,
+        362,
+        1224,
+        708
+      ],
+      "owner": "cctv",
+      "includes": "央视总部的空中一角",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "央视总部大楼的两翼在高处相接。透过中间的空隙，还能看见更远处的一排楼。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "cctv"
+      ],
+      "related": [
+        "tower-waist"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "tower-waist",
+      "zone": "sky",
+      "name": "中国尊的收腰",
+      "anchor": [
+        1370,
+        316
+      ],
+      "bounds": [
+        1274,
+        56,
+        1468,
+        662
+      ],
+      "owner": "china-zun",
+      "includes": "中国尊的收腰",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "中国尊的轮廓取意于古代礼器“尊”。从地面往上看，楼身先收窄，到了顶端又舒展开来。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "zun"
+      ],
+      "related": [
+        "angled-loop"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "warm-crown",
+      "zone": "sky",
+      "name": "楼顶的一线金色",
+      "anchor": [
+        1576,
+        402
+      ],
+      "bounds": [
+        1502,
+        308,
+        1656,
+        640
+      ],
+      "owner": "east-tower",
+      "includes": "楼顶的一线金色",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "一抹金色横过楼冠，向光的窗框和背光的楼面正好分开。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 8,
+      "id": "east-glass-wall",
+      "zone": "sky",
+      "name": "最东边的玻璃楼",
+      "anchor": [
+        1750,
+        498
+      ],
+      "bounds": [
+        1662,
+        322,
+        1856,
+        658
+      ],
+      "owner": "east-glass",
+      "includes": "最东边的玻璃楼",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "右边这栋楼的窗格又密又匀。隔着一条窄缝，它和左边的邻居各自接住一片蓝天。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 9,
+      "id": "temple-eaves",
+      "zone": "park",
+      "name": "祈年殿的三重蓝檐",
+      "anchor": [
+        366,
+        708
+      ],
+      "bounds": [
+        262,
+        618,
+        470,
+        784
+      ],
+      "owner": "temple-of-heaven",
+      "includes": "祈年殿的三重蓝檐",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "祈年殿的蓝琉璃瓦檐绕成三圈，一层比一层小。林子再深，也能认出树梢上这一点蓝。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "tiantan"
+      ],
+      "related": [
+        "white-terrace",
+        "park-trees"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "white-terrace",
+      "zone": "park",
+      "name": "白石圆台",
+      "anchor": [
+        316,
+        788
+      ],
+      "bounds": [
+        188,
+        760,
+        558,
+        830
+      ],
+      "owner": "temple-of-heaven",
+      "includes": "白石圆台",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "祈年殿立在三层汉白玉圆台上。远远看去，石栏在屋檐下方连成一条亮线。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "tiantan"
+      ],
+      "related": []
+    },
+    {
+      "number": 11,
+      "id": "park-trees",
+      "zone": "park",
+      "name": "殿前的整片树林",
+      "anchor": [
+        630,
+        812
+      ],
+      "bounds": [
+        442,
+        706,
+        832,
+        966
+      ],
+      "owner": "base",
+      "includes": "殿前的整片树林",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "金黄的树冠从殿前一直铺到桥边。楼群退到林子背后，殿和城之间有了距离。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 12,
+      "id": "vermilion-wall",
+      "zone": "park",
+      "name": "林隙中的红墙",
+      "anchor": [
+        190,
+        878
+      ],
+      "bounds": [
+        34,
+        814,
+        602,
+        944
+      ],
+      "owner": "base",
+      "includes": "林隙中的红墙",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "树冠间只露出一段红墙。往近处看，胡同门边也有这样的红色。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "gate-color"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "canal-bend",
+      "zone": "park",
+      "name": "楼群间的水道",
+      "anchor": [
+        1070,
+        820
+      ],
+      "bounds": [
+        888,
+        730,
+        1352,
+        918
+      ],
+      "owner": "base",
+      "includes": "楼群间的水道",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "这道弯取意于大运河的通惠河段。画家把它与天坛、国贸收进同一幅秋景，实际地点之间还有很长一段路。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "canal"
+      ],
+      "related": [
+        "canal-boat"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "carriage",
+      "zone": "crossing",
+      "name": "地铁车厢里的乘客",
+      "anchor": [
+        1148,
+        1038
+      ],
+      "bounds": [
+        792,
+        932,
+        1572,
+        1120
+      ],
+      "owner": "subway",
+      "includes": "地铁车厢里的乘客",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "一扇车窗接着一扇车窗。里面有人站着，有人坐着，窗外的秋天也跟着往后退。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "train-head"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "train-head",
+      "zone": "crossing",
+      "name": "弯道上的车头",
+      "anchor": [
+        1724,
+        1016
+      ],
+      "bounds": [
+        1552,
+        902,
+        1854,
+        1128
+      ],
+      "owner": "subway",
+      "includes": "弯道上的车头",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "车头向右探出，两盏灯已经到了桥的这一头，最后一节车厢还在林子前面。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 16,
+      "id": "viaduct",
+      "zone": "crossing",
+      "name": "桥墩之间的空隙",
+      "anchor": [
+        1366,
+        1178
+      ],
+      "bounds": [
+        938,
+        1106,
+        1536,
+        1318
+      ],
+      "owner": "base",
+      "includes": "桥墩之间的空隙",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "两根桥墩之间刚好框住一片金黄。再低一些，就能看见另一层桥上的车。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 17,
+      "id": "west-cars",
+      "zone": "crossing",
+      "name": "桥头一前一后的小车",
+      "anchor": [
+        902,
+        1336
+      ],
+      "bounds": [
+        756,
+        1248,
+        1006,
+        1400
+      ],
+      "owner": "west-taxi",
+      "includes": "桥头一前一后的小车",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "黄色出租车刚开过来，身后还有一辆蓝灰色的小车，车顶只比栏杆高出一点。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 18,
+      "id": "white-sedan",
+      "zone": "crossing",
+      "name": "白色小轿车",
+      "anchor": [
+        1136,
+        1330
+      ],
+      "bounds": [
+        1032,
+        1242,
+        1232,
+        1386
+      ],
+      "owner": "white-car",
+      "includes": "白色小轿车",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "白色轿车驶到两辆黄车之间，车窗里映着一小块天。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 19,
+      "id": "east-cab",
+      "zone": "crossing",
+      "name": "快追上公交车的出租车",
+      "anchor": [
+        1398,
+        1366
+      ],
+      "bounds": [
+        1284,
+        1286,
+        1516,
+        1420
+      ],
+      "owner": "east-taxi",
+      "includes": "快追上公交车的出租车",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "这辆黄车开在靠近栏杆的车道上，车头与公交车尾就差一点儿。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 20,
+      "id": "blue-bus",
+      "zone": "crossing",
+      "name": "蓝白公交车",
+      "anchor": [
+        1690,
+        1308
+      ],
+      "bounds": [
+        1484,
+        1204,
+        1882,
+        1414
+      ],
+      "owner": "city-bus",
+      "includes": "蓝白公交车",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "公交车和上面的列车朝同一个方向开。站在桥下看，有两排车窗一起滑过金黄的树梢。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "carriage"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "arches",
+      "zone": "crossing",
+      "name": "桥洞下的散步道",
+      "anchor": [
+        1364,
+        1484
+      ],
+      "bounds": [
+        1042,
+        1380,
+        1628,
+        1588
+      ],
+      "owner": "base",
+      "includes": "桥洞下的散步道",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "桥拱下还有一条小路。数一数，过桥的人和从桥下穿过的人，谁离水面更近？"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 22,
+      "id": "canal-boat",
+      "zone": "crossing",
+      "name": "红白游船",
+      "anchor": [
+        1630,
+        1628
+      ],
+      "bounds": [
+        1444,
+        1532,
+        1804,
+        1716
+      ],
+      "owner": "canal-ferry",
+      "includes": "红白游船",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "北京通州的北运河上可以乘船看两岸。画里的红白小船刚钻出桥洞，窗边坐满了看风景的人。"
+      },
+      "contentKind": "地标取材与画面解读",
+      "sourceKeys": [
+        "ferry"
+      ],
+      "related": [
+        "canal-bend",
+        "boat-reflection"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "boat-reflection",
+      "zone": "crossing",
+      "name": "船尾的亮纹",
+      "anchor": [
+        1448,
+        1662
+      ],
+      "bounds": [
+        1316,
+        1602,
+        1632,
+        1726
+      ],
+      "owner": "canal-ferry",
+      "includes": "船尾的亮纹",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "船身带过的白色细纹渐渐散开，把水里的金色倒影摇成了碎片。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 24,
+      "id": "gray-tiles",
+      "zone": "lane",
+      "name": "灰瓦的弧线",
+      "anchor": [
+        202,
+        1612
+      ],
+      "bounds": [
+        0,
+        1432,
+        408,
+        1728
+      ],
+      "owner": "base",
+      "includes": "灰瓦的弧线",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "从院门向左看，瓦片一列搭着一列。檐口的小圆头也跟着屋顶排出一道斜线。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 25,
+      "id": "branch-at-eaves",
+      "zone": "lane",
+      "name": "贴着瓦檐的银杏",
+      "anchor": [
+        266,
+        1390
+      ],
+      "bounds": [
+        0,
+        1086,
+        612,
+        1728
+      ],
+      "owner": "eaves-ginkgo",
+      "includes": "贴着瓦檐的银杏",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "这根枝条就在眼前，连扇面上从叶柄散开的细纹都看得见。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "ginkgo-crown"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "gate-color",
+      "zone": "lane",
+      "name": "垂花门上的彩画",
+      "anchor": [
+        666,
+        1698
+      ],
+      "bounds": [
+        506,
+        1556,
+        866,
+        1890
+      ],
+      "owner": "painted-gate",
+      "includes": "垂花门上的彩画",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "朱红木构托着一块青绿彩画。屋檐给它挡住直射的光，花纹反倒看得更清楚。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 27,
+      "id": "falling-gold",
+      "zone": "lane",
+      "name": "风穿过门洞",
+      "anchor": [
+        750,
+        2068
+      ],
+      "bounds": [
+        532,
+        1898,
+        826,
+        2190
+      ],
+      "owner": "door-leaves",
+      "includes": "风穿过门洞",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "从红门前飘过去的几片银杏叶，一片竖着，一片横着。风刚好在这里拐了个弯。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 28,
+      "id": "flower-carving",
+      "zone": "lane",
+      "name": "青砖上的卷叶纹",
+      "anchor": [
+        470,
+        1976
+      ],
+      "bounds": [
+        420,
+        1792,
+        532,
+        2174
+      ],
+      "owner": "brick-carving",
+      "includes": "青砖上的卷叶纹",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "砖雕里的叶子向上卷，石头凹进去的地方留下深色细线。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 29,
+      "id": "stone-drum",
+      "zone": "lane",
+      "name": "门边的抱鼓石",
+      "anchor": [
+        688,
+        2234
+      ],
+      "bounds": [
+        594,
+        2132,
+        778,
+        2378
+      ],
+      "owner": "drum-stone",
+      "includes": "门边的抱鼓石",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "门边这块石头的侧面像一面小鼓，正中间还藏着一朵花。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "chrysanthemums"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "chrysanthemums",
+      "zone": "lane",
+      "name": "墙边一盆秋菊",
+      "anchor": [
+        862,
+        2218
+      ],
+      "bounds": [
+        750,
+        2104,
+        968,
+        2360
+      ],
+      "owner": "flowerpots",
+      "includes": "墙边一盆秋菊",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "墙边有一大盆黄菊花，后面还探出一小簇粉色。路过的人在这里停下拍照。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 31,
+      "id": "bakery-window",
+      "zone": "lane",
+      "name": "刚打开的木窗",
+      "anchor": [
+        206,
+        1798
+      ],
+      "bounds": [
+        0,
+        1660,
+        396,
+        1940
+      ],
+      "owner": "shop-open",
+      "includes": "刚打开的木窗",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "早晨，街上还有长长的影子，木窗里已经亮着暖灯。往里看，架子上放着一摞杯碗。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 32,
+      "id": "baker",
+      "zone": "lane",
+      "name": "低头忙活的师傅",
+      "anchor": [
+        154,
+        1986
+      ],
+      "bounds": [
+        30,
+        1842,
+        284,
+        2148
+      ],
+      "owner": "shaobing",
+      "includes": "低头忙活的师傅",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "师傅挽起袖子，低头忙着手上的活儿。隔着半扇窗，等早点的人能看见他每一个动作。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "sesame-roll"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "sesame-roll",
+      "zone": "lane",
+      "name": "一筐芝麻烧饼",
+      "anchor": [
+        142,
+        2186
+      ],
+      "bounds": [
+        28,
+        2080,
+        288,
+        2298
+      ],
+      "owner": "shaobing",
+      "includes": "一筐芝麻烧饼",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "竹筐里，最上面那个烧饼微微鼓起，边上烤得深一些，芝麻一粒粒黏在饼面上。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 34,
+      "id": "steam",
+      "zone": "lane",
+      "name": "杯口的热气",
+      "anchor": [
+        282,
+        2088
+      ],
+      "bounds": [
+        210,
+        1936,
+        356,
+        2256
+      ],
+      "owner": "shaobing",
+      "includes": "杯口的热气",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "一缕热气在杯口打了个弯。门外的人穿上了风衣，正适合双手捧一杯热的。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 35,
+      "id": "stone-rail",
+      "zone": "bank",
+      "name": "沿水伸远的石栏",
+      "anchor": [
+        1474,
+        1836
+      ],
+      "bounds": [
+        1290,
+        1732,
+        1878,
+        1986
+      ],
+      "owner": "base",
+      "includes": "沿水伸远的石栏",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "从右边那根石柱开始数，越往桥下走，栏杆之间看上去就越窄。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 36,
+      "id": "friends-on-path",
+      "zone": "bank",
+      "name": "树下相遇的两拨人",
+      "anchor": [
+        992,
+        1786
+      ],
+      "bounds": [
+        876,
+        1666,
+        1100,
+        1948
+      ],
+      "owner": "promenade",
+      "includes": "树下相遇的两拨人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "浅紫毛衣的姑娘和同伴迎面走来，背着包的人往桥下去。大家在银杏树下错身。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 37,
+      "id": "scarf",
+      "zone": "bank",
+      "name": "驼色外套和红围巾",
+      "anchor": [
+        1220,
+        1880
+      ],
+      "bounds": [
+        1172,
+        1806,
+        1302,
+        1968
+      ],
+      "owner": "red-scarf",
+      "includes": "驼色外套和红围巾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "沿河走远的两个人，一个戴针织帽，一个把红围巾绕了两圈，留下一截垂在肩后。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 38,
+      "id": "walking-pair",
+      "zone": "bank",
+      "name": "并肩往回走",
+      "anchor": [
+        1128,
+        1864
+      ],
+      "bounds": [
+        1072,
+        1798,
+        1190,
+        1946
+      ],
+      "owner": "river-date",
+      "includes": "并肩往回走",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "两个人边走边说话，脑袋微微转向彼此，脚下的步子倒是一快一慢。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 39,
+      "id": "olive-jacket",
+      "zone": "bank",
+      "name": "橄榄绿外套和帆布袋",
+      "anchor": [
+        974,
+        1974
+      ],
+      "bounds": [
+        932,
+        1888,
+        1022,
+        2064
+      ],
+      "owner": "canvas-tote",
+      "includes": "橄榄绿外套和帆布袋",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "帆布袋斜斜搭在肩头。她贴着墙边走，给身旁拍照的三个人留出位置。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 40,
+      "id": "photo-trio",
+      "zone": "bank",
+      "name": "河岸三人的秋装",
+      "anchor": [
+        1092,
+        2074
+      ],
+      "bounds": [
+        978,
+        1872,
+        1240,
+        2258
+      ],
+      "owner": "canal-photo",
+      "includes": "河岸三人的秋装",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "墨绿棒球夹克、酒红开衫、短风衣，三个人的衣服各有各的颜色。为了看清手机屏幕，他们又往中间靠了靠。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "raised-phone",
+        "olive-jacket"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "raised-phone",
+      "zone": "bank",
+      "name": "蝴蝶结旁的手机",
+      "anchor": [
+        1186,
+        1968
+      ],
+      "bounds": [
+        1078,
+        1896,
+        1240,
+        2064
+      ],
+      "owner": "canal-photo",
+      "includes": "蝴蝶结旁的手机",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "扎着浅色蝴蝶结的姑娘把手机举过肩头。等船划到桥洞外，这张照片就齐了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "canal-boat"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "rickshaw-canopy",
+      "zone": "friends",
+      "name": "暗红色的车篷",
+      "anchor": [
+        1486,
+        1964
+      ],
+      "bounds": [
+        1212,
+        1848,
+        1740,
+        2198
+      ],
+      "owner": "hutong-rickshaw",
+      "includes": "暗红色的车篷",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "一圈细细的金边沿着车篷起伏。篷里稍暗，乘客抬头时，眼镜边缘就亮起来了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 43,
+      "id": "guide",
+      "zone": "friends",
+      "name": "师傅指的方向",
+      "anchor": [
+        1626,
+        2084
+      ],
+      "bounds": [
+        1502,
+        1972,
+        1842,
+        2296
+      ],
+      "owner": "hutong-rickshaw",
+      "includes": "师傅指的方向",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "师傅一只手稳着车把，另一只手指向前方。听他讲到要紧处，乘客也跟着抬起了头。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "visitor",
+        "rickshaw-wheel"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "visitor",
+      "zone": "friends",
+      "name": "听讲解的乘客",
+      "anchor": [
+        1396,
+        2090
+      ],
+      "bounds": [
+        1314,
+        1994,
+        1522,
+        2252
+      ],
+      "owner": "hutong-rickshaw",
+      "includes": "听讲解的乘客",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "乘客的目光追着师傅的手，举起的手机也转了过去。刚刚给自己拍的照片，等会儿再看。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "guide",
+        "coffee"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "coffee",
+      "zone": "friends",
+      "name": "留在膝边的咖啡",
+      "anchor": [
+        1452,
+        2220
+      ],
+      "bounds": [
+        1386,
+        2152,
+        1516,
+        2286
+      ],
+      "owner": "hutong-rickshaw",
+      "includes": "留在膝边的咖啡",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "手机举得高高的，咖啡却稳稳地放在膝边。杯盖上还压着一根手指。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 46,
+      "id": "rickshaw-wheel",
+      "zone": "friends",
+      "name": "车轮和倒影",
+      "anchor": [
+        1708,
+        2546
+      ],
+      "bounds": [
+        1598,
+        2282,
+        1848,
+        2832
+      ],
+      "owner": "hutong-rickshaw",
+      "includes": "车轮和倒影",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "一根根细辐条聚到轮心，前轮下面还跟着一圈浅浅的倒影。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 47,
+      "id": "turn-in-lane",
+      "zone": "friends",
+      "name": "会拐弯的石路",
+      "anchor": [
+        1084,
+        2402
+      ],
+      "bounds": [
+        956,
+        2268,
+        1250,
+        2804
+      ],
+      "owner": "base",
+      "includes": "会拐弯的石路",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "石板路中间有一条浅边，从人力车旁绕过花盆，一直把人送到水边。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 48,
+      "id": "leaf-on-stone",
+      "zone": "friends",
+      "name": "落在脚边的金扇子",
+      "anchor": [
+        1528,
+        3230
+      ],
+      "bounds": [
+        1300,
+        2972,
+        1682,
+        3338
+      ],
+      "owner": "paving-leaves",
+      "includes": "落在脚边的金扇子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "路面上这一片银杏叶平平展开，细细的叶柄还指着刚才吹来的方向。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "flying-leaf"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "laughing-friend",
+      "zone": "friends",
+      "name": "笑得眯起眼的朋友",
+      "anchor": [
+        332,
+        2506
+      ],
+      "bounds": [
+        40,
+        2238,
+        542,
+        2776
+      ],
+      "owner": "photo-friends",
+      "includes": "笑得眯起眼的朋友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "墨镜早推到了头顶。朋友还没把那张照片翻出来，她自己先笑得闭上了眼。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "phone-screen"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "hand-over-mouth",
+      "zone": "friends",
+      "name": "忍不住的笑",
+      "anchor": [
+        752,
+        2628
+      ],
+      "bounds": [
+        518,
+        2278,
+        1008,
+        2862
+      ],
+      "owner": "photo-friends",
+      "includes": "忍不住的笑",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "穿浅色外套的姑娘一只手掩着笑，另一只手已经点向了屏幕。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "phone-screen"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "phone-screen",
+      "zone": "friends",
+      "name": "两个人的手机相册",
+      "anchor": [
+        528,
+        2870
+      ],
+      "bounds": [
+        326,
+        2706,
+        840,
+        3084
+      ],
+      "owner": "photo-friends",
+      "includes": "两个人的手机相册",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "查看原画细节",
+        "copy": "手机的正面朝着她们，咱们看不见照片。光看两个人的表情，就知道这一张得留着。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "hand-over-mouth",
+        "laughing-friend"
+      ]
+    }
+  ]
+}

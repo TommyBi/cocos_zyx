@@ -1,0 +1,714 @@
+{
+  "id": "chengdu",
+  "name": "成都",
+  "revision": "20261203-r02",
+  "stage": "review-candidate",
+  "master": "docs/art-sources/utopia-chengdu-20261201-new/production/approved.png",
+  "layers": "docs/art-sources/utopia-chengdu-20261201-new/production/layers",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/chengdu-tea-and-opera.png",
+      "path": "design/first-approved-scene.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/composition.png",
+      "path": "design/composition.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/composition.svg",
+      "path": "design/composition.svg"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/element-studies.png",
+      "path": "design/element-studies.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/成都取材.md",
+      "path": "notes/places.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/元素设计.md",
+      "path": "notes/element-design.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/母图提示词.md",
+      "path": "notes/scene-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/README.md",
+      "path": "notes/design.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/jinli-gateway.md",
+      "path": "notes/studies/jinli-gateway.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/mahjong-table.md",
+      "path": "notes/studies/mahjong-table.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/opera-performer.md",
+      "path": "notes/studies/opera-performer.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/opera-stage.md",
+      "path": "notes/studies/opera-stage.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/sugar-painter.md",
+      "path": "notes/studies/sugar-painter.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/studies/tea-companions.md",
+      "path": "notes/studies/tea-companions.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/README.md",
+      "path": "authoring/sky/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/anshun-bridge-mask.png",
+      "path": "authoring/sky/anshun-bridge-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/anshun-bridge-plate.png",
+      "path": "authoring/sky/anshun-bridge-plate.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/chunxi-sign-mask.png",
+      "path": "authoring/sky/chunxi-sign-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/chunxi-sign-plate.png",
+      "path": "authoring/sky/chunxi-sign-plate.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/east-plaza-far-mask.png",
+      "path": "authoring/sky/east-plaza-far-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/east-plaza-far-plate.png",
+      "path": "authoring/sky/east-plaza-far-plate.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/ifs-panda-mask.png",
+      "path": "authoring/sky/ifs-panda-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/ifs-panda-plate.png",
+      "path": "authoring/sky/ifs-panda-plate.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/items.json",
+      "path": "authoring/sky/items.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/left-tree-mask.png",
+      "path": "authoring/sky/left-tree-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/sky/left-tree-plate.png",
+      "path": "authoring/sky/left-tree-plate.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/README.md",
+      "path": "authoring/upper/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/common-street-ground.png",
+      "path": "authoring/upper/common-street-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/continuous-shrine-wall.png",
+      "path": "authoring/upper/continuous-shrine-wall.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/empty-curb-join-mask.png",
+      "path": "authoring/upper/empty-curb-join-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/empty-curb-join.png",
+      "path": "authoring/upper/empty-curb-join.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/gate-stone-bases-behind-flowers.png",
+      "path": "authoring/upper/gate-stone-bases-behind-flowers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/gateway-lanterns-ink.png",
+      "path": "authoring/upper/gateway-lanterns-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/gateway-lanterns-matte.png",
+      "path": "authoring/upper/gateway-lanterns-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/gateway-lanterns-without-lights.png",
+      "path": "authoring/upper/gateway-lanterns-without-lights.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/gray-lions-behind-flowers.png",
+      "path": "authoring/upper/gray-lions-behind-flowers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/items.json",
+      "path": "authoring/upper/items.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-distant-walkers-ink.png",
+      "path": "authoring/upper/jinli-distant-walkers-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-distant-walkers-matte.png",
+      "path": "authoring/upper/jinli-distant-walkers-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-houses-left-ink.png",
+      "path": "authoring/upper/jinli-houses-left-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-houses-left-matte.png",
+      "path": "authoring/upper/jinli-houses-left-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-houses-right-ink.png",
+      "path": "authoring/upper/jinli-houses-right-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-houses-right-matte.png",
+      "path": "authoring/upper/jinli-houses-right-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-near-pair-ink.png",
+      "path": "authoring/upper/jinli-near-pair-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-near-pair-matte.png",
+      "path": "authoring/upper/jinli-near-pair-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-plaque-ink.png",
+      "path": "authoring/upper/jinli-plaque-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/jinli-plaque-matte.png",
+      "path": "authoring/upper/jinli-plaque-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/park-behind-street.png",
+      "path": "authoring/upper/park-behind-street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/people-free-paving.png",
+      "path": "authoring/upper/people-free-paving.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shop-browsers-ink.png",
+      "path": "authoring/upper/shop-browsers-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shop-browsers-matte.png",
+      "path": "authoring/upper/shop-browsers-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shop-lanterns-ink.png",
+      "path": "authoring/upper/shop-lanterns-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shop-lanterns-matte.png",
+      "path": "authoring/upper/shop-lanterns-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shop-lanterns-without-lights.png",
+      "path": "authoring/upper/shop-lanterns-without-lights.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-backpacker-ink.png",
+      "path": "authoring/upper/shrine-backpacker-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-backpacker-matte.png",
+      "path": "authoring/upper/shrine-backpacker-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-gate-visitors-ink.png",
+      "path": "authoring/upper/shrine-gate-visitors-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-gate-visitors-matte.png",
+      "path": "authoring/upper/shrine-gate-visitors-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-lions-ink.png",
+      "path": "authoring/upper/shrine-lions-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-lions-matte.png",
+      "path": "authoring/upper/shrine-lions-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-wall-visitors-ink.png",
+      "path": "authoring/upper/shrine-wall-visitors-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/shrine-wall-visitors-matte.png",
+      "path": "authoring/upper/shrine-wall-visitors-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/stalls-behind-stage.png",
+      "path": "authoring/upper/stalls-behind-stage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/steamer-stall-ink.png",
+      "path": "authoring/upper/steamer-stall-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/steamer-stall-matte.png",
+      "path": "authoring/upper/steamer-stall-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/steamer-stall-under-stage.png",
+      "path": "authoring/upper/steamer-stall-under-stage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/storefront-behind-stalls.png",
+      "path": "authoring/upper/storefront-behind-stalls.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/street-behind-gateway.png",
+      "path": "authoring/upper/street-behind-gateway.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/street-link-walkers-ink.png",
+      "path": "authoring/upper/street-link-walkers-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/street-link-walkers-matte.png",
+      "path": "authoring/upper/street-link-walkers-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/street-without-decor.png",
+      "path": "authoring/upper/street-without-decor.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/sugar-art-stall-ink.png",
+      "path": "authoring/upper/sugar-art-stall-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/sugar-art-stall-matte.png",
+      "path": "authoring/upper/sugar-art-stall-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/sugar-art-stall-under-stage.png",
+      "path": "authoring/upper/sugar-art-stall-under-stage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wall-behind-entrance.png",
+      "path": "authoring/upper/wall-behind-entrance.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wall-behind-flowers.png",
+      "path": "authoring/upper/wall-behind-flowers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wuhou-plaque-ink.png",
+      "path": "authoring/upper/wuhou-plaque-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wuhou-plaque-matte.png",
+      "path": "authoring/upper/wuhou-plaque-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wuhou-red-wall-ink.png",
+      "path": "authoring/upper/wuhou-red-wall-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/upper/wuhou-red-wall-matte.png",
+      "path": "authoring/upper/wuhou-red-wall-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/attendant-recovery.png",
+      "path": "authoring/lower/attendant-recovery.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/attendant-reference.png",
+      "path": "authoring/lower/attendant-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/audience-removed.png",
+      "path": "authoring/lower/audience-removed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/back-audience-aligned.png",
+      "path": "authoring/lower/back-audience-aligned.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/back-audience.png",
+      "path": "authoring/lower/back-audience.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/bamboo-ground.png",
+      "path": "authoring/lower/bamboo-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/bamboo-reference.png",
+      "path": "authoring/lower/bamboo-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/camera-table-reference.png",
+      "path": "authoring/lower/camera-table-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/camera-teatable-recovery.png",
+      "path": "authoring/lower/camera-teatable-recovery.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/clean.png",
+      "path": "authoring/lower/clean.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/cottage-reference.png",
+      "path": "authoring/lower/cottage-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/cottage-removed.png",
+      "path": "authoring/lower/cottage-removed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/cottage-walkers-ink.png",
+      "path": "authoring/lower/cottage-walkers-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/cottage-walkers-matte.png",
+      "path": "authoring/lower/cottage-walkers-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/cottage-walkers-registered-base.png",
+      "path": "authoring/lower/cottage-walkers-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-bamboo-ink.png",
+      "path": "authoring/lower/dufu-bamboo-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-bamboo-matte.png",
+      "path": "authoring/lower/dufu-bamboo-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-bamboo-registered-base.png",
+      "path": "authoring/lower/dufu-bamboo-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-cottage-ink.png",
+      "path": "authoring/lower/dufu-cottage-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-cottage-matte.png",
+      "path": "authoring/lower/dufu-cottage-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/dufu-cottage-registered-base.png",
+      "path": "authoring/lower/dufu-cottage-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/foreground-reference.png",
+      "path": "authoring/lower/foreground-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/foreground-tea-ink.png",
+      "path": "authoring/lower/foreground-tea-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/foreground-tea-matte.png",
+      "path": "authoring/lower/foreground-tea-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/foreground-tea-registered-base.png",
+      "path": "authoring/lower/foreground-tea-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/heming-teahouse-ink.png",
+      "path": "authoring/lower/heming-teahouse-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/heming-teahouse-matte.png",
+      "path": "authoring/lower/heming-teahouse-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/items.json",
+      "path": "authoring/lower/items.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/lower-reference.png",
+      "path": "authoring/lower/lower-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/mahjong-removed.png",
+      "path": "authoring/lower/mahjong-removed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/mahjong-table-ink.png",
+      "path": "authoring/lower/mahjong-table-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/mahjong-table-matte.png",
+      "path": "authoring/lower/mahjong-table-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/mahjong-table-registered-base.png",
+      "path": "authoring/lower/mahjong-table-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-lanterns-ink.png",
+      "path": "authoring/lower/opera-lanterns-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-lanterns-matte.png",
+      "path": "authoring/lower/opera-lanterns-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-lanterns-registered-base.png",
+      "path": "authoring/lower/opera-lanterns-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-performer-ink.png",
+      "path": "authoring/lower/opera-performer-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-performer-matte.png",
+      "path": "authoring/lower/opera-performer-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-performer-registered-base.png",
+      "path": "authoring/lower/opera-performer-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-stage-ink.png",
+      "path": "authoring/lower/opera-stage-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-stage-matte.png",
+      "path": "authoring/lower/opera-stage-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-back-ink.png",
+      "path": "authoring/lower/opera-tea-back-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-back-matte.png",
+      "path": "authoring/lower/opera-tea-back-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-left-ink.png",
+      "path": "authoring/lower/opera-tea-left-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-left-matte.png",
+      "path": "authoring/lower/opera-tea-left-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-left-registered-base.png",
+      "path": "authoring/lower/opera-tea-left-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-right-ink.png",
+      "path": "authoring/lower/opera-tea-right-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-right-matte.png",
+      "path": "authoring/lower/opera-tea-right-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/opera-tea-right-registered-base.png",
+      "path": "authoring/lower/opera-tea-right-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/park-wayfinding-ink.png",
+      "path": "authoring/lower/park-wayfinding-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/park-wayfinding-matte.png",
+      "path": "authoring/lower/park-wayfinding-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/park-wayfinding-registered-base.png",
+      "path": "authoring/lower/park-wayfinding-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/paving-behind-theatre.png",
+      "path": "authoring/lower/paving-behind-theatre.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/rail-removed.png",
+      "path": "authoring/lower/rail-removed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/seats-reference.png",
+      "path": "authoring/lower/seats-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/shrine-near-couple-ink.png",
+      "path": "authoring/lower/shrine-near-couple-ink.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/shrine-near-couple-matte.png",
+      "path": "authoring/lower/shrine-near-couple-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/shrine-near-couple-registered-base.png",
+      "path": "authoring/lower/shrine-near-couple-registered-base.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/stage-clean.png",
+      "path": "authoring/lower/stage-clean.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/stage-neutral.png",
+      "path": "authoring/lower/stage-neutral.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/stage-open.png",
+      "path": "authoring/lower/stage-open.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/stage-reference.png",
+      "path": "authoring/lower/stage-reference.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/stage-side-empty-railing-recovery.png",
+      "path": "authoring/lower/stage-side-empty-railing-recovery.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/tea-removed.png",
+      "path": "authoring/lower/tea-removed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/lower/补画记录.md",
+      "path": "authoring/lower/underpainting.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/central-plaza-left-ground.png",
+      "path": "authoring/gardens/central-plaza-left-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/central-plaza-left-mask.png",
+      "path": "authoring/gardens/central-plaza-left-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/central-plaza-right-ground.png",
+      "path": "authoring/gardens/central-plaza-right-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/central-plaza-right-mask.png",
+      "path": "authoring/gardens/central-plaza-right-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/corner.png",
+      "path": "authoring/gardens/corner.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/cottage.png",
+      "path": "authoring/gardens/cottage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/flower-path-over-planter.png",
+      "path": "authoring/gardens/flower-path-over-planter.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/ginkgo-ground.png",
+      "path": "authoring/gardens/ginkgo-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/ginkgo-mask.png",
+      "path": "authoring/gardens/ginkgo-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/items.json",
+      "path": "authoring/gardens/items.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/jinli-middle-walkers-ground.png",
+      "path": "authoring/gardens/jinli-middle-walkers-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/jinli-middle-walkers-mask.png",
+      "path": "authoring/gardens/jinli-middle-walkers-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/jinli-west-walkers-ground.png",
+      "path": "authoring/gardens/jinli-west-walkers-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/jinli-west-walkers-mask.png",
+      "path": "authoring/gardens/jinli-west-walkers-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/pink-city-tree-ground.png",
+      "path": "authoring/gardens/pink-city-tree-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/pink-city-tree-mask.png",
+      "path": "authoring/gardens/pink-city-tree-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/street.png",
+      "path": "authoring/gardens/street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/west-plaza-walkers-ground.png",
+      "path": "authoring/gardens/west-plaza-walkers-ground.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gardens/west-plaza-walkers-mask.png",
+      "path": "authoring/gardens/west-plaza-walkers-mask.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/gateway-plaque-scene.png",
+      "path": "design/gateway-plaque-scene.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/ground-master.png",
+      "path": "design/ground-master.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/jinli-gateway-signed.png",
+      "path": "design/jinli-gateway-signed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/jinli-plaque-face.png",
+      "path": "design/jinli-plaque-face.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/plaque-detail.png",
+      "path": "design/plaque-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/shop-plaque-scene.png",
+      "path": "design/shop-plaque-scene.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/stage-side-railing.png",
+      "path": "design/stage-side-railing.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/补画记录.md",
+      "path": "notes/underpainting.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/plaque.md",
+      "path": "notes/plaque.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/review/pixel-check.json",
+      "path": "review/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/review/empty.png",
+      "path": "review/empty.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chengdu-20261201-new/production/review/partial.png",
+      "path": "review/partial.png"
+    }
+  ]
+}

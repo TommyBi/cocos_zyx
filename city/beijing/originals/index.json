@@ -1,0 +1,363 @@
+[
+  {
+    "id": "city-composition",
+    "label": "第九稿全景底稿",
+    "file": "city-composition.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/city-composition.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "b1f46e834592f88cb702adf8f03bfffd0e03dc588e3d2c2fe2ac2d6776fab46e",
+    "elementIds": [
+      "canal-ferry",
+      "door-leaves",
+      "east-glass",
+      "canal-photo",
+      "west-taxi",
+      "temple-of-heaven",
+      "shop-open",
+      "autumn-clouds",
+      "city-bus",
+      "painted-gate",
+      "red-scarf",
+      "ginkgo-sky",
+      "flowerpots",
+      "west-office",
+      "subway",
+      "promenade",
+      "east-taxi",
+      "shaobing",
+      "eaves-ginkgo",
+      "brick-carving",
+      "cctv",
+      "canvas-tote",
+      "white-car",
+      "china-zun",
+      "paving-leaves",
+      "drum-stone",
+      "hutong-rickshaw",
+      "river-date",
+      "east-tower",
+      "photo-friends"
+    ]
+  },
+  {
+    "id": "park-and-city",
+    "label": "天坛公园与国贸天际线",
+    "file": "park-and-city.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/park-and-city.png",
+    "size": [
+      1783,
+      882
+    ],
+    "sha256": "4109696e535d537a2a0e58eb38883bd3e5677b87a755aeb2d0283d81cd7e3dca",
+    "elementIds": [
+      "east-glass",
+      "temple-of-heaven",
+      "autumn-clouds",
+      "ginkgo-sky",
+      "west-office",
+      "cctv",
+      "china-zun",
+      "east-tower"
+    ]
+  },
+  {
+    "id": "train-and-road",
+    "label": "轨道交通、桥面和游船",
+    "file": "train-and-road.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/train-and-road.png",
+    "size": [
+      1492,
+      1054
+    ],
+    "sha256": "5d3e94e84dac5774e6137fc6bc0263109c605f842d1002b0d7ce2c9164ff3316",
+    "elementIds": [
+      "subway",
+      "west-taxi",
+      "east-taxi",
+      "city-bus",
+      "white-car",
+      "canal-ferry"
+    ]
+  },
+  {
+    "id": "people-at-gate",
+    "label": "门前翻看照片的两位朋友",
+    "file": "people-at-gate.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/people-at-gate.png",
+    "size": [
+      1385,
+      1136
+    ],
+    "sha256": "c27aac008c7b6ef07280a9963008f578b25d380cd71b40294cfbcfb5e1d15482",
+    "elementIds": [
+      "photo-friends"
+    ]
+  },
+  {
+    "id": "hutong-breakfast",
+    "label": "胡同门楼、银杏和早点铺",
+    "file": "hutong-breakfast.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/hutong-breakfast.png",
+    "size": [
+      1103,
+      1426
+    ],
+    "sha256": "4f64f2591653b02cb65ab5f528c417396bc68b2abedd96591667526cb1e671ed",
+    "elementIds": [
+      "shop-open",
+      "drum-stone",
+      "shaobing",
+      "door-leaves",
+      "painted-gate",
+      "eaves-ginkgo",
+      "flowerpots",
+      "brick-carving"
+    ]
+  },
+  {
+    "id": "hutong-rickshaw",
+    "label": "师傅讲解与乘客拍照",
+    "file": "hutong-rickshaw.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/hutong-rickshaw.png",
+    "size": [
+      1109,
+      1418
+    ],
+    "sha256": "9fc68c020bca1ffa4ef166b189841b6545e399e6ee6a7ab59d5daabaa74daf8f",
+    "elementIds": [
+      "hutong-rickshaw"
+    ]
+  },
+  {
+    "id": "canal-promenade",
+    "label": "河岸步道构图与人群底稿",
+    "file": "canal-promenade.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v9/originals/canal-promenade.png",
+    "size": [
+      1440,
+      1092
+    ],
+    "sha256": "eb510f903e2175711455790cf9be0d19c4ecf56357975b7bb1407f6da7c81b83",
+    "elementIds": [
+      "red-scarf",
+      "canvas-tote",
+      "river-date",
+      "canal-photo",
+      "promenade",
+      "flowerpots"
+    ]
+  },
+  {
+    "id": "rickshaw-underpaint",
+    "label": "红篷人力车后的河岸和路面",
+    "file": "rickshaw-underpaint.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/carbase.png",
+    "size": [
+      1086,
+      1449
+    ],
+    "sha256": "edd2b7a0ebe4a779bb623d6d8d421c1f2507122e463556147182e462f50b4f7f",
+    "elementIds": [
+      "hutong-rickshaw"
+    ]
+  },
+  {
+    "id": "clean-bridge",
+    "label": "轨道、桥面及水面底景",
+    "file": "clean-bridge.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/clean-bridge.png",
+    "size": [
+      1598,
+      984
+    ],
+    "sha256": "062fe327ee589b1347c2bf60bf965ea0379532ccdd7f4b354084dca62a355878",
+    "elementIds": [
+      "canal-ferry",
+      "west-taxi",
+      "city-bus",
+      "subway",
+      "east-taxi",
+      "white-car"
+    ]
+  },
+  {
+    "id": "clean-city",
+    "label": "远景天空与园林底景",
+    "file": "clean-city.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/clean-city.png",
+    "size": [
+      1560,
+      1008
+    ],
+    "sha256": "9396b483dd76f2e88cba42138987e822b60597e136fa9293fe46345b28e08317",
+    "elementIds": [
+      "east-glass",
+      "temple-of-heaven",
+      "autumn-clouds",
+      "ginkgo-sky",
+      "west-office",
+      "cctv",
+      "china-zun",
+      "east-tower"
+    ]
+  },
+  {
+    "id": "clean-door",
+    "label": "灰墙、瓦檐与铺面底景",
+    "file": "clean-door.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/clean-door.png",
+    "size": [
+      1107,
+      1421
+    ],
+    "sha256": "3130251f73bdfe248b5580fea371e5efdcd797bd21d3651da1df91cfc9bfd975",
+    "elementIds": [
+      "shop-open",
+      "painted-gate",
+      "eaves-ginkgo",
+      "brick-carving"
+    ]
+  },
+  {
+    "id": "clean-lane",
+    "label": "胡同路面与街角底景",
+    "file": "clean-lane.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/clean-lane.png",
+    "size": [
+      1274,
+      1234
+    ],
+    "sha256": "833eeb4003313fa60ccda362499fd4bbb7388bcdf0887fe0a18cf173f5d09ce7",
+    "elementIds": [
+      "door-leaves",
+      "flowerpots",
+      "shaobing",
+      "paving-leaves",
+      "drum-stone"
+    ]
+  },
+  {
+    "id": "photo-trio-underpaint",
+    "label": "拍照三人组身后的路面",
+    "file": "photo-trio-underpaint.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/no-near.png",
+    "size": [
+      1102,
+      1427
+    ],
+    "sha256": "4bb78874ff719f05a70f03af0126be2937e4ecc29e6933e8d66a6b2486b5ec5d",
+    "elementIds": [
+      "canal-photo"
+    ]
+  },
+  {
+    "id": "promenade-fashion",
+    "label": "河岸游客秋装定稿",
+    "file": "promenade-fashion.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/promenade-fashion.png",
+    "size": [
+      1187,
+      1325
+    ],
+    "sha256": "70fc3776b29fdd2812b7c341b1253510561b66d5f1d065f34590c03552fd32dd",
+    "elementIds": [
+      "canal-photo",
+      "red-scarf",
+      "promenade",
+      "canvas-tote",
+      "river-date"
+    ]
+  },
+  {
+    "id": "friends-underpaint",
+    "label": "前景两位朋友身后的石板路",
+    "file": "friends-underpaint.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/without-girls.png",
+    "size": [
+      1516,
+      1037
+    ],
+    "sha256": "4d85bae27a8b5890c68d2bfbba91900e8088a4d417f034834f447da919a43d30",
+    "elementIds": [
+      "photo-friends"
+    ]
+  },
+  {
+    "id": "promenade-underpaint",
+    "label": "行人身后的岸边步道",
+    "file": "promenade-underpaint.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v10/originals/without-walkers.png",
+    "size": [
+      1183,
+      1330
+    ],
+    "sha256": "a306691ba79752e61002e28c1d1fe88060dae752c3890ec1841e05a4e3e010d5",
+    "elementIds": [
+      "red-scarf",
+      "promenade",
+      "canvas-tote",
+      "river-date"
+    ]
+  },
+  {
+    "id": "beijing-observation-towers",
+    "label": "中央广播电视塔与北京奥林匹克塔",
+    "file": "beijing-observation-towers.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v11/originals/beijing-observation-towers.png",
+    "size": [
+      1354,
+      1162
+    ],
+    "sha256": "06990852c8082e3ca3722ea377fa15698a1a9b6b1963c1b1961afc535b71ecb8",
+    "elementIds": [
+      "west-office",
+      "east-tower"
+    ]
+  },
+  {
+    "id": "guomao-bronze-towers",
+    "label": "国贸茶色楼群初稿",
+    "file": "guomao-bronze-towers.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v11/originals/guomao-bronze-towers.png",
+    "size": [
+      1576,
+      998
+    ],
+    "sha256": "dfa9e49eeea2013f8a6ab1455598129dddc7b116f7a61fdc9d5987918dcf5720",
+    "elementIds": [
+      "east-glass"
+    ]
+  },
+  {
+    "id": "olympic-green",
+    "label": "水立方与鸟巢",
+    "file": "olympic-green.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v12/originals/olympic-green.png",
+    "size": [
+      1470,
+      1070
+    ],
+    "sha256": "643088b98bf4fe6361196212e0d4ce756f7c7d08a8bd2127c0b05a906ef07ce8",
+    "elementIds": [
+      "west-office",
+      "east-tower"
+    ]
+  },
+  {
+    "id": "china-world",
+    "label": "国贸新老楼群定稿",
+    "file": "china-world.png",
+    "source": "docs/art-sources/utopia-beijing-20261209/v12/originals/china-world.png",
+    "size": [
+      1401,
+      1123
+    ],
+    "sha256": "22b3feb334a8da4ebd1e49e0b3fe43230cbbf83a22fd22302d93a31f3357b13e",
+    "elementIds": [
+      "east-glass"
+    ]
+  }
+]

@@ -1,0 +1,390 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "chengdu",
+    "name": "成都",
+    "region": "西南",
+    "caption": "先摆一哈龙门阵嘛",
+    "completionQuote": "人生忽如寄，莫负好茶汤，来成都吧，喝茶听戏\n巴适得很！",
+    "shareFocus": 0.451,
+    "entryCost": 100,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "elementPrices": {
+        "jinli-plaque": 3,
+        "left-tree": 4,
+        "dufu-cottage": 4,
+        "opera-stage": 4,
+        "ifs-panda": 4,
+        "wuhou-red-wall": 3,
+        "jinli-houses-left": 4,
+        "jinli-houses-right": 4,
+        "wuhou-plaque": 4,
+        "dufu-bamboo": 3,
+        "heming-teahouse": 4,
+        "anshun-bridge": 4,
+        "opera-performer": 3,
+        "opera-tea-back": 2,
+        "chunxi-sign": 2,
+        "shrine-near-couple": 3,
+        "park-wayfinding": 2,
+        "gateway-lanterns": 3,
+        "cottage-walkers": 2,
+        "opera-lanterns": 2,
+        "mahjong-table": 4,
+        "street-link-walkers": 3,
+        "shrine-lions": 3,
+        "sugar-art-stall": 4,
+        "opera-tea-left": 3,
+        "west-plaza-walkers": 2,
+        "shop-lanterns": 3,
+        "shrine-gate-visitors": 2,
+        "steamer-stall": 4,
+        "opera-tea-right": 3,
+        "central-plaza-left": 3,
+        "jinli-distant-walkers": 2,
+        "shrine-wall-visitors": 2,
+        "east-plaza-walkers": 3,
+        "shop-browsers": 2,
+        "jinli-near-pair": 3,
+        "east-plaza-far": 2,
+        "shrine-backpacker": 2,
+        "central-plaza-right": 3,
+        "jinli-middle-walkers": 3,
+        "jinli-west-walkers": 2,
+        "pink-city-tree": 2,
+        "foreground-tea": 6
+      },
+      "videoElements": [
+        "opera-tea-back",
+        "opera-lanterns",
+        "shrine-gate-visitors",
+        "shop-browsers",
+        "pink-city-tree"
+      ],
+      "beanIncreases": {
+        "opera-stage": 1,
+        "ifs-panda": 1,
+        "wuhou-plaque": 1,
+        "opera-performer": 1,
+        "gateway-lanterns": 1,
+        "mahjong-table": 1,
+        "shrine-lions": 1,
+        "sugar-art-stall": 1,
+        "steamer-stall": 1,
+        "central-plaza-right": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "jinli-plaque",
+        "label": "锦里木牌坊",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "left-tree",
+        "label": "芙蓉枝冠",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "dufu-cottage",
+        "label": "草堂茅舍",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "opera-stage",
+        "label": "川剧彩台与花幕",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "ifs-panda",
+        "label": "IFS 爬楼熊猫",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "wuhou-red-wall",
+        "label": "武侯祠红墙庭院",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "jinli-houses-left",
+        "label": "锦里深巷木铺",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "jinli-houses-right",
+        "label": "锦里临街楼廊",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "wuhou-plaque",
+        "label": "武侯祠门楼与匾额",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "dufu-bamboo",
+        "label": "草堂竹径",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "heming-teahouse",
+        "label": "临台茶园木花栏",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "anshun-bridge",
+        "label": "春熙路远楼",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "opera-performer",
+        "label": "川剧折扇与变脸",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "opera-tea-back",
+        "label": "戏迷后排三人茶席",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "chunxi-sign",
+        "label": "商街暖橱窗",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "shrine-near-couple",
+        "label": "茶园前的结伴行人",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "park-wayfinding",
+        "label": "草堂与茶园指路牌",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "gateway-lanterns",
+        "label": "树间暖灯长索",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "cottage-walkers",
+        "label": "竹径散步与推车母女",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "opera-lanterns",
+        "label": "戏台三盏灯",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "mahjong-table",
+        "label": "四方麻将与四位牌友",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "street-link-walkers",
+        "label": "石板街散步的两人",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "shrine-lions",
+        "label": "祠门石狮一对",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "sugar-art-stall",
+        "label": "蝴蝶糖画摊",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "opera-tea-left",
+        "label": "举相机的看戏茶客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "west-plaza-walkers",
+        "label": "草堂窗前的庭树",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "shop-lanterns",
+        "label": "铺前挂灯木架",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "shrine-gate-visitors",
+        "label": "锦里巷口同行人",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "steamer-stall",
+        "label": "蒸笼点心摊",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "opera-tea-right",
+        "label": "听戏的紫衫茶客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "central-plaza-left",
+        "label": "竹径旁的园石",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "jinli-distant-walkers",
+        "label": "巷尾行人",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "shrine-wall-visitors",
+        "label": "红墙边的访客",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "east-plaza-walkers",
+        "label": "石板路上的金黄银杏叶",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "shop-browsers",
+        "label": "蒸坊门前的食客",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "jinli-near-pair",
+        "label": "看糖画的母女",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "east-plaza-far",
+        "label": "秋日金枝",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "shrine-backpacker",
+        "label": "挂相机的背包客",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "central-plaza-right",
+        "label": "戏台左边的花径",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "jinli-middle-walkers",
+        "label": "街角的竹篱小花圃",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "jinli-west-walkers",
+        "label": "祠墙前的芙蓉花树",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "pink-city-tree",
+        "label": "近景石边的粉花",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "foreground-tea",
+        "label": "银杏下两代添茶",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      }
+    ]
+  },
+  "order": [
+    "jinli-plaque",
+    "left-tree",
+    "dufu-cottage",
+    "opera-stage",
+    "ifs-panda",
+    "wuhou-red-wall",
+    "jinli-houses-left",
+    "jinli-houses-right",
+    "wuhou-plaque",
+    "dufu-bamboo",
+    "heming-teahouse",
+    "anshun-bridge",
+    "opera-performer",
+    "opera-tea-back",
+    "chunxi-sign",
+    "shrine-near-couple",
+    "park-wayfinding",
+    "gateway-lanterns",
+    "cottage-walkers",
+    "opera-lanterns",
+    "mahjong-table",
+    "street-link-walkers",
+    "shrine-lions",
+    "sugar-art-stall",
+    "opera-tea-left",
+    "west-plaza-walkers",
+    "shop-lanterns",
+    "shrine-gate-visitors",
+    "steamer-stall",
+    "opera-tea-right",
+    "central-plaza-left",
+    "jinli-distant-walkers",
+    "shrine-wall-visitors",
+    "east-plaza-walkers",
+    "shop-browsers",
+    "jinli-near-pair",
+    "east-plaza-far",
+    "shrine-backpacker",
+    "central-plaza-right",
+    "jinli-middle-walkers",
+    "jinli-west-walkers",
+    "pink-city-tree",
+    "foreground-tea"
+  ],
+  "orderKind": "game"
+}

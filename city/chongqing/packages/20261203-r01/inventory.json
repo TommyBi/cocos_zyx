@@ -1,0 +1,669 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "authoring/cut-contours.json": {
+      "bytes": 36736,
+      "sha256": "fbd839faf70dd08b4a3cc05005111857c2820023fcd8d7f27c61fe09ea95e9af"
+    },
+    "config/city.json": {
+      "bytes": 711,
+      "sha256": "83f4d976094e190e8125994f82ccabe3cf9d8785c049084cda61c5b891d452fa"
+    },
+    "config/elements.json": {
+      "bytes": 27289,
+      "sha256": "f608e6731083653f2ec2cc216eba0edacdbb17e2546f641773e8ef550a3f1456"
+    },
+    "config/game.json": {
+      "bytes": 10237,
+      "sha256": "603e6be0bd679a5a980efd34980e0deafb31137a0370e8231738795810dfa7a8"
+    },
+    "config/stories.json": {
+      "bytes": 1189,
+      "sha256": "00b7dd15c934428735ae4ce791971200cfab0371912247faf03179cbacdbee76"
+    },
+    "design/chaotianmen-dusk-9x16-v3.png": {
+      "bytes": 2824816,
+      "sha256": "7d17e1ae920873b3a1ca1e49e8c2a3942aad1e446e2784da52a449620cb4dddf"
+    },
+    "design/chaotianmen-dusk-9x16-v9-metro-wayfinding.png": {
+      "bytes": 2707183,
+      "sha256": "8a75fec6f3a33c7b3608ad57df14203c638f17341cfa02d1fea4c5c2da38cbe0"
+    },
+    "design/chaotianmen-dusk-matte-local-v2.png": {
+      "bytes": 3090962,
+      "sha256": "cb18dbacf75390155b182aeca78f8f68c4d1d0b4920485aedd665b879722dcd7"
+    },
+    "design/chaotianmen-dusk-matte-local-v3-details.png": {
+      "bytes": 2309549,
+      "sha256": "74d578d3942fb63cbf835114aed543b66514809648aa65be4bca60d9398eb631"
+    },
+    "design/chaotianmen-dusk-matte-local-v3.png": {
+      "bytes": 9354978,
+      "sha256": "9fbbb8137f3a0042c18178c1f555f9678eb267a8108ec6ed2c107673dcdba10e"
+    },
+    "design/chaotianmen-dusk-matte-local-v4-bridge-detail.png": {
+      "bytes": 395075,
+      "sha256": "1fe67be2f26e161d1f3d8b04ae67d3881112f641ddc0d7ab9fcd7af6fcd4c81d"
+    },
+    "design/chaotianmen-dusk-matte-local-v4.png": {
+      "bytes": 9355226,
+      "sha256": "64d2da87fb7e9d06ca07627788fe0878c1b2f6d34bd56043a99579644cc5b8f3"
+    },
+    "design/chaotianmen-dusk-matte-local-v5-cat-detail.png": {
+      "bytes": 430996,
+      "sha256": "2b86957a80ef07504649c337c87dbeab7b075dceaca6b42fc7983e647ea8e5c5"
+    },
+    "design/chaotianmen-dusk-matte-local-v5.png": {
+      "bytes": 9355796,
+      "sha256": "e2b3cbdeab7491230f6b125123b270a1ea2d6001b6a3ec3fd21708c491a9e8d3"
+    },
+    "design/chaotianmen-dusk-matte-local-v6-transit-detail.png": {
+      "bytes": 636901,
+      "sha256": "9c4547cc8579aa3b0b9f8c04481ff92d43e52065148c4e3aaecbcfbcc71091d9"
+    },
+    "design/chaotianmen-dusk-matte.png": {
+      "bytes": 3193809,
+      "sha256": "2b11c4c802022197a4efb1b93b62269e848bab2ab5037a2ad858baefc65d14e1"
+    },
+    "layers/airplane.png": {
+      "bytes": 20902,
+      "sha256": "9d9267c092377fe499cd8b8c1a7bd9ff2927d82aaf0e95bfc56f79246608b738"
+    },
+    "layers/balcony-laundry.png": {
+      "bytes": 38095,
+      "sha256": "a236ea46564d8b698f805422a0eea6718901eaba5a821387f9c40fe66267b084"
+    },
+    "layers/base-1.png": {
+      "bytes": 4681647,
+      "sha256": "0924c640b4046e036721291548a9a24e98797c8bbfcc1ba4df512cc8a0abca58"
+    },
+    "layers/base-2.png": {
+      "bytes": 4328921,
+      "sha256": "32b99a2a3b075c21731b86cfc992b182192ea4be65787a0814cee8ed3d3d4113"
+    },
+    "layers/bench-cat.png": {
+      "bytes": 14440,
+      "sha256": "d11e72d43ddf6c6a43d4ee111c64aeb93dc0caa502bf02cf3c7337a0ab264624"
+    },
+    "layers/bridge.png": {
+      "bytes": 169348,
+      "sha256": "753c834122c376c97193ad6e172c9e4d2bc9aefe04c42987b692322bf1639c9e"
+    },
+    "layers/bus-stop-sign.png": {
+      "bytes": 21638,
+      "sha256": "059fc8738706646a75f97fba2bd9ae6bb5a0871ef32f1cef9c5c17b5e057a5f8"
+    },
+    "layers/bus-stop.png": {
+      "bytes": 105975,
+      "sha256": "80352011c9765d16a4e17444b1bd78f0d071e15b90d106b17919e573877f2213"
+    },
+    "layers/cargo-boat.png": {
+      "bytes": 58903,
+      "sha256": "8ab201e221380d6b8e0c29aef95f118d612e8ffb2237afbb94e175714a00dc16"
+    },
+    "layers/distant-walk.png": {
+      "bytes": 20066,
+      "sha256": "e3ed95229b1caca9708904cc4139d43c1ecbe675b969ecb6f3fa43c07e976bf0"
+    },
+    "layers/dock.png": {
+      "bytes": 125738,
+      "sha256": "b4ace8584fcc4a387edf0f3b0268cbc1ac1434e9066c2062aed0b941d9a3da91"
+    },
+    "layers/double-decker.png": {
+      "bytes": 55992,
+      "sha256": "d35ebaab9068b1ede76ddeeb400eef5504dc10366dad07e83650acf1acc7b0c6"
+    },
+    "layers/evening-neighbours.png": {
+      "bytes": 31013,
+      "sha256": "2c891559cbd07be3f9f5257e9413e5a6bc8140809ba83e89946590592cd0fb6d"
+    },
+    "layers/ferry.png": {
+      "bytes": 87462,
+      "sha256": "56e5520f4542698da8f656e2b9071b221d914223da3f14b5df1a758fc2610b11"
+    },
+    "layers/flowers-right.png": {
+      "bytes": 117092,
+      "sha256": "342d21eee8bb8a8bb43de0e6003e26b4d1975071b32ff70afdb29fa6e3db673f"
+    },
+    "layers/flowers-shop.png": {
+      "bytes": 25890,
+      "sha256": "ee92e7d89308e34979c31e810a3d73e568c8e4f9e4461696cf991ec7f2210b8f"
+    },
+    "layers/gondola.png": {
+      "bytes": 59169,
+      "sha256": "0fde9a9d6ca30b729851d218a33deffa7232ebe5421038dd72bc14d110821e1a"
+    },
+    "layers/ground-table-middle.png": {
+      "bytes": 61024,
+      "sha256": "62f23040fd973bd8452739c53b0ceff28766d5031dfd5b48b18b5228ac2a23b0"
+    },
+    "layers/headphone-cyclist.png": {
+      "bytes": 56533,
+      "sha256": "795fc2e2b8cf62b2cb7af5f3a757d1646f37d35abcf9bc5230295833f8cdd320"
+    },
+    "layers/hotpot-table.png": {
+      "bytes": 92616,
+      "sha256": "e70a69cddb72808b6c2851b90d53d634bed3ba24a57da0140cd44c98aef5f602"
+    },
+    "layers/lantern-lower-middle.png": {
+      "bytes": 12195,
+      "sha256": "0ec4b5ccbd2a28e15671c16e90c55f36acaa113a9571aa810c591a381c292006"
+    },
+    "layers/lantern-lower-right.png": {
+      "bytes": 14164,
+      "sha256": "2b3111c094c49556414e75666df5d837fe1b7508e3bb27eeae0a87b2bef7ae00"
+    },
+    "layers/lantern-upper-middle.png": {
+      "bytes": 11901,
+      "sha256": "6e6861dc7d29242d928e4086d6a28c34761c2576d1b819ba713171049a616fee"
+    },
+    "layers/lantern-upper-right.png": {
+      "bytes": 8625,
+      "sha256": "2754eef2d26ae8f27061de92fa6046665d123ba6398997a78e032fcf2c4f1c5e"
+    },
+    "layers/left-couple.png": {
+      "bytes": 71253,
+      "sha256": "c13826de885892c89ed2bc8631a1ee07796fe3bd3b95f7f099439b03835b5964"
+    },
+    "layers/livestreamer.png": {
+      "bytes": 48903,
+      "sha256": "0f5a846bb9cb94e7169190151803f233f20253eee7c1aac804327dab1d03a3d4"
+    },
+    "layers/manifest.json": {
+      "bytes": 14225,
+      "sha256": "37491121ee7c5e49255dd86a86b6167c561330b0923acc96b1aee8c0cd880634"
+    },
+    "layers/metro-wayfinding.png": {
+      "bytes": 19789,
+      "sha256": "745f090be6606774ebe3886db3963150205af9a3a0d370e1a0b89482142e3132"
+    },
+    "layers/motor-scooter.png": {
+      "bytes": 70583,
+      "sha256": "28d4f82694f70862ba6a0fb06d6923f17eb1f355a8f88f19d250d41557f5f08a"
+    },
+    "layers/office-walker.png": {
+      "bytes": 86973,
+      "sha256": "69c41e8b56a2ec39aa7f23703608a67d2651ad7afb7dae4d3b8233ddc96e344c"
+    },
+    "layers/photographers.png": {
+      "bytes": 68038,
+      "sha256": "36adf63b62228981ba2b8dffcad102c5fc2a17d3f7fa21c9fa8199165c987f97"
+    },
+    "layers/pink-wall-vines.png": {
+      "bytes": 151519,
+      "sha256": "5ebbaa8b8ad416aaa81a5b4d3ae31c5a1bd8c227963da93b7bbbf3596d31e65c"
+    },
+    "layers/poster.jpg": {
+      "bytes": 566475,
+      "sha256": "fb48393db649ad874c5ee59398260bda58c4963219b8a152104ba1b49860180d"
+    },
+    "layers/raffles.png": {
+      "bytes": 227921,
+      "sha256": "9fed3c6c209270d23618c93665485a9cd590d7b55e4f1c2f7c221884fbd65b55"
+    },
+    "layers/restaurant-food-rack.png": {
+      "bytes": 28301,
+      "sha256": "fe86a38e54f01e9ed92baf386843a9903fcda8c78cb9d1a5654b72a412bc8d0b"
+    },
+    "layers/restaurant-side-sign.png": {
+      "bytes": 49744,
+      "sha256": "08098f0dfd48f49cb627f1292d15c98da6e2fd967723fd8224bb756acefacdb4"
+    },
+    "layers/restaurant-sign.png": {
+      "bytes": 68506,
+      "sha256": "7fab2f8390d3397f1f72242e6e10e69159f5547e39b0f7413fbbd8f75dc32e6f"
+    },
+    "layers/roof-cats.png": {
+      "bytes": 24413,
+      "sha256": "b673b363104f334bcb40b98422ff4bffec618b55c6538be24ac9bcb40c944f28"
+    },
+    "layers/school-friends.png": {
+      "bytes": 158158,
+      "sha256": "5c68f19cc98e93390b63471bd80e7d95a11e6ff784cb82e3c61045cc46d2dd2c"
+    },
+    "layers/shop-lantern-left.png": {
+      "bytes": 12060,
+      "sha256": "33c536e520f8ce98fe6b49f7a950b4701972fbca6f938d0b8de35f12feb81625"
+    },
+    "layers/shop-lantern-right.png": {
+      "bytes": 17913,
+      "sha256": "20c31b4e649913843eaddc83f9d8acb4dd87c0f4a2f32f6d984ac1e3cac60df1"
+    },
+    "layers/skewer-table.png": {
+      "bytes": 72405,
+      "sha256": "16acc42a651ea84ef0d232e075afcb0f0eb9efda64ed0624c9f2cf0db37cef9e"
+    },
+    "layers/stairs-black-pants.png": {
+      "bytes": 23146,
+      "sha256": "45ea990838a6b25e136c61cca568619a5e0ca4c68680c42736489b6d450eb36f"
+    },
+    "layers/stairs-blue-backpack.png": {
+      "bytes": 31332,
+      "sha256": "7e558fa6d653daf3f366849390545c84e486d0674d447b084184437bbe5743f7"
+    },
+    "layers/steps-neighbours.png": {
+      "bytes": 23244,
+      "sha256": "7776f02a6349e5712094be97ab4943b5b7f12ce16a10710873bcbd1d794da53b"
+    },
+    "layers/stroller-family.png": {
+      "bytes": 45762,
+      "sha256": "264ac89421e4ef40a4d2cb594184ec5e836287c0c1d9d71b9a880a0dae00a626"
+    },
+    "layers/teal-car.png": {
+      "bytes": 47180,
+      "sha256": "58a8b248d3e30c0199a185980d4030782036298e79a22b6347dbbb3796fdb506"
+    },
+    "layers/upper-branches.png": {
+      "bytes": 1259477,
+      "sha256": "d70bfece2468c338c873390bc134e15f4348cd0e5fc35f13d46fc0cfa906ac88"
+    },
+    "layers/upper-table-left.png": {
+      "bytes": 41338,
+      "sha256": "f6c98d4730b3993798b40a26f41f596720f54c61c4ce6938d0aac170df14e5e7"
+    },
+    "layers/upper-table-middle.png": {
+      "bytes": 43854,
+      "sha256": "6621d4947cb1c49d3fccc43bb32bc3cdd6f2e88f82dff1d254556b1ab82ea2ad"
+    },
+    "layers/upper-table-right.png": {
+      "bytes": 38941,
+      "sha256": "8b4aac3eb2325003a8681e621edeb76bd2d065436e886c1d6fc73298f1fd1021"
+    },
+    "layers/yellow-taxi.png": {
+      "bytes": 321999,
+      "sha256": "ae54ab8bcb2cb9c282db05983273dfe3ed8f2f65f203cc789000b9ad36bf0736"
+    },
+    "master/scene.png": {
+      "bytes": 9384023,
+      "sha256": "2cc80390e7379127835a10da567621f6ddc6252e13ef832f642f771e6a912fd4"
+    },
+    "notes/chaotianmen-dusk-matte-local-v2-prompt.md": {
+      "bytes": 7292,
+      "sha256": "57102e55e8c4e668cf928b545b1e443b3382a1eb0f555367115acf26e905f7cd"
+    },
+    "notes/chaotianmen-dusk-matte-local-v3-prompt.md": {
+      "bytes": 9305,
+      "sha256": "621e51631e444b1c3cf15c3b295f7a3fc8df73f0967fd0f16c9e8ecc9339c481"
+    },
+    "notes/chaotianmen-dusk-matte-local-v4-prompt.md": {
+      "bytes": 2360,
+      "sha256": "17467895dbf76fdd10bc09330861112d765a73bd20e34614d09f43c3c228ad9f"
+    },
+    "notes/chaotianmen-dusk-matte-local-v5-prompt.md": {
+      "bytes": 2294,
+      "sha256": "07d9c6a687f4801e4a0a22a8352492895af418b31b25650b6014aa115f6f0ae5"
+    },
+    "notes/chaotianmen-dusk-matte-local-v6-prompt.md": {
+      "bytes": 4628,
+      "sha256": "5f802dcbe64d0f4845c9f1ba6db73ad218fcf9b08645810f647de3f89c4ed062"
+    },
+    "notes/chaotianmen-dusk-matte-prompt.md": {
+      "bytes": 3753,
+      "sha256": "e3ba44e29d539536af52ab76239c0896af14477a8da81da9b03948be8a53e971"
+    },
+    "notes/design.md": {
+      "bytes": 5255,
+      "sha256": "9b59933954cebdee818392f088d5f39f123348777d6eee353d442f4b5fd47acc"
+    },
+    "notes/underpainting.md": {
+      "bytes": 14334,
+      "sha256": "0d7236e7d2c5d0faf788a98f84f5e31d859d95941a8291f1f88cc50870c2d934"
+    },
+    "originals/blue-car.png": {
+      "bytes": 1857816,
+      "sha256": "6ec5c351c9c59c766b9c89a31bbd835df5375b4cd059ec673226254545f8c12d"
+    },
+    "originals/bridge-alignment.png": {
+      "bytes": 1939355,
+      "sha256": "85d259482564b890a798c6f5f6e35805a93f02d2704e269e38c6933fac89a904"
+    },
+    "originals/bridge-frame.png": {
+      "bytes": 2010836,
+      "sha256": "823b3de47d1ce2e658e4234bf947e1d12fc545417ebe602ed976248b013ec43e"
+    },
+    "originals/bridge-piers.png": {
+      "bytes": 2007785,
+      "sha256": "1feb56b38d89044af2fb707957e8f2bc1eb8a8d2b5bec08e9a3c2c92f78d04e4"
+    },
+    "originals/bus-shelter.png": {
+      "bytes": 2140953,
+      "sha256": "64860147d6b0ee6f97a029998eef4a40dac59370bc0dfaa89834a2f6f5198272"
+    },
+    "originals/cat-at-curb.png": {
+      "bytes": 2067182,
+      "sha256": "e842c5c53341d83e9f745836312febbb5b8717583fb1fab1bcc12381ea69f9ca"
+    },
+    "originals/hotpot-facade.png": {
+      "bytes": 2497520,
+      "sha256": "e8181de896b964e5f87ab2d79a774ec0095366bd456f568f56946b7de1722ebd"
+    },
+    "originals/index.json": {
+      "bytes": 7144,
+      "sha256": "b0ee31e42131f510ed950d52124bfb2abc3458c25427a3a72dcfa4af972d4ec7"
+    },
+    "originals/right-clean.png": {
+      "bytes": 2474916,
+      "sha256": "f3705ad82a3ca55f555ba731787fd73adb2c226cb544af20b875e796126f1dd1"
+    },
+    "originals/river-clean.png": {
+      "bytes": 2420378,
+      "sha256": "6659fc0b60faf6f17f6e3563c34081542c0774dd4b821d34fc6369355a560bfa"
+    },
+    "originals/road-turn.png": {
+      "bytes": 2645152,
+      "sha256": "bc31dec831f083f26831b8d5a617839114ac25e0b4599bc9e1b98fdbbee3928b"
+    },
+    "originals/shop-clean.png": {
+      "bytes": 2607851,
+      "sha256": "79385a7cc0edfea4bd816bd7ef52335ccd9433d2aaa7986f37a2ebee44befcfc"
+    },
+    "originals/sky-clean.png": {
+      "bytes": 2256716,
+      "sha256": "4b641de589848080ad2aa3d2e8427eb741628c523fed91cd1ed2102660591eb4"
+    },
+    "originals/stairs-clean.png": {
+      "bytes": 2711625,
+      "sha256": "5ba34e2cfd570c83035fa2871ef65bf384cdffe705c9760c79684e2b0c5e00d3"
+    },
+    "originals/stairs-livestream-revision.png": {
+      "bytes": 1914878,
+      "sha256": "1921f648bce195f26a49233aa4b6b1f3f59d3719d2b50a6eb3d3009d21698743"
+    },
+    "originals/stairs-livestream.png": {
+      "bytes": 2055294,
+      "sha256": "364382bb6a60622c45fd7d2db8efc52d184df50b07b9fcbe4a4f5cff81168bb2"
+    },
+    "originals/street-clean.png": {
+      "bytes": 2302830,
+      "sha256": "3396a7d8291ab3385dfec151e04e67f074d6d2fa7cc30fdae02b4f2f305ee013"
+    },
+    "originals/taxi-clean.png": {
+      "bytes": 1985258,
+      "sha256": "83ba207f9a5be481460b65bd6d61cfa3b0195d3d157578909624ced9da385f7e"
+    },
+    "originals/taxi-front.png": {
+      "bytes": 2356247,
+      "sha256": "fe527bf5e72697f6e1591c1864447d99aedd0137173dadda88256c14980daa74"
+    },
+    "originals/waiting-area.png": {
+      "bytes": 2724943,
+      "sha256": "381e013a3fd42ba3440e1ab4067ab3e099cda880cd7de27a2d71a150e13410d2"
+    },
+    "originals/wall-vines.png": {
+      "bytes": 2521832,
+      "sha256": "02403954de5ea9e44124fa03d754a24453f0967a660f9761ac840086e5b1fca0"
+    },
+    "runtime/airplane.9d9267c092377fe4.png": {
+      "bytes": 20902,
+      "sha256": "9d9267c092377fe499cd8b8c1a7bd9ff2927d82aaf0e95bfc56f79246608b738"
+    },
+    "runtime/balcony-laundry.a236ea46564d8b69.png": {
+      "bytes": 38095,
+      "sha256": "a236ea46564d8b698f805422a0eea6718901eaba5a821387f9c40fe66267b084"
+    },
+    "runtime/base-1.7987600abc9191ce.jpg": {
+      "bytes": 547346,
+      "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba"
+    },
+    "runtime/base-2.1cf39ef972db68cc.jpg": {
+      "bytes": 475821,
+      "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b"
+    },
+    "runtime/bench-cat.d11e72d43ddf6c6a.png": {
+      "bytes": 14440,
+      "sha256": "d11e72d43ddf6c6a43d4ee111c64aeb93dc0caa502bf02cf3c7337a0ab264624"
+    },
+    "runtime/bridge.753c834122c376c9.png": {
+      "bytes": 169348,
+      "sha256": "753c834122c376c97193ad6e172c9e4d2bc9aefe04c42987b692322bf1639c9e"
+    },
+    "runtime/bus-stop-sign.059fc8738706646a.png": {
+      "bytes": 21638,
+      "sha256": "059fc8738706646a75f97fba2bd9ae6bb5a0871ef32f1cef9c5c17b5e057a5f8"
+    },
+    "runtime/bus-stop.80352011c9765d16.png": {
+      "bytes": 105975,
+      "sha256": "80352011c9765d16a4e17444b1bd78f0d071e15b90d106b17919e573877f2213"
+    },
+    "runtime/cargo-boat.8ab201e221380d6b.png": {
+      "bytes": 58903,
+      "sha256": "8ab201e221380d6b8e0c29aef95f118d612e8ffb2237afbb94e175714a00dc16"
+    },
+    "runtime/distant-walk.e3ed95229b1caca9.png": {
+      "bytes": 20066,
+      "sha256": "e3ed95229b1caca9708904cc4139d43c1ecbe675b969ecb6f3fa43c07e976bf0"
+    },
+    "runtime/dock.b4ace8584fcc4a38.png": {
+      "bytes": 125738,
+      "sha256": "b4ace8584fcc4a387edf0f3b0268cbc1ac1434e9066c2062aed0b941d9a3da91"
+    },
+    "runtime/double-decker.d35ebaab9068b1ed.png": {
+      "bytes": 55992,
+      "sha256": "d35ebaab9068b1ede76ddeeb400eef5504dc10366dad07e83650acf1acc7b0c6"
+    },
+    "runtime/evening-neighbours.2c891559cbd07be3.png": {
+      "bytes": 31013,
+      "sha256": "2c891559cbd07be3f9f5257e9413e5a6bc8140809ba83e89946590592cd0fb6d"
+    },
+    "runtime/ferry.56e5520f4542698d.png": {
+      "bytes": 87462,
+      "sha256": "56e5520f4542698da8f656e2b9071b221d914223da3f14b5df1a758fc2610b11"
+    },
+    "runtime/flowers-right.342d21eee8bb8a8b.png": {
+      "bytes": 117092,
+      "sha256": "342d21eee8bb8a8bb43de0e6003e26b4d1975071b32ff70afdb29fa6e3db673f"
+    },
+    "runtime/flowers-shop.ee92e7d89308e349.png": {
+      "bytes": 25890,
+      "sha256": "ee92e7d89308e34979c31e810a3d73e568c8e4f9e4461696cf991ec7f2210b8f"
+    },
+    "runtime/glass.67a1d0abb36c7d87.jpg": {
+      "bytes": 4872,
+      "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b"
+    },
+    "runtime/gondola.0fde9a9d6ca30b72.png": {
+      "bytes": 59169,
+      "sha256": "0fde9a9d6ca30b729851d218a33deffa7232ebe5421038dd72bc14d110821e1a"
+    },
+    "runtime/ground-table-middle.62f23040fd973bd8.png": {
+      "bytes": 61024,
+      "sha256": "62f23040fd973bd8452739c53b0ceff28766d5031dfd5b48b18b5228ac2a23b0"
+    },
+    "runtime/headphone-cyclist.795fc2e2b8cf62b2.png": {
+      "bytes": 56533,
+      "sha256": "795fc2e2b8cf62b2cb7af5f3a757d1646f37d35abcf9bc5230295833f8cdd320"
+    },
+    "runtime/hotpot-table.e70a69cddb72808b.png": {
+      "bytes": 92616,
+      "sha256": "e70a69cddb72808b6c2851b90d53d634bed3ba24a57da0140cd44c98aef5f602"
+    },
+    "runtime/lantern-lower-middle.0ec4b5ccbd2a28e1.png": {
+      "bytes": 12195,
+      "sha256": "0ec4b5ccbd2a28e15671c16e90c55f36acaa113a9571aa810c591a381c292006"
+    },
+    "runtime/lantern-lower-right.2b3111c094c49556.png": {
+      "bytes": 14164,
+      "sha256": "2b3111c094c49556414e75666df5d837fe1b7508e3bb27eeae0a87b2bef7ae00"
+    },
+    "runtime/lantern-upper-middle.6e6861dc7d29242d.png": {
+      "bytes": 11901,
+      "sha256": "6e6861dc7d29242d928e4086d6a28c34761c2576d1b819ba713171049a616fee"
+    },
+    "runtime/lantern-upper-right.2754eef2d26ae8f2.png": {
+      "bytes": 8625,
+      "sha256": "2754eef2d26ae8f27061de92fa6046665d123ba6398997a78e032fcf2c4f1c5e"
+    },
+    "runtime/left-couple.c13826de885892c8.png": {
+      "bytes": 71253,
+      "sha256": "c13826de885892c89ed2bc8631a1ee07796fe3bd3b95f7f099439b03835b5964"
+    },
+    "runtime/livestreamer.0f5a846bb9cb94e7.png": {
+      "bytes": 48903,
+      "sha256": "0f5a846bb9cb94e7169190151803f233f20253eee7c1aac804327dab1d03a3d4"
+    },
+    "runtime/manifest.json": {
+      "bytes": 29399,
+      "sha256": "02c29782dd6cb281b2d3bff84aa3b854725eef8458ebab33688555d7b161b79b"
+    },
+    "runtime/metro-wayfinding.745f090be6606774.png": {
+      "bytes": 19789,
+      "sha256": "745f090be6606774ebe3886db3963150205af9a3a0d370e1a0b89482142e3132"
+    },
+    "runtime/motor-scooter.28d4f82694f70862.png": {
+      "bytes": 70583,
+      "sha256": "28d4f82694f70862ba6a0fb06d6923f17eb1f355a8f88f19d250d41557f5f08a"
+    },
+    "runtime/office-walker.69c41e8b56a2ec39.png": {
+      "bytes": 86973,
+      "sha256": "69c41e8b56a2ec39aa7f23703608a67d2651ad7afb7dae4d3b8233ddc96e344c"
+    },
+    "runtime/photographers.36adf63b62228981.png": {
+      "bytes": 68038,
+      "sha256": "36adf63b62228981ba2b8dffcad102c5fc2a17d3f7fa21c9fa8199165c987f97"
+    },
+    "runtime/pink-wall-vines.5ebbaa8b8ad416aa.png": {
+      "bytes": 151519,
+      "sha256": "5ebbaa8b8ad416aaa81a5b4d3ae31c5a1bd8c227963da93b7bbbf3596d31e65c"
+    },
+    "runtime/raffles.9fed3c6c209270d2.png": {
+      "bytes": 227921,
+      "sha256": "9fed3c6c209270d23618c93665485a9cd590d7b55e4f1c2f7c221884fbd65b55"
+    },
+    "runtime/restaurant-food-rack.fe86a38e54f01e9e.png": {
+      "bytes": 28301,
+      "sha256": "fe86a38e54f01e9ed92baf386843a9903fcda8c78cb9d1a5654b72a412bc8d0b"
+    },
+    "runtime/restaurant-side-sign.08098f0dfd48f49c.png": {
+      "bytes": 49744,
+      "sha256": "08098f0dfd48f49cb627f1292d15c98da6e2fd967723fd8224bb756acefacdb4"
+    },
+    "runtime/restaurant-sign.7fab2f8390d3397f.png": {
+      "bytes": 68506,
+      "sha256": "7fab2f8390d3397f1f72242e6e10e69159f5547e39b0f7413fbbd8f75dc32e6f"
+    },
+    "runtime/rim-bottom.adb209aacbfc7f89.png": {
+      "bytes": 103384,
+      "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c"
+    },
+    "runtime/rim-top.1dfe2bb16d84f025.png": {
+      "bytes": 100888,
+      "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904"
+    },
+    "runtime/roof-cats.b673b363104f334b.png": {
+      "bytes": 24413,
+      "sha256": "b673b363104f334bcb40b98422ff4bffec618b55c6538be24ac9bcb40c944f28"
+    },
+    "runtime/school-friends.5c68f19cc98e9339.png": {
+      "bytes": 158158,
+      "sha256": "5c68f19cc98e93390b63471bd80e7d95a11e6ff784cb82e3c61045cc46d2dd2c"
+    },
+    "runtime/shop-lantern-left.33c536e520f8ce98.png": {
+      "bytes": 12060,
+      "sha256": "33c536e520f8ce98fe6b49f7a950b4701972fbca6f938d0b8de35f12feb81625"
+    },
+    "runtime/shop-lantern-right.20c31b4e64991384.png": {
+      "bytes": 17913,
+      "sha256": "20c31b4e649913843eaddc83f9d8acb4dd87c0f4a2f32f6d984ac1e3cac60df1"
+    },
+    "runtime/skewer-table.16acc42a651ea84e.png": {
+      "bytes": 72405,
+      "sha256": "16acc42a651ea84ef0d232e075afcb0f0eb9efda64ed0624c9f2cf0db37cef9e"
+    },
+    "runtime/stairs-black-pants.45ea990838a6b25e.png": {
+      "bytes": 23146,
+      "sha256": "45ea990838a6b25e136c61cca568619a5e0ca4c68680c42736489b6d450eb36f"
+    },
+    "runtime/stairs-blue-backpack.7e558fa6d653daf3.png": {
+      "bytes": 31332,
+      "sha256": "7e558fa6d653daf3f366849390545c84e486d0674d447b084184437bbe5743f7"
+    },
+    "runtime/steps-neighbours.7776f02a6349e571.png": {
+      "bytes": 23244,
+      "sha256": "7776f02a6349e5712094be97ab4943b5b7f12ce16a10710873bcbd1d794da53b"
+    },
+    "runtime/stroller-family.264ac89421e4ef40.png": {
+      "bytes": 45762,
+      "sha256": "264ac89421e4ef40a4d2cb594184ec5e836287c0c1d9d71b9a880a0dae00a626"
+    },
+    "runtime/teal-car.58a8b248d3e30c01.png": {
+      "bytes": 47180,
+      "sha256": "58a8b248d3e30c0199a185980d4030782036298e79a22b6347dbbb3796fdb506"
+    },
+    "runtime/upper-branches.daf00fa15796d4b5.png": {
+      "bytes": 1277743,
+      "sha256": "daf00fa15796d4b5c931554ff08219d7f6b6aa04148e41d0a7e26b32dd293c01"
+    },
+    "runtime/upper-table-left.f6c98d4730b39937.png": {
+      "bytes": 41338,
+      "sha256": "f6c98d4730b3993798b40a26f41f596720f54c61c4ce6938d0aac170df14e5e7"
+    },
+    "runtime/upper-table-middle.6621d4947cb1c49d.png": {
+      "bytes": 43854,
+      "sha256": "6621d4947cb1c49d3fccc43bb32bc3cdd6f2e88f82dff1d254556b1ab82ea2ad"
+    },
+    "runtime/upper-table-right.8b4aac3eb2325003.png": {
+      "bytes": 38941,
+      "sha256": "8b4aac3eb2325003a8681e621edeb76bd2d065436e886c1d6fc73298f1fd1021"
+    },
+    "runtime/window-airplane.e518c2d41c5fc81c.png": {
+      "bytes": 2876,
+      "sha256": "e518c2d41c5fc81c965a85d550c91553858471da067c827b5b6334f9b8444a61"
+    },
+    "runtime/window-balcony-laundry.c6ba5dc1f4c66ff7.png": {
+      "bytes": 1676,
+      "sha256": "c6ba5dc1f4c66ff78c1e5b0aa8b061a8c5ddac300825fafbeec4d268354a25b9"
+    },
+    "runtime/window-bridge.dc2dd4c459af81b1.png": {
+      "bytes": 31420,
+      "sha256": "dc2dd4c459af81b16a8d6df476d797120fd41730e3df228a7dc89d98b93c2bf8"
+    },
+    "runtime/window-cargo-boat.4dc673f2aef510cd.png": {
+      "bytes": 12066,
+      "sha256": "4dc673f2aef510cd1b8e31f3c164a736e5d74b881f8d9c2fa107bb142bfce82d"
+    },
+    "runtime/window-ferry.b62c9621684b3a75.png": {
+      "bytes": 12740,
+      "sha256": "b62c9621684b3a75e698cf7d513b1fe029035489373a7b0fe520127c4765684f"
+    },
+    "runtime/window-gondola.897f6a78137d4db5.png": {
+      "bytes": 11819,
+      "sha256": "897f6a78137d4db5f46ba58ecf50051e092b8bf0c45219cc85e055983bed89ed"
+    },
+    "runtime/window-livestreamer.d2fe188b280008ab.png": {
+      "bytes": 9108,
+      "sha256": "d2fe188b280008ab926d7760f3ad39081ffd819c3d23db637e1c8f40f2ec3d19"
+    },
+    "runtime/window-pink-wall-vines.830567903843e014.png": {
+      "bytes": 10720,
+      "sha256": "830567903843e014a54cc96adc33bbe5efe6914a2ab468ace2cdbabc2fa03910"
+    },
+    "runtime/window-raffles.0d88b7d65942f226.png": {
+      "bytes": 40690,
+      "sha256": "0d88b7d65942f2267787a8598996887c72fae95c0b3955b0143e534ad57d3ab6"
+    },
+    "runtime/window-stairs-black-pants.23138e70ccfe6b2a.png": {
+      "bytes": 5542,
+      "sha256": "23138e70ccfe6b2a96209f92836455f8a48c4e43b9378dc3ff0b1c5d166a5fc2"
+    },
+    "runtime/window-stairs-blue-backpack.a163563cd2b1c50f.png": {
+      "bytes": 3867,
+      "sha256": "a163563cd2b1c50f9ce5664670c20c1019c6a957ecc0e4b47104c2930ee96fe4"
+    },
+    "runtime/window-steps-neighbours.87d2c932ea8b2375.png": {
+      "bytes": 5681,
+      "sha256": "87d2c932ea8b237518cba78087768ff023722ea812eea129d8822af0c1d385d7"
+    },
+    "runtime/window-upper-branches.da2489c0875316ae.png": {
+      "bytes": 6793,
+      "sha256": "da2489c0875316ae7b23da3be720ba95aebe81b6d5ab417ddd9b700fc255572e"
+    },
+    "runtime/window.b1a8b41b1860354d.jpg": {
+      "bytes": 68450,
+      "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967"
+    },
+    "runtime/yellow-taxi.ae54ab8bcb2cb9c2.png": {
+      "bytes": 321999,
+      "sha256": "ae54ab8bcb2cb9c282db05983273dfe3ed8f2f65f203cc789000b9ad36bf0736"
+    }
+  }
+}

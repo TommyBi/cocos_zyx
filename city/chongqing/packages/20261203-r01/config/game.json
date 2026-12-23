@@ -1,0 +1,423 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "chongqing",
+    "name": "重庆",
+    "region": "西南",
+    "caption": "慌啥子嘛，先吃顿火锅噻",
+    "completionQuote": "事缓则圆，人缓则安，情绪不好时\n那就去重庆吧，来一顿火锅，一辣解千愁",
+    "shareFocus": 0.443,
+    "entryCost": 0,
+    "tier": null,
+    "tierBudget": null,
+    "basePricing": {
+      "entryCost": 0,
+      "elementPrices": {
+        "restaurant-sign": 1,
+        "teal-car": 1,
+        "bench-cat": 1,
+        "gondola": 4,
+        "raffles": 5,
+        "bridge": 5,
+        "roof-cats": 2,
+        "yellow-taxi": 4,
+        "ferry": 4,
+        "upper-branches": 4,
+        "bus-stop": 4,
+        "double-decker": 3,
+        "bus-stop-sign": 1,
+        "balcony-laundry": 1,
+        "pink-wall-vines": 2,
+        "flowers-shop": 2,
+        "flowers-right": 2,
+        "metro-wayfinding": 1,
+        "steps-neighbours": 2,
+        "stairs-black-pants": 2,
+        "livestreamer": 4,
+        "stairs-blue-backpack": 2,
+        "stroller-family": 2,
+        "photographers": 2,
+        "restaurant-side-sign": 2,
+        "restaurant-food-rack": 1,
+        "shop-lantern-left": 1,
+        "lantern-upper-middle": 1,
+        "lantern-upper-right": 1,
+        "shop-lantern-right": 1,
+        "lantern-lower-middle": 1,
+        "lantern-lower-right": 1,
+        "upper-table-left": 3,
+        "upper-table-middle": 3,
+        "upper-table-right": 3,
+        "hotpot-table": 3,
+        "ground-table-middle": 3,
+        "skewer-table": 3,
+        "dock": 4,
+        "cargo-boat": 2,
+        "airplane": 1,
+        "distant-walk": 2,
+        "evening-neighbours": 2,
+        "left-couple": 2,
+        "office-walker": 2,
+        "motor-scooter": 2,
+        "headphone-cyclist": 2,
+        "school-friends": 3
+      },
+      "totalCost": 110,
+      "videoElements": [
+        "bench-cat",
+        "bus-stop-sign",
+        "restaurant-food-rack",
+        "lantern-lower-right",
+        "airplane"
+      ],
+      "beanIncreases": {
+        "yellow-taxi": 1,
+        "double-decker": 1,
+        "stroller-family": 1,
+        "hotpot-table": 1,
+        "cargo-boat": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "restaurant-sign",
+        "label": "重庆火锅招牌",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "teal-car",
+        "label": "青蓝小汽车",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "bench-cat",
+        "label": "路边舔爪的小猫",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "gondola",
+        "label": "长江索道车厢",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "raffles",
+        "label": "来福士与水晶连廊",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "bridge",
+        "label": "东水门长江大桥",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "roof-cats",
+        "label": "瓦顶的两只猫",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "yellow-taxi",
+        "label": "重庆黄色出租车",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "ferry",
+        "label": "江上游轮",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "upper-branches",
+        "label": "上方的秋叶树冠",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bus-stop",
+        "label": "候车亭和三位等车人",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "double-decker",
+        "label": "T888双层巴士",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bus-stop-sign",
+        "label": "公交站牌",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "balcony-laundry",
+        "label": "阳台上的晾衣",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "pink-wall-vines",
+        "label": "石墙上的粉色花藤",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "flowers-shop",
+        "label": "石阶前的粉花盆栽",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "flowers-right",
+        "label": "右侧大盆花",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "metro-wayfinding",
+        "label": "重庆轨道交通指引牌",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "steps-neighbours",
+        "label": "高阶上的行人",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "stairs-black-pants",
+        "label": "橙色背包的青年",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "livestreamer",
+        "label": "直播女孩与补光灯",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "stairs-blue-backpack",
+        "label": "蓝背包的登阶人",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "stroller-family",
+        "label": "推婴儿车的一家",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "photographers",
+        "label": "拍照和拿冰淇淋的朋友",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "restaurant-side-sign",
+        "label": "烤鱼和串串侧招牌",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "restaurant-food-rack",
+        "label": "店门口的食材架",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "shop-lantern-left",
+        "label": "楼上左灯笼",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "lantern-upper-middle",
+        "label": "楼上中间灯笼",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "lantern-upper-right",
+        "label": "楼上右灯笼",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "shop-lantern-right",
+        "label": "楼下左灯笼",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "lantern-lower-middle",
+        "label": "楼下中间灯笼",
+        "unlockMethod": "beans",
+        "beanCost": 1
+      },
+      {
+        "id": "lantern-lower-right",
+        "label": "楼下右灯笼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "upper-table-left",
+        "label": "二楼左桌食客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "upper-table-middle",
+        "label": "二楼中桌食客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "upper-table-right",
+        "label": "二楼右桌食客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "hotpot-table",
+        "label": "一楼左桌火锅",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "ground-table-middle",
+        "label": "一楼中桌火锅",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "skewer-table",
+        "label": "一楼右桌与食客",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "dock",
+        "label": "码头和靠岸小船",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "cargo-boat",
+        "label": "江上的货船",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      },
+      {
+        "id": "airplane",
+        "label": "暮色里的飞机",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "distant-walk",
+        "label": "弯道远处的两位行人",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "evening-neighbours",
+        "label": "阶下并肩的街坊",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "left-couple",
+        "label": "左侧散步的情侣",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "office-walker",
+        "label": "提公文包的下班人",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "motor-scooter",
+        "label": "踏板摩托与骑手",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "headphone-cyclist",
+        "label": "戴耳机的骑车女孩",
+        "unlockMethod": "beans",
+        "beanCost": 2
+      },
+      {
+        "id": "school-friends",
+        "label": "背书包的两位学生",
+        "unlockMethod": "beans",
+        "beanCost": 3
+      }
+    ]
+  },
+  "order": [
+    "restaurant-sign",
+    "teal-car",
+    "bench-cat",
+    "gondola",
+    "raffles",
+    "bridge",
+    "roof-cats",
+    "yellow-taxi",
+    "ferry",
+    "upper-branches",
+    "bus-stop",
+    "double-decker",
+    "bus-stop-sign",
+    "balcony-laundry",
+    "pink-wall-vines",
+    "flowers-shop",
+    "flowers-right",
+    "metro-wayfinding",
+    "steps-neighbours",
+    "stairs-black-pants",
+    "livestreamer",
+    "stairs-blue-backpack",
+    "stroller-family",
+    "photographers",
+    "restaurant-side-sign",
+    "restaurant-food-rack",
+    "shop-lantern-left",
+    "lantern-upper-middle",
+    "lantern-upper-right",
+    "shop-lantern-right",
+    "lantern-lower-middle",
+    "lantern-lower-right",
+    "upper-table-left",
+    "upper-table-middle",
+    "upper-table-right",
+    "hotpot-table",
+    "ground-table-middle",
+    "skewer-table",
+    "dock",
+    "cargo-boat",
+    "airplane",
+    "distant-walk",
+    "evening-neighbours",
+    "left-couple",
+    "office-walker",
+    "motor-scooter",
+    "headphone-cyclist",
+    "school-friends"
+  ],
+  "orderKind": "game"
+}

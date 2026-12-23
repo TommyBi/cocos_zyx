@@ -1,0 +1,37 @@
+{
+  "cityId": "chongqing",
+  "kind": "创作提案",
+  "synopsis": "沿朝天门的坡道走下去，江上的船灯、台阶上的邻居和火锅店里等人的那张桌子，把山城的傍晚连在一起。",
+  "stories": [
+    {
+      "id": "last-crossing",
+      "title": "过江之前",
+      "elementIds": [
+        "gondola",
+        "bridge",
+        "ferry"
+      ],
+      "text": "吊厢从桥边慢慢经过。孩子一路数着江上的船灯，等数到自家这一岸，刚好听见楼上的人喊他回去吃饭。"
+    },
+    {
+      "id": "window-table",
+      "title": "栏杆边留个座",
+      "elementIds": [
+        "upper-table-left",
+        "restaurant-food-rack",
+        "hotpot-table"
+      ],
+      "text": "锅底开了，靠栏杆的一桌还空着一把椅子。老板往楼下看了一眼，把刚烫好的菜先捞进小碗。"
+    },
+    {
+      "id": "homeward-bend",
+      "title": "转过那道弯",
+      "elementIds": [
+        "yellow-taxi",
+        "bus-stop",
+        "bench-cat"
+      ],
+      "text": "车到弯口放慢了。等车的人顺着孩子的手指看过去，一只橘白猫正认真地洗脸，半点也不着急。"
+    }
+  ]
+}

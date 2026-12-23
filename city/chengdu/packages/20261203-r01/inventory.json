@@ -1,0 +1,1421 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "authoring/gardens/central-plaza-left-ground.png": {
+      "bytes": 19854,
+      "sha256": "a9c53bfac8235e5984385d2a0209e6424aad52a172bf9dda5e9d54bb872e2d19"
+    },
+    "authoring/gardens/central-plaza-left-mask.png": {
+      "bytes": 4743,
+      "sha256": "d6507ed907a523cbb2f6e9ee3a3182c53fe28daa791395e55f49377f8789e0b0"
+    },
+    "authoring/gardens/central-plaza-right-ground.png": {
+      "bytes": 55486,
+      "sha256": "16c8ac1a5bbd369402162192fca129163feef0231e62347265bb910668666243"
+    },
+    "authoring/gardens/central-plaza-right-mask.png": {
+      "bytes": 5777,
+      "sha256": "37aa926431388e19215669bd215407d7cfdcbf6e419605c377e1eda8fd2a9a1a"
+    },
+    "authoring/gardens/corner.png": {
+      "bytes": 90680,
+      "sha256": "07c22bb096861990b0ee6637223988a3f3e4f9d569a2e566ea67c64c38d3d66b"
+    },
+    "authoring/gardens/cottage.png": {
+      "bytes": 278662,
+      "sha256": "0c6a8aaa55992e4e2fc86d24e6dacffeb8ae7ab3fef68df57c80d1d07fa0f14a"
+    },
+    "authoring/gardens/flower-path-over-planter.png": {
+      "bytes": 67550,
+      "sha256": "9cf6b57ce92d79818ee7dcf87ee3c95368759ccecd9bbbc5a2875fb68111ebcd"
+    },
+    "authoring/gardens/ginkgo-ground.png": {
+      "bytes": 159859,
+      "sha256": "03a4f78f478017b66b24196e38ba086649380dff5ad100192075d997bc9f7c60"
+    },
+    "authoring/gardens/ginkgo-mask.png": {
+      "bytes": 6072,
+      "sha256": "6380d829f856c8a0259f92d4e85d40c4335a9cf16867904dc240efa169dbc976"
+    },
+    "authoring/gardens/items.json": {
+      "bytes": 26923,
+      "sha256": "6cdd7e6ca6486ce2071bdaf3f711b172741f276f92f5f64a0dbe2c10de31107f"
+    },
+    "authoring/gardens/jinli-middle-walkers-ground.png": {
+      "bytes": 25352,
+      "sha256": "732fb709448f20d16d27314d960b4c0bec464e2db67d76db632948411281ab04"
+    },
+    "authoring/gardens/jinli-middle-walkers-mask.png": {
+      "bytes": 2198,
+      "sha256": "15af42cbb034fee31dfffaf4cc021b6d21427a770f70de34202f7995dd19db92"
+    },
+    "authoring/gardens/jinli-west-walkers-ground.png": {
+      "bytes": 119558,
+      "sha256": "d41a93372cc54545926c16f3b77e9d602145ddd67433396b94466e61dff0023b"
+    },
+    "authoring/gardens/jinli-west-walkers-mask.png": {
+      "bytes": 25730,
+      "sha256": "5f5b6f23143aec965937c387a8689d6fb35bb03e882e0364eab8ff7ce0b586a8"
+    },
+    "authoring/gardens/pink-city-tree-ground.png": {
+      "bytes": 88164,
+      "sha256": "3e94ea4928b78fc64b70706d46da89b7edc14b94a79e95190e789980a29d562d"
+    },
+    "authoring/gardens/pink-city-tree-mask.png": {
+      "bytes": 16894,
+      "sha256": "0c2296ab718ad9cec501120d9b0bdb059fa6ad691b42dc7f224bf8f216fcfd99"
+    },
+    "authoring/gardens/street.png": {
+      "bytes": 983100,
+      "sha256": "a43655809a996249807a86f5a0be40e7c0c2b9fe69a3caa46316305bacb765f2"
+    },
+    "authoring/gardens/west-plaza-walkers-ground.png": {
+      "bytes": 132672,
+      "sha256": "2e5cb7a0948344f49606443c511582820159581a4347115b943f72b4ac487db5"
+    },
+    "authoring/gardens/west-plaza-walkers-mask.png": {
+      "bytes": 27291,
+      "sha256": "01ca487a08e00f29e21b90fb3b8923d0da0712b2819de067159ce5b0d05acd2b"
+    },
+    "authoring/lower/attendant-recovery.png": {
+      "bytes": 5819,
+      "sha256": "d02fdcaa84019f8220c73a7f79d6e4038ca02fe793b068934a2dddab24dbd868"
+    },
+    "authoring/lower/attendant-reference.png": {
+      "bytes": 45261,
+      "sha256": "510b81340698a7ebed685315217fa14021196f67df0e44942a0fd19d93881901"
+    },
+    "authoring/lower/audience-removed.png": {
+      "bytes": 262453,
+      "sha256": "3246417e4459f9ec98b402cc08d8f0a44a19ec4e1851f36e743bd8aeff913f9c"
+    },
+    "authoring/lower/back-audience-aligned.png": {
+      "bytes": 259741,
+      "sha256": "8b0ad0a47f4aeac58bec778a7842cf668eb64fd19e3c11babc38f9577eaf7876"
+    },
+    "authoring/lower/back-audience.png": {
+      "bytes": 261120,
+      "sha256": "5417ad23fef4f85ba011298ed7fc17ed5f1a8041a4468699d734940da550ee51"
+    },
+    "authoring/lower/bamboo-ground.png": {
+      "bytes": 473717,
+      "sha256": "d7b3f16830c66ed96dc9a9da2ea6bb537be011e70308c4e06b2f5855a023057a"
+    },
+    "authoring/lower/bamboo-reference.png": {
+      "bytes": 467892,
+      "sha256": "e460b9e77e9a23976ab955b7317082c40932aa95198c0853872b2556db5a6937"
+    },
+    "authoring/lower/camera-table-reference.png": {
+      "bytes": 58218,
+      "sha256": "7900519d6c59327a2f032b81a2290748f7d7a0be52d2d35a8b7d6fc8f80e76d3"
+    },
+    "authoring/lower/camera-teatable-recovery.png": {
+      "bytes": 6738,
+      "sha256": "c042bc8a6740931c89e0aaca83223876a3015abd3ac962ffed5545707283b1b2"
+    },
+    "authoring/lower/clean.png": {
+      "bytes": 1762656,
+      "sha256": "c3d054049eb89657ede68e9a11a514af4c1571dc1694c204d1f8faff275f436e"
+    },
+    "authoring/lower/cottage-reference.png": {
+      "bytes": 346247,
+      "sha256": "c36a7a065af8c04a9f6272703c3b8b615f71bfa2fd7d3d29aeef0d24f0208304"
+    },
+    "authoring/lower/cottage-removed.png": {
+      "bytes": 352430,
+      "sha256": "bc765abfbc7c1975b2d8ebaf519200b1be47c44f93822d78bd7e8d6394be2fe5"
+    },
+    "authoring/lower/cottage-walkers-ink.png": {
+      "bytes": 1748,
+      "sha256": "39beeb9506d24031578a65bae766de012685a8cc4c3eb7e82207f1633fa08fb3"
+    },
+    "authoring/lower/cottage-walkers-matte.png": {
+      "bytes": 3460,
+      "sha256": "3522eb356cd4db9e0a333283cc8618862f8ac328b3578d5e720cc3c5a85dfd19"
+    },
+    "authoring/lower/cottage-walkers-registered-base.png": {
+      "bytes": 1787956,
+      "sha256": "c8befe060a61834157821c2c0d8e2151fe7821ccab63599d45c30f2802fac667"
+    },
+    "authoring/lower/dufu-bamboo-ink.png": {
+      "bytes": 47675,
+      "sha256": "061d210d5c58b9cc049bc167d6610016df98463f29808ce052678466a369eec8"
+    },
+    "authoring/lower/dufu-bamboo-matte.png": {
+      "bytes": 10013,
+      "sha256": "6c1b368cc907a61283d77601c63dcc9300c01a8f06a1045334faf0aa8b87750a"
+    },
+    "authoring/lower/dufu-bamboo-registered-base.png": {
+      "bytes": 468922,
+      "sha256": "b29dd56452273baa95834abd2d898d281c3450a7c9dddfc2d074c97558adc035"
+    },
+    "authoring/lower/dufu-cottage-ink.png": {
+      "bytes": 24573,
+      "sha256": "d72063652d1cd69bc7c2e4f7053414f37ca8059ba151e87ec5720a732aa12489"
+    },
+    "authoring/lower/dufu-cottage-matte.png": {
+      "bytes": 8247,
+      "sha256": "b3c6cb6581bd4a6aefdd7faf0fa764ff98fb99c373124d789d63f6b8efe3fdfb"
+    },
+    "authoring/lower/dufu-cottage-registered-base.png": {
+      "bytes": 353117,
+      "sha256": "60c3cdff7f3dda5c8b725a2c26c589a565796bf68ab8324bebd198db342a6b55"
+    },
+    "authoring/lower/foreground-reference.png": {
+      "bytes": 535799,
+      "sha256": "7176e62738c5a8975ee2e443556af8af0608b733051da2eb7491e1c5f706f0a9"
+    },
+    "authoring/lower/foreground-tea-ink.png": {
+      "bytes": 13349,
+      "sha256": "325293a26fc5470bc704929e7c65c612b18eaf4c8c35794d8dbbbd334ec8f2f8"
+    },
+    "authoring/lower/foreground-tea-matte.png": {
+      "bytes": 45419,
+      "sha256": "b8a3b25fd7fec22c9881ab22ca969af57fd317056936723f235ca2d499e9f633"
+    },
+    "authoring/lower/foreground-tea-registered-base.png": {
+      "bytes": 481511,
+      "sha256": "4118b7c03ad22f65189faef3d6c2b4e5c2f0f60be27ff24a18a4566fb1760920"
+    },
+    "authoring/lower/heming-teahouse-ink.png": {
+      "bytes": 2825,
+      "sha256": "1cc4e001d74be2ea49dd0040218024e106f4941766152f9a1f08b8a888004544"
+    },
+    "authoring/lower/heming-teahouse-matte.png": {
+      "bytes": 2421,
+      "sha256": "4daa346af4f554b6da43442ce4ca2a5ae1141c33310c856718f1650a9da7db41"
+    },
+    "authoring/lower/items.json": {
+      "bytes": 110391,
+      "sha256": "ef572359159f37ff51d9fd425239f5b9956248949355948da0de1084bbe60933"
+    },
+    "authoring/lower/lower-reference.png": {
+      "bytes": 1869711,
+      "sha256": "6e966a21c01bc531a8cc3fc7dfdb119d998dc5e072c138a9c6cfcb91fbbe8835"
+    },
+    "authoring/lower/mahjong-removed.png": {
+      "bytes": 276428,
+      "sha256": "eb362d114b4428b84c53088d5f71e7afa3ab1c5ed17d9d5642bbf500ea669b49"
+    },
+    "authoring/lower/mahjong-table-ink.png": {
+      "bytes": 8795,
+      "sha256": "137b465d36ab5c4a31c1f74425d51f07deeca9c3b5508813522d359a94dff6fb"
+    },
+    "authoring/lower/mahjong-table-matte.png": {
+      "bytes": 16230,
+      "sha256": "3d20c976a6abe036abe750d71e082d694d96c9dbb0d92ad99597f7ea3d6597a6"
+    },
+    "authoring/lower/mahjong-table-registered-base.png": {
+      "bytes": 267523,
+      "sha256": "10261be86940df2f1674573a61bf476ca44b815495e21cf1b6269227f355cdde"
+    },
+    "authoring/lower/opera-lanterns-ink.png": {
+      "bytes": 578,
+      "sha256": "d6b16f764076be1e85d0bb4b05d999a49fab78edbf3b1c4ebb1ece31781dd1ee"
+    },
+    "authoring/lower/opera-lanterns-matte.png": {
+      "bytes": 3541,
+      "sha256": "429440bba7f9d2126b542a08a125e82fb531f90c5d62d3325474a44899605913"
+    },
+    "authoring/lower/opera-lanterns-registered-base.png": {
+      "bytes": 349213,
+      "sha256": "140c7779de5c48e149f77c66bbbbfd5595a353bba1be1fe3cc5b1cf862d28917"
+    },
+    "authoring/lower/opera-performer-ink.png": {
+      "bytes": 1963,
+      "sha256": "278efeebe842a9eeb04e4fed8f7431028ca64178eb88943bcc64cbe19c305506"
+    },
+    "authoring/lower/opera-performer-matte.png": {
+      "bytes": 3416,
+      "sha256": "8d9d2c776ad4973a4c5c62b7725d455f06f6cd4b39900f5c2c93dc0a10abe86d"
+    },
+    "authoring/lower/opera-performer-registered-base.png": {
+      "bytes": 350349,
+      "sha256": "ae3f6b081dda20b3bc73433cc0bfe842680e94208b1913f9c95d0bc71a4b4e09"
+    },
+    "authoring/lower/opera-stage-ink.png": {
+      "bytes": 8122,
+      "sha256": "39d583081953f77d0d60cde16a487902eb8232439c554b6072ce1a362b63b979"
+    },
+    "authoring/lower/opera-stage-matte.png": {
+      "bytes": 6419,
+      "sha256": "07e32286238ac9228d6f17a951512b1db9955bf4ddf0acc294018b1ffa409cf4"
+    },
+    "authoring/lower/opera-tea-back-ink.png": {
+      "bytes": 3424,
+      "sha256": "92c418531f6361bd85af60dfdb602e32ccd95a24f1e375181870ba147ceaeefc"
+    },
+    "authoring/lower/opera-tea-back-matte.png": {
+      "bytes": 9560,
+      "sha256": "f9745090958b21d9472398fbdab7602febc7501aa3c864a43fecf509e245a60c"
+    },
+    "authoring/lower/opera-tea-left-ink.png": {
+      "bytes": 2652,
+      "sha256": "1436b6af387b14b6d32315d087b9c64b74d6d25cd08b38621e8f82cea1012c3f"
+    },
+    "authoring/lower/opera-tea-left-matte.png": {
+      "bytes": 2304,
+      "sha256": "d49b2929e27d8707e46581a4d3f72df3c0d2dfc6d78b53806ca3d79ec32840e1"
+    },
+    "authoring/lower/opera-tea-left-registered-base.png": {
+      "bytes": 267881,
+      "sha256": "106450ab72b30d8eecb29988f39dd6b85ba32b0b18347a0326b7867f8c47a973"
+    },
+    "authoring/lower/opera-tea-right-ink.png": {
+      "bytes": 1886,
+      "sha256": "7a191ec1822efc5f473361fac70c98e5172be49b02efbad6fb3749987574ea7b"
+    },
+    "authoring/lower/opera-tea-right-matte.png": {
+      "bytes": 2150,
+      "sha256": "a7f404017601dbdb5dacd61145b4ecb1469d3697560102f380378dcddd1a8bef"
+    },
+    "authoring/lower/opera-tea-right-registered-base.png": {
+      "bytes": 265276,
+      "sha256": "29edb66b00f876879396bb0a0f6a62e8ebf9de78f88cd6c4f2fb0d5bc5c72179"
+    },
+    "authoring/lower/park-wayfinding-ink.png": {
+      "bytes": 579,
+      "sha256": "a2ac0c4f41c9ba2becf2ac83189ab9494e9df6f7ab83dd7142634e13e69872ef"
+    },
+    "authoring/lower/park-wayfinding-matte.png": {
+      "bytes": 3371,
+      "sha256": "0d218b8f8ac577a2ae8ecf26f81def1296990847ea29b9b81d750676e9aa9e3a"
+    },
+    "authoring/lower/park-wayfinding-registered-base.png": {
+      "bytes": 1803101,
+      "sha256": "038933e46b9f9367e357d632345ff8bf6098bc9bd354e57401e755fd959e5508"
+    },
+    "authoring/lower/paving-behind-theatre.png": {
+      "bytes": 65255,
+      "sha256": "84d1e528a54eabb56c5fa16ee3455322ecbf8a61122745dac685820ae454c22f"
+    },
+    "authoring/lower/rail-removed.png": {
+      "bytes": 354962,
+      "sha256": "8ceee91ec0bb933db41041fe02b8b48abb7ff0694ff7d569fe0635102f622f79"
+    },
+    "authoring/lower/seats-reference.png": {
+      "bytes": 278878,
+      "sha256": "79d8d989f36b73ee85c51bf8794e12637872bea329e204d8ee61ba1c674743fc"
+    },
+    "authoring/lower/shrine-near-couple-ink.png": {
+      "bytes": 998,
+      "sha256": "21c7b54e9f234aa0d1c40b82d84e6c5f7df8162e10f783f5b7a69f232936ae75"
+    },
+    "authoring/lower/shrine-near-couple-matte.png": {
+      "bytes": 1050,
+      "sha256": "40afab525031c6f18d4af13245d719eab677f332ef98d9ebbd549fa943baaf8b"
+    },
+    "authoring/lower/shrine-near-couple-registered-base.png": {
+      "bytes": 1816065,
+      "sha256": "915ffa28bf97711cc28ca12125aa3e13ab52a6ccf4f5f566b7ac8e02f9ad4a7a"
+    },
+    "authoring/lower/stage-clean.png": {
+      "bytes": 354012,
+      "sha256": "18354191fbbfa746827be511fbc7e849d11d8398605bb6e1060ed1901a717370"
+    },
+    "authoring/lower/stage-neutral.png": {
+      "bytes": 344355,
+      "sha256": "338586e8be207d9088f36383ac32659e68c0e94840f24d22c5d79d86400a8951"
+    },
+    "authoring/lower/stage-open.png": {
+      "bytes": 337933,
+      "sha256": "5ee616dd72c361549667a800c3478a360b8663fb1c8490b0f8b77c6400e05cf3"
+    },
+    "authoring/lower/stage-reference.png": {
+      "bytes": 362718,
+      "sha256": "45ab4c53ca29bd6e345dff871b4a28bb072433f4619f81207e5d31056b546b95"
+    },
+    "authoring/lower/stage-side-empty-railing-recovery.png": {
+      "bytes": 6158,
+      "sha256": "109661b3a6fda2f4577af5aa6a36c8b14cb832b4badb7c8136bc80e2bf1ed316"
+    },
+    "authoring/lower/tea-removed.png": {
+      "bytes": 485153,
+      "sha256": "505b8f30022c75559a13774f65a6c382554c1184b3839a987acd90a9028b22bf"
+    },
+    "authoring/lower/underpainting.md": {
+      "bytes": 18509,
+      "sha256": "ec694e524909f74b6ed47ca54fc2150b8e0fe5fff022f16b33aba32a81da7763"
+    },
+    "authoring/sky/README.md": {
+      "bytes": 1103,
+      "sha256": "b90e7775dd4e7458e48c678f95057d2781f54f4d9f11d81163880a393b16c7b2"
+    },
+    "authoring/sky/anshun-bridge-mask.png": {
+      "bytes": 9287,
+      "sha256": "9171bdec34ea62937f4be1688d41022750a59c0e1ee8a30549150f2cc45bce64"
+    },
+    "authoring/sky/anshun-bridge-plate.png": {
+      "bytes": 165108,
+      "sha256": "70fd3e52c357eaea18253f42e59029b098cf6b5b256d165d0867310880daa685"
+    },
+    "authoring/sky/chunxi-sign-mask.png": {
+      "bytes": 1266,
+      "sha256": "acadcb7ce972354f631e497c8cbe49831516fa1284e3199a985b7a3f26ebed90"
+    },
+    "authoring/sky/chunxi-sign-plate.png": {
+      "bytes": 21494,
+      "sha256": "13f27826212c981a450c810e01eab549e6bf23265edb0b8bc544737056076ae7"
+    },
+    "authoring/sky/east-plaza-far-mask.png": {
+      "bytes": 5489,
+      "sha256": "4e6784fc10c84bb5e268c5fcc83cc7bb8909e31ced767a72a29290321dad6d53"
+    },
+    "authoring/sky/east-plaza-far-plate.png": {
+      "bytes": 61731,
+      "sha256": "de68c925d7e602207ba357e55f4233a9f2fb3534733ea74424599ac0202042c9"
+    },
+    "authoring/sky/ifs-panda-mask.png": {
+      "bytes": 3998,
+      "sha256": "ea8c003a0543345122c165a1ad0bd8f83068c1aeb9428d11dbe4be113fdf3b5e"
+    },
+    "authoring/sky/ifs-panda-plate.png": {
+      "bytes": 29962,
+      "sha256": "90940fb6fd12746e2ea6f8a2e7e56eee069837e022379be7538c0419c85f8546"
+    },
+    "authoring/sky/items.json": {
+      "bytes": 11259,
+      "sha256": "6853653eeaa3257f79c2ffe5fe71d8459a253cad439b65b02425530a7fbe5992"
+    },
+    "authoring/sky/left-tree-mask.png": {
+      "bytes": 9805,
+      "sha256": "fa178bbdea958659fa560a89418626fddbd3b255d4e7ca203a1b4bdf95e0b3e1"
+    },
+    "authoring/sky/left-tree-plate.png": {
+      "bytes": 227782,
+      "sha256": "eb7c3164dbc5b11a7e96a98a45025825cf74f0f3b861c8a80e2347688922a50b"
+    },
+    "authoring/upper/README.md": {
+      "bytes": 1511,
+      "sha256": "0dea0544cdc9c1ca3f05e23d5169284b590e3ae0117f9ffaabdd9a8d71a77abb"
+    },
+    "authoring/upper/common-street-ground.png": {
+      "bytes": 1359009,
+      "sha256": "0f550d07aa42feb9fbc9f4332812a65261d311951b84de9241fc542bae8d8f1b"
+    },
+    "authoring/upper/continuous-shrine-wall.png": {
+      "bytes": 305881,
+      "sha256": "4cd60a4fa0890ad40a05baab6debd95a2654b3eaee2b49df9a54020128692fd7"
+    },
+    "authoring/upper/empty-curb-join-mask.png": {
+      "bytes": 5513,
+      "sha256": "d4cb230bf3ae0c4f55f52349e49141e5722a441b52d12eee1d60d47b6f22f784"
+    },
+    "authoring/upper/empty-curb-join.png": {
+      "bytes": 64120,
+      "sha256": "90bff5484a76551ee9fc78284b03393d6a757d576843082557a2ed1df7070238"
+    },
+    "authoring/upper/gate-stone-bases-behind-flowers.png": {
+      "bytes": 49272,
+      "sha256": "6eebd61d29ef041c2d8e94725138f5313721ba82112fa531de8c115d1c2f46b7"
+    },
+    "authoring/upper/gateway-lanterns-ink.png": {
+      "bytes": 1624,
+      "sha256": "467a48cc7c99160c60c3a80c65a84c9272988eb730986c3bc7193ed5606439de"
+    },
+    "authoring/upper/gateway-lanterns-matte.png": {
+      "bytes": 2127,
+      "sha256": "6fe99f8c0c264f8c42394cdac5c27965da07d0afee0bea38851f092b5eb76692"
+    },
+    "authoring/upper/gateway-lanterns-without-lights.png": {
+      "bytes": 1507928,
+      "sha256": "2294a1e73ed4d58e996d8aa43170eb23bf65ddec1084884409c55a79177b35fe"
+    },
+    "authoring/upper/gray-lions-behind-flowers.png": {
+      "bytes": 49693,
+      "sha256": "bcea1a7fbc7fc94d6ed4563781bef9ced39c68d631529b803533dc574ca52f60"
+    },
+    "authoring/upper/items.json": {
+      "bytes": 50080,
+      "sha256": "e9411ae7f269085a07c0bdf747e78cece8638fc50bb1af1f8da6348634a4d980"
+    },
+    "authoring/upper/jinli-distant-walkers-ink.png": {
+      "bytes": 546,
+      "sha256": "598bc93a328c0c3d151fba535e9b99a9ccfbb9e1939ea53d37dae4ad52904443"
+    },
+    "authoring/upper/jinli-distant-walkers-matte.png": {
+      "bytes": 1011,
+      "sha256": "65134c9426bd43d0b498631684562fe8716c7cb17fbe16c06e5cf7c8ca99fafb"
+    },
+    "authoring/upper/jinli-houses-left-ink.png": {
+      "bytes": 1082,
+      "sha256": "b87b910d40aff934b17ae419f989b08788ce6054a41a81aa68b71bd59dad7b9f"
+    },
+    "authoring/upper/jinli-houses-left-matte.png": {
+      "bytes": 10568,
+      "sha256": "01e9a7110d01c311585da1b79c1fff7814fa719440660fece7b064c555cc29a4"
+    },
+    "authoring/upper/jinli-houses-right-ink.png": {
+      "bytes": 2047,
+      "sha256": "271974175969ae5e5acfd9e5de39d1dc84f1e6e6ee230c26c8a7f2657f934b71"
+    },
+    "authoring/upper/jinli-houses-right-matte.png": {
+      "bytes": 10289,
+      "sha256": "7d73a0e938e6e933ce441f4770a0a37a0db4c4c10311b6609fc35db1225f55e8"
+    },
+    "authoring/upper/jinli-near-pair-ink.png": {
+      "bytes": 844,
+      "sha256": "0bcc07e77d92e43bbd4d44918720ab8b584d192ad3cf997147124f9802175cec"
+    },
+    "authoring/upper/jinli-near-pair-matte.png": {
+      "bytes": 1712,
+      "sha256": "33ccc10b9f65ba61d7742e3c491ebfed42c990765e9a4f111730d710209167ad"
+    },
+    "authoring/upper/jinli-plaque-ink.png": {
+      "bytes": 1195,
+      "sha256": "1bc5cbdf5269071c86e35414836882cf11ba2a57452d999a9c938bc6dd65fc6e"
+    },
+    "authoring/upper/jinli-plaque-matte.png": {
+      "bytes": 2515,
+      "sha256": "4f1878d9cb6b736009fe0c416332f09e74749e973a86d8760d5d8317365f1b2e"
+    },
+    "authoring/upper/park-behind-street.png": {
+      "bytes": 1549587,
+      "sha256": "0df47c4b91a1fc97bdcd60dd54cf03806a22c4552e1c7ba0a673171c686f5574"
+    },
+    "authoring/upper/people-free-paving.png": {
+      "bytes": 1508043,
+      "sha256": "6bdc23006dcc8b27fee49306403a819168bdc6001df5320de938794952053af7"
+    },
+    "authoring/upper/shop-browsers-ink.png": {
+      "bytes": 563,
+      "sha256": "e8f9db4fc04916c4395a1958befb6db2ca5a33888a23476a30e00729b4917cc4"
+    },
+    "authoring/upper/shop-browsers-matte.png": {
+      "bytes": 1084,
+      "sha256": "2456e9488e04bd6d4b2f87570251b626fedd8904bcceaf20ed57c5cc9cb31170"
+    },
+    "authoring/upper/shop-lanterns-ink.png": {
+      "bytes": 1455,
+      "sha256": "63e23ddddbfac2f629849282b4cb777e0e5e754ec9faec3b501dc3cb6cbc344c"
+    },
+    "authoring/upper/shop-lanterns-matte.png": {
+      "bytes": 2057,
+      "sha256": "e7634bf11c17eb2f4dbd97938167c064bfc297634f711c382942cfee3cd55ef1"
+    },
+    "authoring/upper/shop-lanterns-without-lights.png": {
+      "bytes": 1507987,
+      "sha256": "4f06da7c34aa96a44fb3cedcab3b71d3b07b607a4e2c8a84fdeecec1a372db3f"
+    },
+    "authoring/upper/shrine-backpacker-ink.png": {
+      "bytes": 503,
+      "sha256": "20ed6c90b996063ca0491aaa28ee650c240ff6eca10dee74f5618f45087c7e0b"
+    },
+    "authoring/upper/shrine-backpacker-matte.png": {
+      "bytes": 1214,
+      "sha256": "e12dcbb2830cf5913937c898e694356c951cb66e2b38c2ac772520080b582c1b"
+    },
+    "authoring/upper/shrine-gate-visitors-ink.png": {
+      "bytes": 461,
+      "sha256": "b3d3053748e080a642cf93ebd1088e34d15e86df4b8e77eb4c8c6899a804bbb3"
+    },
+    "authoring/upper/shrine-gate-visitors-matte.png": {
+      "bytes": 1099,
+      "sha256": "b5bfb97f2d27083de0514f4c2c2787188ddc604edaf259bb0bd681c07fad75e8"
+    },
+    "authoring/upper/shrine-lions-ink.png": {
+      "bytes": 1448,
+      "sha256": "86de37c9ad42d253a46ec677911e7353317b5d3774c4cc87152d713d840a9111"
+    },
+    "authoring/upper/shrine-lions-matte.png": {
+      "bytes": 1566,
+      "sha256": "c78cb76a074ef840c6e4b4b0327976c07d93ee9f665c9094670deab15761a7ec"
+    },
+    "authoring/upper/shrine-wall-visitors-ink.png": {
+      "bytes": 372,
+      "sha256": "3b3043376fdba9a2d7c642690a4a8f74105d3702c6dad1537878b8ae1ff4e608"
+    },
+    "authoring/upper/shrine-wall-visitors-matte.png": {
+      "bytes": 802,
+      "sha256": "f543ebae57d83db91d8457a073ecf49464178350ac6c3494af46e195e8b212e7"
+    },
+    "authoring/upper/stalls-behind-stage.png": {
+      "bytes": 167468,
+      "sha256": "35a6ab34d4fcf43ad205734821a04c46d067bdcd008a5eeedcea5413d94d1f41"
+    },
+    "authoring/upper/steamer-stall-ink.png": {
+      "bytes": 1176,
+      "sha256": "a2621b2a4db6001ea58a04278bbde88d5b4ab0e2d71b83670499779e499e2e44"
+    },
+    "authoring/upper/steamer-stall-matte.png": {
+      "bytes": 2424,
+      "sha256": "153661b4ccea8896ce3b300a85c5275eb51507f668499415ac2a5c68fb7ca0e7"
+    },
+    "authoring/upper/steamer-stall-under-stage.png": {
+      "bytes": 21378,
+      "sha256": "434297dbf45f86f784b35248a4087207c0553b36de27cae26d79ce595ba7bb32"
+    },
+    "authoring/upper/storefront-behind-stalls.png": {
+      "bytes": 157056,
+      "sha256": "527b55001c35e34dc5c5f2277592a28b475575a72aac530b3d3e59a617900439"
+    },
+    "authoring/upper/street-behind-gateway.png": {
+      "bytes": 180554,
+      "sha256": "7cda94901d090da651c32a48318d2dc7008b60f14b247bb274a40c12a729133b"
+    },
+    "authoring/upper/street-link-walkers-ink.png": {
+      "bytes": 598,
+      "sha256": "1a3e4663f2d43635d16c1844c5df9c066cee97f5a70b5d23e0466abab60e2302"
+    },
+    "authoring/upper/street-link-walkers-matte.png": {
+      "bytes": 1339,
+      "sha256": "9b6fb2e4ebc8e78280eaac0bb8a96c3c19a6e199532531a47ba96018397d57ab"
+    },
+    "authoring/upper/street-without-decor.png": {
+      "bytes": 1507876,
+      "sha256": "c066c99639fa28519e04715a3e69ea2e955bd72f3886e1e3c051850afb17adb0"
+    },
+    "authoring/upper/sugar-art-stall-ink.png": {
+      "bytes": 1762,
+      "sha256": "e6873f2c1e3ed35cac11338a2839dba6aa8dbc25b38b4bd222bfd2e14a50366c"
+    },
+    "authoring/upper/sugar-art-stall-matte.png": {
+      "bytes": 2686,
+      "sha256": "d099583a900ed7a2a498ef18723ec3b55d531a72ed9e179305395d602a56da99"
+    },
+    "authoring/upper/sugar-art-stall-under-stage.png": {
+      "bytes": 19390,
+      "sha256": "a64848ebd12b567f2ea805fb9ca5e4a61d7118d84238621248805f5e10f21a39"
+    },
+    "authoring/upper/wall-behind-entrance.png": {
+      "bytes": 294900,
+      "sha256": "25412d337df30db7e2b5f857dbb89bb0995de2a138ce7911ab24f129a18c1a35"
+    },
+    "authoring/upper/wall-behind-flowers.png": {
+      "bytes": 295745,
+      "sha256": "7933ff6d5f30f065842246662f9b9d2bcbdb91c996bed407aab797aa457a63af"
+    },
+    "authoring/upper/wuhou-plaque-ink.png": {
+      "bytes": 2281,
+      "sha256": "663f00bb2ca40996f9bc0a131dc983bb18bd38c890df258e250a771b9c82d203"
+    },
+    "authoring/upper/wuhou-plaque-matte.png": {
+      "bytes": 5819,
+      "sha256": "831572a2232d3b7ffc94160487516f68b81c47588702547227392182ecfb4da7"
+    },
+    "authoring/upper/wuhou-red-wall-ink.png": {
+      "bytes": 1245,
+      "sha256": "6fbc25257cd6aed001a3eeb48413e457920627a1094f7a4e57cbd2d39e801762"
+    },
+    "authoring/upper/wuhou-red-wall-matte.png": {
+      "bytes": 21834,
+      "sha256": "879971ff3991d1719c067b5b3e4a13e9c025515ef2df283e38fe7da45411cd16"
+    },
+    "config/city.json": {
+      "bytes": 672,
+      "sha256": "714e24a2e4c6d182caa176f5e9b45a75bc165830720c89636ce28028422acf5e"
+    },
+    "config/elements.json": {
+      "bytes": 27214,
+      "sha256": "b7f519b7f2c86498c37da17e80013219631919d820418d43ffbeaf0c13fe752c"
+    },
+    "config/game.json": {
+      "bytes": 9568,
+      "sha256": "2178d3d722ac5f3d32d25a7a05af0e25d0428c4e13264350af553966858b91cb"
+    },
+    "config/stories.json": {
+      "bytes": 1161,
+      "sha256": "7bc3f169c20af6223ca9391645505c39719c3234774e8641bcf391640c78725b"
+    },
+    "design/composition.png": {
+      "bytes": 189531,
+      "sha256": "94ad05be959dd12dbdc651b3c91d85570aad298d16b98fc582c414e28e1c740c"
+    },
+    "design/composition.svg": {
+      "bytes": 18870,
+      "sha256": "2f7a1b5f834d4a2747517d04bb103cbf0027792f9f524b37c84ac31ca54ea964"
+    },
+    "design/element-studies.png": {
+      "bytes": 1885177,
+      "sha256": "9fe914972301c29712d1c6de3254d7a6459d1b2cc46c2f9c37f5b92e60b455b8"
+    },
+    "design/first-approved-scene.png": {
+      "bytes": 3010122,
+      "sha256": "e73ea4071cf4a7c457b5fc4c942d68bd2ecc3183944ddeb65bc7f136e2630459"
+    },
+    "design/gateway-plaque-scene.png": {
+      "bytes": 3314,
+      "sha256": "5d3b8aced454b16e51a7651d8d4e242015220b6929cbe1d3c5b55f87cdf84448"
+    },
+    "design/ground-master.png": {
+      "bytes": 2747559,
+      "sha256": "6602d15944ccd447fe68632304918a3c3ec01f8b75eff778e97dfb3431db446a"
+    },
+    "design/jinli-gateway-signed.png": {
+      "bytes": 747512,
+      "sha256": "b54be71f933ba61114d20fec1ba7e3c4e3b315d65954f3049ed7f7cafc6748f6"
+    },
+    "design/jinli-plaque-face.png": {
+      "bytes": 117163,
+      "sha256": "6730ccbe806785698b1b4229d7237ea788dc3f7f6d60ba6d5eb1ab5adde6ce92"
+    },
+    "design/plaque-detail.png": {
+      "bytes": 621042,
+      "sha256": "b1b202d9b84a206dbff56455ed76459bdc34e2f9fd9023812b1a163cdd6cf5ec"
+    },
+    "design/shop-plaque-scene.png": {
+      "bytes": 5963,
+      "sha256": "b3da57af522314cc2dcc1dcf7d6fb948da4d648b5ad6e50caf81e0fd01a57993"
+    },
+    "design/stage-side-railing.png": {
+      "bytes": 10966,
+      "sha256": "5f438ea82b83261c15fc89aee67cc2c6e62078b18136329c2bd052fd2fd2d4e1"
+    },
+    "layers/anshun-bridge.png": {
+      "bytes": 136703,
+      "sha256": "5d42f6c16948ba4fee2d4e16d63d57bccda702166c00eaff0e8a7c2c4f49e84c"
+    },
+    "layers/base-1.png": {
+      "bytes": 1401189,
+      "sha256": "ff4fe00f517f9595c8f6e7e924319e02cc307b79e43f5075bdd21c9ce79884f9"
+    },
+    "layers/base-2.png": {
+      "bytes": 1415307,
+      "sha256": "186aaa8d039e04aff5559de5c4f5fd9b9a254a4c6671fdaa175b59d11e48ffe0"
+    },
+    "layers/central-plaza-left.png": {
+      "bytes": 24853,
+      "sha256": "8af1b5a217b3e5176eaf58895d79e269d49c69d23c895afaa22dbf18fc966531"
+    },
+    "layers/central-plaza-right.png": {
+      "bytes": 65569,
+      "sha256": "5c57c80dd28c31af592a30188b09a7a5fe64a381ab2ad92a8abf0849a6ec7f5a"
+    },
+    "layers/chunxi-sign.png": {
+      "bytes": 8913,
+      "sha256": "c5469f70f21f57ddcfdc7eb8fb5fed85fb6bdbb18d3480101dbc183ebf737d63"
+    },
+    "layers/cottage-walkers.png": {
+      "bytes": 29250,
+      "sha256": "4ad25c11bb7412fc06ee3412e2987a6aed78de49c054c5e484dcae9af24ec9f2"
+    },
+    "layers/dufu-bamboo.png": {
+      "bytes": 448702,
+      "sha256": "21c3bb9aa43f3cf383d8e63396852ad40c199daefa83ed84285b31c20996b662"
+    },
+    "layers/dufu-cottage.png": {
+      "bytes": 256824,
+      "sha256": "122fd2339762e2bfcd41601dc320a365906c12e4d5a5f7d22b258f65f6efb33c"
+    },
+    "layers/east-plaza-far.png": {
+      "bytes": 119544,
+      "sha256": "b74ac5c7bfacd1975f6dcb58687e8aa801812d9327d8b1b03409e6d501951577"
+    },
+    "layers/east-plaza-walkers.png": {
+      "bytes": 39678,
+      "sha256": "2090b8527f94e54690bd17fc8a0058baa8e83e1045f5141124dfb2f43b11f08a"
+    },
+    "layers/foreground-tea.png": {
+      "bytes": 540529,
+      "sha256": "ad0eef333c54cda8e6f13115c74171cb07350c0817485f61fefe9c70f3e732ef"
+    },
+    "layers/gateway-lanterns.png": {
+      "bytes": 15988,
+      "sha256": "e94dfd169770f9b8f36b00754e5fd16ecf9924011d4a799b875be6780f1558c4"
+    },
+    "layers/heming-teahouse.png": {
+      "bytes": 32767,
+      "sha256": "b37cf1d36f5b29a0a12068f2161e4ac557dd40ec8815df9cc14ce96ab37fadaa"
+    },
+    "layers/ifs-panda.png": {
+      "bytes": 44331,
+      "sha256": "f71ef2d7a5bf87b37f025d9e50a41476a22a788ddf059dc9c1aae412007b94ac"
+    },
+    "layers/jinli-distant-walkers.png": {
+      "bytes": 8677,
+      "sha256": "d5eaf1c527967f9db670b66c286d7c3bc74f8df01edcc8d3a47fee6b1d86dd29"
+    },
+    "layers/jinli-houses-left.png": {
+      "bytes": 183695,
+      "sha256": "42f4d81c15cdc48a151656854cea81d98b252443790683f486b19bcb95ef19f0"
+    },
+    "layers/jinli-houses-right.png": {
+      "bytes": 368032,
+      "sha256": "1b88e2ca798381002f7e0048fdd1460486dc059b22866030c866959e3b0b935c"
+    },
+    "layers/jinli-middle-walkers.png": {
+      "bytes": 16615,
+      "sha256": "f0960f3b8cad7c76652991bdce646c0082b6b65415f68ad353098cb1732d2a63"
+    },
+    "layers/jinli-near-pair.png": {
+      "bytes": 18883,
+      "sha256": "ead90e535180efa7c91299fe52ee645a12e2e32288caea419298b1b2e8073711"
+    },
+    "layers/jinli-plaque.png": {
+      "bytes": 51176,
+      "sha256": "7fd88973cb882aa6620fc7d7bdbe6ce95a4da5eb994797684643a8b7f6f11ba9"
+    },
+    "layers/jinli-west-walkers.png": {
+      "bytes": 157379,
+      "sha256": "e3c52489db92fb1ec2d0ed0ea0f6d5bdb7033609539df353a3d2fd722eada6d3"
+    },
+    "layers/left-tree.png": {
+      "bytes": 250348,
+      "sha256": "3f9762a1e6c293736f75a237f7b70bd8728b8bca4a51c5c35227c36fb720d9c7"
+    },
+    "layers/mahjong-table.png": {
+      "bytes": 161179,
+      "sha256": "4eea0f2ddb83bda5b6ecd1f15762c7b64470308e93ab55cd86bbc865538602e3"
+    },
+    "layers/manifest.json": {
+      "bytes": 13868,
+      "sha256": "4aa7722b776fa31c3964d0823aa576928da93ec2aa0af68c577ba1338755f562"
+    },
+    "layers/opera-lanterns.png": {
+      "bytes": 18002,
+      "sha256": "51e23a12d1d20ce43130e9807593b39387b2d67844b22ed79e7b64da5dafaf66"
+    },
+    "layers/opera-performer.png": {
+      "bytes": 39589,
+      "sha256": "e660b2ed7ff27047a8b729e0c02edc6439d870190ecf07ce527c4440f21d4d46"
+    },
+    "layers/opera-stage.png": {
+      "bytes": 231231,
+      "sha256": "9461609b33ebea42ca143de896e3a53d6634579f38b6adf02636f439177ea4f3"
+    },
+    "layers/opera-tea-back.png": {
+      "bytes": 106766,
+      "sha256": "0cfafcdf30466e98e9a22ee8a3bd3ee680bd870a8a18d26ab35a98ef01f0469b"
+    },
+    "layers/opera-tea-left.png": {
+      "bytes": 44522,
+      "sha256": "1e480a13327215cf5424883066ee49e35f207fb84b5384041d60d713a5fe0214"
+    },
+    "layers/opera-tea-right.png": {
+      "bytes": 19378,
+      "sha256": "93048339d9c769cc951d520177ca2a474c3fc21bcee3ea520a9baa68b7c0f558"
+    },
+    "layers/park-wayfinding.png": {
+      "bytes": 30812,
+      "sha256": "f99a99aceb59bb20bf47a9d7af82ff77a5a6d9b4384110b34d2a00e8cb562742"
+    },
+    "layers/pink-city-tree.png": {
+      "bytes": 113229,
+      "sha256": "813d1439f6418420995af00fb3fb5afdbdd592c3730872804b3bd8d69dd7d4c5"
+    },
+    "layers/shop-browsers.png": {
+      "bytes": 11738,
+      "sha256": "b2106b3e987550fa9dd3673b86d7619073e403ddd63e55f0a95cdc3534a6c0b9"
+    },
+    "layers/shop-lanterns.png": {
+      "bytes": 15212,
+      "sha256": "7bf76d7c7abe1bb0166a67bcac8f57e07ae34fcae18640408f841b7cc9e383cb"
+    },
+    "layers/shrine-backpacker.png": {
+      "bytes": 9804,
+      "sha256": "7ad7354ef409e8f643b592ca9278bdf713ef51314ae7a37b73b18e22fc7b22b1"
+    },
+    "layers/shrine-gate-visitors.png": {
+      "bytes": 9411,
+      "sha256": "dd12fdecafb4b928cb33a27f3c1e7092370fb84a01eaefbfd83a68700a5076b8"
+    },
+    "layers/shrine-lions.png": {
+      "bytes": 14485,
+      "sha256": "17ab541748ce8fd02cd2c2f7b56fdb569e8217a83c3fab9afbca766718988c9a"
+    },
+    "layers/shrine-near-couple.png": {
+      "bytes": 13460,
+      "sha256": "5ad269e31523d3618b5cbaed31be8e65fe4e33cebf4a7dad31ab9ad0926a0f92"
+    },
+    "layers/shrine-wall-visitors.png": {
+      "bytes": 5732,
+      "sha256": "466c5e60e9290f0e818029314f1ae41e6d27aa5bd31431f17c045d629c65288a"
+    },
+    "layers/steamer-stall.png": {
+      "bytes": 49977,
+      "sha256": "666ed801df505d4a4e3701bd8b21bda22956179c3034ade8f62ee3cffe768b3c"
+    },
+    "layers/street-link-walkers.png": {
+      "bytes": 12837,
+      "sha256": "695f5bb8f6652323966bed90ffcd7a2d59e610da2a98a80aa9a3496ace062431"
+    },
+    "layers/sugar-art-stall.png": {
+      "bytes": 34507,
+      "sha256": "435d2c90d860f7ab7236b40b6d4dc2d10f9a82ffbfda271c6df30a87d8c2f440"
+    },
+    "layers/west-plaza-walkers.png": {
+      "bytes": 99733,
+      "sha256": "82b31aadd286aae9d72ad77ecda582086cfcfb8d5db20909646bc0895e90a341"
+    },
+    "layers/wuhou-plaque.png": {
+      "bytes": 193544,
+      "sha256": "a01390513ba7c5c5020d0eba0176b9d134e043622508ee6255349264527e0631"
+    },
+    "layers/wuhou-red-wall.png": {
+      "bytes": 724828,
+      "sha256": "3d337ae49ef3fe6053d0151b7bbbdbcaa7f70473eb2543f0098586576fd626da"
+    },
+    "master/scene.png": {
+      "bytes": 3029124,
+      "sha256": "db3473fbf9de871d72e77d65324a88aafb04bb8c18068a26d8adc709ea6a108d"
+    },
+    "notes/design.md": {
+      "bytes": 3807,
+      "sha256": "ce5269feb10ea8dc8199cb5fe3d9a811e71fe65b794d50d9cbfad11aab78d276"
+    },
+    "notes/element-design.md": {
+      "bytes": 3911,
+      "sha256": "3ee02c03e456209b1f9157d8aeaf9f539ec0b5109b98f171722dc5a1537e53fd"
+    },
+    "notes/places.md": {
+      "bytes": 4882,
+      "sha256": "7e77c2460e27ee37dff78261d8f1742bac499acf4b3202be2893a8606c87c881"
+    },
+    "notes/plaque.md": {
+      "bytes": 2806,
+      "sha256": "c8a44a036c4abad1e2ca570299c2e26e3ab8d0c420e003834f5d336836a35758"
+    },
+    "notes/scene-prompt.md": {
+      "bytes": 13972,
+      "sha256": "4d35cf24371941a0ccc12dac4f6febeef3f91ddce6a7d70f506d55988897ad88"
+    },
+    "notes/studies/jinli-gateway.md": {
+      "bytes": 940,
+      "sha256": "0e7ddd2293b032c168038de9d2bc795829e63693d660fc2f59a0a89752d5e94d"
+    },
+    "notes/studies/mahjong-table.md": {
+      "bytes": 1257,
+      "sha256": "d6d5e7790d4304fa0b73ffe349b19b2cab43abc379ff6e9cd9d724051660fc3b"
+    },
+    "notes/studies/opera-performer.md": {
+      "bytes": 819,
+      "sha256": "853691b8ed67dd826ad3855d3d46d09698702ac7ff25051407a3a8c742b5ac33"
+    },
+    "notes/studies/opera-stage.md": {
+      "bytes": 2329,
+      "sha256": "8efd809412a4ca5528ca8d8c3a437873adf1ab2f8e040251b610851a5b2c69d7"
+    },
+    "notes/studies/sugar-painter.md": {
+      "bytes": 916,
+      "sha256": "e634540a078df7b4071ff6a0796d384fad54268850048ac254f72588f8a64407"
+    },
+    "notes/studies/tea-companions.md": {
+      "bytes": 4240,
+      "sha256": "9b52acc6691200f682e6cc60d45026b4e747cae8f9aefbc884b1a6f0cd27b61b"
+    },
+    "notes/underpainting.md": {
+      "bytes": 8319,
+      "sha256": "fae3a6fe6e1bc067d2ff3fa5c8409a883b2b93dc15a77ff7b806fd5c570aae44"
+    },
+    "originals/closed-counter.png": {
+      "bytes": 2394365,
+      "sha256": "1af85b2a00e4458cbbcc842f9b7fd9ee71006cdd2c9e2d94f6dceec6eace190f"
+    },
+    "originals/composition-study-a.png": {
+      "bytes": 3588307,
+      "sha256": "d2e8cba06f31563e9a7dc10ba5496249622dd9b97e8275088d5df21ec6a37846"
+    },
+    "originals/composition-study-b.png": {
+      "bytes": 3476986,
+      "sha256": "865bd64240e009d1c683982a9819b8626f680dec650ce6249cf1844b137cf9ad"
+    },
+    "originals/cottage-bamboo.png": {
+      "bytes": 2994972,
+      "sha256": "c716b84b51b51456a92940dc3fb5f8f719a3f9298894c4185c933fc8b79cd71a"
+    },
+    "originals/cottage-window.png": {
+      "bytes": 2547344,
+      "sha256": "f0afa90438b2d07ee256a55be803c8b9634e51bc70b5bcfa7baed26625466d9c"
+    },
+    "originals/empty-stage-side.png": {
+      "bytes": 2039815,
+      "sha256": "0409f2fbbc9c1c26c1ae16870f6baa48af0338e5ded4ae6c4911ef82f50114c0"
+    },
+    "originals/empty-stone-lane.png": {
+      "bytes": 3041980,
+      "sha256": "93d1a9953da7b7e3869954f7ff006cec687d6eda5f11077c7d8e443fc831167d"
+    },
+    "originals/garden-edge.png": {
+      "bytes": 2873927,
+      "sha256": "4d282e091a0cb1fe1eb109762299a50254d33957243c038746093851163b0339"
+    },
+    "originals/garden-path.png": {
+      "bytes": 3007215,
+      "sha256": "2e70733267a340fb076067f1e08399ffe2ff4c19537bd642cd759a0e4c58681c"
+    },
+    "originals/garden-paving.png": {
+      "bytes": 2380830,
+      "sha256": "117cea53bd82bb45318a758b0ad4e7b9d997edf736a3d97f21f53ece4c3f5c4f"
+    },
+    "originals/garden-stones.png": {
+      "bytes": 3106927,
+      "sha256": "e1c0f612914f64e2c3259310905713069b1263e195af089db0be1299c927ee93"
+    },
+    "originals/gateway-plaque-grain.png": {
+      "bytes": 1849070,
+      "sha256": "cb3f1a2ed28028448b972dcdfb4f214869be0fbaff19b91a64dd284daa16682e"
+    },
+    "originals/gateway-study.png": {
+      "bytes": 1107588,
+      "sha256": "d73bbe066e999b548b5693dd46e3bc8e59e1ae7ae6b24f3b1a921e8832836919"
+    },
+    "originals/index.json": {
+      "bytes": 16694,
+      "sha256": "b2c9d71d96fce34a470b7574761276f2b9a1ee0811eac901a79e6251faf61eab"
+    },
+    "originals/jinli-gateway.png": {
+      "bytes": 807156,
+      "sha256": "6f417d6d9f09b5afd40e7fd54c3f987bad7b9ff0757f809c747ce63e8094192e"
+    },
+    "originals/mahjong-study-a.png": {
+      "bytes": 2619033,
+      "sha256": "501f218e423c25119bf17b6ee4ae55a535cdeb98bf37ca27561f4884b8fa2393"
+    },
+    "originals/mahjong-table.png": {
+      "bytes": 2498934,
+      "sha256": "e1fe9d00bea12945f3e9618c083e3f18711c4d5ad4b4c81e27947b20543fdc12"
+    },
+    "originals/opera-performer.png": {
+      "bytes": 1962501,
+      "sha256": "9ee97fc5a34a4bfe0fb9c8f400999e8a7334b6c94f937dc2400f2e454062305e"
+    },
+    "originals/opera-stage-curtain.png": {
+      "bytes": 2679446,
+      "sha256": "63186f0627d567b6733661d6a34223dad6ba63deeb55f4d9617d2331d3689ee1"
+    },
+    "originals/opera-stage-empty.png": {
+      "bytes": 2562118,
+      "sha256": "8104b510e9d17ef01453025bf7541329391777b660bd19942ae0a0a76fc2e111"
+    },
+    "originals/opera-stage-front.png": {
+      "bytes": 2474900,
+      "sha256": "c2a55569e6fe608f38cd6bb649577077e48ee7ba7c60c273cc56669d1043f759"
+    },
+    "originals/opera-stage-open.png": {
+      "bytes": 2745961,
+      "sha256": "356bab01e5f581d03372dcc26658e17ea0fd9e415832bec67b892c34b3a1c21e"
+    },
+    "originals/opera-stage.png": {
+      "bytes": 2451331,
+      "sha256": "b4281097c044899f2ba3824d0ce394100a63cd3fd30f44b5421e8f53b76b9aa6"
+    },
+    "originals/park-sign.png": {
+      "bytes": 2447327,
+      "sha256": "78ea7b5ccd4c0fbe8e8121fa2e46fe56a864982070bcad6c07bca61da52b955f"
+    },
+    "originals/pedestrian-lane.png": {
+      "bytes": 2382741,
+      "sha256": "e881b0437c11e706f9499577730d269632e7578089429d6da7b43b25a21a9220"
+    },
+    "originals/photographer-at-fence.png": {
+      "bytes": 2409937,
+      "sha256": "1c735f150582c817aa8133783f2f90e26519a19826a78524275182e807710578"
+    },
+    "originals/skyline-a.png": {
+      "bytes": 2601465,
+      "sha256": "1fa4ea1bd38023df3f6fbf2835726cb2ca447c74a63f0ddaece4d14780dbc2c9"
+    },
+    "originals/skyline-b.png": {
+      "bytes": 2861403,
+      "sha256": "d09cfbc7624e36763177ff2a4116629b0b3baf6ea95b8f009e94ff43b5cafaba"
+    },
+    "originals/skyline-c.png": {
+      "bytes": 2926401,
+      "sha256": "e47357b519b4236416c5ad71270d3b8d80ec784cdb6edc2b3075f5c9ff3be5b2"
+    },
+    "originals/skyline-d.png": {
+      "bytes": 2598902,
+      "sha256": "027e404cc462c015329ced617a6e509194a5bc1793ed51aeb269bb606953ff58"
+    },
+    "originals/steamer-stall.png": {
+      "bytes": 2283568,
+      "sha256": "9fe501d34ce82ecbbe395a9c0cc8df2fdeb4e8a3e794be255476e074f476042c"
+    },
+    "originals/stone-paving.png": {
+      "bytes": 2616803,
+      "sha256": "5e12039e9f2f057f5bf6f14e6d4074a95d53351f8184f7a6c02e4f7084414f1f"
+    },
+    "originals/street-architecture.png": {
+      "bytes": 3103266,
+      "sha256": "870ed344d3f31c05e6140b37abc9190b40ea7744debb838b9d709822cbf9afc0"
+    },
+    "originals/street-crossing.png": {
+      "bytes": 2934411,
+      "sha256": "8ef1db4db29d17a5865c76f6f91bb01daf79fdb4d96c91712ac62e2d454c37e2"
+    },
+    "originals/street-ground.png": {
+      "bytes": 3202103,
+      "sha256": "89fd91d89a78f2838081538a587aa93a4fa455357c65cbc6090809847c419202"
+    },
+    "originals/sugar-painter.png": {
+      "bytes": 2316530,
+      "sha256": "389789ec6bcdce807b8a244860b10bf320062612688f1cf87f84c452661657c9"
+    },
+    "originals/tea-companions.png": {
+      "bytes": 2698924,
+      "sha256": "1174527a6f91c65a8d03f4bea3b1d9667031413cbe9291165b1f1d2109a5c54a"
+    },
+    "originals/tea-seat-back.png": {
+      "bytes": 2430275,
+      "sha256": "e47b4a8d1aa66f3216a4563e36183e70c9bf0bc8338a96b587c3b3e62d9767df"
+    },
+    "originals/teahouse-back-row.png": {
+      "bytes": 2775302,
+      "sha256": "b8e7fa704fd3c11ded0b0efb2f46434d51efa77715fe4f4687567a1f04c95803"
+    },
+    "originals/teahouse-flowerbed.png": {
+      "bytes": 2820521,
+      "sha256": "15da693ed4006aed2bc2134b559b762079a01cd599e6661ee77ed43edf458070"
+    },
+    "originals/teahouse-footing.png": {
+      "bytes": 2543888,
+      "sha256": "511cfbe6aed96d94ad061ed75886b7259cb7c75fc05be9f085ec1e0f9739f55e"
+    },
+    "originals/teahouse-rear-seats.png": {
+      "bytes": 2635847,
+      "sha256": "064af80ea1b65b83f029ec042746f6adb82956dca8b14287ad6a657e6897b165"
+    },
+    "originals/temple-lane.png": {
+      "bytes": 2851720,
+      "sha256": "2e10d772ed85efa3f755ca89ac450cd42b9f93fcc270fd6099f46fcf0cde3818"
+    },
+    "originals/temple-lions.png": {
+      "bytes": 2095972,
+      "sha256": "ccc3b051b3a04180597f04569f3ccbd22198fc8765d0fa4e99209b2f445f24b4"
+    },
+    "originals/uncropped-city-master.png": {
+      "bytes": 3387042,
+      "sha256": "6be41db8e4595e2953e7d70da664374ba21dc9fef7fdd81610dcf3eaa36b1224"
+    },
+    "originals/wooden-shops-study.png": {
+      "bytes": 1685658,
+      "sha256": "eee662010bcb60a424f109711e208673f71c65da7b0841f54e8bfa4ee6c0428c"
+    },
+    "originals/wuhou-street.png": {
+      "bytes": 2494427,
+      "sha256": "4f4fa903578a5a9c74818883f365881bdff76b77f749969502ca317ccf1fc9ab"
+    },
+    "originals/wuhou-tree-line.png": {
+      "bytes": 2849852,
+      "sha256": "99a6d3ffc84db57c40e9b6d5c00dd13c831004e7e920572f670aed22b4fb930b"
+    },
+    "originals/wuhou-wall.png": {
+      "bytes": 2710857,
+      "sha256": "56ea600599adce9d46d4e87dd5499218e5a00edcc7bd93150bd61d19879aa925"
+    },
+    "review/empty.png": {
+      "bytes": 2816078,
+      "sha256": "328cfbcade54686d9fbb735b4ed1698ad4b4c6832e05552df3460dcfca55a1bf"
+    },
+    "review/partial.png": {
+      "bytes": 2884995,
+      "sha256": "b043a8b298919ab57cf6c85c847f28f9f26669511682680995cd79a184c2812d"
+    },
+    "review/pixel-check.json": {
+      "bytes": 449,
+      "sha256": "9609c99f1efc3d0e79861d645d7f90aca2eea82fc5ed88ae9ea60b843793721d"
+    },
+    "runtime/anshun-bridge.e930cf84ae48cf56.png": {
+      "bytes": 141779,
+      "sha256": "e930cf84ae48cf56390c79bbaab324c057b67cd8203aafa6e6a9d02561cd1126"
+    },
+    "runtime/base-1.d13190281089b504.jpg": {
+      "bytes": 271184,
+      "sha256": "d13190281089b504dd287f6a55d19d53cdf17df0e89907cecb1cdcb37f9d29a8"
+    },
+    "runtime/base-2.d295282c796c7fbc.jpg": {
+      "bytes": 212182,
+      "sha256": "d295282c796c7fbca95ecc61dc8688c7ccd63c097e385e3c722890a487728852"
+    },
+    "runtime/central-plaza-left.8af1b5a217b3e517.png": {
+      "bytes": 24853,
+      "sha256": "8af1b5a217b3e5176eaf58895d79e269d49c69d23c895afaa22dbf18fc966531"
+    },
+    "runtime/central-plaza-right.5c57c80dd28c31af.png": {
+      "bytes": 65569,
+      "sha256": "5c57c80dd28c31af592a30188b09a7a5fe64a381ab2ad92a8abf0849a6ec7f5a"
+    },
+    "runtime/chunxi-sign.c5469f70f21f57dd.png": {
+      "bytes": 8913,
+      "sha256": "c5469f70f21f57ddcfdc7eb8fb5fed85fb6bdbb18d3480101dbc183ebf737d63"
+    },
+    "runtime/cottage-walkers.4ad25c11bb7412fc.png": {
+      "bytes": 29250,
+      "sha256": "4ad25c11bb7412fc06ee3412e2987a6aed78de49c054c5e484dcae9af24ec9f2"
+    },
+    "runtime/dufu-bamboo.21c3bb9aa43f3cf3.png": {
+      "bytes": 448702,
+      "sha256": "21c3bb9aa43f3cf383d8e63396852ad40c199daefa83ed84285b31c20996b662"
+    },
+    "runtime/dufu-cottage.122fd2339762e2bf.png": {
+      "bytes": 256824,
+      "sha256": "122fd2339762e2bfcd41601dc320a365906c12e4d5a5f7d22b258f65f6efb33c"
+    },
+    "runtime/east-plaza-far.da3092763dbb4782.png": {
+      "bytes": 120762,
+      "sha256": "da3092763dbb4782400e4fdf0eb660a7ea93a214518ae40ea7a2df41dab09632"
+    },
+    "runtime/east-plaza-walkers.35fb0ac6216ee4e5.png": {
+      "bytes": 41916,
+      "sha256": "35fb0ac6216ee4e52bb9f25744585395caa52e9437f5efa81f0a976e0ce387c9"
+    },
+    "runtime/foreground-tea.ad0eef333c54cda8.png": {
+      "bytes": 540529,
+      "sha256": "ad0eef333c54cda8e6f13115c74171cb07350c0817485f61fefe9c70f3e732ef"
+    },
+    "runtime/gateway-lanterns.e94dfd169770f9b8.png": {
+      "bytes": 15988,
+      "sha256": "e94dfd169770f9b8f36b00754e5fd16ecf9924011d4a799b875be6780f1558c4"
+    },
+    "runtime/glass.f7493c6c91a6a676.jpg": {
+      "bytes": 4938,
+      "sha256": "f7493c6c91a6a67684bec544ffcb45bdc5919ea9bfc936fd9736a74565f38ca2"
+    },
+    "runtime/heming-teahouse.b37cf1d36f5b29a0.png": {
+      "bytes": 32767,
+      "sha256": "b37cf1d36f5b29a0a12068f2161e4ac557dd40ec8815df9cc14ce96ab37fadaa"
+    },
+    "runtime/ifs-panda.0bcbd9ef0aa31171.png": {
+      "bytes": 45926,
+      "sha256": "0bcbd9ef0aa311710c37f6c6672991c766cfdeaa06d5af7fc0e2943d450a512b"
+    },
+    "runtime/jinli-distant-walkers.d5eaf1c527967f9d.png": {
+      "bytes": 8677,
+      "sha256": "d5eaf1c527967f9db670b66c286d7c3bc74f8df01edcc8d3a47fee6b1d86dd29"
+    },
+    "runtime/jinli-houses-left.42f4d81c15cdc48a.png": {
+      "bytes": 183695,
+      "sha256": "42f4d81c15cdc48a151656854cea81d98b252443790683f486b19bcb95ef19f0"
+    },
+    "runtime/jinli-houses-right.1b88e2ca79838100.png": {
+      "bytes": 368032,
+      "sha256": "1b88e2ca798381002f7e0048fdd1460486dc059b22866030c866959e3b0b935c"
+    },
+    "runtime/jinli-middle-walkers.f0960f3b8cad7c76.png": {
+      "bytes": 16615,
+      "sha256": "f0960f3b8cad7c76652991bdce646c0082b6b65415f68ad353098cb1732d2a63"
+    },
+    "runtime/jinli-near-pair.ead90e535180efa7.png": {
+      "bytes": 18883,
+      "sha256": "ead90e535180efa7c91299fe52ee645a12e2e32288caea419298b1b2e8073711"
+    },
+    "runtime/jinli-plaque.7fd88973cb882aa6.png": {
+      "bytes": 51176,
+      "sha256": "7fd88973cb882aa6620fc7d7bdbe6ce95a4da5eb994797684643a8b7f6f11ba9"
+    },
+    "runtime/jinli-west-walkers.e3c52489db92fb1e.png": {
+      "bytes": 157379,
+      "sha256": "e3c52489db92fb1ec2d0ed0ea0f6d5bdb7033609539df353a3d2fd722eada6d3"
+    },
+    "runtime/left-tree.43cde4897e0cf4fa.png": {
+      "bytes": 254130,
+      "sha256": "43cde4897e0cf4faf6bbf8e7dbdd78e66a0c94399072ab5f59fc0bfe773ab244"
+    },
+    "runtime/mahjong-table.4eea0f2ddb83bda5.png": {
+      "bytes": 161179,
+      "sha256": "4eea0f2ddb83bda5b6ecd1f15762c7b64470308e93ab55cd86bbc865538602e3"
+    },
+    "runtime/manifest.json": {
+      "bytes": 32048,
+      "sha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81"
+    },
+    "runtime/opera-lanterns.51e23a12d1d20ce4.png": {
+      "bytes": 18002,
+      "sha256": "51e23a12d1d20ce43130e9807593b39387b2d67844b22ed79e7b64da5dafaf66"
+    },
+    "runtime/opera-performer.e660b2ed7ff27047.png": {
+      "bytes": 39589,
+      "sha256": "e660b2ed7ff27047a8b729e0c02edc6439d870190ecf07ce527c4440f21d4d46"
+    },
+    "runtime/opera-stage.9461609b33ebea42.png": {
+      "bytes": 231231,
+      "sha256": "9461609b33ebea42ca143de896e3a53d6634579f38b6adf02636f439177ea4f3"
+    },
+    "runtime/opera-tea-back.0cfafcdf30466e98.png": {
+      "bytes": 106766,
+      "sha256": "0cfafcdf30466e98e9a22ee8a3bd3ee680bd870a8a18d26ab35a98ef01f0469b"
+    },
+    "runtime/opera-tea-left.1e480a13327215cf.png": {
+      "bytes": 44522,
+      "sha256": "1e480a13327215cf5424883066ee49e35f207fb84b5384041d60d713a5fe0214"
+    },
+    "runtime/opera-tea-right.93048339d9c769cc.png": {
+      "bytes": 19378,
+      "sha256": "93048339d9c769cc951d520177ca2a474c3fc21bcee3ea520a9baa68b7c0f558"
+    },
+    "runtime/park-wayfinding.f99a99aceb59bb20.png": {
+      "bytes": 30812,
+      "sha256": "f99a99aceb59bb20bf47a9d7af82ff77a5a6d9b4384110b34d2a00e8cb562742"
+    },
+    "runtime/pink-city-tree.28eb092308b4790c.png": {
+      "bytes": 115336,
+      "sha256": "28eb092308b4790c881c804c04fbff1b7b2f9cecf43c2b4a3da18696a122ee90"
+    },
+    "runtime/rim-bottom.dc35979c37d125d3.png": {
+      "bytes": 60263,
+      "sha256": "dc35979c37d125d3ccaf58317ab3452c05688b0d5aebbb26c24404ea6643208e"
+    },
+    "runtime/rim-top.301beaa7aaa98b4a.png": {
+      "bytes": 38070,
+      "sha256": "301beaa7aaa98b4a064142937dd52b341c5fe9defd88a7be86e2a09929f453e6"
+    },
+    "runtime/shop-browsers.b2106b3e987550fa.png": {
+      "bytes": 11738,
+      "sha256": "b2106b3e987550fa9dd3673b86d7619073e403ddd63e55f0a95cdc3534a6c0b9"
+    },
+    "runtime/shop-lanterns.7bf76d7c7abe1bb0.png": {
+      "bytes": 15212,
+      "sha256": "7bf76d7c7abe1bb0166a67bcac8f57e07ae34fcae18640408f841b7cc9e383cb"
+    },
+    "runtime/shrine-backpacker.7ad7354ef409e8f6.png": {
+      "bytes": 9804,
+      "sha256": "7ad7354ef409e8f643b592ca9278bdf713ef51314ae7a37b73b18e22fc7b22b1"
+    },
+    "runtime/shrine-gate-visitors.dd12fdecafb4b928.png": {
+      "bytes": 9411,
+      "sha256": "dd12fdecafb4b928cb33a27f3c1e7092370fb84a01eaefbfd83a68700a5076b8"
+    },
+    "runtime/shrine-lions.17ab541748ce8fd0.png": {
+      "bytes": 14485,
+      "sha256": "17ab541748ce8fd02cd2c2f7b56fdb569e8217a83c3fab9afbca766718988c9a"
+    },
+    "runtime/shrine-near-couple.5ad269e31523d361.png": {
+      "bytes": 13460,
+      "sha256": "5ad269e31523d3618b5cbaed31be8e65fe4e33cebf4a7dad31ab9ad0926a0f92"
+    },
+    "runtime/shrine-wall-visitors.466c5e60e9290f0e.png": {
+      "bytes": 5732,
+      "sha256": "466c5e60e9290f0e818029314f1ae41e6d27aa5bd31431f17c045d629c65288a"
+    },
+    "runtime/steamer-stall.666ed801df505d4a.png": {
+      "bytes": 49977,
+      "sha256": "666ed801df505d4a4e3701bd8b21bda22956179c3034ade8f62ee3cffe768b3c"
+    },
+    "runtime/street-link-walkers.695f5bb8f6652323.png": {
+      "bytes": 12837,
+      "sha256": "695f5bb8f6652323966bed90ffcd7a2d59e610da2a98a80aa9a3496ace062431"
+    },
+    "runtime/sugar-art-stall.435d2c90d860f7ab.png": {
+      "bytes": 34507,
+      "sha256": "435d2c90d860f7ab7236b40b6d4dc2d10f9a82ffbfda271c6df30a87d8c2f440"
+    },
+    "runtime/west-plaza-walkers.82b31aadd286aae9.png": {
+      "bytes": 99733,
+      "sha256": "82b31aadd286aae9d72ad77ecda582086cfcfb8d5db20909646bc0895e90a341"
+    },
+    "runtime/window-central-plaza-right.6b05bc285f980897.png": {
+      "bytes": 37378,
+      "sha256": "6b05bc285f980897e5a02538c7225c258f7b93cba82115347247b1be9e5c3fd2"
+    },
+    "runtime/window-cottage-walkers.3661683170b9354b.png": {
+      "bytes": 17686,
+      "sha256": "3661683170b9354b4813def64cb2086569d61fe2397260af7399f0cad6566378"
+    },
+    "runtime/window-dufu-bamboo.422c98e36f064e14.png": {
+      "bytes": 59190,
+      "sha256": "422c98e36f064e140dbf3ff3da17334d5012f3816f3886c2bb27c15272992145"
+    },
+    "runtime/window-dufu-cottage.779df5692300ea25.png": {
+      "bytes": 14497,
+      "sha256": "779df5692300ea25ef89ca761f4f14c2f06fad35ca214087d34cfde1df4b85f5"
+    },
+    "runtime/window-heming-teahouse.fab77429dbd95b15.png": {
+      "bytes": 17648,
+      "sha256": "fab77429dbd95b156caad9a9a4c49a1ecf9b59de7acb62af5686d7b4dcdaaf56"
+    },
+    "runtime/window-jinli-houses-left.5d06acb5f582b812.png": {
+      "bytes": 21659,
+      "sha256": "5d06acb5f582b812162978683b459c5d406ee9457f037355b0c28497d336c025"
+    },
+    "runtime/window-jinli-houses-right.4cb62b33e0ef46e0.png": {
+      "bytes": 50070,
+      "sha256": "4cb62b33e0ef46e03c1003c55414f93fd6a1b158db3931057c3b35beb66ca01d"
+    },
+    "runtime/window-jinli-middle-walkers.5b02b8c1dc2f385a.png": {
+      "bytes": 9732,
+      "sha256": "5b02b8c1dc2f385ad89f74f5a39e17c863ed57c7d3d78c8374e0e8e565f528cb"
+    },
+    "runtime/window-jinli-near-pair.51167c77ddbfd2ba.png": {
+      "bytes": 9145,
+      "sha256": "51167c77ddbfd2ba0f90a3245e3b18fa503592521a6fc29e8a0a7ecb553ce1a5"
+    },
+    "runtime/window-jinli-plaque.8bc26d7cea520acd.png": {
+      "bytes": 810,
+      "sha256": "8bc26d7cea520acd23b6657bf6fcb2cf68f9c0842d88fb2d0ae562bafaa1eb45"
+    },
+    "runtime/window-jinli-west-walkers.b9f69e2c1769f168.png": {
+      "bytes": 13110,
+      "sha256": "b9f69e2c1769f16870a51d2fabf25ea2b72e9a6ed61642913e5ba1ccd3231c71"
+    },
+    "runtime/window-mahjong-table.bb9389f84fbea28a.png": {
+      "bytes": 24326,
+      "sha256": "bb9389f84fbea28a49bc976b7ac6ba57afaa1de64ae5e97d5a303631ad8a61d5"
+    },
+    "runtime/window-opera-lanterns.34ca6dfdcf50d7c8.png": {
+      "bytes": 12029,
+      "sha256": "34ca6dfdcf50d7c818736d527de20b3608db04b8843e0dd536998dd08f8cbc90"
+    },
+    "runtime/window-opera-performer.f0050df519c518c5.png": {
+      "bytes": 21635,
+      "sha256": "f0050df519c518c5138db0d14c4b83adcf66f863a9bcc0d9f20733755e05e50e"
+    },
+    "runtime/window-opera-stage.5391dbff25dd2ace.png": {
+      "bytes": 113288,
+      "sha256": "5391dbff25dd2acea49801e7b43349d7c7499fc51a641da5812043bbe69bf309"
+    },
+    "runtime/window-opera-tea-back.0dcca981079fcf43.png": {
+      "bytes": 47004,
+      "sha256": "0dcca981079fcf43c10638acfe910384e67087399208e6ef83dc75a2c6a6d284"
+    },
+    "runtime/window-opera-tea-left.523ab9f3aaf0cd8f.png": {
+      "bytes": 23396,
+      "sha256": "523ab9f3aaf0cd8f7c6dcb4c780b66edb71005e51414e6c2b1c6106164270500"
+    },
+    "runtime/window-opera-tea-right.45d9f3b5417fcfcf.png": {
+      "bytes": 12381,
+      "sha256": "45d9f3b5417fcfcfd6352e64c7cf35644eea36b9f13f2e3009bfe8e9c3017e6b"
+    },
+    "runtime/window-shop-browsers.bb7bf04baeda7938.png": {
+      "bytes": 1636,
+      "sha256": "bb7bf04baeda79380b630ad581662468b0709a91fe5716676632d6c39e9d4348"
+    },
+    "runtime/window-shop-lanterns.93200da21bce57eb.png": {
+      "bytes": 623,
+      "sha256": "93200da21bce57ebe4c67c9c0386455552002d24ca36c89c9cfec3b7073f5c4e"
+    },
+    "runtime/window-shrine-backpacker.4060d68769c1b180.png": {
+      "bytes": 6118,
+      "sha256": "4060d68769c1b180d1e0c52fdb8edb204db6cf6626c367b860b9ce38158db644"
+    },
+    "runtime/window-shrine-gate-visitors.cc5858265f518c7a.png": {
+      "bytes": 1238,
+      "sha256": "cc5858265f518c7ac16292e01cc48d8fec16c6ad8837426cf9751b002cf3db66"
+    },
+    "runtime/window-shrine-near-couple.6aa5114b095c36ec.png": {
+      "bytes": 8213,
+      "sha256": "6aa5114b095c36ec3a445670ece1d9b60f1f05afa3055bde34d12800a90f6e79"
+    },
+    "runtime/window-steamer-stall.2ed0a20dbe754558.png": {
+      "bytes": 15846,
+      "sha256": "2ed0a20dbe754558a415f20121b2a8c2576779193580f7e3801a38d593adade7"
+    },
+    "runtime/window-street-link-walkers.01e3257f09865934.png": {
+      "bytes": 7518,
+      "sha256": "01e3257f09865934ea2b674c8ea4e69a01f0b3d3389c7115c0218e12d5d3a874"
+    },
+    "runtime/window-sugar-art-stall.e5f11587cddb59a9.png": {
+      "bytes": 17564,
+      "sha256": "e5f11587cddb59a9bdaae2d22aad666690ec1233f01a5153f9d4ab434c4885ab"
+    },
+    "runtime/window-wuhou-plaque.a47179efad153f1f.png": {
+      "bytes": 8941,
+      "sha256": "a47179efad153f1f2da917e65911e126e44c5b91efe6738829f30cecec0dbc6d"
+    },
+    "runtime/window-wuhou-red-wall.17eb09728e74053e.png": {
+      "bytes": 75094,
+      "sha256": "17eb09728e74053e06af1f40d33e6c007863fa2be26bd64ef5c9473d7c362737"
+    },
+    "runtime/window.d360ab31b45f37d4.jpg": {
+      "bytes": 55997,
+      "sha256": "d360ab31b45f37d4f1a9f8eb11c829b825ba2ef00a8826e2a500b8f7f7648d7d"
+    },
+    "runtime/wuhou-plaque.a01390513ba7c5c5.png": {
+      "bytes": 193544,
+      "sha256": "a01390513ba7c5c5020d0eba0176b9d134e043622508ee6255349264527e0631"
+    },
+    "runtime/wuhou-red-wall.3d337ae49ef3fe60.png": {
+      "bytes": 724828,
+      "sha256": "3d337ae49ef3fe6053d0151b7bbbdbcaa7f70473eb2543f0098586576fd626da"
+    }
+  }
+}

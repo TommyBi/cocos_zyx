@@ -1,0 +1,299 @@
+[
+  {
+    "file": "hotpot-facade.png",
+    "sourceName": "exec-cefd80d3-f9e4-4103-acd0-2607e25adb80.png",
+    "size": [
+      1219,
+      1290
+    ],
+    "sha256": "e8181de896b964e5f87ab2d79a774ec0095366bd456f568f56946b7de1722ebd",
+    "label": "火锅铺面",
+    "elementIds": [
+      "restaurant-sign",
+      "hotpot-table",
+      "restaurant-food-rack"
+    ]
+  },
+  {
+    "file": "stairs-livestream.png",
+    "sourceName": "exec-eade49ff-222d-41a6-a767-e50fea9ad1f6.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "364382bb6a60622c45fd7d2db8efc52d184df50b07b9fcbe4a4f5cff81168bb2",
+    "label": "山城台阶与直播女孩",
+    "elementIds": [
+      "livestreamer",
+      "stairs-black-pants",
+      "stairs-blue-backpack"
+    ]
+  },
+  {
+    "file": "road-turn.png",
+    "sourceName": "exec-5d921af2-e527-4d60-be67-3b0e6fc40927.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "sha256": "bc31dec831f083f26831b8d5a617839114ac25e0b4599bc9e1b98fdbbee3928b",
+    "label": "坡道的转弯",
+    "elementIds": [
+      "double-decker",
+      "teal-car",
+      "motor-scooter",
+      "headphone-cyclist"
+    ]
+  },
+  {
+    "file": "stairs-livestream-revision.png",
+    "sourceName": "exec-15055b61-c79a-496e-ac93-b2fefc59633c.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "1921f648bce195f26a49233aa4b6b1f3f59d3719d2b50a6eb3d3009d21698743",
+    "label": "山城台阶与直播女孩",
+    "elementIds": [
+      "livestreamer",
+      "stairs-black-pants",
+      "stairs-blue-backpack"
+    ]
+  },
+  {
+    "file": "bridge-frame.png",
+    "sourceName": "exec-6fcfddc3-1713-4458-8f46-686024a33191.png",
+    "size": [
+      1326,
+      1186
+    ],
+    "sha256": "823b3de47d1ce2e658e4234bf947e1d12fc545417ebe602ed976248b013ec43e",
+    "label": "东水门大桥与江面",
+    "elementIds": [
+      "bridge",
+      "ferry",
+      "cargo-boat",
+      "dock"
+    ]
+  },
+  {
+    "file": "taxi-front.png",
+    "sourceName": "exec-bb16c88d-be38-4312-97a0-b77e6f6d436a.png",
+    "size": [
+      1176,
+      1338
+    ],
+    "sha256": "fe527bf5e72697f6e1591c1864447d99aedd0137173dadda88256c14980daa74",
+    "label": "黄色出租车近景",
+    "elementIds": [
+      "yellow-taxi"
+    ]
+  },
+  {
+    "file": "waiting-area.png",
+    "sourceName": "exec-141a5b6f-58be-4ab7-9828-1363188f916d.png",
+    "size": [
+      896,
+      1755
+    ],
+    "sha256": "381e013a3fd42ba3440e1ab4067ab3e099cda880cd7de27a2d71a150e13410d2",
+    "label": "路边候车与街坊",
+    "elementIds": [
+      "bus-stop",
+      "stroller-family",
+      "school-friends"
+    ]
+  },
+  {
+    "file": "bridge-alignment.png",
+    "sourceName": "exec-50bdd788-214f-4cd8-b571-0ba5e0468371.png",
+    "size": [
+      1326,
+      1186
+    ],
+    "sha256": "85d259482564b890a798c6f5f6e35805a93f02d2704e269e38c6933fac89a904",
+    "label": "东水门大桥与江面",
+    "elementIds": [
+      "bridge",
+      "ferry",
+      "cargo-boat",
+      "dock"
+    ]
+  },
+  {
+    "file": "bridge-piers.png",
+    "sourceName": "exec-6354cbf7-50d8-412a-8db8-b14409d76ecc.png",
+    "size": [
+      1402,
+      1122
+    ],
+    "sha256": "1feb56b38d89044af2fb707957e8f2bc1eb8a8d2b5bec08e9a3c2c92f78d04e4",
+    "label": "东水门大桥与江面",
+    "elementIds": [
+      "bridge",
+      "ferry",
+      "cargo-boat",
+      "dock"
+    ]
+  },
+  {
+    "file": "cat-at-curb.png",
+    "sourceName": "exec-00ee731a-c928-4672-9588-e386881b7894.png",
+    "size": [
+      1436,
+      1095
+    ],
+    "sha256": "e842c5c53341d83e9f745836312febbb5b8717583fb1fab1bcc12381ea69f9ca",
+    "label": "路边的小猫",
+    "elementIds": [
+      "bench-cat",
+      "photographers"
+    ]
+  },
+  {
+    "file": "blue-car.png",
+    "sourceName": "exec-ff546226-680c-4de9-9782-542c6fe801a8.png",
+    "size": [
+      1159,
+      1357
+    ],
+    "sha256": "6ec5c351c9c59c766b9c89a31bbd835df5375b4cd059ec673226254545f8c12d",
+    "label": "青蓝小汽车",
+    "elementIds": [
+      "teal-car"
+    ]
+  },
+  {
+    "file": "bus-shelter.png",
+    "sourceName": "exec-16ae15a8-46cc-437e-82dd-59812d539e77.png",
+    "size": [
+      1222,
+      1287
+    ],
+    "sha256": "64860147d6b0ee6f97a029998eef4a40dac59370bc0dfaa89834a2f6f5198272",
+    "label": "路边候车与街坊",
+    "elementIds": [
+      "bus-stop",
+      "stroller-family",
+      "school-friends"
+    ]
+  },
+  {
+    "file": "wall-vines.png",
+    "sourceName": "exec-9298d153-f6cd-41fd-abe1-950a790d2e45.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "02403954de5ea9e44124fa03d754a24453f0967a660f9761ac840086e5b1fca0",
+    "label": "坡道旁的石墙",
+    "elementIds": [
+      "pink-wall-vines"
+    ]
+  },
+  {
+    "file": "sky-clean.png",
+    "sourceName": "exec-5b650395-d0f5-4788-ab65-20fd94536b1e.png",
+    "size": [
+      1470,
+      1070
+    ],
+    "sha256": "4b641de589848080ad2aa3d2e8427eb741628c523fed91cd1ed2102660591eb4",
+    "label": "江岸远景与天空",
+    "elementIds": [
+      "airplane",
+      "raffles",
+      "gondola"
+    ]
+  },
+  {
+    "file": "river-clean.png",
+    "sourceName": "exec-133998eb-0033-4c98-895e-c7b544c69a4d.png",
+    "size": [
+      1243,
+      1266
+    ],
+    "sha256": "6659fc0b60faf6f17f6e3563c34081542c0774dd4b821d34fc6369355a560bfa",
+    "label": "东水门大桥与江面",
+    "elementIds": [
+      "bridge",
+      "ferry",
+      "cargo-boat",
+      "dock"
+    ]
+  },
+  {
+    "file": "stairs-clean.png",
+    "sourceName": "exec-815c12a9-dd9f-47f2-a6cd-a6c66481bb2a.png",
+    "size": [
+      1062,
+      1482
+    ],
+    "sha256": "5ba34e2cfd570c83035fa2871ef65bf384cdffe705c9760c79684e2b0c5e00d3",
+    "label": "山城台阶与直播女孩",
+    "elementIds": [
+      "livestreamer",
+      "stairs-black-pants",
+      "stairs-blue-backpack"
+    ]
+  },
+  {
+    "file": "shop-clean.png",
+    "sourceName": "exec-48301088-9b5c-4eb8-b8de-a5bff13d5883.png",
+    "size": [
+      1240,
+      1269
+    ],
+    "sha256": "79385a7cc0edfea4bd816bd7ef52335ccd9433d2aaa7986f37a2ebee44befcfc",
+    "label": "火锅铺面",
+    "elementIds": [
+      "restaurant-sign",
+      "hotpot-table",
+      "restaurant-food-rack"
+    ]
+  },
+  {
+    "file": "right-clean.png",
+    "sourceName": "exec-4ea66cec-249e-41f6-9422-01097a61b774.png",
+    "size": [
+      814,
+      1933
+    ],
+    "sha256": "f3705ad82a3ca55f555ba731787fd73adb2c226cb544af20b875e796126f1dd1",
+    "label": "路边候车与街坊",
+    "elementIds": [
+      "bus-stop",
+      "stroller-family",
+      "school-friends"
+    ]
+  },
+  {
+    "file": "taxi-clean.png",
+    "sourceName": "exec-b547afe3-7e56-4c8d-884c-4003adf4f349.png",
+    "size": [
+      1306,
+      1205
+    ],
+    "sha256": "83ba207f9a5be481460b65bd6d61cfa3b0195d3d157578909624ced9da385f7e",
+    "label": "黄色出租车近景",
+    "elementIds": [
+      "yellow-taxi"
+    ]
+  },
+  {
+    "file": "street-clean.png",
+    "sourceName": "exec-897047ad-231d-44c3-84f6-2bb26e6eb2e8.png",
+    "size": [
+      1401,
+      1123
+    ],
+    "sha256": "3396a7d8291ab3385dfec151e04e67f074d6d2fa7cc30fdae02b4f2f305ee013",
+    "label": "坡道的转弯",
+    "elementIds": [
+      "double-decker",
+      "teal-car",
+      "motor-scooter",
+      "headphone-cyclist"
+    ]
+  }
+]

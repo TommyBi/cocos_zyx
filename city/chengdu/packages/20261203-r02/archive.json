@@ -1,0 +1,39 @@
+{
+  "cityId": "chengdu",
+  "name": "成都",
+  "title": "茶暖戏正好",
+  "stage": "review-candidate",
+  "revision": "20261203-r02",
+  "archive": "chengdu-20261203-r02.zip",
+  "assets": 354,
+  "elements": 43,
+  "points": 43,
+  "originals": 48,
+  "stories": 3,
+  "files": {
+    "chengdu-20261203-r02.zip": {
+      "bytes": 184849066,
+      "sha256": "52d5c3baa1f4d662714e552e6a2d4a6bb9da1027d6590b1efc25d5b50c733561"
+    },
+    "config/city.json": {
+      "bytes": 678,
+      "sha256": "f6e3b183fb525bdd00c79d70bd7b61203b1bc849197947ad40ea00d4ad8ec95c"
+    },
+    "config/elements.json": {
+      "bytes": 27214,
+      "sha256": "b7f519b7f2c86498c37da17e80013219631919d820418d43ffbeaf0c13fe752c"
+    },
+    "config/game.json": {
+      "bytes": 9930,
+      "sha256": "3dcd1a7cc90fb532f9cc56c6fcb3f5cd06d5ab6234c7a587546a7cb681eb630a"
+    },
+    "config/stories.json": {
+      "bytes": 1161,
+      "sha256": "7bc3f169c20af6223ca9391645505c39719c3234774e8641bcf391640c78725b"
+    },
+    "inventory.json": {
+      "bytes": 56101,
+      "sha256": "4b167705b581515bfa6c79a307efbc37d375a1a9171fe758c211de9bf989e2e1"
+    }
+  }
+}

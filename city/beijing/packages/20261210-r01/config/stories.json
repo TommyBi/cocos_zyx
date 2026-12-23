@@ -1,0 +1,56 @@
+{
+  "cityId": "beijing",
+  "kind": "情境创作",
+  "synopsis": "北京的秋天，三位朋友停在河边等游船入镜。人力车从身边过，师傅朝前一指，车上的游客也举起了手机。胡同口，刚出炉的烧饼还冒着热气。",
+  "stories": [
+    {
+      "id": "leave-the-sound-on",
+      "elementIds": [
+        "guide",
+        "visitor",
+        "coffee",
+        "train-head"
+      ],
+      "title": "这回录一段",
+      "text": "师傅说到桥那边，列车恰好开过，盖住了半句。小伙子把手机换到录像，笑着说：“您再讲一遍吧，我想把您的声音也带回去。”",
+      "kind": "情境创作",
+      "groupIds": [
+        "hutong-rickshaw",
+        "subway"
+      ]
+    },
+    {
+      "id": "one-more-second",
+      "elementIds": [
+        "photo-trio",
+        "raised-phone",
+        "canal-boat",
+        "flying-leaf"
+      ],
+      "title": "再等一秒",
+      "text": "“船要来了。”三个人挤在一块儿等着。按下快门那一刻，一片银杏叶刚好挡住船头。她们翻了半天，最后还是把这张选作了群头像。",
+      "kind": "情境创作",
+      "groupIds": [
+        "canal-photo",
+        "canal-ferry",
+        "ginkgo-sky"
+      ]
+    },
+    {
+      "id": "breakfast-bet",
+      "elementIds": [
+        "sesame-roll",
+        "laughing-friend",
+        "hand-over-mouth",
+        "phone-screen"
+      ],
+      "title": "说好只买一个",
+      "text": "出门前两人约好只分一个烧饼。翻相册时才看清，玻璃窗里的倒影，分明是两个人都伸出了两根手指。",
+      "kind": "情境创作",
+      "groupIds": [
+        "shaobing",
+        "photo-friends"
+      ]
+    }
+  ]
+}

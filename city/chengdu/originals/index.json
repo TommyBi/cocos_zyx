@@ -1,0 +1,691 @@
+[
+  {
+    "file": "gateway-study.png",
+    "sourceName": "exec-b7d1b999-fd08-48ae-9925-20c4a75aae3b.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "sha256": "d73bbe066e999b548b5693dd46e3bc8e59e1ae7ae6b24f3b1a921e8832836919",
+    "label": "锦里牌坊与牌面",
+    "elementIds": [
+      "jinli-plaque"
+    ]
+  },
+  {
+    "file": "wooden-shops-study.png",
+    "sourceName": "exec-ccc5a855-d9f1-42f1-8950-920a1dd40009.png",
+    "size": [
+      1101,
+      1429
+    ],
+    "sha256": "eee662010bcb60a424f109711e208673f71c65da7b0841f54e8bfa4ee6c0428c",
+    "label": "街巷铺面",
+    "elementIds": [
+      "jinli-houses-left",
+      "jinli-houses-right",
+      "shop-browsers"
+    ]
+  },
+  {
+    "file": "composition-study-a.png",
+    "sourceName": "exec-529a4863-65d9-4b98-a116-f79a0355f0a9.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "d2e8cba06f31563e9a7dc10ba5496249622dd9b97e8275088d5df21ec6a37846",
+    "label": "春熙路至茶园全景",
+    "elementIds": [
+      "ifs-panda",
+      "jinli-plaque",
+      "foreground-tea"
+    ]
+  },
+  {
+    "file": "composition-study-b.png",
+    "sourceName": "exec-b365642e-7a77-4dce-b7b8-aa53de3537b4.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "865bd64240e009d1c683982a9819b8626f680dec650ce6249cf1844b137cf9ad",
+    "label": "春熙路至茶园全景",
+    "elementIds": [
+      "ifs-panda",
+      "jinli-plaque",
+      "foreground-tea"
+    ]
+  },
+  {
+    "file": "pedestrian-lane.png",
+    "sourceName": "exec-bf4cd922-31ed-45e0-864e-d4c4b3e16b00.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "e881b0437c11e706f9499577730d269632e7578089429d6da7b43b25a21a9220",
+    "label": "街巷步道",
+    "elementIds": [
+      "street-link-walkers",
+      "jinli-distant-walkers"
+    ]
+  },
+  {
+    "file": "uncropped-city-master.png",
+    "sourceName": "exec-b18f71d3-54cc-4a9e-b0f1-8ab5daf781ed.png",
+    "size": [
+      924,
+      1702
+    ],
+    "sha256": "6be41db8e4595e2953e7d70da664374ba21dc9fef7fdd81610dcf3eaa36b1224",
+    "label": "春熙路至茶园全景",
+    "elementIds": [
+      "ifs-panda",
+      "jinli-plaque",
+      "foreground-tea"
+    ]
+  },
+  {
+    "file": "cottage-window.png",
+    "sourceName": "exec-944b9904-9cf8-4754-8016-cdbdbcb533e9.png",
+    "size": [
+      979,
+      1606
+    ],
+    "sha256": "f0afa90438b2d07ee256a55be803c8b9634e51bc70b5bcfa7baed26625466d9c",
+    "label": "草堂与花径",
+    "elementIds": [
+      "dufu-cottage",
+      "dufu-bamboo",
+      "park-wayfinding"
+    ]
+  },
+  {
+    "file": "temple-lane.png",
+    "sourceName": "exec-dceef5a0-5cb9-49cc-86a9-da3abf157a66.png",
+    "size": [
+      1665,
+      945
+    ],
+    "sha256": "2e10d772ed85efa3f755ca89ac450cd42b9f93fcc270fd6099f46fcf0cde3818",
+    "label": "武侯祠一带",
+    "elementIds": [
+      "wuhou-red-wall",
+      "wuhou-plaque",
+      "shrine-lions"
+    ]
+  },
+  {
+    "file": "teahouse-footing.png",
+    "sourceName": "exec-e242581a-3a4c-4ea0-b00d-e0b3b6442fbd.png",
+    "size": [
+      1326,
+      1187
+    ],
+    "sha256": "511cfbe6aed96d94ad061ed75886b7259cb7c75fc05be9f085ec1e0f9739f55e",
+    "label": "茶园花木与地面",
+    "elementIds": [
+      "central-plaza-left",
+      "central-plaza-right",
+      "pink-city-tree"
+    ]
+  },
+  {
+    "file": "empty-stone-lane.png",
+    "sourceName": "exec-7c8d3033-3bfe-4370-9384-2ab9364bc8aa.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "93d1a9953da7b7e3869954f7ff006cec687d6eda5f11077c7d8e443fc831167d",
+    "label": "街巷步道",
+    "elementIds": [
+      "street-link-walkers",
+      "jinli-distant-walkers"
+    ]
+  },
+  {
+    "file": "garden-edge.png",
+    "sourceName": "exec-ab35eee6-532b-4e9a-b86f-4decf431859d.png",
+    "size": [
+      1476,
+      1066
+    ],
+    "sha256": "4d282e091a0cb1fe1eb109762299a50254d33957243c038746093851163b0339",
+    "label": "茶园花木与地面",
+    "elementIds": [
+      "central-plaza-left",
+      "central-plaza-right",
+      "pink-city-tree"
+    ]
+  },
+  {
+    "file": "garden-paving.png",
+    "sourceName": "exec-f957b6ce-c536-4a49-a991-ba7c46c86f6d.png",
+    "size": [
+      904,
+      1740
+    ],
+    "sha256": "117cea53bd82bb45318a758b0ad4e7b9d997edf736a3d97f21f53ece4c3f5c4f",
+    "label": "茶园花木与地面",
+    "elementIds": [
+      "central-plaza-left",
+      "central-plaza-right",
+      "pink-city-tree"
+    ]
+  },
+  {
+    "file": "photographer-at-fence.png",
+    "sourceName": "exec-1520bcc1-3e2a-486b-84a0-1815cdeb3db0.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "1c735f150582c817aa8133783f2f90e26519a19826a78524275182e807710578",
+    "label": "相机茶客与木栏",
+    "elementIds": [
+      "opera-tea-left",
+      "heming-teahouse"
+    ]
+  },
+  {
+    "file": "empty-stage-side.png",
+    "sourceName": "exec-f049242e-a841-49d0-bf4e-fd9720bd2592.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "0409f2fbbc9c1c26c1ae16870f6baa48af0338e5ded4ae6c4911ef82f50114c0",
+    "label": "戏台与台侧空景",
+    "elementIds": [
+      "opera-stage",
+      "heming-teahouse"
+    ]
+  },
+  {
+    "file": "gateway-plaque-grain.png",
+    "sourceName": "exec-020ee6a2-ed6b-4e34-b4ca-7311a5303ad4.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "cb3f1a2ed28028448b972dcdfb4f214869be0fbaff19b91a64dd284daa16682e",
+    "label": "锦里牌坊与牌面",
+    "elementIds": [
+      "jinli-plaque"
+    ]
+  },
+  {
+    "file": "skyline-a.png",
+    "sourceName": "exec-411a5eab-5e26-4361-9146-82876f522318.png",
+    "size": [
+      1889,
+      832
+    ],
+    "sha256": "1fa4ea1bd38023df3f6fbf2835726cb2ca447c74a63f0ddaece4d14780dbc2c9",
+    "label": "春熙路天际线",
+    "elementIds": [
+      "ifs-panda",
+      "anshun-bridge",
+      "chunxi-sign"
+    ]
+  },
+  {
+    "file": "skyline-b.png",
+    "sourceName": "exec-837c6ee1-6de8-4cbf-84b7-41a5636d2b1c.png",
+    "size": [
+      1889,
+      832
+    ],
+    "sha256": "d09cfbc7624e36763177ff2a4116629b0b3baf6ea95b8f009e94ff43b5cafaba",
+    "label": "春熙路天际线",
+    "elementIds": [
+      "ifs-panda",
+      "anshun-bridge",
+      "chunxi-sign"
+    ]
+  },
+  {
+    "file": "skyline-c.png",
+    "sourceName": "exec-6a5c81c2-2ccd-4f69-9c18-a23bee3c8382.png",
+    "size": [
+      1889,
+      832
+    ],
+    "sha256": "e47357b519b4236416c5ad71270d3b8d80ec784cdb6edc2b3075f5c9ff3be5b2",
+    "label": "春熙路天际线",
+    "elementIds": [
+      "ifs-panda",
+      "anshun-bridge",
+      "chunxi-sign"
+    ]
+  },
+  {
+    "file": "skyline-d.png",
+    "sourceName": "exec-073a18d3-75c3-4201-9a6f-3b98c3dbaca1.png",
+    "size": [
+      1889,
+      832
+    ],
+    "sha256": "027e404cc462c015329ced617a6e509194a5bc1793ed51aeb269bb606953ff58",
+    "label": "春熙路天际线",
+    "elementIds": [
+      "ifs-panda",
+      "anshun-bridge",
+      "chunxi-sign"
+    ]
+  },
+  {
+    "file": "mahjong-study-a.png",
+    "sourceName": "exec-c7f0354d-a1e0-4a81-964e-7328b1cf9268.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "501f218e423c25119bf17b6ee4ae55a535cdeb98bf37ca27561f4884b8fa2393",
+    "label": "麻将与牌友",
+    "elementIds": [
+      "mahjong-table"
+    ]
+  },
+  {
+    "file": "street-architecture.png",
+    "sourceName": "exec-8e1652ea-018a-4e62-ba5c-19ba07020206.png",
+    "size": [
+      1337,
+      1176
+    ],
+    "sha256": "870ed344d3f31c05e6140b37abc9190b40ea7744debb838b9d709822cbf9afc0",
+    "label": "街巷铺面",
+    "elementIds": [
+      "jinli-houses-left",
+      "jinli-houses-right",
+      "shop-browsers"
+    ]
+  },
+  {
+    "file": "street-ground.png",
+    "sourceName": "exec-0e037936-9892-474f-b331-63d9881ff003.png",
+    "size": [
+      1337,
+      1176
+    ],
+    "sha256": "89fd91d89a78f2838081538a587aa93a4fa455357c65cbc6090809847c419202",
+    "label": "街巷铺面",
+    "elementIds": [
+      "jinli-houses-left",
+      "jinli-houses-right",
+      "shop-browsers"
+    ]
+  },
+  {
+    "file": "steamer-stall.png",
+    "sourceName": "exec-7f461924-1d28-453e-86d7-fc968dc9bf7e.png",
+    "size": [
+      1440,
+      1092
+    ],
+    "sha256": "9fe501d34ce82ecbbe395a9c0cc8df2fdeb4e8a3e794be255476e074f476042c",
+    "label": "蒸笼点心摊",
+    "elementIds": [
+      "steamer-stall",
+      "shop-browsers"
+    ]
+  },
+  {
+    "file": "wuhou-street.png",
+    "sourceName": "exec-058da4f0-959c-4a47-8d4f-a680d6618086.png",
+    "size": [
+      1279,
+      1230
+    ],
+    "sha256": "4f4fa903578a5a9c74818883f365881bdff76b77f749969502ca317ccf1fc9ab",
+    "label": "武侯祠一带",
+    "elementIds": [
+      "wuhou-red-wall",
+      "wuhou-plaque",
+      "shrine-lions"
+    ]
+  },
+  {
+    "file": "closed-counter.png",
+    "sourceName": "exec-f50ec648-37a1-4777-8920-6f227912e104.png",
+    "size": [
+      1441,
+      1092
+    ],
+    "sha256": "1af85b2a00e4458cbbcc842f9b7fd9ee71006cdd2c9e2d94f6dceec6eace190f",
+    "label": "街巷铺面",
+    "elementIds": [
+      "jinli-houses-left",
+      "jinli-houses-right",
+      "shop-browsers"
+    ]
+  },
+  {
+    "file": "street-crossing.png",
+    "sourceName": "exec-184b3b13-c910-4cec-a251-1ea94a8df17f.png",
+    "size": [
+      1337,
+      1176
+    ],
+    "sha256": "8ef1db4db29d17a5865c76f6f91bb01daf79fdb4d96c91712ac62e2d454c37e2",
+    "label": "街巷步道",
+    "elementIds": [
+      "street-link-walkers",
+      "jinli-distant-walkers"
+    ]
+  },
+  {
+    "file": "wuhou-tree-line.png",
+    "sourceName": "exec-c17112c0-6c61-435f-89bb-513e18486225.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "99a6d3ffc84db57c40e9b6d5c00dd13c831004e7e920572f670aed22b4fb930b",
+    "label": "武侯祠一带",
+    "elementIds": [
+      "wuhou-red-wall",
+      "wuhou-plaque",
+      "shrine-lions"
+    ]
+  },
+  {
+    "file": "wuhou-wall.png",
+    "sourceName": "exec-864b9e63-bbdf-47f7-b35d-7e4c12485dc8.png",
+    "size": [
+      1708,
+      921
+    ],
+    "sha256": "56ea600599adce9d46d4e87dd5499218e5a00edcc7bd93150bd61d19879aa925",
+    "label": "武侯祠一带",
+    "elementIds": [
+      "wuhou-red-wall",
+      "wuhou-plaque",
+      "shrine-lions"
+    ]
+  },
+  {
+    "file": "temple-lions.png",
+    "sourceName": "exec-f7b1dea2-0e67-4c9c-8f08-3169b2ca9efa.png",
+    "size": [
+      1518,
+      1036
+    ],
+    "sha256": "ccc3b051b3a04180597f04569f3ccbd22198fc8765d0fa4e99209b2f445f24b4",
+    "label": "武侯祠一带",
+    "elementIds": [
+      "wuhou-red-wall",
+      "wuhou-plaque",
+      "shrine-lions"
+    ]
+  },
+  {
+    "file": "garden-path.png",
+    "sourceName": "exec-4ea55169-26d3-4373-a473-26bcf5250756.png",
+    "size": [
+      1192,
+      1320
+    ],
+    "sha256": "2e70733267a340fb076067f1e08399ffe2ff4c19537bd642cd759a0e4c58681c",
+    "label": "草堂与花径",
+    "elementIds": [
+      "dufu-cottage",
+      "dufu-bamboo",
+      "park-wayfinding"
+    ]
+  },
+  {
+    "file": "opera-stage-curtain.png",
+    "sourceName": "exec-a6397fbb-dad8-42ed-963f-2379ad9e26aa.png",
+    "size": [
+      1397,
+      1126
+    ],
+    "sha256": "63186f0627d567b6733661d6a34223dad6ba63deeb55f4d9617d2331d3689ee1",
+    "label": "川剧戏台",
+    "elementIds": [
+      "opera-stage",
+      "opera-lanterns"
+    ]
+  },
+  {
+    "file": "stone-paving.png",
+    "sourceName": "exec-b33b3445-323a-47a6-ac55-1ad2af63f7f4.png",
+    "size": [
+      1421,
+      1107
+    ],
+    "sha256": "5e12039e9f2f057f5bf6f14e6d4074a95d53351f8184f7a6c02e4f7084414f1f",
+    "label": "茶园花木与地面",
+    "elementIds": [
+      "central-plaza-left",
+      "central-plaza-right",
+      "pink-city-tree"
+    ]
+  },
+  {
+    "file": "teahouse-back-row.png",
+    "sourceName": "exec-41837077-75b3-4c0d-a815-f632c3182331.png",
+    "size": [
+      1324,
+      1188
+    ],
+    "sha256": "b8e7fa704fd3c11ded0b0efb2f46434d51efa77715fe4f4687567a1f04c95803",
+    "label": "后排茶席",
+    "elementIds": [
+      "opera-tea-back",
+      "opera-tea-right"
+    ]
+  },
+  {
+    "file": "cottage-bamboo.png",
+    "sourceName": "exec-a8a9da6b-5b8b-436d-8f51-ebb9e81f11e7.png",
+    "size": [
+      1092,
+      1440
+    ],
+    "sha256": "c716b84b51b51456a92940dc3fb5f8f719a3f9298894c4185c933fc8b79cd71a",
+    "label": "草堂与花径",
+    "elementIds": [
+      "dufu-cottage",
+      "dufu-bamboo",
+      "park-wayfinding"
+    ]
+  },
+  {
+    "file": "teahouse-rear-seats.png",
+    "sourceName": "exec-89e1d19e-45eb-444b-a1ea-ae86d3524e4a.png",
+    "size": [
+      1324,
+      1188
+    ],
+    "sha256": "064af80ea1b65b83f029ec042746f6adb82956dca8b14287ad6a657e6897b165",
+    "label": "后排茶席",
+    "elementIds": [
+      "opera-tea-back",
+      "opera-tea-right"
+    ]
+  },
+  {
+    "file": "opera-stage-open.png",
+    "sourceName": "exec-5f39dec6-c98f-4d25-82dd-6fed0423cf2d.png",
+    "size": [
+      1397,
+      1126
+    ],
+    "sha256": "356bab01e5f581d03372dcc26658e17ea0fd9e415832bec67b892c34b3a1c21e",
+    "label": "戏台与台侧空景",
+    "elementIds": [
+      "opera-stage",
+      "heming-teahouse"
+    ]
+  },
+  {
+    "file": "garden-stones.png",
+    "sourceName": "exec-d532981e-1167-44e0-b8ab-90151b767aa1.png",
+    "size": [
+      1057,
+      1488
+    ],
+    "sha256": "e1c0f612914f64e2c3259310905713069b1263e195af089db0be1299c927ee93",
+    "label": "草堂与花径",
+    "elementIds": [
+      "dufu-cottage",
+      "dufu-bamboo",
+      "park-wayfinding"
+    ]
+  },
+  {
+    "file": "teahouse-flowerbed.png",
+    "sourceName": "exec-950635e9-836d-4452-b9f3-8eeee657834e.png",
+    "size": [
+      1324,
+      1188
+    ],
+    "sha256": "15da693ed4006aed2bc2134b559b762079a01cd599e6661ee77ed43edf458070",
+    "label": "茶园花木与地面",
+    "elementIds": [
+      "central-plaza-left",
+      "central-plaza-right",
+      "pink-city-tree"
+    ]
+  },
+  {
+    "file": "opera-stage-front.png",
+    "sourceName": "exec-8dd7e9a9-bf3f-4069-a1a9-9a28a9b24adb.png",
+    "size": [
+      1397,
+      1126
+    ],
+    "sha256": "c2a55569e6fe608f38cd6bb649577077e48ee7ba7c60c273cc56669d1043f759",
+    "label": "川剧戏台",
+    "elementIds": [
+      "opera-stage",
+      "opera-lanterns"
+    ]
+  },
+  {
+    "file": "park-sign.png",
+    "sourceName": "exec-1a4d9e22-b1b0-4e2c-8d16-bc18fdb49859.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "sha256": "78ea7b5ccd4c0fbe8e8121fa2e46fe56a864982070bcad6c07bca61da52b955f",
+    "label": "草堂与茶园指路牌",
+    "elementIds": [
+      "park-wayfinding"
+    ]
+  },
+  {
+    "file": "tea-seat-back.png",
+    "sourceName": "exec-4cce1bab-c391-4ea9-8e11-aeb756526feb.png",
+    "size": [
+      1191,
+      1320
+    ],
+    "sha256": "e47b4a8d1aa66f3216a4563e36183e70c9bf0bc8338a96b587c3b3e62d9767df",
+    "label": "相机茶客与木栏",
+    "elementIds": [
+      "opera-tea-left",
+      "heming-teahouse"
+    ]
+  },
+  {
+    "file": "opera-stage-empty.png",
+    "sourceName": "exec-7f9fb019-aaef-4a18-bde0-28439facc995.png",
+    "size": [
+      1397,
+      1126
+    ],
+    "sha256": "8104b510e9d17ef01453025bf7541329391777b660bd19942ae0a0a76fc2e111",
+    "label": "戏台与台侧空景",
+    "elementIds": [
+      "opera-stage",
+      "heming-teahouse"
+    ]
+  },
+  {
+    "file": "opera-stage.png",
+    "sourceName": "opera-stage.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "b4281097c044899f2ba3824d0ce394100a63cd3fd30f44b5421e8f53b76b9aa6",
+    "label": "川剧戏台",
+    "elementIds": [
+      "opera-stage",
+      "opera-lanterns"
+    ]
+  },
+  {
+    "file": "mahjong-table.png",
+    "sourceName": "mahjong-table.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "e1fe9d00bea12945f3e9618c083e3f18711c4d5ad4b4c81e27947b20543fdc12",
+    "label": "麻将与牌友",
+    "elementIds": [
+      "mahjong-table"
+    ]
+  },
+  {
+    "file": "jinli-gateway.png",
+    "sourceName": "jinli-gateway.png",
+    "size": [
+      1322,
+      1190
+    ],
+    "sha256": "6f417d6d9f09b5afd40e7fd54c3f987bad7b9ff0757f809c747ce63e8094192e",
+    "label": "锦里牌坊与牌面",
+    "elementIds": [
+      "jinli-plaque"
+    ]
+  },
+  {
+    "file": "tea-companions.png",
+    "sourceName": "tea-companions.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "1174527a6f91c65a8d03f4bea3b1d9667031413cbe9291165b1f1d2109a5c54a",
+    "label": "两代人添茶",
+    "elementIds": [
+      "foreground-tea"
+    ]
+  },
+  {
+    "file": "opera-performer.png",
+    "sourceName": "opera-performer.png",
+    "size": [
+      1141,
+      1378
+    ],
+    "sha256": "9ee97fc5a34a4bfe0fb9c8f400999e8a7334b6c94f937dc2400f2e454062305e",
+    "label": "川剧演员",
+    "elementIds": [
+      "opera-performer"
+    ]
+  },
+  {
+    "file": "sugar-painter.png",
+    "sourceName": "sugar-painter.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "389789ec6bcdce807b8a244860b10bf320062612688f1cf87f84c452661657c9",
+    "label": "糖画摊",
+    "elementIds": [
+      "sugar-art-stall",
+      "jinli-near-pair"
+    ]
+  }
+]

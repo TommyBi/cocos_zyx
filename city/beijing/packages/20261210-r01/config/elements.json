@@ -1,0 +1,817 @@
+{
+  "cityId": "beijing",
+  "elements": [
+    {
+      "id": "canal-ferry",
+      "name": "运河上的红白游船",
+      "art": "layers/canal-ferry.png",
+      "marker": {
+        "x": 1612,
+        "y": 1632
+      },
+      "placement": {
+        "x": 1319,
+        "y": 1533,
+        "width": 480,
+        "height": 230
+      },
+      "paintOrder": 84,
+      "description": "北京通州的北运河上可以乘船看两岸。画里的红白小船刚钻出桥洞，窗边坐满了看风景的人。 船身带过的白色细纹渐渐散开，把水里的金色倒影摇成了碎片。",
+      "pointIds": [
+        "canal-boat",
+        "boat-reflection"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": [
+        "one-more-second"
+      ]
+    },
+    {
+      "id": "door-leaves",
+      "name": "风吹过朱门",
+      "art": "layers/door-leaves.png",
+      "marker": {
+        "x": 752,
+        "y": 2068
+      },
+      "placement": {
+        "x": 397,
+        "y": 1933,
+        "width": 426,
+        "height": 354
+      },
+      "paintOrder": 91,
+      "description": "从红门前飘过去的几片银杏叶，一片竖着，一片横着。风刚好在这里拐了个弯。",
+      "pointIds": [
+        "falling-gold"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "east-glass",
+      "name": "东边的玻璃楼",
+      "art": "layers/east-glass.png",
+      "marker": {
+        "x": 1756,
+        "y": 484
+      },
+      "placement": {
+        "x": 1661,
+        "y": 307,
+        "width": 178,
+        "height": 328
+      },
+      "paintOrder": 71,
+      "description": "右边这栋楼的窗格又密又匀。隔着一条窄缝，它和左边的邻居各自接住一片蓝天。",
+      "pointIds": [
+        "east-glass-wall"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "canal-photo",
+      "name": "一起拍张秋日照",
+      "art": "layers/canal-photo.png",
+      "marker": {
+        "x": 1108,
+        "y": 2050
+      },
+      "placement": {
+        "x": 943,
+        "y": 1890,
+        "width": 283,
+        "height": 406
+      },
+      "paintOrder": 98,
+      "description": "墨绿棒球夹克、酒红开衫、短风衣，三个人的衣服各有各的颜色。为了看清手机屏幕，他们又往中间靠了靠。 扎着浅色蝴蝶结的姑娘把手机举过肩头。等船划到桥洞外，这张照片就齐了。",
+      "pointIds": [
+        "photo-trio",
+        "raised-phone"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/canal-promenade.png",
+        "originals/photo-trio-underpaint.png",
+        "originals/promenade-fashion.png"
+      ],
+      "storyIds": [
+        "one-more-second"
+      ]
+    },
+    {
+      "id": "west-taxi",
+      "name": "桥头的两辆小车",
+      "art": "layers/west-taxi.png",
+      "marker": {
+        "x": 910,
+        "y": 1338
+      },
+      "placement": {
+        "x": 777,
+        "y": 1275,
+        "width": 226,
+        "height": 108
+      },
+      "paintOrder": 81,
+      "description": "黄色出租车刚开过来，身后还有一辆蓝灰色的小车，车顶只比栏杆高出一点。",
+      "pointIds": [
+        "west-cars"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "temple-of-heaven",
+      "name": "银杏林里的祈年殿",
+      "art": "layers/temple-of-heaven.png",
+      "marker": {
+        "x": 362,
+        "y": 736
+      },
+      "placement": {
+        "x": 181,
+        "y": 617,
+        "width": 350,
+        "height": 218
+      },
+      "paintOrder": 78,
+      "description": "祈年殿的蓝琉璃瓦檐绕成三圈，一层比一层小。林子再深，也能认出树梢上这一点蓝。 祈年殿立在三层汉白玉圆台上。远远看去，石栏在屋檐下方连成一条亮线。",
+      "pointIds": [
+        "temple-eaves",
+        "white-terrace"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "shop-open",
+      "name": "推开早点铺的窗",
+      "art": "layers/shop-open.png",
+      "marker": {
+        "x": 212,
+        "y": 1920
+      },
+      "placement": {
+        "x": 0,
+        "y": 1675,
+        "width": 393,
+        "height": 684
+      },
+      "paintOrder": 89,
+      "description": "早晨，街上还有长长的影子，木窗里已经亮着暖灯。往里看，架子上放着一摞杯碗。",
+      "pointIds": [
+        "bakery-window"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-door.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "autumn-clouds",
+      "name": "高楼间的薄云",
+      "art": "layers/autumn-clouds.png",
+      "marker": {
+        "x": 1038,
+        "y": 302
+      },
+      "placement": {
+        "x": 641,
+        "y": 105,
+        "width": 1241,
+        "height": 286
+      },
+      "paintOrder": 76,
+      "description": "远处只留一小排浅云。顺着云底往右看，楼顶朝阳的一面也亮了。",
+      "pointIds": [
+        "autumn-cloud"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "city-bus",
+      "name": "蓝白公交车",
+      "art": "layers/city-bus.png",
+      "marker": {
+        "x": 1686,
+        "y": 1300
+      },
+      "placement": {
+        "x": 1497,
+        "y": 1229,
+        "width": 385,
+        "height": 162
+      },
+      "paintOrder": 83,
+      "description": "公交车和上面的列车朝同一个方向开。站在桥下看，有两排车窗一起滑过金黄的树梢。",
+      "pointIds": [
+        "blue-bus"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "painted-gate",
+      "name": "垂花门上的彩画",
+      "art": "layers/painted-gate.png",
+      "marker": {
+        "x": 680,
+        "y": 1720
+      },
+      "placement": {
+        "x": 517,
+        "y": 1577,
+        "width": 316,
+        "height": 354
+      },
+      "paintOrder": 87,
+      "description": "朱红木构托着一块青绿彩画。屋檐给它挡住直射的光，花纹反倒看得更清楚。",
+      "pointIds": [
+        "gate-color"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-door.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "red-scarf",
+      "name": "栏边的红围巾",
+      "art": "layers/red-scarf.png",
+      "marker": {
+        "x": 1236,
+        "y": 1878
+      },
+      "placement": {
+        "x": 1179,
+        "y": 1819,
+        "width": 117,
+        "height": 160
+      },
+      "paintOrder": 94,
+      "description": "沿河走远的两个人，一个戴针织帽，一个把红围巾绕了两圈，留下一截垂在肩后。",
+      "pointIds": [
+        "scarf"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/canal-promenade.png",
+        "originals/promenade-fashion.png",
+        "originals/promenade-underpaint.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "ginkgo-sky",
+      "name": "伸进蓝天的银杏",
+      "art": "layers/ginkgo-sky.png",
+      "marker": {
+        "x": 312,
+        "y": 244
+      },
+      "placement": {
+        "x": 0,
+        "y": 0,
+        "width": 1177,
+        "height": 557
+      },
+      "paintOrder": 77,
+      "description": "从画面左上角伸进来的一树银杏，叶柄小得像线，扇缘却挨得密密的。 有一片叶子先离开枝头，正好飘到最高的楼旁。",
+      "pointIds": [
+        "ginkgo-crown",
+        "flying-leaf"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": [
+        "one-more-second"
+      ]
+    },
+    {
+      "id": "flowerpots",
+      "name": "门边的金黄秋菊",
+      "art": "layers/flowerpots.png",
+      "marker": {
+        "x": 882,
+        "y": 2230
+      },
+      "placement": {
+        "x": 747,
+        "y": 2125,
+        "width": 242,
+        "height": 262
+      },
+      "paintOrder": 97,
+      "description": "墙边有一大盆黄菊花，后面还探出一小簇粉色。路过的人在这里停下拍照。",
+      "pointIds": [
+        "chrysanthemums"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/canal-promenade.png",
+        "originals/clean-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "west-office",
+      "name": "暮蓝色的写字楼",
+      "art": "layers/west-office.png",
+      "marker": {
+        "x": 810,
+        "y": 524
+      },
+      "placement": {
+        "x": 737,
+        "y": 411,
+        "width": 142,
+        "height": 188
+      },
+      "paintOrder": 74,
+      "description": "蓝灰色的玻璃上，一层层窄窗把天空切成长短不同的细条。",
+      "pointIds": [
+        "west-windows"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "subway",
+      "name": "高架上的地铁",
+      "art": "layers/subway.png",
+      "marker": {
+        "x": 1318,
+        "y": 1018
+      },
+      "placement": {
+        "x": 773,
+        "y": 899,
+        "width": 1070,
+        "height": 274
+      },
+      "paintOrder": 82,
+      "description": "一扇车窗接着一扇车窗。里面有人站着，有人坐着，窗外的秋天也跟着往后退。 车头向右探出，两盏灯已经到了桥的这一头，最后一节车厢还在林子前面。",
+      "pointIds": [
+        "carriage",
+        "train-head"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": [
+        "leave-the-sound-on"
+      ]
+    },
+    {
+      "id": "promenade",
+      "name": "树下的街坊",
+      "art": "layers/promenade.png",
+      "marker": {
+        "x": 1026,
+        "y": 1818
+      },
+      "placement": {
+        "x": 873,
+        "y": 1671,
+        "width": 212,
+        "height": 290
+      },
+      "paintOrder": 93,
+      "description": "浅紫毛衣的姑娘和同伴迎面走来，背着包的人往桥下去。大家在银杏树下错身。",
+      "pointIds": [
+        "friends-on-path"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/canal-promenade.png",
+        "originals/promenade-fashion.png",
+        "originals/promenade-underpaint.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "east-taxi",
+      "name": "黄车穿过拱桥",
+      "art": "layers/east-taxi.png",
+      "marker": {
+        "x": 1402,
+        "y": 1358
+      },
+      "placement": {
+        "x": 1295,
+        "y": 1299,
+        "width": 214,
+        "height": 108
+      },
+      "paintOrder": 80,
+      "description": "这辆黄车开在靠近栏杆的车道上，车头与公交车尾就差一点儿。",
+      "pointIds": [
+        "east-cab"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "shaobing",
+      "name": "刚出炉的芝麻烧饼",
+      "art": "layers/shaobing.png",
+      "marker": {
+        "x": 184,
+        "y": 2114
+      },
+      "placement": {
+        "x": 0,
+        "y": 1849,
+        "width": 343,
+        "height": 468
+      },
+      "paintOrder": 90,
+      "description": "师傅挽起袖子，低头忙着手上的活儿。隔着半扇窗，等早点的人能看见他每一个动作。 竹筐里，最上面那个烧饼微微鼓起，边上烤得深一些，芝麻一粒粒黏在饼面上。 一缕热气在杯口打了个弯。门外的人穿上了风衣，正适合双手捧一杯热的。",
+      "pointIds": [
+        "baker",
+        "sesame-roll",
+        "steam"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-lane.png"
+      ],
+      "storyIds": [
+        "breakfast-bet"
+      ]
+    },
+    {
+      "id": "eaves-ginkgo",
+      "name": "瓦檐前的一枝金黄",
+      "art": "layers/eaves-ginkgo.png",
+      "marker": {
+        "x": 286,
+        "y": 1438
+      },
+      "placement": {
+        "x": 0,
+        "y": 1075,
+        "width": 607,
+        "height": 668
+      },
+      "paintOrder": 88,
+      "description": "这根枝条就在眼前，连扇面上从叶柄散开的细纹都看得见。",
+      "pointIds": [
+        "branch-at-eaves"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-door.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "brick-carving",
+      "name": "胡同砖雕",
+      "art": "layers/brick-carving.png",
+      "marker": {
+        "x": 474,
+        "y": 1978
+      },
+      "placement": {
+        "x": 419,
+        "y": 1803,
+        "width": 116,
+        "height": 360
+      },
+      "paintOrder": 86,
+      "description": "砖雕里的叶子向上卷，石头凹进去的地方留下深色细线。",
+      "pointIds": [
+        "flower-carving"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-door.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "cctv",
+      "name": "央视总部大楼",
+      "art": "layers/cctv.png",
+      "marker": {
+        "x": 1036,
+        "y": 466
+      },
+      "placement": {
+        "x": 865,
+        "y": 363,
+        "width": 356,
+        "height": 350
+      },
+      "paintOrder": 75,
+      "description": "央视总部大楼的两翼在高处相接。透过中间的空隙，还能看见更远处的一排楼。",
+      "pointIds": [
+        "angled-loop"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "canvas-tote",
+      "name": "帆布袋与橄榄绿外套",
+      "art": "layers/canvas-tote.png",
+      "marker": {
+        "x": 974,
+        "y": 1982
+      },
+      "placement": {
+        "x": 943,
+        "y": 1891,
+        "width": 70,
+        "height": 166
+      },
+      "paintOrder": 96,
+      "description": "帆布袋斜斜搭在肩头。她贴着墙边走，给身旁拍照的三个人留出位置。",
+      "pointIds": [
+        "olive-jacket"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/canal-promenade.png",
+        "originals/promenade-fashion.png",
+        "originals/promenade-underpaint.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "white-car",
+      "name": "白色小轿车",
+      "art": "layers/white-car.png",
+      "marker": {
+        "x": 1134,
+        "y": 1324
+      },
+      "placement": {
+        "x": 1041,
+        "y": 1227,
+        "width": 190,
+        "height": 148
+      },
+      "paintOrder": 79,
+      "description": "白色轿车驶到两辆黄车之间，车窗里映着一小块天。",
+      "pointIds": [
+        "white-sedan"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/train-and-road.png",
+        "originals/clean-bridge.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "china-zun",
+      "name": "中国尊",
+      "art": "layers/china-zun.png",
+      "marker": {
+        "x": 1372,
+        "y": 344
+      },
+      "placement": {
+        "x": 1281,
+        "y": 67,
+        "width": 176,
+        "height": 592
+      },
+      "paintOrder": 73,
+      "description": "中国尊的轮廓取意于古代礼器“尊”。从地面往上看，楼身先收窄，到了顶端又舒展开来。",
+      "pointIds": [
+        "tower-waist"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "paving-leaves",
+      "name": "青石路上的金扇子",
+      "art": "layers/paving-leaves.png",
+      "marker": {
+        "x": 1522,
+        "y": 3012
+      },
+      "placement": {
+        "x": 1243,
+        "y": 2715,
+        "width": 639,
+        "height": 629
+      },
+      "paintOrder": 85,
+      "description": "路面上这一片银杏叶平平展开，细细的叶柄还指着刚才吹来的方向。",
+      "pointIds": [
+        "leaf-on-stone"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/clean-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "drum-stone",
+      "name": "门前抱鼓石",
+      "art": "layers/drum-stone.png",
+      "marker": {
+        "x": 682,
+        "y": 2244
+      },
+      "placement": {
+        "x": 597,
+        "y": 2121,
+        "width": 172,
+        "height": 264
+      },
+      "paintOrder": 92,
+      "description": "门边这块石头的侧面像一面小鼓，正中间还藏着一朵花。",
+      "pointIds": [
+        "stone-drum"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-breakfast.png",
+        "originals/clean-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "hutong-rickshaw",
+      "name": "师傅，您讲到哪儿了？",
+      "art": "layers/hutong-rickshaw.png",
+      "marker": {
+        "x": 1542,
+        "y": 2182
+      },
+      "placement": {
+        "x": 1169,
+        "y": 1849,
+        "width": 713,
+        "height": 1076
+      },
+      "paintOrder": 99,
+      "description": "一圈细细的金边沿着车篷起伏。篷里稍暗，乘客抬头时，眼镜边缘就亮起来了。 师傅一只手稳着车把，另一只手指向前方。听他讲到要紧处，乘客也跟着抬起了头。 乘客的目光追着师傅的手，举起的手机也转了过去。刚刚给自己拍的照片，等会儿再看。 手机举得高高的，咖啡却稳稳地放在膝边。杯盖上还压着一根手指。 一根根细辐条聚到轮心，前轮下面还跟着一圈浅浅的倒影。",
+      "pointIds": [
+        "rickshaw-canopy",
+        "guide",
+        "visitor",
+        "coffee",
+        "rickshaw-wheel"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/hutong-rickshaw.png",
+        "originals/rickshaw-underpaint.png"
+      ],
+      "storyIds": [
+        "leave-the-sound-on"
+      ]
+    },
+    {
+      "id": "river-date",
+      "name": "沿河散步的两个人",
+      "art": "layers/river-date.png",
+      "marker": {
+        "x": 1128,
+        "y": 1870
+      },
+      "placement": {
+        "x": 1078,
+        "y": 1806,
+        "width": 104,
+        "height": 149
+      },
+      "paintOrder": 95,
+      "description": "两个人边走边说话，脑袋微微转向彼此，脚下的步子倒是一快一慢。",
+      "pointIds": [
+        "walking-pair"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/canal-promenade.png",
+        "originals/promenade-fashion.png",
+        "originals/promenade-underpaint.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "east-tower",
+      "name": "楼顶的秋光",
+      "art": "layers/east-tower.png",
+      "marker": {
+        "x": 1572,
+        "y": 456
+      },
+      "placement": {
+        "x": 1503,
+        "y": 309,
+        "width": 144,
+        "height": 330
+      },
+      "paintOrder": 72,
+      "description": "一抹金色横过楼冠，向光的窗框和背光的楼面正好分开。",
+      "pointIds": [
+        "warm-crown"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/park-and-city.png",
+        "originals/clean-city.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "photo-friends",
+      "name": "这张拍得真好",
+      "art": "layers/photo-friends.png",
+      "marker": {
+        "x": 564,
+        "y": 2728
+      },
+      "placement": {
+        "x": 0,
+        "y": 2225,
+        "width": 1415,
+        "height": 1119
+      },
+      "paintOrder": 100,
+      "description": "墨镜早推到了头顶。朋友还没把那张照片翻出来，她自己先笑得闭上了眼。 穿浅色外套的姑娘一只手掩着笑，另一只手已经点向了屏幕。 手机的正面朝着她们，咱们看不见照片。光看两个人的表情，就知道这一张得留着。",
+      "pointIds": [
+        "laughing-friend",
+        "hand-over-mouth",
+        "phone-screen"
+      ],
+      "originalFiles": [
+        "originals/city-composition.png",
+        "originals/people-at-gate.png",
+        "originals/friends-underpaint.png"
+      ],
+      "storyIds": [
+        "breakfast-bet"
+      ]
+    }
+  ]
+}

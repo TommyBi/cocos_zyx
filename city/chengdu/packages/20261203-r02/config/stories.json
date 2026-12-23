@@ -1,0 +1,37 @@
+{
+  "cityId": "chengdu",
+  "kind": "创作提案",
+  "synopsis": "从春熙路的橱窗走回灰瓦街巷，路过糖画与蒸笼，落脚在川剧台前的一张竹椅上。",
+  "stories": [
+    {
+      "id": "first-note",
+      "title": "开戏之前",
+      "elementIds": [
+        "opera-stage",
+        "opera-performer",
+        "opera-tea-back"
+      ],
+      "text": "幕前那把折扇刚抬起来，后排两个还在说话的人同时收了声。茶碗盖轻轻碰了碗沿，第一句唱腔就到了。"
+    },
+    {
+      "id": "butterfly",
+      "title": "等一只蝴蝶",
+      "elementIds": [
+        "sugar-art-stall",
+        "jinli-near-pair",
+        "steamer-stall"
+      ],
+      "text": "小客人一直盯着师傅手里的糖线。旁边的蒸笼刚揭盖，蝴蝶最后一片翅膀也落到了竹签上。"
+    },
+    {
+      "id": "second-cup",
+      "title": "再续一碗",
+      "elementIds": [
+        "foreground-tea",
+        "heming-teahouse",
+        "mahjong-table"
+      ],
+      "text": "年轻人提起壶，长者伸手扶了扶碗盖。隔桌的牌友还在等下一张牌，这一壶茶正好慢慢喝。"
+    }
+  ]
+}

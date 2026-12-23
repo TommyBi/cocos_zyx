@@ -1,0 +1,90 @@
+{
+  "id": "chongqing",
+  "name": "重庆",
+  "revision": "20261203-r02",
+  "stage": "review-candidate",
+  "master": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v6.png",
+  "layers": "server/src/footprints-art/chongqing-static-v2",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-9x16-v3.png",
+      "path": "design/chaotianmen-dusk-9x16-v3.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-9x16-v9-metro-wayfinding.png",
+      "path": "design/chaotianmen-dusk-9x16-v9-metro-wayfinding.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v2.png",
+      "path": "design/chaotianmen-dusk-matte-local-v2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v3-details.png",
+      "path": "design/chaotianmen-dusk-matte-local-v3-details.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v3.png",
+      "path": "design/chaotianmen-dusk-matte-local-v3.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v4-bridge-detail.png",
+      "path": "design/chaotianmen-dusk-matte-local-v4-bridge-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v4.png",
+      "path": "design/chaotianmen-dusk-matte-local-v4.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v5-cat-detail.png",
+      "path": "design/chaotianmen-dusk-matte-local-v5-cat-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v5.png",
+      "path": "design/chaotianmen-dusk-matte-local-v5.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v6-transit-detail.png",
+      "path": "design/chaotianmen-dusk-matte-local-v6-transit-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte.png",
+      "path": "design/chaotianmen-dusk-matte.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v2-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-local-v2-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v3-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-local-v3-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v4-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-local-v4-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v5-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-local-v5-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-local-v6-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-local-v6-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/chaotianmen-dusk-matte-prompt.md",
+      "path": "notes/chaotianmen-dusk-matte-prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/README.md",
+      "path": "notes/design.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/static-cutouts.json",
+      "path": "authoring/cut-contours.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-chongqing-20261125/static-cutouts-notes.md",
+      "path": "notes/underpainting.md"
+    }
+  ]
+}
