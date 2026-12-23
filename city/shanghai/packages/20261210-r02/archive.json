@@ -1,0 +1,51 @@
+{
+  "cityId": "shanghai",
+  "name": "上海",
+  "title": "下班，去江边吹风",
+  "stage": "review-candidate",
+  "revision": "20261210-r02",
+  "archive": "shanghai-20261210-r02.zip",
+  "assets": 150,
+  "elements": 14,
+  "points": 38,
+  "originals": 7,
+  "stories": 2,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 26892,
+      "sha256": "dc113fff69cc5e37a96f7f400df54da390158ece4a0694c227c060a95da79026"
+    },
+    "config/city.json": {
+      "bytes": 841,
+      "sha256": "8a754430ba5514fc077a3f0ca8e3ba1fad230a21c681db121845cfd6691b139b"
+    },
+    "config/element-owners.json": {
+      "bytes": 4839,
+      "sha256": "5e58d4a3020bd9bf44949919f6787c604f9bd5f87ffa9ebf15c770afb74adcf0"
+    },
+    "config/elements.json": {
+      "bytes": 10809,
+      "sha256": "d2897815392ac5addeac3a5acb78521a5258a8c8a78e5f4ddea243db56e607c1"
+    },
+    "config/game.json": {
+      "bytes": 3783,
+      "sha256": "e4a4cb1c1d2b603a98d2e21a4542840f9f66c39334f0a097f12307ea6aa18da9"
+    },
+    "config/group-plan.json": {
+      "bytes": 8389,
+      "sha256": "c4b13da68df6f253e42adc041dea170761d21bef3390e270576f8bc17272e572"
+    },
+    "config/stories.json": {
+      "bytes": 1182,
+      "sha256": "42af841e80ad599fc91dd7ce400a191055ba6e023ce596a7e44676f6d1787369"
+    },
+    "inventory.json": {
+      "bytes": 23854,
+      "sha256": "777e3af6dc18d62ccdec963208d43147bd754f047645128a167cadacbb95608f"
+    },
+    "shanghai-20261210-r02.zip": {
+      "bytes": 135739352,
+      "sha256": "acddf8d0579600663c1b4097cf6af644be592caf137cdb4a0bff14f71da2881e"
+    }
+  }
+}

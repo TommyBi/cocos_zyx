@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西安 · 足迹试玩</title>
+<style>body{display:grid;place-content:center;min-height:100dvh;margin:0;background:#ecf2fc;color:#243e55;text-align:center;font:16px/1.6 system-ui,sans-serif}h1{margin:0;font:700 32px "Songti SC",serif}p{margin:.8em}a{color:#8f4333}</style></head>
+<body><main><h1>西安</h1><p role="status">正在准备本地试玩…</p><a href="xian.html" hidden>重新进入</a></main><script>
+(async()=>{
+ const params=new URLSearchParams(location.search);
+ const step=params.get('step');
+ const count=step!==null&&/^(?:[0-9]|1[0-9]|2[0-6])$/.test(step)?Number(step):null;
+ const key='xian-play-b7';
+ const deviceId=(count===null && localStorage.getItem(key)) || 'device_footprints_v4_'+crypto.randomUUID();
+ const route='/footprints/cities/xian';
+ let token;
+ async function call(path,body){
+   const response=await fetch('/v1/cocos-zyx'+path,{method:body?'POST':'GET',headers:{'content-type':'application/json','X-Footprints-Video':'1',...(token?{authorization:'Bearer '+token}:{})},body:JSON.stringify(body)});
+   const r=await response.json();
+   if(!response.ok || r.code!==0)throw new Error(r.message||'本地服务尚未就绪');
+   return r.data;
+ }
+ token=(await call('/players/bootstrap',{deviceId})).token;
+ let city=await call(route);
+ const videos=new Set(city.scene.unlocks.filter(o=>o.unlockMethod==='video').map(o=>o.id));
+ if(!city.owned){
+   await call('/debug/profile',{moodBeanBalance:180,totalMoodBeans:180});
+   city=await call(route+'/pass',{expectedBeanCost:city.entryCost});
+ }
+ if(count===null)localStorage.setItem(key,deviceId);
+ while(count!==null && city.unlocked.length<count){
+   const elementId=city.available[0];
+   let intentId;
+   if(videos.has(elementId)){
+      const intent=await call(route+'/video-intents',{elementId});
+      intentId=intent.intentId;
+      await new Promise(r=>setTimeout(r,Math.max(0,intent.minClaimAt-Date.now())));
+      await call('/games/reward-intents/complete',{intentId});
+   }
+   city=await call(route+'/unlocks',{elementId,expectedBeanCost:city.prices[elementId],intentId});
+ }
+ await call(route+'/visits',{});
+ localStorage.setItem('zyx_data_generation','mood_bean_v5_20261112');
+ localStorage.setItem('zyx_cloud_device_id',deviceId);
+ localStorage.setItem('zyx_cloud_token',token);
+ if(!localStorage.getItem('zyx_game_settings_v1'))localStorage.setItem('zyx_game_settings_v1',JSON.stringify({soundEnabled:false,soundVolume:.5,vibrationEnabled:true}));
+ const view=params.get('view')==='station'?'&view=station':'';
+ location.replace('/?localApi=1&home=1&enter=xian'+view);
+})().catch(e=>{document.querySelector('p').textContent=e.message;document.querySelector('a').hidden=false});
+</script></body></html>

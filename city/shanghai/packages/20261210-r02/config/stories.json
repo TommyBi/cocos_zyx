@@ -1,0 +1,39 @@
+{
+  "cityId": "shanghai",
+  "kind": "情境创作",
+  "synopsis": "下班后，两个人沿黄浦江散步，停在栏杆边看轮渡。身后有人分着吃生煎，前面有人举起手机，把陆家嘴的晚霞也拍了进去。",
+  "stories": [
+    {
+      "id": "one-more-ferry",
+      "kind": "情境创作",
+      "elementIds": [
+        "cross-river-ferry",
+        "office-folio",
+        "smile-at-river",
+        "pointing-hand"
+      ],
+      "title": "再等一班船",
+      "text": "他把文件夹换到另一只手。她本来要走，又看见一班船从夕照里开出来，两个人便在栏杆边多站了一会儿。",
+      "groupIds": [
+        "bund-ferry",
+        "after-work-couple"
+      ]
+    },
+    {
+      "id": "photo-and-paws",
+      "kind": "情境创作",
+      "elementIds": [
+        "selfie-clothes",
+        "selfie-phone",
+        "cat-ginger",
+        "cat-tuxedo"
+      ],
+      "title": "拍完再回头",
+      "text": "手机里收进了两张笑脸和一江晚霞。放下手机，才发现路边的小猫还在慢慢洗脸。",
+      "groupIds": [
+        "bund-selfie-couple",
+        "promenade-grooming-cats"
+      ]
+    }
+  ]
+}

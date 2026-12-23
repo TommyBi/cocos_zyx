@@ -1,0 +1,21 @@
+{
+  "scope": "local-isolated",
+  "revision": "67bd79c9afa8c5d29652d821ffd7104ae8f0b417f27d0dd0187cf9442e36d2ac",
+  "previous": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "oldCity": "chengdu",
+  "oldUnlocksPreserved": [
+    "jinli-plaque"
+  ],
+  "priorBalancePreserved": true,
+  "duplicatePassChargedOnce": true,
+  "concurrentUnlockChargedOnce": true,
+  "videoEnforced": true,
+  "threeOfferWindow": true,
+  "legacyPurchaseRestored": true,
+  "rollbackAndRestore": true,
+  "restoredWuhan": [
+    "autumn-canopy",
+    "river-ferry"
+  ],
+  "stars": 3
+}

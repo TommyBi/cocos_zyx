@@ -1,0 +1,24 @@
+{
+  "cityId": "wuhan",
+  "stage": "design-approved",
+  "revision": "20261210-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "masterSha256": "d422a574b84a5a818c3e117e9e20d7c9f30212dd8b449eb8e70350137ceacbfc",
+  "objectKey": "cocos-zyx/city/wuhan/design/20261210-r01/wuhan-design-20261210-r01.zip",
+  "sha256": "97c258fc12633824be61ea6d21e4383d49e399b82ff9e543ee9529b90b99e4d2",
+  "bytes": 43672467,
+  "verified": [
+    {
+      "objectKey": "cocos-zyx/city/wuhan/design/20261210-r01/wuhan-design-20261210-r01.zip",
+      "sha256": "97c258fc12633824be61ea6d21e4383d49e399b82ff9e543ee9529b90b99e4d2",
+      "bytes": 43672467
+    },
+    {
+      "objectKey": "cocos-zyx/city/wuhan/design/20261210-r01/sources.json",
+      "sha256": "2444ce15e68494c8dc40fddfbfa1681f8ed39c32b479e3421d651eb0942b37f9",
+      "bytes": 9185
+    }
+  ],
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-10T10:45:31+08:00"
+}

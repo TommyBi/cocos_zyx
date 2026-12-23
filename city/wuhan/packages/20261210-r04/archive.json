@@ -1,0 +1,51 @@
+{
+  "cityId": "wuhan",
+  "name": "武汉",
+  "title": "龟山把风筝托起来",
+  "stage": "review-candidate",
+  "revision": "20261210-r04",
+  "archive": "wuhan-20261210-r04.zip",
+  "assets": 225,
+  "elements": 30,
+  "points": 48,
+  "originals": 9,
+  "stories": 3,
+  "files": {
+    "config/annotations.json": {
+      "bytes": 32488,
+      "sha256": "d32cdc60f679cb43b3564deac0f75a6f51c671f8977a443712ea1141ec410daf"
+    },
+    "config/city.json": {
+      "bytes": 804,
+      "sha256": "e35a19624ab60f1869587a04b632867d01f06aeed5bc8b0fcd9bfd6eefa2f577"
+    },
+    "config/element-owners.json": {
+      "bytes": 6133,
+      "sha256": "63e4bb7b3357d442f1cb2a5126121682de4f668ba34e97c403328eac10690a1b"
+    },
+    "config/elements.json": {
+      "bytes": 21095,
+      "sha256": "a5d6424dfb523311b35e8af0e6bc5979d6c08b66ec20c54d5a1c1a97fdae401b"
+    },
+    "config/game.json": {
+      "bytes": 6965,
+      "sha256": "76f61ac6b80c891c44e63d15c2fd4b8455fc2a51597eb397a33501643c6798ce"
+    },
+    "config/group-plan.json": {
+      "bytes": 11514,
+      "sha256": "9d6249f659c7ba28d17eb992cfb132430dc7bd8a5f91cebe6db7b26607b6cc61"
+    },
+    "config/stories.json": {
+      "bytes": 1428,
+      "sha256": "f51356d5f557445576418664f2059d491ca6d251b56a38171cd41203165983d4"
+    },
+    "inventory.json": {
+      "bytes": 36801,
+      "sha256": "7da7d8b92d254e395d59716f006e819feb478686eba61f0ee58c5aee0e9c389c"
+    },
+    "wuhan-20261210-r04.zip": {
+      "bytes": 118478849,
+      "sha256": "a3a3e109e271e1528ccd11b463e66062d413029ea2a96778d8bff833031be6a5"
+    }
+  }
+}

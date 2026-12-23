@@ -1,0 +1,302 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "shanghai",
+    "name": "上海",
+    "region": "华东",
+    "caption": "侬好呀！欢迎侬来上海！",
+    "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+    "shareFocus": 0.6,
+    "entryCost": 50,
+    "tier": "first",
+    "tierBudget": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "basePricing": {
+      "tier": "first",
+      "videoFraction": "1/3",
+      "elementPrices": {
+        "bund-ferry": 4,
+        "promenade-grooming-cats": 2,
+        "terrace-snacks": 4,
+        "oriental-pearl": 4,
+        "bund-pedestrians": 2,
+        "bund-joggers": 3,
+        "bund-clock": 2,
+        "green-runner": 3,
+        "cafe-guests": 3,
+        "tuxedo-cat": 2,
+        "lujiazui-trio": 4,
+        "cream-dress": 2,
+        "river-glow": 3,
+        "bund-running-partners": 3,
+        "bund-dome": 2,
+        "terrace-hydrangeas": 3,
+        "shanghai-tower": 4,
+        "red-runner": 2,
+        "skirt-walker": 3,
+        "distant-boat": 2,
+        "evening-cloud": 4,
+        "quayside-workers": 4,
+        "swfc": 4,
+        "hydrangea-bed": 2,
+        "pudong-glass": 3,
+        "pavilion-lights": 3,
+        "bund-selfie-couple": 2,
+        "evening-canopy": 4,
+        "river-lamps": 3,
+        "after-work-couple": 4
+      },
+      "videoElements": [
+        "promenade-grooming-cats",
+        "bund-pedestrians",
+        "bund-clock",
+        "tuxedo-cat",
+        "cream-dress",
+        "bund-dome",
+        "red-runner",
+        "distant-boat",
+        "hydrangea-bed",
+        "bund-selfie-couple"
+      ],
+      "beanIncreases": {
+        "bund-ferry": 1,
+        "terrace-snacks": 1,
+        "oriental-pearl": 1,
+        "bund-joggers": 1,
+        "green-runner": 1,
+        "cafe-guests": 1,
+        "lujiazui-trio": 1,
+        "river-glow": 1,
+        "bund-running-partners": 1,
+        "terrace-hydrangeas": 1,
+        "shanghai-tower": 1,
+        "skirt-walker": 1,
+        "evening-cloud": 1,
+        "quayside-workers": 1,
+        "swfc": 1,
+        "pudong-glass": 1,
+        "pavilion-lights": 1,
+        "evening-canopy": 1,
+        "river-lamps": 1,
+        "after-work-couple": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "bund-ferry",
+        "label": "驶过的白绿渡轮",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "promenade-grooming-cats",
+        "label": "舔着前爪的橘猫",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "terrace-snacks",
+        "label": "分享生煎的朋友",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "oriental-pearl",
+        "label": "东方明珠",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "bund-pedestrians",
+        "label": "提袋走来的西装客",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "bund-joggers",
+        "label": "沿栏远去的蓝衣跑者",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bund-clock",
+        "label": "外滩钟楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "green-runner",
+        "label": "迎风扬起的马尾",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "cafe-guests",
+        "label": "玻璃窗边的食客",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "tuxedo-cat",
+        "label": "低头洗脸的黑白猫",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "lujiazui-trio",
+        "label": "金茂大厦",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "cream-dress",
+        "label": "沿街散步的白裙姑娘",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "river-glow",
+        "label": "江上的落日余晖",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bund-running-partners",
+        "label": "擦肩而过的灰衣跑友",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bund-dome",
+        "label": "外滩的铜色穹顶",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "terrace-hydrangeas",
+        "label": "露台边的紫绣球",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "shanghai-tower",
+        "label": "上海中心大厦",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "red-runner",
+        "label": "迎面而来的红衣跑友",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "skirt-walker",
+        "label": "背着肩包的女孩",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "distant-boat",
+        "label": "江心的白色小船",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "evening-cloud",
+        "label": "江上的粉霞",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "quayside-workers",
+        "label": "下班路上的同伴",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "swfc",
+        "label": "环球金融中心",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "hydrangea-bed",
+        "label": "扶手下的绣球",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "pudong-glass",
+        "label": "浦东写字楼群",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "pavilion-lights",
+        "label": "玻璃露台的暖灯",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "bund-selfie-couple",
+        "label": "倚栏自拍的情侣",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "evening-canopy",
+        "label": "落日下的树冠",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "river-lamps",
+        "label": "沿江亮起的栏灯",
+        "unlockMethod": "beans",
+        "beanCost": 4
+      },
+      {
+        "id": "after-work-couple",
+        "label": "一起吹江风的两个人",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      }
+    ]
+  },
+  "order": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks",
+    "oriental-pearl",
+    "bund-pedestrians",
+    "bund-joggers",
+    "bund-clock",
+    "green-runner",
+    "cafe-guests",
+    "tuxedo-cat",
+    "lujiazui-trio",
+    "cream-dress",
+    "river-glow",
+    "bund-running-partners",
+    "bund-dome",
+    "terrace-hydrangeas",
+    "shanghai-tower",
+    "red-runner",
+    "skirt-walker",
+    "distant-boat",
+    "evening-cloud",
+    "quayside-workers",
+    "swfc",
+    "hydrangea-bed",
+    "pudong-glass",
+    "pavilion-lights",
+    "bund-selfie-couple",
+    "evening-canopy",
+    "river-lamps",
+    "after-work-couple"
+  ],
+  "orderKind": "game"
+}

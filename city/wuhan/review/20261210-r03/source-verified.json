@@ -1,0 +1,28 @@
+{
+  "stage": "review-candidate",
+  "revision": "67bd79c9afa8c5d29652d821ffd7104ae8f0b417f27d0dd0187cf9442e36d2ac",
+  "previous": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "priorCitiesIdentical": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "wuhan"
+  ],
+  "city": "wuhan",
+  "caption": "过早了冇？走，我请客！",
+  "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+  "shareFocus": 0.775,
+  "entryCost": 50,
+  "decorationCost": 130,
+  "video": [
+    "autumn-canopy",
+    "stair-walker",
+    "yellow-crane-tower"
+  ],
+  "artSha256": "7658cf3421e01a22ca1f537c1fb94f261eccc3882d216bc3715e20d2dfd1950f",
+  "artFiles": 24,
+  "artBytes": 2891885
+}

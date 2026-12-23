@@ -1,0 +1,391 @@
+{
+  "cityId": "wuhan",
+  "title": "龟山把风筝托起来",
+  "revision": "20261210-r02",
+  "stage": "approved-master-annotations",
+  "selected": "E3",
+  "master": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+  "masterInPackage": "master/scene.png",
+  "masterSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "annotations": "docs/art-sources/utopia-wuhan-20261209/round-05/elements.json",
+  "groups": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan.json",
+  "ownership": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+  "pointCount": 37,
+  "groupCount": 12,
+  "fixedPointCount": 11,
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/A-wuchang-breakfast.png",
+      "path": "design/round-01/A-wuchang-breakfast.png",
+      "bytes": 3319038,
+      "sha256": "3dd3d0448fc84d1371d12a2ab29bdb527b1dbca39915cdd6eab63861e89026dd",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/B-yangtze-ferry.png",
+      "path": "design/round-01/B-yangtze-ferry.png",
+      "bytes": 2781162,
+      "sha256": "7658a2bd23908790c50d81d627aa2c088c2386419fc74a65ec61ce882abdc513",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/C-donghu-greenway.png",
+      "path": "design/round-01/C-donghu-greenway.png",
+      "bytes": 3526776,
+      "sha256": "17a7f4dfbb75d68f4f369281174b1ec54aeeb0a8b77525aad3ba34f128a9fe79",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/D-hankou-rain.png",
+      "path": "design/round-01/D-hankou-rain.png",
+      "bytes": 3633742,
+      "sha256": "c08f637dac81550aeffe62b396e8ce3f770830ff15e986e7fc8366c2181a4e4d",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/E-hanyang-kite.png",
+      "path": "design/round-01/E-hanyang-kite.png",
+      "bytes": 3485743,
+      "sha256": "766e985b7a965076fa8f32d7efb654e3946e9f52ebbf46f34a65430f389c8b68",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/README.md",
+      "path": "design/round-01/README.md",
+      "bytes": 7765,
+      "sha256": "fd629548fff536ce3c8c2129e47dfc0c020a94786c1519a74a9e1c58296205d0"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-01/wuhan-five-concepts.jpg",
+      "path": "design/round-01/wuhan-five-concepts.jpg",
+      "bytes": 476287,
+      "sha256": "3d2ffd490019bbe66c8c420548eca5e463df4c8cb17587d4c34096f8800fe00c",
+      "size": [
+        1632,
+        604
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/D2-phone.png",
+      "path": "design/round-02/D2-phone.png",
+      "bytes": 395156,
+      "sha256": "8a1aec7173af00839aa81a1ba542bb08c34dbb30ebc02b2eabedbede85a25162",
+      "size": [
+        320,
+        569
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/D2-wuhan-after-rain.png",
+      "path": "design/round-02/D2-wuhan-after-rain.png",
+      "bytes": 3392573,
+      "sha256": "05e2e6b7bdfb77156fc6209f9732dc29403036b3f94734374039b43b6b57616e",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-02/prompt.md",
+      "path": "design/round-02/prompt.md",
+      "bytes": 3341,
+      "sha256": "ded2fbf951227817d13737b68ac7a24593eefa2023a9ea7bc53bb77ea69bb5cf"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/D3-phone.png",
+      "path": "design/round-03/D3-phone.png",
+      "bytes": 394980,
+      "sha256": "7ffb36755e0081d0f3b07f7d8d9474ac39b31f11b424d765585902fd98ac748d",
+      "size": [
+        320,
+        569
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/D3-wuhan-after-rain.png",
+      "path": "design/round-03/D3-wuhan-after-rain.png",
+      "bytes": 3187843,
+      "sha256": "5779aa07e51bd9ee5a52ea558e56c5c9cbabe819e67bc7b9e53419c0c2d4f8b2",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/README.md",
+      "path": "design/round-03/README.md",
+      "bytes": 884,
+      "sha256": "a211de3dcb4c9e41c6fb65b538c5ca659ac2bfb6821bf465491c58cd8c5b43cf"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/blue-dress-stride.png",
+      "path": "design/round-03/details/blue-dress-stride.png",
+      "bytes": 1590045,
+      "sha256": "c6731dd0f4ad3163367d055552fc3b52761bce17b1f16afe226bed843c04e555",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/father-shoes-step.png",
+      "path": "design/round-03/details/father-shoes-step.png",
+      "bytes": 2006370,
+      "sha256": "fefe8da8a3b9a2dccfe2b52de5a762ec774e77536f1dde825b616d8c9da950bc",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/details/noodle-shop-walkway.png",
+      "path": "design/round-03/details/noodle-shop-walkway.png",
+      "bytes": 2527154,
+      "sha256": "3dcc6d52be80fdb8914d09b3904c545e49322103985bdfe4ad3ad2b580bf3c54",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-03/walking-detail.png",
+      "path": "design/round-03/walking-detail.png",
+      "bytes": 391333,
+      "sha256": "a18b5685a9bd0c3d12dbafc1178d719658717003ea8c4db5d0ddc0ff614205e8",
+      "size": [
+        530,
+        560
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/D4-wuhan-after-rain.png",
+      "path": "design/round-04/D4-wuhan-after-rain.png",
+      "bytes": 3189826,
+      "sha256": "1fc3a610b42a0fe9957ca744de754cc9bb5aee564828fa0586a7a97a830f771c",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/E2-hanyang-family-kite.png",
+      "path": "design/round-04/E2-hanyang-family-kite.png",
+      "bytes": 3149359,
+      "sha256": "d422a574b84a5a818c3e117e9e20d7c9f30212dd8b449eb8e70350137ceacbfc",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/README.md",
+      "path": "design/round-04/README.md",
+      "bytes": 5550,
+      "sha256": "0dcbc9fe06107707e9b838eb03994dbb2255b4679de903ffc5fce304b099815b"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/details/riverside-friends.png",
+      "path": "design/round-04/details/riverside-friends.png",
+      "bytes": 2235091,
+      "sha256": "2807871c510f8c504a878eace45b2eb695ce5d4f1bd686be66fca46cfe1a27ca",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-04/wuhan-D4-E2.png",
+      "path": "design/round-04/wuhan-D4-E2.png",
+      "bytes": 823654,
+      "sha256": "98edfe97ed6cd6ee05e84ef2137097c1b51872e439b5f35b0ee741154314aef0",
+      "size": [
+        648,
+        569
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+      "path": "design/round-05/E3-hanyang-family-crayfish.png",
+      "bytes": 3032686,
+      "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-phone.png",
+      "path": "design/round-05/E3-phone.png",
+      "bytes": 390280,
+      "sha256": "8363d87c41befb889e66e4f4c9b503abb259fb03e2b5f0d3a3992942e24e5c27",
+      "size": [
+        320,
+        569
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/README.md",
+      "path": "design/round-05/README.md",
+      "bytes": 897,
+      "sha256": "661f2b3b1a1cf7ae461f6118bc7153c11ecd36e5434c1b05817c5c057f0745bf"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/annotated-map.png",
+      "path": "design/round-05/annotated-map.png",
+      "bytes": 3291464,
+      "sha256": "9a815975b548311eca61322d0524650e5c6d87d1d8640e70f0126e8d2f422221",
+      "size": [
+        1581,
+        1809
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/details/wuhan-crayfish-pot.png",
+      "path": "design/round-05/details/wuhan-crayfish-pot.png",
+      "bytes": 2192398,
+      "sha256": "85b63bdf9da34af307c0745d036a32452630f6e55ef159af3919b760b34d9d8b",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/elements.json",
+      "path": "design/round-05/elements.json",
+      "bytes": 25779,
+      "sha256": "35b67aede31d139213ba99180aa1dabc33dfbc73699ab4a7d2c1dd11fe1e7bf8"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/index.html",
+      "path": "design/round-05/index.html",
+      "bytes": 36609,
+      "sha256": "e5776be817df9536cd27dc7f05a521c18ff5af4537780ade8371eee1eb4a72de"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/pot-detail.png",
+      "path": "design/round-05/pot-detail.png",
+      "bytes": 302834,
+      "sha256": "68a84b3d42642d555ffd978d922463106b60e973662bad7baa3d6afcc6a7436b",
+      "size": [
+        575,
+        370
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/README.md",
+      "path": "design/round-05/production/README.md",
+      "bytes": 3098,
+      "sha256": "b202f7c5c8e679816e01ed17df14acda130a3fac6fc7e54ed7935bd666c3cbff"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+      "path": "design/round-05/production/element-owners.json",
+      "bytes": 4750,
+      "sha256": "e31cc58871b8daf7ce870bfb952ecf0befd2d2043a26e4ada8879d827d55d6a2"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan.json",
+      "path": "design/round-05/production/group-plan.json",
+      "bytes": 5939,
+      "sha256": "03964c4d7854dd52dbe68e4fd620bdb77a79085c6697cbb95f3c9eb178a89d4f"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/annotations-320.png",
+      "path": "design/round-05/review/annotations-320.png",
+      "bytes": 167983,
+      "sha256": "d05af2364c995c9ac53e6da93991c16fb7471f76f4a3b370c1da70545fdf898b",
+      "size": [
+        320,
+        568
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/annotations-390.png",
+      "path": "design/round-05/review/annotations-390.png",
+      "bytes": 333025,
+      "sha256": "d4b55bab1bf201bfbe6dc8b9379a9591c0d297c4da2b3c768b77e5291fc34bda",
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/browser-check.json",
+      "path": "design/round-05/review/browser-check.json",
+      "bytes": 455,
+      "sha256": "ff6159bb947e731026b85a3f5b37eb2ddebd570bc7bae1ef8edd8ac674a2c478"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/check-layout.cjs",
+      "path": "design/round-05/review/check-layout.cjs",
+      "bytes": 3196,
+      "sha256": "0b0a1301083b53917f997196a1ab9d0edbf27c9d162ae5111e90b0b7234f8425"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/review/layout-check.json",
+      "path": "design/round-05/review/layout-check.json",
+      "bytes": 724,
+      "sha256": "f86990092282e9629b7c1e9384b4555638cb151949119c67eb0e55090309071a"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+      "path": "master/scene.png",
+      "bytes": 3032686,
+      "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/elements.json",
+      "path": "config/annotations.json",
+      "bytes": 25779,
+      "sha256": "35b67aede31d139213ba99180aa1dabc33dfbc73699ab4a7d2c1dd11fe1e7bf8"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/element-owners.json",
+      "path": "config/element-owners.json",
+      "bytes": 4750,
+      "sha256": "e31cc58871b8daf7ce870bfb952ecf0befd2d2043a26e4ada8879d827d55d6a2"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/group-plan.json",
+      "path": "config/group-plan.json",
+      "bytes": 5939,
+      "sha256": "03964c4d7854dd52dbe68e4fd620bdb77a79085c6697cbb95f3c9eb178a89d4f"
+    },
+    {
+      "source": "docs/art-sources/utopia-wuhan-20261209/round-05/details/wuhan-crayfish-pot.png",
+      "path": "originals/wuhan-crayfish-pot.png",
+      "bytes": 2192398,
+      "sha256": "85b63bdf9da34af307c0745d036a32452630f6e55ef159af3919b760b34d9d8b",
+      "size": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

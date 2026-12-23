@@ -1,0 +1,266 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "xian",
+    "name": "西安",
+    "region": "西北",
+    "caption": "大唐三百年，没认错，额就是长安！",
+    "completionQuote": "再过千百年，咱都藏到脚底下这片土里咧。\n还愁个啥嘛？眼下最要紧的，就是好好咥碗面！",
+    "shareFocus": 0.67,
+    "entryCost": 50,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "videoPercent": 30,
+      "elementPrices": {
+        "twin-lamps": 4,
+        "garlic": 3,
+        "pomegranates": 4,
+        "flower-sill": 4,
+        "green-taxi": 3,
+        "sleepy-cat": 5,
+        "window-dinner": 6,
+        "kitchen-shelf": 3,
+        "blue-bus": 4,
+        "bench-friends": 5,
+        "spring-onions": 3,
+        "tang-portrait": 7,
+        "parked-bikes": 3,
+        "chili-chopsticks": 5,
+        "flower-stall": 6,
+        "soup-stove": 6,
+        "white-dog": 3,
+        "evening-walk": 4,
+        "roujiamo": 3,
+        "biang-sign": 7,
+        "rabbit-walk": 7,
+        "drum-tower": 8,
+        "belt-noodles": 6,
+        "satchel": 3,
+        "noodle-maker": 9,
+        "drum-noodle-counter": 9
+      },
+      "videoElements": [
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "spring-onions",
+        "parked-bikes",
+        "white-dog",
+        "roujiamo",
+        "satchel"
+      ],
+      "beanIncreases": {
+        "twin-lamps": 2,
+        "pomegranates": 2,
+        "flower-sill": 2,
+        "sleepy-cat": 2,
+        "window-dinner": 2,
+        "blue-bus": 2,
+        "bench-friends": 1,
+        "tang-portrait": 1,
+        "chili-chopsticks": 1,
+        "flower-stall": 1,
+        "soup-stove": 1,
+        "evening-walk": 1,
+        "biang-sign": 1,
+        "rabbit-walk": 1,
+        "drum-tower": 1,
+        "belt-noodles": 1,
+        "noodle-maker": 1,
+        "drum-noodle-counter": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "twin-lamps",
+        "label": "树下两盏灯",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "garlic",
+        "label": "一串白蒜",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "pomegranates",
+        "label": "石榴摊",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "flower-sill",
+        "label": "二楼花窗",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "green-taxi",
+        "label": "街口的出租车",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "sleepy-cat",
+        "label": "桌下三花",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "window-dinner",
+        "label": "楼上靠窗那桌",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "kitchen-shelf",
+        "label": "碗碟和笼屉",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "blue-bus",
+        "label": "蓝白公交",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "bench-friends",
+        "label": "石凳上歇会儿",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "spring-onions",
+        "label": "篮里的鲜葱",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "tang-portrait",
+        "label": "唐装合影",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "parked-bikes",
+        "label": "树边的单车",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "chili-chopsticks",
+        "label": "油辣子与筷筒",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "flower-stall",
+        "label": "街边卖花人",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "soup-stove",
+        "label": "后厨的汤锅",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "white-dog",
+        "label": "跑过花摊的小狗",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "evening-walk",
+        "label": "晚饭后的人潮",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "roujiamo",
+        "label": "纸包肉夹馍",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "biang-sign",
+        "label": "檐下的𰻞𰻞面",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "rabbit-walk",
+        "label": "牵着妈妈去看灯",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "drum-tower",
+        "label": "暮色里的西安鼓楼",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      },
+      {
+        "id": "belt-noodles",
+        "label": "一碗油泼宽面",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "satchel",
+        "label": "替书包留个座",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "noodle-maker",
+        "label": "师傅扯面",
+        "unlockMethod": "beans",
+        "beanCost": 10
+      },
+      {
+        "id": "drum-noodle-counter",
+        "label": "等面的人和冰峰",
+        "unlockMethod": "beans",
+        "beanCost": 10
+      }
+    ]
+  },
+  "order": [
+    "twin-lamps",
+    "garlic",
+    "pomegranates",
+    "flower-sill",
+    "green-taxi",
+    "sleepy-cat",
+    "window-dinner",
+    "kitchen-shelf",
+    "blue-bus",
+    "bench-friends",
+    "spring-onions",
+    "tang-portrait",
+    "parked-bikes",
+    "chili-chopsticks",
+    "flower-stall",
+    "soup-stove",
+    "white-dog",
+    "evening-walk",
+    "roujiamo",
+    "biang-sign",
+    "rabbit-walk",
+    "drum-tower",
+    "belt-noodles",
+    "satchel",
+    "noodle-maker",
+    "drum-noodle-counter"
+  ],
+  "orderKind": "game"
+}

@@ -1,0 +1,684 @@
+{
+  "cityId": "xian",
+  "elements": [
+    {
+      "id": "twin-lamps",
+      "name": "树下两盏灯",
+      "art": "layers/twin-lamps.png",
+      "marker": {
+        "x": 1596,
+        "y": 446
+      },
+      "placement": {
+        "x": 1454,
+        "y": 222,
+        "width": 306,
+        "height": 406
+      },
+      "paintOrder": 12,
+      "description": "两盏六角灯一高一低，沿树枝垂下来，远处的楼也刚亮灯。",
+      "pointIds": [
+        "twin-lamps"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "garlic",
+      "name": "一串白蒜",
+      "art": "layers/garlic.png",
+      "marker": {
+        "x": 72,
+        "y": 1678
+      },
+      "placement": {
+        "x": 0,
+        "y": 1398,
+        "width": 156,
+        "height": 504
+      },
+      "paintOrder": 59,
+      "description": "蒜头连着干皮，结成一串挂在面馆窗边。",
+      "pointIds": [
+        "garlic"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "pomegranates",
+      "name": "石榴摊",
+      "art": "layers/pomegranates.png",
+      "marker": {
+        "x": 1838,
+        "y": 2310
+      },
+      "placement": {
+        "x": 1622,
+        "y": 2092,
+        "width": 320,
+        "height": 608
+      },
+      "paintOrder": 47,
+      "description": "剖开的石榴露出一颗颗红籽，和旁边没剥开的那几枚挤在筐里。",
+      "pointIds": [
+        "pomegranates"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "flower-sill",
+      "name": "二楼花窗",
+      "art": "layers/flower-sill.png",
+      "marker": {
+        "x": 298,
+        "y": 540
+      },
+      "placement": {
+        "x": 0,
+        "y": 272,
+        "width": 572,
+        "height": 532
+      },
+      "paintOrder": 17,
+      "description": "花枝从木栏上探出来，最末一片叶子快扫到瓦了。",
+      "pointIds": [
+        "flower-sill"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "green-taxi",
+      "name": "街口的出租车",
+      "art": "layers/green-taxi.png",
+      "marker": {
+        "x": 1474,
+        "y": 1296
+      },
+      "placement": {
+        "x": 1344,
+        "y": 1222,
+        "width": 262,
+        "height": 130
+      },
+      "paintOrder": 27,
+      "description": "绿白相间的出租车从街口开过，车顶的小灯格外醒目。",
+      "pointIds": [
+        "green-taxi"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "sleepy-cat",
+      "name": "桌下三花",
+      "art": "layers/sleepy-cat.png",
+      "marker": {
+        "x": 568,
+        "y": 3084
+      },
+      "placement": {
+        "x": 222,
+        "y": 2864,
+        "width": 670,
+        "height": 376
+      },
+      "paintOrder": 61,
+      "description": "楼上楼下都在说笑，桌下这位已经把尾巴盘好，睡得很熟。",
+      "pointIds": [
+        "sleepy-cat"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": [
+        "a-seat-for-the-bag"
+      ]
+    },
+    {
+      "id": "window-dinner",
+      "name": "楼上靠窗那桌",
+      "art": "layers/window-dinner.png",
+      "marker": {
+        "x": 600,
+        "y": 564
+      },
+      "placement": {
+        "x": 100,
+        "y": 256,
+        "width": 678,
+        "height": 494
+      },
+      "paintOrder": 16,
+      "description": "靠窗的一桌聊得起劲。筷子已经夹到嘴边，她又笑了。",
+      "pointIds": [
+        "window-dinner"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "kitchen-shelf",
+      "name": "碗碟和笼屉",
+      "art": "layers/kitchen-shelf.png",
+      "marker": {
+        "x": 374,
+        "y": 1508
+      },
+      "placement": {
+        "x": 54,
+        "y": 1426,
+        "width": 664,
+        "height": 212
+      },
+      "paintOrder": 50,
+      "description": "青花大碗和竹笼屉各摞一排，伸手就能拿到。",
+      "pointIds": [
+        "kitchen-shelf"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "blue-bus",
+      "name": "蓝白公交",
+      "art": "layers/blue-bus.png",
+      "marker": {
+        "x": 1828,
+        "y": 1286
+      },
+      "placement": {
+        "x": 1688,
+        "y": 1174,
+        "width": 254,
+        "height": 178
+      },
+      "paintOrder": 28,
+      "description": "公交缓缓驶过路口，车窗里亮起一排暖光。",
+      "pointIds": [
+        "blue-bus"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bench-friends",
+      "name": "石凳上歇会儿",
+      "art": "layers/bench-friends.png",
+      "marker": {
+        "x": 1096,
+        "y": 1540
+      },
+      "placement": {
+        "x": 994,
+        "y": 1408,
+        "width": 234,
+        "height": 332
+      },
+      "paintOrder": 37,
+      "description": "并肩坐在树下的人凑在一起，分享手机里的照片。",
+      "pointIds": [
+        "bench-friends"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/open-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "spring-onions",
+      "name": "篮里的鲜葱",
+      "art": "layers/spring-onions.png",
+      "marker": {
+        "x": 112,
+        "y": 2712
+      },
+      "placement": {
+        "x": 0,
+        "y": 2544,
+        "width": 304,
+        "height": 446
+      },
+      "paintOrder": 78,
+      "description": "葱白朝着案板，绿叶搭在竹篮边。",
+      "pointIds": [
+        "spring-onions"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "tang-portrait",
+      "name": "唐装合影",
+      "art": "layers/tang-portrait.png",
+      "marker": {
+        "x": 1628,
+        "y": 1528
+      },
+      "placement": {
+        "x": 1370,
+        "y": 1312,
+        "width": 572,
+        "height": 694
+      },
+      "paintOrder": 39,
+      "description": "一红一绿两条长裙靠在一起。快门按下前，右边的姑娘比了个手势。",
+      "pointIds": [
+        "tang-portrait"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/open-lane.png",
+        "originals/photographer.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "parked-bikes",
+      "name": "树边的单车",
+      "art": "layers/parked-bikes.png",
+      "marker": {
+        "x": 962,
+        "y": 1642
+      },
+      "placement": {
+        "x": 866,
+        "y": 1314,
+        "width": 266,
+        "height": 492
+      },
+      "paintOrder": 36,
+      "description": "几辆单车靠在石凳边，车筐和轮子错开排列。",
+      "pointIds": [
+        "parked-bikes"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "chili-chopsticks",
+      "name": "油辣子与筷筒",
+      "art": "layers/chili-chopsticks.png",
+      "marker": {
+        "x": 750,
+        "y": 2492
+      },
+      "placement": {
+        "x": 540,
+        "y": 2250,
+        "width": 358,
+        "height": 498
+      },
+      "paintOrder": 75,
+      "description": "一柄小勺斜靠在罐口，旁边的青花筒装满竹筷。",
+      "pointIds": [
+        "chili-chopsticks"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "flower-stall",
+      "name": "街边卖花人",
+      "art": "layers/flower-stall.png",
+      "marker": {
+        "x": 1788,
+        "y": 1824
+      },
+      "placement": {
+        "x": 1600,
+        "y": 1524,
+        "width": 342,
+        "height": 750
+      },
+      "paintOrder": 44,
+      "description": "莲花插在高高的铁桶里，旁边的向日葵刚好朝着街口。",
+      "pointIds": [
+        "flower-stall"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/photographer.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "soup-stove",
+      "name": "后厨的汤锅",
+      "art": "layers/soup-stove.png",
+      "marker": {
+        "x": 630,
+        "y": 1684
+      },
+      "placement": {
+        "x": 260,
+        "y": 1532,
+        "width": 540,
+        "height": 576
+      },
+      "paintOrder": 52,
+      "description": "白帽师傅在汤锅前忙活，蒸汽绕过锅边，飘到架子前。",
+      "pointIds": [
+        "soup-stove"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/behind-counter.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "white-dog",
+      "name": "跑过花摊的小狗",
+      "art": "layers/white-dog.png",
+      "marker": {
+        "x": 1624,
+        "y": 2024
+      },
+      "placement": {
+        "x": 1504,
+        "y": 1868,
+        "width": 218,
+        "height": 304
+      },
+      "paintOrder": 45,
+      "description": "红项圈一晃一晃，小白狗踩着石板一路小跑。",
+      "pointIds": [
+        "white-dog"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "evening-walk",
+      "name": "晚饭后的人潮",
+      "art": "layers/evening-walk.png",
+      "marker": {
+        "x": 1228,
+        "y": 1344
+      },
+      "placement": {
+        "x": 900,
+        "y": 1150,
+        "width": 1042,
+        "height": 428
+      },
+      "paintOrder": 24,
+      "description": "街口的人三三两两拐进巷子，和走向鼓楼的人擦肩而过。",
+      "pointIds": [
+        "evening-walk"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/open-lane.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "roujiamo",
+      "name": "纸包肉夹馍",
+      "art": "layers/roujiamo.png",
+      "marker": {
+        "x": 838,
+        "y": 2718
+      },
+      "placement": {
+        "x": 578,
+        "y": 2556,
+        "width": 456,
+        "height": 290
+      },
+      "paintOrder": 85,
+      "description": "纸袋只拆了一半，露出焦黄的馍和切碎的肉。",
+      "pointIds": [
+        "roujiamo"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "biang-sign",
+      "name": "檐下的𰻞𰻞面",
+      "art": "layers/biang-sign.png",
+      "marker": {
+        "x": 478,
+        "y": 1190
+      },
+      "placement": {
+        "x": 56,
+        "y": 914,
+        "width": 924,
+        "height": 522
+      },
+      "paintOrder": 14,
+      "description": "先看看两枚一样的复杂大字，再看看师傅手里那一条又长又宽的面。",
+      "pointIds": [
+        "biang-sign"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/biang-sign.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "rabbit-walk",
+      "name": "牵着妈妈去看灯",
+      "art": "layers/rabbit-walk.png",
+      "marker": {
+        "x": 1360,
+        "y": 1750
+      },
+      "placement": {
+        "x": 1066,
+        "y": 1372,
+        "width": 530,
+        "height": 858
+      },
+      "paintOrder": 42,
+      "description": "她一手牵住妈妈，一手提着小兔灯，仰起脸来和妈妈说话。",
+      "pointIds": [
+        "rabbit-walk"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/noodle-maker-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": [
+        "a-seat-for-the-bag"
+      ]
+    },
+    {
+      "id": "drum-tower",
+      "name": "暮色里的西安鼓楼",
+      "art": "layers/drum-tower.png",
+      "marker": {
+        "x": 1652,
+        "y": 920
+      },
+      "placement": {
+        "x": 1272,
+        "y": 660,
+        "width": 670,
+        "height": 442
+      },
+      "paintOrder": 10,
+      "description": "长长的屋脊两头微微翘起。一排鼓摆在廊下，隔着街口也认得出。",
+      "pointIds": [
+        "drum-tower"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/noodle-maker-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "belt-noodles",
+      "name": "一碗油泼宽面",
+      "art": "layers/belt-noodles.png",
+      "marker": {
+        "x": 434,
+        "y": 2694
+      },
+      "placement": {
+        "x": 100,
+        "y": 2524,
+        "width": 596,
+        "height": 392
+      },
+      "paintOrder": 82,
+      "description": "宽面一层层叠在碗里，油辣子、葱花和小青菜都备齐了。",
+      "pointIds": [
+        "belt-noodles"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/noodle-maker-lane.png",
+        "originals/empty-street.png"
+      ],
+      "storyIds": [
+        "waiting-at-the-counter"
+      ]
+    },
+    {
+      "id": "satchel",
+      "name": "替书包留个座",
+      "art": "layers/satchel.png",
+      "marker": {
+        "x": 1490,
+        "y": 2760
+      },
+      "placement": {
+        "x": 1166,
+        "y": 2498,
+        "width": 644,
+        "height": 742
+      },
+      "paintOrder": 90,
+      "description": "帆布书包坐了一张圆凳，翻盖上还别着一枚小纪念章。",
+      "pointIds": [
+        "satchel"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/behind-bag.png",
+        "originals/seated-customer.png"
+      ],
+      "storyIds": [
+        "a-seat-for-the-bag"
+      ]
+    },
+    {
+      "id": "noodle-maker",
+      "name": "师傅扯面",
+      "art": "layers/noodle-maker.png",
+      "marker": {
+        "x": 340,
+        "y": 1996
+      },
+      "placement": {
+        "x": 0,
+        "y": 1560,
+        "width": 816,
+        "height": 884
+      },
+      "paintOrder": 60,
+      "description": "师傅两手一抻，面带在半空画出一个大弯。沾在围裙上的面粉还没来得及掸。",
+      "pointIds": [
+        "noodle-maker"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/noodle-maker-lane.png",
+        "originals/empty-street.png",
+        "originals/behind-counter.png"
+      ],
+      "storyIds": [
+        "waiting-at-the-counter"
+      ]
+    },
+    {
+      "id": "drum-noodle-counter",
+      "name": "等面的人和冰峰",
+      "art": "layers/drum-noodle-counter.png",
+      "marker": {
+        "x": 1190,
+        "y": 2266
+      },
+      "placement": {
+        "x": 826,
+        "y": 1750,
+        "width": 1014,
+        "height": 1490
+      },
+      "paintOrder": 72,
+      "description": "他靠着桌沿，手里的橙味冰峰只喝了一口，眼睛一直跟着师傅的手。",
+      "pointIds": [
+        "drum-noodle-counter"
+      ],
+      "originalFiles": [
+        "originals/noodle-lane.png",
+        "originals/empty-street.png",
+        "originals/behind-bag.png",
+        "originals/behind-counter.png",
+        "originals/seated-customer.png"
+      ],
+      "storyIds": [
+        "waiting-at-the-counter"
+      ]
+    }
+  ]
+}

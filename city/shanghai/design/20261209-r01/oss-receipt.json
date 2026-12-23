@@ -1,0 +1,11 @@
+{
+  "cityId": "shanghai",
+  "stage": "approved-master-annotations",
+  "revision": "20261209-r01",
+  "bucket": "tcjstory-cocos-zyx",
+  "objectKey": "cocos-zyx/city/shanghai/design/20261209-r01/shanghai-design-20261209-r01.zip",
+  "sha256": "0c5250cb290265f0ede67023bc6d79993ba6de0f47b0aa27b5910fba3bd632d9",
+  "bytes": 112551153,
+  "verification": "authenticated OSS GET with matching SHA-256",
+  "verifiedAt": "2026-12-09T19:51:25+08:00"
+}

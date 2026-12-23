@@ -1,0 +1,139 @@
+{
+  "stage": "review-candidate",
+  "game": {
+    "id": "wuhan",
+    "name": "武汉",
+    "region": "华中",
+    "caption": "过早了冇？走，我请客！",
+    "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+    "shareFocus": 0.775,
+    "entryCost": 50,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "elementPrices": {
+        "river-ferry": 10,
+        "autumn-canopy": 5,
+        "mother-daughter-puddle": 15,
+        "hill-pavilion": 11,
+        "plane-trail": 8,
+        "stair-walker": 5,
+        "river-barge": 10,
+        "umbrella-table": 12,
+        "yellow-crane-tower": 5,
+        "hillside-tea-table": 14,
+        "yangtze-bridge": 15,
+        "father-son-kite": 20
+      },
+      "videoElements": [
+        "autumn-canopy",
+        "stair-walker",
+        "yellow-crane-tower"
+      ],
+      "beanIncreases": {
+        "river-ferry": 1,
+        "mother-daughter-puddle": 2,
+        "hill-pavilion": 2,
+        "plane-trail": 1,
+        "river-barge": 1,
+        "umbrella-table": 2,
+        "hillside-tea-table": 2,
+        "yangtze-bridge": 2,
+        "father-son-kite": 2
+      }
+    },
+    "offers": [
+      {
+        "id": "river-ferry",
+        "label": "沿岸客船",
+        "unlockMethod": "beans",
+        "beanCost": 11
+      },
+      {
+        "id": "autumn-canopy",
+        "label": "探进画框的秋枝",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "mother-daughter-puddle",
+        "label": "陪你踩一下水",
+        "unlockMethod": "beans",
+        "beanCost": 17
+      },
+      {
+        "id": "hill-pavilion",
+        "label": "临水的楼阁",
+        "unlockMethod": "beans",
+        "beanCost": 13
+      },
+      {
+        "id": "plane-trail",
+        "label": "越过江城的客机",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      },
+      {
+        "id": "stair-walker",
+        "label": "石阶上的行人",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "river-barge",
+        "label": "横过桥下的长船",
+        "unlockMethod": "beans",
+        "beanCost": 11
+      },
+      {
+        "id": "umbrella-table",
+        "label": "小阳伞下歇脚",
+        "unlockMethod": "beans",
+        "beanCost": 14
+      },
+      {
+        "id": "yellow-crane-tower",
+        "label": "远望黄鹤楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "hillside-tea-table",
+        "label": "坡上吃小龙虾",
+        "unlockMethod": "beans",
+        "beanCost": 16
+      },
+      {
+        "id": "yangtze-bridge",
+        "label": "武汉长江大桥",
+        "unlockMethod": "beans",
+        "beanCost": 17
+      },
+      {
+        "id": "father-son-kite",
+        "label": "一起放飞红燕子",
+        "unlockMethod": "beans",
+        "beanCost": 22
+      }
+    ]
+  },
+  "order": [
+    "river-ferry",
+    "autumn-canopy",
+    "mother-daughter-puddle",
+    "hill-pavilion",
+    "plane-trail",
+    "stair-walker",
+    "river-barge",
+    "umbrella-table",
+    "yellow-crane-tower",
+    "hillside-tea-table",
+    "yangtze-bridge",
+    "father-son-kite"
+  ],
+  "orderKind": "game"
+}

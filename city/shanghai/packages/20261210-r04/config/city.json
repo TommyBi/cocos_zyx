@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cityId": "shanghai",
+  "name": "上海",
+  "title": "下班，去江边吹风",
+  "revision": "20261210-r04",
+  "stage": "review-candidate",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 30,
+  "pointCount": 43,
+  "synopsis": "下班后，两个人沿黄浦江散步，停在栏杆边看轮渡。身后有人分着吃生煎，前面有人举起手机，把陆家嘴的晚霞也拍了进去。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/group-plan.json",
+    "config/stories.json"
+  ]
+}

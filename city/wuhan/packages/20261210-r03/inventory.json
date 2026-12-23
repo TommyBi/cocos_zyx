@@ -1,0 +1,537 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "config/annotations.json": {
+      "bytes": 25768,
+      "sha256": "15973476bdccd0ebb66976824fdb4c116a17a6c9bc322c64fd56b6cf3b5c1752"
+    },
+    "config/city.json": {
+      "bytes": 804,
+      "sha256": "498509fdb8a29f4585db1cffb9619fa989d096a44b8f316769452b26ce3f4166"
+    },
+    "config/element-owners.json": {
+      "bytes": 4750,
+      "sha256": "183a69866ca3678715819485a55897744de9289587f6045b2e1808323fcbc3f3"
+    },
+    "config/elements.json": {
+      "bytes": 9891,
+      "sha256": "5ac777c98edfce8e9d6d09503efb37eef9c86631009d26401a64a8a67cd4584c"
+    },
+    "config/game.json": {
+      "bytes": 3297,
+      "sha256": "4af64a50ad68e17e65acc755965426561830aac5f55f790e8f721a6a2a1f13f9"
+    },
+    "config/group-plan.json": {
+      "bytes": 5939,
+      "sha256": "b807452839a46a7919343cccc61749288e384884e0cbe817b84232c72809d4e6"
+    },
+    "config/stories.json": {
+      "bytes": 1428,
+      "sha256": "f51356d5f557445576418664f2059d491ca6d251b56a38171cd41203165983d4"
+    },
+    "design/round-01/A-wuchang-breakfast.png": {
+      "bytes": 3319038,
+      "sha256": "3dd3d0448fc84d1371d12a2ab29bdb527b1dbca39915cdd6eab63861e89026dd"
+    },
+    "design/round-01/B-yangtze-ferry.png": {
+      "bytes": 2781162,
+      "sha256": "7658a2bd23908790c50d81d627aa2c088c2386419fc74a65ec61ce882abdc513"
+    },
+    "design/round-01/C-donghu-greenway.png": {
+      "bytes": 3526776,
+      "sha256": "17a7f4dfbb75d68f4f369281174b1ec54aeeb0a8b77525aad3ba34f128a9fe79"
+    },
+    "design/round-01/D-hankou-rain.png": {
+      "bytes": 3633742,
+      "sha256": "c08f637dac81550aeffe62b396e8ce3f770830ff15e986e7fc8366c2181a4e4d"
+    },
+    "design/round-01/E-hanyang-kite.png": {
+      "bytes": 3485743,
+      "sha256": "766e985b7a965076fa8f32d7efb654e3946e9f52ebbf46f34a65430f389c8b68"
+    },
+    "design/round-01/README.md": {
+      "bytes": 7765,
+      "sha256": "fd629548fff536ce3c8c2129e47dfc0c020a94786c1519a74a9e1c58296205d0"
+    },
+    "design/round-01/wuhan-five-concepts.jpg": {
+      "bytes": 476287,
+      "sha256": "3d2ffd490019bbe66c8c420548eca5e463df4c8cb17587d4c34096f8800fe00c"
+    },
+    "design/round-02/D2-phone.png": {
+      "bytes": 395156,
+      "sha256": "8a1aec7173af00839aa81a1ba542bb08c34dbb30ebc02b2eabedbede85a25162"
+    },
+    "design/round-02/D2-wuhan-after-rain.png": {
+      "bytes": 3392573,
+      "sha256": "05e2e6b7bdfb77156fc6209f9732dc29403036b3f94734374039b43b6b57616e"
+    },
+    "design/round-02/prompt.md": {
+      "bytes": 3341,
+      "sha256": "ded2fbf951227817d13737b68ac7a24593eefa2023a9ea7bc53bb77ea69bb5cf"
+    },
+    "design/round-03/D3-phone.png": {
+      "bytes": 394980,
+      "sha256": "7ffb36755e0081d0f3b07f7d8d9474ac39b31f11b424d765585902fd98ac748d"
+    },
+    "design/round-03/D3-wuhan-after-rain.png": {
+      "bytes": 3187843,
+      "sha256": "5779aa07e51bd9ee5a52ea558e56c5c9cbabe819e67bc7b9e53419c0c2d4f8b2"
+    },
+    "design/round-03/README.md": {
+      "bytes": 884,
+      "sha256": "a211de3dcb4c9e41c6fb65b538c5ca659ac2bfb6821bf465491c58cd8c5b43cf"
+    },
+    "design/round-03/details/blue-dress-stride.png": {
+      "bytes": 1590045,
+      "sha256": "c6731dd0f4ad3163367d055552fc3b52761bce17b1f16afe226bed843c04e555"
+    },
+    "design/round-03/details/father-shoes-step.png": {
+      "bytes": 2006370,
+      "sha256": "fefe8da8a3b9a2dccfe2b52de5a762ec774e77536f1dde825b616d8c9da950bc"
+    },
+    "design/round-03/details/noodle-shop-walkway.png": {
+      "bytes": 2527154,
+      "sha256": "3dcc6d52be80fdb8914d09b3904c545e49322103985bdfe4ad3ad2b580bf3c54"
+    },
+    "design/round-03/walking-detail.png": {
+      "bytes": 391333,
+      "sha256": "a18b5685a9bd0c3d12dbafc1178d719658717003ea8c4db5d0ddc0ff614205e8"
+    },
+    "design/round-04/D4-wuhan-after-rain.png": {
+      "bytes": 3189826,
+      "sha256": "1fc3a610b42a0fe9957ca744de754cc9bb5aee564828fa0586a7a97a830f771c"
+    },
+    "design/round-04/E2-hanyang-family-kite.png": {
+      "bytes": 3149359,
+      "sha256": "d422a574b84a5a818c3e117e9e20d7c9f30212dd8b449eb8e70350137ceacbfc"
+    },
+    "design/round-04/README.md": {
+      "bytes": 5550,
+      "sha256": "0dcbc9fe06107707e9b838eb03994dbb2255b4679de903ffc5fce304b099815b"
+    },
+    "design/round-04/details/riverside-friends.png": {
+      "bytes": 2235091,
+      "sha256": "2807871c510f8c504a878eace45b2eb695ce5d4f1bd686be66fca46cfe1a27ca"
+    },
+    "design/round-04/wuhan-D4-E2.png": {
+      "bytes": 823654,
+      "sha256": "98edfe97ed6cd6ee05e84ef2137097c1b51872e439b5f35b0ee741154314aef0"
+    },
+    "design/round-05/E3-hanyang-family-crayfish.png": {
+      "bytes": 3032686,
+      "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8"
+    },
+    "design/round-05/E3-phone.png": {
+      "bytes": 390280,
+      "sha256": "8363d87c41befb889e66e4f4c9b503abb259fb03e2b5f0d3a3992942e24e5c27"
+    },
+    "design/round-05/README.md": {
+      "bytes": 897,
+      "sha256": "661f2b3b1a1cf7ae461f6118bc7153c11ecd36e5434c1b05817c5c057f0745bf"
+    },
+    "design/round-05/annotated-map.png": {
+      "bytes": 3291464,
+      "sha256": "9a815975b548311eca61322d0524650e5c6d87d1d8640e70f0126e8d2f422221"
+    },
+    "design/round-05/details/wuhan-crayfish-pot.png": {
+      "bytes": 2192398,
+      "sha256": "85b63bdf9da34af307c0745d036a32452630f6e55ef159af3919b760b34d9d8b"
+    },
+    "design/round-05/elements.json": {
+      "bytes": 25779,
+      "sha256": "35b67aede31d139213ba99180aa1dabc33dfbc73699ab4a7d2c1dd11fe1e7bf8"
+    },
+    "design/round-05/index.html": {
+      "bytes": 36692,
+      "sha256": "74bc68d5faf2dd80d5f61185fffc9db9131b0d1ae5b34f7d1ea5fa7333f3410c"
+    },
+    "design/round-05/pot-detail.png": {
+      "bytes": 302834,
+      "sha256": "68a84b3d42642d555ffd978d922463106b60e973662bad7baa3d6afcc6a7436b"
+    },
+    "design/round-05/production/README.md": {
+      "bytes": 3098,
+      "sha256": "b202f7c5c8e679816e01ed17df14acda130a3fac6fc7e54ed7935bd666c3cbff"
+    },
+    "design/round-05/production/element-owners.json": {
+      "bytes": 4750,
+      "sha256": "e31cc58871b8daf7ce870bfb952ecf0befd2d2043a26e4ada8879d827d55d6a2"
+    },
+    "design/round-05/production/group-plan.json": {
+      "bytes": 5939,
+      "sha256": "03964c4d7854dd52dbe68e4fd620bdb77a79085c6697cbb95f3c9eb178a89d4f"
+    },
+    "design/round-05/production/progression/README.md": {
+      "bytes": 4799,
+      "sha256": "398a3eb69c80c0eb4c5a71cd98c1d5a698929cc45a15a625f4936aea477e96a9"
+    },
+    "design/round-05/production/progression/assemble.cjs": {
+      "bytes": 8311,
+      "sha256": "df4c625a7a4ad14b66ff4ec40df65f692edf53debef4e4b285ee1b783632cf7b"
+    },
+    "design/round-05/production/progression/index.html": {
+      "bytes": 5060,
+      "sha256": "e8b24855c354e663180ba937b42537840cfb1a3451544c1ffae526e3f310ea7b"
+    },
+    "design/round-05/production/progression/layers/autumn-canopy.png": {
+      "bytes": 221112,
+      "sha256": "c59ec4fed60528e42695a2e90951f5fa3d801363f21ac0504cbfd9626f5d0f2f"
+    },
+    "design/round-05/production/progression/layers/base-1.png": {
+      "bytes": 1370294,
+      "sha256": "1eb72221348b6bfd6bf8bbe3e9c82d455eb229a6e52a10f115571810edc60b74"
+    },
+    "design/round-05/production/progression/layers/base-2.png": {
+      "bytes": 1887641,
+      "sha256": "b54c4634eea597153bdb6398cbb2ee3e94b18784caa58ea0af2e9672c1e8e4f4"
+    },
+    "design/round-05/production/progression/layers/father-son-kite.png": {
+      "bytes": 697064,
+      "sha256": "c0ac9b785e8c0afcd55603245267d8e242873d642d0bd8b58a56f07ec63f9e5c"
+    },
+    "design/round-05/production/progression/layers/hill-pavilion.png": {
+      "bytes": 34564,
+      "sha256": "ba93418a7014e9012f3ec1e3e7b765304c9676dec5cd9002d4f0ab1f13f4bac7"
+    },
+    "design/round-05/production/progression/layers/hillside-tea-table.png": {
+      "bytes": 485567,
+      "sha256": "b48126a54012ad892e7521bda134bf16b35d2725ed496be390e9d4e43bbbb651"
+    },
+    "design/round-05/production/progression/layers/manifest.json": {
+      "bytes": 4412,
+      "sha256": "8de1d61cbf1eea0cdd8dc29f22df8e99fff549791ed04f67ab93f89e9cdb9f2d"
+    },
+    "design/round-05/production/progression/layers/mother-daughter-puddle.png": {
+      "bytes": 244116,
+      "sha256": "2ffa1fbcc46f353a36724b25afa1edb200a5654979df2519c16827dc7d1eb5ff"
+    },
+    "design/round-05/production/progression/layers/plane-trail.png": {
+      "bytes": 10376,
+      "sha256": "b0fb497724ba361a7cd524471afe24909413b3294cdedfec4a04db0725b4259b"
+    },
+    "design/round-05/production/progression/layers/river-barge.png": {
+      "bytes": 12554,
+      "sha256": "b0201f1b352363cc14e87ae8d54af47f30e62bc81648ebd572263cfbce3cf376"
+    },
+    "design/round-05/production/progression/layers/river-ferry.png": {
+      "bytes": 31305,
+      "sha256": "032d53273365c6420d20c89ad44292b0428348e653ffed4b3ebc96bade276ab1"
+    },
+    "design/round-05/production/progression/layers/stair-walker.png": {
+      "bytes": 17574,
+      "sha256": "d0e6cf944e068ff139404bee46e4e87d574db5c9ffe9f21ff4acee974ec4e943"
+    },
+    "design/round-05/production/progression/layers/tea-without-family.png": {
+      "bytes": 59065,
+      "sha256": "57f0e47888f3fa610ef41018f9627cc81b48e5c9c2ec49eca558323f8b57b621"
+    },
+    "design/round-05/production/progression/layers/umbrella-table.png": {
+      "bytes": 43054,
+      "sha256": "28fb73f012ded74f94677145e33c507b3a71aa57d7684557ef2b375dc5d63e39"
+    },
+    "design/round-05/production/progression/layers/yangtze-bridge.png": {
+      "bytes": 193156,
+      "sha256": "c8203e1d5aba84c712b6f42c9e05565dd4fb6043b26be4cb2aa88d7249e515c0"
+    },
+    "design/round-05/production/progression/layers/yellow-crane-tower.png": {
+      "bytes": 10080,
+      "sha256": "72a1028f049413218891041dc453c61bd3cbcb7ea947c626cf9f2263ecaa6b76"
+    },
+    "design/round-05/production/progression/manifest.js": {
+      "bytes": 2637,
+      "sha256": "d9e26ab5e9881c8a4aaa21ff0633b6f4cf11562f239ef90a4f92dc170101bf6a"
+    },
+    "design/round-05/production/progression/pixel-check.json": {
+      "bytes": 169,
+      "sha256": "8b1e359dc961560b55de3663026e24980ab83bb4c0daa2cff85d6de8a254c3b7"
+    },
+    "design/round-05/production/progression/plates/empty-foreground.png": {
+      "bytes": 3392974,
+      "sha256": "deb6d465c5034d830f0d6e85dd89c488eabf43b4c8f21d5f2fc914a26709b289"
+    },
+    "design/round-05/production/progression/plates/mother-daughter-matte.png": {
+      "bytes": 12906,
+      "sha256": "da77535c6932f36c78b07ba8ec33b927576f90aab2d1bb0cb6d4bfad772d02ee"
+    },
+    "design/round-05/production/progression/plates/upper.png": {
+      "bytes": 2556780,
+      "sha256": "d7d662352e8a8cbaf929765d17a79369e35919e1757c0997e0c5f9104dc35723"
+    },
+    "design/round-05/production/progression/plates/without-family.png": {
+      "bytes": 3317716,
+      "sha256": "82e385b3fedf5c52ca6845599ce8cf537623351df92f941e9270bbb0cece60a0"
+    },
+    "design/round-05/production/progression/player.js": {
+      "bytes": 5810,
+      "sha256": "9e3e97eb1743f690154edf57584098b3995fa97d97c18e7ddd4671b857ae3d3e"
+    },
+    "design/round-05/production/progression/preview-check.json": {
+      "bytes": 1438,
+      "sha256": "c20597d38ee3370c9dffab9d5e64ee60883a730d96400b486888023d8fa30a88"
+    },
+    "design/round-05/production/runtime/export.cjs": {
+      "bytes": 5842,
+      "sha256": "291b1c5ab4bb28b33d75c951e30fb80173f29cf4af93a7df70a36ff39a8a6fd0"
+    },
+    "design/round-05/production/runtime/pixel-check.json": {
+      "bytes": 169,
+      "sha256": "1a5c5a713ff372364b6aa3313faf3b811913d3699ddeb9c407346fd4e9841a6c"
+    },
+    "design/round-05/review/annotations-320.png": {
+      "bytes": 167983,
+      "sha256": "d05af2364c995c9ac53e6da93991c16fb7471f76f4a3b370c1da70545fdf898b"
+    },
+    "design/round-05/review/annotations-390.png": {
+      "bytes": 333025,
+      "sha256": "d4b55bab1bf201bfbe6dc8b9379a9591c0d297c4da2b3c768b77e5291fc34bda"
+    },
+    "design/round-05/review/browser-check.json": {
+      "bytes": 455,
+      "sha256": "ff6159bb947e731026b85a3f5b37eb2ddebd570bc7bae1ef8edd8ac674a2c478"
+    },
+    "design/round-05/review/check-layout.cjs": {
+      "bytes": 3196,
+      "sha256": "0b0a1301083b53917f997196a1ab9d0edbf27c9d162ae5111e90b0b7234f8425"
+    },
+    "design/round-05/review/layout-check.json": {
+      "bytes": 724,
+      "sha256": "f86990092282e9629b7c1e9384b4555638cb151949119c67eb0e55090309071a"
+    },
+    "layers/autumn-canopy.png": {
+      "bytes": 221112,
+      "sha256": "c59ec4fed60528e42695a2e90951f5fa3d801363f21ac0504cbfd9626f5d0f2f"
+    },
+    "layers/base-1.png": {
+      "bytes": 1370294,
+      "sha256": "1eb72221348b6bfd6bf8bbe3e9c82d455eb229a6e52a10f115571810edc60b74"
+    },
+    "layers/base-2.png": {
+      "bytes": 1887641,
+      "sha256": "b54c4634eea597153bdb6398cbb2ee3e94b18784caa58ea0af2e9672c1e8e4f4"
+    },
+    "layers/father-son-kite.png": {
+      "bytes": 697064,
+      "sha256": "c0ac9b785e8c0afcd55603245267d8e242873d642d0bd8b58a56f07ec63f9e5c"
+    },
+    "layers/hill-pavilion.png": {
+      "bytes": 34564,
+      "sha256": "ba93418a7014e9012f3ec1e3e7b765304c9676dec5cd9002d4f0ab1f13f4bac7"
+    },
+    "layers/hillside-tea-table.png": {
+      "bytes": 487163,
+      "sha256": "82b2ce5831cf5f37943006e8414f8ccfa3888bf785cf0f19a66def4e70bf578f"
+    },
+    "layers/manifest.json": {
+      "bytes": 4412,
+      "sha256": "9276edf3187d537bd4179571cf04f223cda4a37ce1b8556b3a00d0798877c58e"
+    },
+    "layers/mother-daughter-puddle.png": {
+      "bytes": 315089,
+      "sha256": "7048068296303fd5dab3998a5ee6a352dfe289bf204090b65eb2cba9075f4937"
+    },
+    "layers/plane-trail.png": {
+      "bytes": 10376,
+      "sha256": "b0fb497724ba361a7cd524471afe24909413b3294cdedfec4a04db0725b4259b"
+    },
+    "layers/river-barge.png": {
+      "bytes": 12554,
+      "sha256": "b0201f1b352363cc14e87ae8d54af47f30e62bc81648ebd572263cfbce3cf376"
+    },
+    "layers/river-ferry.png": {
+      "bytes": 31305,
+      "sha256": "032d53273365c6420d20c89ad44292b0428348e653ffed4b3ebc96bade276ab1"
+    },
+    "layers/stair-walker.png": {
+      "bytes": 17574,
+      "sha256": "d0e6cf944e068ff139404bee46e4e87d574db5c9ffe9f21ff4acee974ec4e943"
+    },
+    "layers/umbrella-table.png": {
+      "bytes": 43054,
+      "sha256": "28fb73f012ded74f94677145e33c507b3a71aa57d7684557ef2b375dc5d63e39"
+    },
+    "layers/yangtze-bridge.png": {
+      "bytes": 193156,
+      "sha256": "c8203e1d5aba84c712b6f42c9e05565dd4fb6043b26be4cb2aa88d7249e515c0"
+    },
+    "layers/yellow-crane-tower.png": {
+      "bytes": 10080,
+      "sha256": "72a1028f049413218891041dc453c61bd3cbcb7ea947c626cf9f2263ecaa6b76"
+    },
+    "master/scene.png": {
+      "bytes": 3032686,
+      "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8"
+    },
+    "notes/README.md": {
+      "bytes": 1618,
+      "sha256": "d4079a5ca14782cb75136e705d82ba1319699e3d0a66bfd72cb66263cc07b412"
+    },
+    "notes/cocos/results.json": {
+      "bytes": 25187,
+      "sha256": "9b2f6f079dff6077b018d514f3e10c74339e6314b8b0d970f2001584a905f0f5"
+    },
+    "notes/continuity.json": {
+      "bytes": 575,
+      "sha256": "ef43c2c7c17ac8ad6db5095ee9231df09b8e4e62a4bed4cc6cbf73ed1dd885a7"
+    },
+    "notes/family-first-quote.png": {
+      "bytes": 1990172,
+      "sha256": "eebe71ee2fb1b04022d308f601cb5662b845fab999b40eb408d20fec497ffefa"
+    },
+    "notes/family-first-share.jpg": {
+      "bytes": 82978,
+      "sha256": "75df88323d19426b0ca7dff639208f0f66e875484690bdb6b0e723ca69552234"
+    },
+    "notes/family-first.json": {
+      "bytes": 405,
+      "sha256": "44b28127377b86b1deba00e7c069a803187f5e75cc76e9ec7d97ccd0ad59f642"
+    },
+    "notes/opening-table-first.png": {
+      "bytes": 335180,
+      "sha256": "06f1684c94390c0a518c367c8c4a1aabc8e2d8bb96f3b55c7415cc8a572f0190"
+    },
+    "notes/overlap.png": {
+      "bytes": 1659695,
+      "sha256": "c6f3d6612372505c8080ba6d902fba3da0adb7bdb73a4a1fbd3d1b373f253ac2"
+    },
+    "notes/source-verified.json": {
+      "bytes": 760,
+      "sha256": "31b2768e5d9b3bbdc49e3da4bbb6ce3ca8234d8071ed18ccdaf2ce2c9fe0f2aa"
+    },
+    "notes/table-first.json": {
+      "bytes": 404,
+      "sha256": "f70a616f86dd68d8056a05447f54b24cd5daeadcf7d391ac24b2a9c6d48192f4"
+    },
+    "originals/hanyang-family-crayfish.png": {
+      "bytes": 3032686,
+      "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8"
+    },
+    "originals/hanyang-family-kite.png": {
+      "bytes": 3149359,
+      "sha256": "d422a574b84a5a818c3e117e9e20d7c9f30212dd8b449eb8e70350137ceacbfc"
+    },
+    "originals/hanyang-kite-concept.png": {
+      "bytes": 3485743,
+      "sha256": "766e985b7a965076fa8f32d7efb654e3946e9f52ebbf46f34a65430f389c8b68"
+    },
+    "originals/index.json": {
+      "bytes": 3614,
+      "sha256": "12c5be9e7649648e705b23523d64471b71077c12a777d01ca5353123b05da7ca"
+    },
+    "originals/quiet-landing.png": {
+      "bytes": 3392974,
+      "sha256": "deb6d465c5034d830f0d6e85dd89c488eabf43b4c8f21d5f2fc914a26709b289"
+    },
+    "originals/river-and-sky.png": {
+      "bytes": 2556780,
+      "sha256": "d7d662352e8a8cbaf929765d17a79369e35919e1757c0997e0c5f9104dc35723"
+    },
+    "originals/terrace-furniture.png": {
+      "bytes": 3317716,
+      "sha256": "82e385b3fedf5c52ca6845599ce8cf537623351df92f941e9270bbb0cece60a0"
+    },
+    "originals/wuhan-crayfish-pot.png": {
+      "bytes": 2192398,
+      "sha256": "85b63bdf9da34af307c0745d036a32452630f6e55ef159af3919b760b34d9d8b"
+    },
+    "runtime/autumn-canopy.045dcd550fb2ffbc.png": {
+      "bytes": 230511,
+      "sha256": "045dcd550fb2ffbc917d99b282a28795622c32d0ca7b8f9227a41ad401f6bb0d"
+    },
+    "runtime/base-1.03f1a5e9215d8b83.jpg": {
+      "bytes": 160376,
+      "sha256": "03f1a5e9215d8b833144131aa4eb2da72158654f1269bf605aad13047420b18d"
+    },
+    "runtime/base-2.07f2ed5f62ddbe34.jpg": {
+      "bytes": 297639,
+      "sha256": "07f2ed5f62ddbe34794c1ac9b7702112ea193cc397e954f4af2e8571237dd954"
+    },
+    "runtime/father-son-kite.a227fff41b8c0081.png": {
+      "bytes": 742730,
+      "sha256": "a227fff41b8c008193f0b33e6cba2e10999df7cf679ea10ae73c0dab2ec0231d"
+    },
+    "runtime/glass.f46bb0ff869ebc20.jpg": {
+      "bytes": 5101,
+      "sha256": "f46bb0ff869ebc2090df3ee1f40a99d1b3bcb5661f5330b814a392fd4e13e9d3"
+    },
+    "runtime/hill-pavilion.ba93418a7014e901.png": {
+      "bytes": 34564,
+      "sha256": "ba93418a7014e9012f3ec1e3e7b765304c9676dec5cd9002d4f0ab1f13f4bac7"
+    },
+    "runtime/hillside-tea-table.35b094e3b00df079.png": {
+      "bytes": 497573,
+      "sha256": "35b094e3b00df079bd777638f2f19e06fa24a8251cd7d7196e5feff8c6ead2fc"
+    },
+    "runtime/manifest.json": {
+      "bytes": 9822,
+      "sha256": "7658cf3421e01a22ca1f537c1fb94f261eccc3882d216bc3715e20d2dfd1950f"
+    },
+    "runtime/mother-daughter-puddle.d779881a76a7df0c.png": {
+      "bytes": 318350,
+      "sha256": "d779881a76a7df0cc78c5327e5ebb5169ba4011695f8ccc7d63d445bf6d690dc"
+    },
+    "runtime/plane-trail.b30ccbb98a594e22.png": {
+      "bytes": 11571,
+      "sha256": "b30ccbb98a594e229a514f63d358ee5be00ba42332cdde5a15a59705f6f32b75"
+    },
+    "runtime/rim-bottom.9b90604f0aa38fde.png": {
+      "bytes": 80281,
+      "sha256": "9b90604f0aa38fde6737ec584f5663c6252fb389f111f563df1d0f8ba40cf03f"
+    },
+    "runtime/rim-top.bfc2e36ae5a82b11.png": {
+      "bytes": 43276,
+      "sha256": "bfc2e36ae5a82b11e484263433ab49bbdbf9e5111350e21c7737176884926756"
+    },
+    "runtime/river-barge.b0201f1b352363cc.png": {
+      "bytes": 12554,
+      "sha256": "b0201f1b352363cc14e87ae8d54af47f30e62bc81648ebd572263cfbce3cf376"
+    },
+    "runtime/river-ferry.032d53273365c642.png": {
+      "bytes": 31305,
+      "sha256": "032d53273365c6420d20c89ad44292b0428348e653ffed4b3ebc96bade276ab1"
+    },
+    "runtime/stair-walker.d0e6cf944e068ff1.png": {
+      "bytes": 17574,
+      "sha256": "d0e6cf944e068ff139404bee46e4e87d574db5c9ffe9f21ff4acee974ec4e943"
+    },
+    "runtime/umbrella-table.28fb73f012ded74f.png": {
+      "bytes": 43054,
+      "sha256": "28fb73f012ded74f94677145e33c507b3a71aa57d7684557ef2b375dc5d63e39"
+    },
+    "runtime/window-autumn-canopy.bafa342bddd7ea49.png": {
+      "bytes": 3185,
+      "sha256": "bafa342bddd7ea490ea8c430b0e08222727bee6a3f262bdc47a798db53a661db"
+    },
+    "runtime/window-father-son-kite.18975f0573875340.png": {
+      "bytes": 13685,
+      "sha256": "18975f0573875340160c25ef38e5cb21f243d9ce78cea4c325214a39de581f4e"
+    },
+    "runtime/window-hill-pavilion.2d2fe1d11d763f9d.png": {
+      "bytes": 11732,
+      "sha256": "2d2fe1d11d763f9dbd99c179a276de3282f40129e739be510479fe9b1e9585ed"
+    },
+    "runtime/window-river-barge.ffc3cd813c4029ee.png": {
+      "bytes": 5987,
+      "sha256": "ffc3cd813c4029ee7ad613902df402668c0c0b34f4790639b2842c4a928d43f3"
+    },
+    "runtime/window-yangtze-bridge.b44ba95f2b82fe5a.png": {
+      "bytes": 57267,
+      "sha256": "b44ba95f2b82fe5a673ee9abf52e0bceb91854a64744a2816579ef994165a56e"
+    },
+    "runtime/window-yellow-crane-tower.255d90823a9fe964.png": {
+      "bytes": 4371,
+      "sha256": "255d90823a9fe964193f882824094f500719dd678dbb9967986d26bb00901911"
+    },
+    "runtime/window.4b1dc8168a1c6113.jpg": {
+      "bytes": 65963,
+      "sha256": "4b1dc8168a1c6113c5b43f6effcff048322c064294e85cb154ffb2884c33813d"
+    },
+    "runtime/yangtze-bridge.c8203e1d5aba84c7.png": {
+      "bytes": 193156,
+      "sha256": "c8203e1d5aba84c712b6f42c9e05565dd4fb6043b26be4cb2aa88d7249e515c0"
+    },
+    "runtime/yellow-crane-tower.72a1028f04941321.png": {
+      "bytes": 10080,
+      "sha256": "72a1028f049413218891041dc453c61bd3cbcb7ea947c626cf9f2263ecaa6b76"
+    }
+  }
+}

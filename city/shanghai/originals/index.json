@@ -1,0 +1,165 @@
+[
+  {
+    "id": "bund-after-work-concept",
+    "label": "入选 B 构图原稿",
+    "file": "bund-after-work-concept.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v2/B-north-bund-after-work.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "a69414084cb0fa697a86f584368820b5ca4bb3476a4790c22a5dd54472930c7f",
+    "elementIds": [
+      "bund-ferry",
+      "promenade-grooming-cats",
+      "terrace-snacks",
+      "oriental-pearl",
+      "bund-pedestrians",
+      "bund-joggers",
+      "bund-clock",
+      "green-runner",
+      "cafe-guests",
+      "tuxedo-cat",
+      "lujiazui-trio",
+      "cream-dress",
+      "river-glow",
+      "bund-running-partners",
+      "bund-dome",
+      "terrace-hydrangeas",
+      "shanghai-tower",
+      "red-runner",
+      "skirt-walker",
+      "distant-boat",
+      "evening-cloud",
+      "quayside-workers",
+      "swfc",
+      "hydrangea-bed",
+      "pudong-glass",
+      "pavilion-lights",
+      "bund-selfie-couple",
+      "evening-canopy",
+      "river-lamps",
+      "after-work-couple"
+    ]
+  },
+  {
+    "id": "bund-pedestrians",
+    "label": "步道行人",
+    "file": "bund-pedestrians.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/bund-pedestrians.png",
+    "size": [
+      1173,
+      1341
+    ],
+    "sha256": "359a09671c4dc6752776534fdf9a83ba974317ce9b45ce873d4149f2e510d60d",
+    "elementIds": [
+      "bund-pedestrians",
+      "skirt-walker",
+      "cream-dress",
+      "cafe-guests",
+      "quayside-workers"
+    ]
+  },
+  {
+    "id": "bund-joggers",
+    "label": "沿栏背跑的两人",
+    "file": "bund-joggers.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/bund-joggers.png",
+    "size": [
+      1229,
+      1280
+    ],
+    "sha256": "dc3a416de9f14383140a6ebdb6c93749ef91c5d34c3718fa4c4e7a4c3dc7f331",
+    "elementIds": [
+      "bund-joggers",
+      "green-runner"
+    ]
+  },
+  {
+    "id": "bund-running-partners",
+    "label": "交错跑者",
+    "file": "bund-running-partners.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v5/originals/bund-running-partners.png",
+    "size": [
+      1180,
+      1333
+    ],
+    "sha256": "03c041e6b5fcc11a78999bee6812c3ee134cb310fe5f71979785a8d2a46dfb7f",
+    "elementIds": [
+      "bund-running-partners",
+      "red-runner"
+    ]
+  },
+  {
+    "id": "promenade-grooming-cats",
+    "label": "舔爪双猫",
+    "file": "promenade-grooming-cats.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v5/originals/promenade-grooming-cats.png",
+    "size": [
+      1342,
+      1172
+    ],
+    "sha256": "aa4ba3bd38dc76009b746509ba0a1821f7cf7d268c2c6dfab5b2be663f20c01b",
+    "elementIds": [
+      "promenade-grooming-cats",
+      "tuxedo-cat"
+    ]
+  },
+  {
+    "id": "bund-selfie-couple",
+    "label": "倚栏自拍情侣",
+    "file": "bund-selfie-couple.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v6/originals/bund-selfie-couple.png",
+    "size": [
+      1045,
+      1506
+    ],
+    "sha256": "446452629f27c3a7cf09fb1b61d1f8febc80e4bf6ff82e87e3a483e846668f9b",
+    "elementIds": [
+      "bund-selfie-couple"
+    ]
+  },
+  {
+    "id": "bund-evening-master",
+    "label": "确认母图 B v6",
+    "file": "bund-evening-master.png",
+    "source": "docs/art-sources/utopia-shanghai-20261209/v6/B-north-bund-after-work.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "sha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+    "elementIds": [
+      "bund-ferry",
+      "promenade-grooming-cats",
+      "terrace-snacks",
+      "oriental-pearl",
+      "bund-pedestrians",
+      "bund-joggers",
+      "bund-clock",
+      "green-runner",
+      "cafe-guests",
+      "tuxedo-cat",
+      "lujiazui-trio",
+      "cream-dress",
+      "river-glow",
+      "bund-running-partners",
+      "bund-dome",
+      "terrace-hydrangeas",
+      "shanghai-tower",
+      "red-runner",
+      "skirt-walker",
+      "distant-boat",
+      "evening-cloud",
+      "quayside-workers",
+      "swfc",
+      "hydrangea-bed",
+      "pudong-glass",
+      "pavilion-lights",
+      "bund-selfie-couple",
+      "evening-canopy",
+      "river-lamps",
+      "after-work-couple"
+    ]
+  }
+]

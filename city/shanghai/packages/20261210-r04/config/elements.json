@@ -1,0 +1,787 @@
+{
+  "cityId": "shanghai",
+  "elements": [
+    {
+      "id": "bund-ferry",
+      "name": "驶过的白绿渡轮",
+      "art": "layers/bund-ferry.png",
+      "marker": {
+        "x": 930,
+        "y": 512
+      },
+      "placement": {
+        "x": 783,
+        "y": 454,
+        "width": 225,
+        "height": 103
+      },
+      "paintOrder": 22,
+      "description": "白色上层客舱下压着一条绿船身，正从江面的晚霞里经过。 白浪紧跟船尾散开，和周围细小的粉色水光有不同的方向。",
+      "pointIds": [
+        "cross-river-ferry",
+        "ferry-wake"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": [
+        "one-more-ferry"
+      ]
+    },
+    {
+      "id": "promenade-grooming-cats",
+      "name": "舔着前爪的橘猫",
+      "art": "layers/promenade-grooming-cats.png",
+      "marker": {
+        "x": 851,
+        "y": 978
+      },
+      "placement": {
+        "x": 801,
+        "y": 950,
+        "width": 83,
+        "height": 91
+      },
+      "paintOrder": 64,
+      "description": "橘猫把一只前爪抬到嘴边，尾巴收在脚旁，安心坐在步道边。",
+      "pointIds": [
+        "cat-ginger"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/promenade-grooming-cats.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": [
+        "photo-and-paws"
+      ]
+    },
+    {
+      "id": "terrace-snacks",
+      "name": "分享生煎的朋友",
+      "art": "layers/terrace-snacks.png",
+      "marker": {
+        "x": 169,
+        "y": 649
+      },
+      "placement": {
+        "x": 0,
+        "y": 570,
+        "width": 373,
+        "height": 415
+      },
+      "paintOrder": 73,
+      "description": "三个人围着小桌说笑，有人刚拿起一只热生煎，谈话还没停。 打开的餐盒放在桌中央，伸手就能分一只。盒子跟这桌朋友一起出现。 帽檐朝着同桌的朋友，侧面的笑容刚好留在阴影里。",
+      "pointIds": [
+        "snack-company",
+        "snack-box",
+        "hat-brim"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "oriental-pearl",
+      "name": "东方明珠",
+      "art": "layers/oriental-pearl.png",
+      "marker": {
+        "x": 724,
+        "y": 258
+      },
+      "placement": {
+        "x": 651,
+        "y": 68,
+        "width": 159,
+        "height": 385
+      },
+      "paintOrder": 14,
+      "description": "细长塔尖先在晚霞里露头，顺着它向下，才看见两颗玫红色的球。 上下两颗球体被细长塔柱串起来，是隔江寻找东方明珠最直观的线索。",
+      "pointIds": [
+        "pearl-spire",
+        "pearl-spheres"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-pedestrians",
+      "name": "提袋走来的西装客",
+      "art": "layers/bund-pedestrians.png",
+      "marker": {
+        "x": 263,
+        "y": 553
+      },
+      "placement": {
+        "x": 230,
+        "y": 464,
+        "width": 61,
+        "height": 152
+      },
+      "paintOrder": 34,
+      "description": "一个穿西装的男人迎面走来，手里的纸袋随着脚步轻轻晃动。",
+      "pointIds": [
+        "backpack-walk"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-pedestrians.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-joggers",
+      "name": "沿栏远去的蓝衣跑者",
+      "art": "layers/bund-joggers.png",
+      "marker": {
+        "x": 538,
+        "y": 565
+      },
+      "placement": {
+        "x": 524,
+        "y": 526,
+        "width": 31,
+        "height": 111
+      },
+      "paintOrder": 54,
+      "description": "蓝色背影贴近消失点，身体最小，双肘自然留在身侧。",
+      "pointIds": [
+        "blue-runner"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-joggers.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-clock",
+      "name": "外滩钟楼",
+      "art": "layers/bund-clock.png",
+      "marker": {
+        "x": 309,
+        "y": 302
+      },
+      "placement": {
+        "x": 277,
+        "y": 227,
+        "width": 71,
+        "height": 139
+      },
+      "paintOrder": 12,
+      "description": "沿着老建筑的屋脊找过去，方形塔楼把一面钟举到了树梢上方。",
+      "pointIds": [
+        "clock-face"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "green-runner",
+      "name": "迎风扬起的马尾",
+      "art": "layers/green-runner.png",
+      "marker": {
+        "x": 694,
+        "y": 628
+      },
+      "placement": {
+        "x": 645,
+        "y": 535,
+        "width": 101,
+        "height": 229
+      },
+      "paintOrder": 47,
+      "description": "最靠近我们的跑者露出后领和马尾，一只鞋的鞋底正翻起来。",
+      "pointIds": [
+        "green-runner"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-joggers.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "cafe-guests",
+      "name": "玻璃窗边的食客",
+      "art": "layers/cafe-guests.png",
+      "marker": {
+        "x": 83,
+        "y": 509
+      },
+      "placement": {
+        "x": 0,
+        "y": 456,
+        "width": 162,
+        "height": 122
+      },
+      "paintOrder": 38,
+      "description": "窗前有人落座，也有人刚站起来。花池外，晚饭前的步道渐渐热闹了。",
+      "pointIds": [
+        "cafe-guests"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-pedestrians.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "tuxedo-cat",
+      "name": "低头洗脸的黑白猫",
+      "art": "layers/tuxedo-cat.png",
+      "marker": {
+        "x": 940,
+        "y": 1004
+      },
+      "placement": {
+        "x": 884,
+        "y": 974,
+        "width": 85,
+        "height": 66
+      },
+      "paintOrder": 63,
+      "description": "黑白猫朝着另一边，低头舔自己的爪子。两团短影各自在脚下。",
+      "pointIds": [
+        "cat-tuxedo"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/promenade-grooming-cats.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": [
+        "photo-and-paws"
+      ]
+    },
+    {
+      "id": "lujiazui-trio",
+      "name": "金茂大厦",
+      "art": "layers/lujiazui-trio.png",
+      "marker": {
+        "x": 832,
+        "y": 315
+      },
+      "placement": {
+        "x": 794,
+        "y": 200,
+        "width": 71,
+        "height": 220
+      },
+      "paintOrder": 16,
+      "description": "在两座玻璃高楼旁找逐级收窄的一座，塔冠的层次把金茂从楼群中分出来。",
+      "pointIds": [
+        "jin-mao"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "cream-dress",
+      "name": "沿街散步的白裙姑娘",
+      "art": "layers/cream-dress.png",
+      "marker": {
+        "x": 184,
+        "y": 535
+      },
+      "placement": {
+        "x": 136,
+        "y": 457,
+        "width": 119,
+        "height": 151
+      },
+      "paintOrder": 37,
+      "description": "裙摆随脚步轻轻散开，她正沿着一排树往前走。",
+      "pointIds": [
+        "cream-dress"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-pedestrians.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "river-glow",
+      "name": "江上的落日余晖",
+      "art": "layers/river-glow.png",
+      "marker": {
+        "x": 752,
+        "y": 521
+      },
+      "placement": {
+        "x": 696,
+        "y": 459,
+        "width": 139,
+        "height": 151
+      },
+      "paintOrder": 19,
+      "description": "两岸之间留出一片平缓的水。水纹横着走，和高楼的竖线相接。",
+      "pointIds": [
+        "huangpu"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-running-partners",
+      "name": "擦肩而过的灰衣跑友",
+      "art": "layers/bund-running-partners.png",
+      "marker": {
+        "x": 578,
+        "y": 588
+      },
+      "placement": {
+        "x": 555,
+        "y": 535,
+        "width": 47,
+        "height": 126
+      },
+      "paintOrder": 56,
+      "description": "灰衣男子背向我们，和前面的蓝衣跑者隔着一小段路。",
+      "pointIds": [
+        "grey-runner"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-running-partners.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-dome",
+      "name": "外滩的铜色穹顶",
+      "art": "layers/bund-dome.png",
+      "marker": {
+        "x": 247,
+        "y": 292
+      },
+      "placement": {
+        "x": 202,
+        "y": 203,
+        "width": 97,
+        "height": 150
+      },
+      "paintOrder": 13,
+      "description": "街角的穹顶越过露台檐口，弧形的屋面接住一片夕阳。",
+      "pointIds": [
+        "bund-facades"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "terrace-hydrangeas",
+      "name": "露台边的紫绣球",
+      "art": "layers/terrace-hydrangeas.png",
+      "marker": {
+        "x": 125,
+        "y": 1102
+      },
+      "placement": {
+        "x": 0,
+        "y": 876,
+        "width": 300,
+        "height": 444
+      },
+      "paintOrder": 75,
+      "description": "一小片绣球从绿叶里探出来，连着栏杆尽头的露台。",
+      "pointIds": [
+        "terrace-hydrangeas"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "shanghai-tower",
+      "name": "上海中心大厦",
+      "art": "layers/shanghai-tower.png",
+      "marker": {
+        "x": 969,
+        "y": 166
+      },
+      "placement": {
+        "x": 913,
+        "y": 55,
+        "width": 111,
+        "height": 303
+      },
+      "paintOrder": 18,
+      "description": "最右侧的高楼向上渐收，玻璃上的斜线带着目光绕向弧形塔冠。",
+      "pointIds": [
+        "shanghai-tower"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "red-runner",
+      "name": "迎面而来的红衣跑友",
+      "art": "layers/red-runner.png",
+      "marker": {
+        "x": 625,
+        "y": 628
+      },
+      "placement": {
+        "x": 602,
+        "y": 544,
+        "width": 49,
+        "height": 168
+      },
+      "paintOrder": 57,
+      "description": "红衣女子迎着视线跑来，与背向的跑友错开，步道上的节奏因此有了变化。",
+      "pointIds": [
+        "red-runner"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-running-partners.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "skirt-walker",
+      "name": "背着肩包的女孩",
+      "art": "layers/skirt-walker.png",
+      "marker": {
+        "x": 313,
+        "y": 590
+      },
+      "placement": {
+        "x": 274,
+        "y": 458,
+        "width": 81,
+        "height": 220
+      },
+      "paintOrder": 35,
+      "description": "浅色衣衫的女孩背对江风，包带从肩头垂下来。",
+      "pointIds": [
+        "skirt-walker"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-pedestrians.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "distant-boat",
+      "name": "江心的白色小船",
+      "art": "layers/distant-boat.png",
+      "marker": {
+        "x": 598,
+        "y": 472
+      },
+      "placement": {
+        "x": 561,
+        "y": 454,
+        "width": 82,
+        "height": 38
+      },
+      "paintOrder": 21,
+      "description": "远船缩成一小段白色，和近处能看清窗格的渡轮拉开距离。",
+      "pointIds": [
+        "distant-boat"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "evening-cloud",
+      "name": "江上的粉霞",
+      "art": "layers/evening-cloud.png",
+      "marker": {
+        "x": 523,
+        "y": 185
+      },
+      "placement": {
+        "x": 172,
+        "y": 0,
+        "width": 852,
+        "height": 472
+      },
+      "paintOrder": 6,
+      "description": "地平线还泛着暖黄，高处的云已经染成淡紫。江面的颜色也从这里来。",
+      "pointIds": [
+        "evening-cloud"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "quayside-workers",
+      "name": "下班路上的同伴",
+      "art": "layers/quayside-workers.png",
+      "marker": {
+        "x": 436,
+        "y": 638
+      },
+      "placement": {
+        "x": 325,
+        "y": 463,
+        "width": 235,
+        "height": 323
+      },
+      "paintOrder": 52,
+      "description": "肩上背着包，手里还拎着东西。他放慢一步，侧头看向身边的人。 她边走边看手机，肩包靠在身侧，鞋尖落在石砖上一小片暖光里。",
+      "pointIds": [
+        "briefcase-walk",
+        "phone-walk"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-pedestrians.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "swfc",
+      "name": "环球金融中心",
+      "art": "layers/swfc.png",
+      "marker": {
+        "x": 891,
+        "y": 217
+      },
+      "placement": {
+        "x": 855,
+        "y": 169,
+        "width": 78,
+        "height": 250
+      },
+      "paintOrder": 17,
+      "description": "夕照从楼顶的梯形开口透过，这一小块天空比楼身更容易认出来。",
+      "pointIds": [
+        "swfc"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "hydrangea-bed",
+      "name": "扶手下的绣球",
+      "art": "layers/hydrangea-bed.png",
+      "marker": {
+        "x": 408,
+        "y": 1400
+      },
+      "placement": {
+        "x": 0,
+        "y": 1157,
+        "width": 594,
+        "height": 379
+      },
+      "paintOrder": 76,
+      "description": "蓝紫小花聚成花团，暖光落在叶边。花池把步道与前景人物隔开一层。",
+      "pointIds": [
+        "flower-heads"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "pudong-glass",
+      "name": "浦东写字楼群",
+      "art": "layers/pudong-glass.png",
+      "marker": {
+        "x": 586,
+        "y": 372
+      },
+      "placement": {
+        "x": 462,
+        "y": 260,
+        "width": 212,
+        "height": 190
+      },
+      "paintOrder": 31,
+      "description": "几栋楼的玻璃映着不同颜色的晚霞，沿着江岸一层层排开。",
+      "pointIds": [
+        "pudong-glass"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "pavilion-lights",
+      "name": "玻璃露台的暖灯",
+      "art": "layers/pavilion-lights.png",
+      "marker": {
+        "x": 66,
+        "y": 427
+      },
+      "placement": {
+        "x": 0,
+        "y": 354,
+        "width": 153,
+        "height": 134
+      },
+      "paintOrder": 24,
+      "description": "伸出的檐口给玻璃露台遮出阴凉，人可以在这儿坐着看江。",
+      "pointIds": [
+        "glass-pavilion"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-selfie-couple",
+      "name": "倚栏自拍的情侣",
+      "art": "layers/bund-selfie-couple.png",
+      "marker": {
+        "x": 926,
+        "y": 639
+      },
+      "placement": {
+        "x": 801,
+        "y": 543,
+        "width": 201,
+        "height": 336
+      },
+      "paintOrder": 65,
+      "description": "酒红外套和墨绿针织靠在一起，两个人把黄浦江留在身后。 两张脸朝向同一块屏幕。把手机举高一点，身后的天际线就能一起入镜。",
+      "pointIds": [
+        "selfie-clothes",
+        "selfie-phone"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-selfie-couple.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": [
+        "photo-and-paws"
+      ]
+    },
+    {
+      "id": "evening-canopy",
+      "name": "落日下的树冠",
+      "art": "layers/evening-canopy.png",
+      "marker": {
+        "x": 224,
+        "y": 85
+      },
+      "placement": {
+        "x": 0,
+        "y": 0,
+        "width": 699,
+        "height": 322
+      },
+      "paintOrder": 28,
+      "description": "同一片树冠里，朝光的叶缘发亮，背光的叶子遮住了一角天空。 粗枝从画外伸进来，把视线领向远处开阔的江面。",
+      "pointIds": [
+        "gold-leaves",
+        "old-branch"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "river-lamps",
+      "name": "沿江亮起的栏灯",
+      "art": "layers/river-lamps.png",
+      "marker": {
+        "x": 837,
+        "y": 623
+      },
+      "placement": {
+        "x": 345,
+        "y": 496,
+        "width": 510,
+        "height": 156
+      },
+      "paintOrder": 25,
+      "description": "岸灯一盏一盏排到远处，暖光照在木扶手上。",
+      "pointIds": [
+        "river-lamp"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "after-work-couple",
+      "name": "一起吹江风的两个人",
+      "art": "layers/after-work-couple.png",
+      "marker": {
+        "x": 553,
+        "y": 855
+      },
+      "placement": {
+        "x": 0,
+        "y": 687,
+        "width": 879,
+        "height": 849
+      },
+      "paintOrder": 95,
+      "description": "文件夹还拿在手里，上班的一天却已经结束了。 她笑着伸出手，同伴顺着她的目光望过去。画面在这里把两个人和整条江连起来。 近处的指尖从自拍女子的裤腿前经过。指尖和后方的人分属不同景深。 小包斜挂在腰侧，金属扣和耳环都带着一线夕照。",
+      "pointIds": [
+        "office-folio",
+        "smile-at-river",
+        "pointing-hand",
+        "shoulder-bag"
+      ],
+      "originalFiles": [
+        "originals/bund-after-work-concept.png",
+        "originals/bund-evening-master.png"
+      ],
+      "storyIds": [
+        "one-more-ferry"
+      ]
+    }
+  ]
+}

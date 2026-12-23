@@ -1,0 +1,18 @@
+{
+  "city": "wuhan",
+  "pathName": "table-first",
+  "viewport": {
+    "width": 320,
+    "height": 568
+  },
+  "caption": "过早了冇？走，我请客！",
+  "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+  "paid": 180,
+  "stars": 12,
+  "simulatedVideos": 3,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true,
+  "cityShare": true,
+  "overviewShare": true
+}

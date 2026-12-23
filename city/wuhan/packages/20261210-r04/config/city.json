@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "cityId": "wuhan",
+  "name": "武汉",
+  "title": "龟山把风筝托起来",
+  "revision": "20261210-r04",
+  "stage": "review-candidate",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "coordinateSystem": "source pixels from top left",
+  "master": "master/scene.png",
+  "layout": "layers/manifest.json",
+  "originals": "originals/index.json",
+  "runtime": "runtime/manifest.json",
+  "elementCount": 30,
+  "pointCount": 48,
+  "synopsis": "雨停了，一家人在龟山的石阶边停下脚步。儿子追着风往坡上跑，女儿在水洼里踩出了第二个太阳。",
+  "config": [
+    "config/annotations.json",
+    "config/element-owners.json",
+    "config/elements.json",
+    "config/game.json",
+    "config/group-plan.json",
+    "config/stories.json"
+  ]
+}

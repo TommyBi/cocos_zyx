@@ -1,0 +1,310 @@
+{
+  "cityId": "shanghai",
+  "revision": "north-bund-after-work-v6",
+  "imageSha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+  "units": "母图左上原点，像素",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "evening-cloud",
+      "bund-facades",
+      "bank-edge",
+      "huangpu",
+      "distant-boat",
+      "paving",
+      "river-lamp",
+      "glass-pavilion",
+      "near-rail"
+    ],
+    "retain": "天空、河岸与低楼、基础江面和远船、滨江铺地和栏杆、檐下建筑、远处人流、岸灯和环境光。"
+  },
+  "groups": [
+    {
+      "id": "bund-ferry",
+      "label": "驶过的白绿渡轮",
+      "order": 1,
+      "paintOrder": 22,
+      "marker": {
+        "x": 930,
+        "y": 512
+      },
+      "pointIds": [
+        "cross-river-ferry",
+        "ferry-wake"
+      ],
+      "include": "船体、顶棚、窗口及本船近侧白浪。",
+      "restore": "补江面碎光；另一艘远船和它的尾迹留在底景。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "promenade-grooming-cats",
+      "label": "路边舔爪的双猫",
+      "order": 2,
+      "paintOrder": 64,
+      "marker": {
+        "x": 892,
+        "y": 1002
+      },
+      "pointIds": [
+        "cat-ginger",
+        "cat-tuxedo"
+      ],
+      "include": "橘猫、黑白猫和各自的贴地短影同组。",
+      "restore": "按 v3 原稿恢复两处砖面；猫之间的路面保持通透。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "promenade-grooming-cats.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "terrace-snacks",
+      "label": "分享生煎的朋友",
+      "order": 3,
+      "paintOrder": 73,
+      "marker": {
+        "x": 169,
+        "y": 649
+      },
+      "pointIds": [
+        "snack-company",
+        "snack-box",
+        "hat-brim"
+      ],
+      "include": "三位食客、前排桌椅、纸餐盒与手中小食。",
+      "restore": "补花池、店面边缘和步道；补齐被前景头发遮住的桌沿与衣袖。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "oriental-pearl",
+      "label": "东方明珠",
+      "order": 4,
+      "paintOrder": 14,
+      "marker": {
+        "x": 722,
+        "y": 251
+      },
+      "pointIds": [
+        "pearl-spire",
+        "pearl-spheres"
+      ],
+      "include": "针尖、上下球体、塔脚及结构内可见的空隙。",
+      "restore": "按近岸街景切边，塔脚背后补远楼和岸线，保留水面底色。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-pedestrians",
+      "label": "相向而行的街坊",
+      "order": 5,
+      "paintOrder": 34,
+      "marker": {
+        "x": 292,
+        "y": 554
+      },
+      "pointIds": [
+        "backpack-walk"
+      ],
+      "include": "西装行人及提包、背向的浅衣女子。",
+      "restore": "补齐其后的零散人流、铺面和花叶，手提包跟随持有人。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-joggers",
+      "label": "沿栏背跑的两人",
+      "order": 6,
+      "paintOrder": 44,
+      "marker": {
+        "x": 689,
+        "y": 620
+      },
+      "pointIds": [
+        "blue-runner",
+        "green-runner"
+      ],
+      "include": "远处蓝衣跑者与近处绿衣跑者，各自带脚下影。",
+      "restore": "补直栏杆和石板；两人之间留给后续交错跑者。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-joggers.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-clock",
+      "label": "外滩钟楼",
+      "order": 7,
+      "paintOrder": 12,
+      "marker": {
+        "x": 308,
+        "y": 315
+      },
+      "pointIds": [
+        "clock-face"
+      ],
+      "include": "钟楼上段、表盘及相连的塔冠。",
+      "restore": "保留楼群基座，给移去的上段补屋顶和天色。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "quayside-workers",
+      "label": "下班路上的同伴",
+      "order": 8,
+      "paintOrder": 52,
+      "marker": {
+        "x": 460,
+        "y": 667
+      },
+      "pointIds": [
+        "briefcase-walk",
+        "phone-walk"
+      ],
+      "include": "提包的男士和低头看手机的女士，包带、影子随人物。",
+      "restore": "补沿街人群和步道，前景男主头发后面的鞋脚须完整。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "hydrangea-bed",
+      "label": "扶手下的绣球",
+      "order": 9,
+      "paintOrder": 76,
+      "marker": {
+        "x": 427,
+        "y": 1415
+      },
+      "pointIds": [
+        "flower-heads"
+      ],
+      "include": "近侧花池里前景可见的绣球花团、花梗与自身叶影。",
+      "restore": "留花池与基础绿叶；衣摆后补全花瓣，花叶不带走金属栏杆。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-running-partners",
+      "label": "擦肩而过的跑友",
+      "order": 10,
+      "paintOrder": 45,
+      "marker": {
+        "x": 625,
+        "y": 610
+      },
+      "pointIds": [
+        "grey-runner",
+        "red-runner"
+      ],
+      "include": "迎面红衣和背向灰衣两位新增跑者及各自落脚影。",
+      "restore": "用 v3 对位，沿栏背跑的两人归另一组；不要合并两组影子。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-running-partners.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "lujiazui-trio",
+      "label": "陆家嘴三座高楼",
+      "order": 11,
+      "paintOrder": 11,
+      "marker": {
+        "x": 897,
+        "y": 220
+      },
+      "pointIds": [
+        "jin-mao",
+        "swfc",
+        "shanghai-tower"
+      ],
+      "include": "金茂、环球金融中心、上海中心各自完整的塔身与塔冠；同次点亮。",
+      "restore": "补低楼天际线、玻璃边的天空及开口。近岸水面与东方明珠独立。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-selfie-couple",
+      "label": "倚栏自拍的情侣",
+      "order": 12,
+      "paintOrder": 65,
+      "marker": {
+        "x": 927,
+        "y": 634
+      },
+      "pointIds": [
+        "selfie-clothes",
+        "selfie-phone"
+      ],
+      "include": "双人、单部手机、肩包与两双鞋的接触影。",
+      "restore": "撤主角后须补全裤腿；撤情侣后用 v5 对位恢复栏杆、灯柱与路。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-selfie-couple.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "evening-canopy",
+      "label": "落日下的树冠",
+      "order": 13,
+      "paintOrder": 28,
+      "marker": {
+        "x": 190,
+        "y": 106
+      },
+      "pointIds": [
+        "gold-leaves",
+        "old-branch"
+      ],
+      "include": "伸进画幅的枝叶与树干高光。",
+      "restore": "补连续晚霞、屋檐与建筑轮廓；地面环境阴影保留在底景。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "after-work-couple",
+      "label": "一起吹江风的两个人",
+      "order": 14,
+      "paintOrder": 95,
+      "marker": {
+        "x": 558,
+        "y": 864
+      },
+      "pointIds": [
+        "office-folio",
+        "smile-at-river",
+        "pointing-hand",
+        "shoulder-bag"
+      ],
+      "include": "主角双人、手指、文件夹、肩包及自身投影。",
+      "restore": "补前景扶手、花池与露台；拆掉指尖时须显出自拍女子连续的裤腿。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    }
+  ]
+}

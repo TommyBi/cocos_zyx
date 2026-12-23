@@ -1,0 +1,197 @@
+[
+  {
+    "id": "noodle-lane",
+    "label": "面馆长街 B 稿",
+    "file": "noodle-lane.png",
+    "sourceName": "B-noodle-lane.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-06/sources/B-noodle-lane.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "5b070fb792f1a70eae3e9799bb6330447c7c63b413304fb2f56ddafd7be78cd0",
+    "elementIds": [
+      "twin-lamps",
+      "garlic",
+      "pomegranates",
+      "flower-sill",
+      "green-taxi",
+      "sleepy-cat",
+      "window-dinner",
+      "kitchen-shelf",
+      "blue-bus",
+      "bench-friends",
+      "spring-onions",
+      "tang-portrait",
+      "parked-bikes",
+      "chili-chopsticks",
+      "flower-stall",
+      "soup-stove",
+      "white-dog",
+      "evening-walk",
+      "roujiamo",
+      "biang-sign",
+      "rabbit-walk",
+      "drum-tower",
+      "belt-noodles",
+      "satchel",
+      "noodle-maker",
+      "drum-noodle-counter"
+    ]
+  },
+  {
+    "id": "biang-sign",
+    "label": "面馆招牌字形参考",
+    "file": "biang-sign.png",
+    "sourceName": "sign-master.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-06/sources/sign-master.png",
+    "size": [
+      454,
+      166
+    ],
+    "sha256": "8a69972d34a2fe0e734bdbb0df06d51951f0e32c6cd0d3f009de30c954e4da50",
+    "elementIds": [
+      "biang-sign"
+    ]
+  },
+  {
+    "id": "noodle-maker-lane",
+    "label": "师傅、母女与鼓楼精修原稿",
+    "file": "noodle-maker-lane.png",
+    "sourceName": "B-noodle-lane-retouch.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/sources/B-noodle-lane-retouch.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "935ed039ee87584f707afc818c0b99eab8cf4510d339b591baa10e537d25d952",
+    "elementIds": [
+      "noodle-maker",
+      "rabbit-walk",
+      "drum-tower",
+      "belt-noodles"
+    ]
+  },
+  {
+    "id": "empty-street",
+    "label": "去人空街",
+    "file": "empty-street.png",
+    "sourceName": "empty-street.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/empty-street.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "750deeb21b928973cbf76c34e3303efb07c54a28ae2bccaf4d03d328602a9f43",
+    "elementIds": [
+      "twin-lamps",
+      "garlic",
+      "pomegranates",
+      "flower-sill",
+      "green-taxi",
+      "sleepy-cat",
+      "window-dinner",
+      "kitchen-shelf",
+      "blue-bus",
+      "bench-friends",
+      "spring-onions",
+      "tang-portrait",
+      "parked-bikes",
+      "chili-chopsticks",
+      "flower-stall",
+      "soup-stove",
+      "white-dog",
+      "evening-walk",
+      "roujiamo",
+      "biang-sign",
+      "rabbit-walk",
+      "drum-tower",
+      "belt-noodles",
+      "satchel",
+      "noodle-maker",
+      "drum-noodle-counter"
+    ]
+  },
+  {
+    "id": "behind-bag",
+    "label": "书包背后的衣裤与街面",
+    "file": "behind-bag.png",
+    "sourceName": "behind-bag.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/behind-bag.png",
+    "size": [
+      972,
+      1619
+    ],
+    "sha256": "217b7b3ff2d79be9b4cbb917c51e582a1c57f3cd4cce812b91de3a60bddcac6b",
+    "elementIds": [
+      "satchel",
+      "drum-noodle-counter"
+    ]
+  },
+  {
+    "id": "behind-counter",
+    "label": "柜台和窗下补画",
+    "file": "behind-counter.png",
+    "sourceName": "behind-counter.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/behind-counter.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "28e616e3799609fe17b8da2c0f9ad0e08a708e8bfd452b4771e2b5a841ec2eee",
+    "elementIds": [
+      "drum-noodle-counter",
+      "noodle-maker",
+      "soup-stove"
+    ]
+  },
+  {
+    "id": "open-lane",
+    "label": "中景街面补画",
+    "file": "open-lane.png",
+    "sourceName": "open-lane.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/open-lane.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "3ee24cc7df70e80c4cd4ec2cace5a94bb844f573c74167c53ddde9920f8b7533",
+    "elementIds": [
+      "bench-friends",
+      "evening-walk",
+      "tang-portrait"
+    ]
+  },
+  {
+    "id": "photographer",
+    "label": "街角摄影与花摊补画",
+    "file": "photographer.png",
+    "sourceName": "photographer.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/photographer.png",
+    "size": [
+      971,
+      1620
+    ],
+    "sha256": "85fe1c579d94cf065f7962faf164f464c0789763c725c4b889dea3c79c033049",
+    "elementIds": [
+      "tang-portrait",
+      "flower-stall"
+    ]
+  },
+  {
+    "id": "seated-customer",
+    "label": "书包背后的等面人和座椅",
+    "file": "seated-customer.png",
+    "sourceName": "seated-customer.png",
+    "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/seated-customer.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "117abbe46f60e0d53ed006306e2f99269458144e532665ecc2695337bdf7e3bc",
+    "elementIds": [
+      "satchel",
+      "drum-noodle-counter"
+    ]
+  }
+]

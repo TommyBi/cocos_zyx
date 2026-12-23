@@ -1,0 +1,605 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "config/annotations.json": {
+      "bytes": 26892,
+      "sha256": "dc113fff69cc5e37a96f7f400df54da390158ece4a0694c227c060a95da79026"
+    },
+    "config/city.json": {
+      "bytes": 841,
+      "sha256": "4209f9644468405e133b2715d220f93076eb1c0803567dfef7a18c071badf973"
+    },
+    "config/element-owners.json": {
+      "bytes": 4839,
+      "sha256": "5e58d4a3020bd9bf44949919f6787c604f9bd5f87ffa9ebf15c770afb74adcf0"
+    },
+    "config/elements.json": {
+      "bytes": 10809,
+      "sha256": "40c0d06314fd944c412d199849430667533ae7822ed1c5014524a2196f0fe187"
+    },
+    "config/game.json": {
+      "bytes": 3783,
+      "sha256": "e4a4cb1c1d2b603a98d2e21a4542840f9f66c39334f0a097f12307ea6aa18da9"
+    },
+    "config/group-plan.json": {
+      "bytes": 8389,
+      "sha256": "c4b13da68df6f253e42adc041dea170761d21bef3390e270576f8bc17272e572"
+    },
+    "config/stories.json": {
+      "bytes": 1182,
+      "sha256": "42af841e80ad599fc91dd7ce400a191055ba6e023ce596a7e44676f6d1787369"
+    },
+    "design/A-shikumen-breakfast.png": {
+      "bytes": 3758489,
+      "sha256": "f3f3c7512485a2b8bc7662b89ba61bbf803f998d62bed162ce385cf34f21b7c0"
+    },
+    "design/B-huangpu-ferry.png": {
+      "bytes": 3317567,
+      "sha256": "707b789fa8ceeaf90d0fdd4c6b9d868fbf22ca64f4970b6ca3816473e24d20b0"
+    },
+    "design/C-wukang-corner.png": {
+      "bytes": 3770730,
+      "sha256": "9baab570be3a73aaf0cf5808718c970f2d535ee7e222204d1f8bc4a2e32f8331"
+    },
+    "design/D-suzhou-creek.png": {
+      "bytes": 3656772,
+      "sha256": "3a6bc2891a9d4cc234b992eb32f2a9341ccbb232e94766cb5344c382c7f04de7"
+    },
+    "design/E-longtang-rooftop.png": {
+      "bytes": 3506461,
+      "sha256": "14e1c17e506eef9b3c2639edc41a7fee48e6a40a6452b3d046e7135722c4eae8"
+    },
+    "design/README.md": {
+      "bytes": 2808,
+      "sha256": "4665adc491da4fbc3cb115f59e3ebb254e44fc30a8d81c0d0e65787798c0f1b7"
+    },
+    "design/five-concepts.jpg": {
+      "bytes": 501052,
+      "sha256": "32889782dd6a0545afa2ca84a08321875c5a3a6689bfdb081622e3ba687dd1db"
+    },
+    "design/prompts.md": {
+      "bytes": 5776,
+      "sha256": "4c418fb6811cecf1710ac95ecd48f797fcd8fbd42827b7cad8c8a023359d7075"
+    },
+    "design/v2/A-longtang-breakfast.png": {
+      "bytes": 3161478,
+      "sha256": "131886755058d3575d56a75765969eb70cda725b2c9060aa6e2106c623d68419"
+    },
+    "design/v2/B-north-bund-after-work.png": {
+      "bytes": 3124005,
+      "sha256": "a69414084cb0fa697a86f584368820b5ca4bb3476a4790c22a5dd54472930c7f"
+    },
+    "design/v2/C-wukang-date.png": {
+      "bytes": 3408474,
+      "sha256": "4cd399032607e92d4071f48973be65341f4f8583c404a0344e6fe6d87b2f0fd1"
+    },
+    "design/v2/D-creek-gallery.png": {
+      "bytes": 3526412,
+      "sha256": "77cb4099b56530ac2d703a2939f00085db542be888d6628eab1d062f7af4a144"
+    },
+    "design/v2/E-rooftop-blue-hour.png": {
+      "bytes": 3190018,
+      "sha256": "e31e2100e94ab415ba2bddf492c7984da3973f0a20ddd1a8ce32987762f3ff96"
+    },
+    "design/v2/README.md": {
+      "bytes": 7368,
+      "sha256": "e6dd0d507e6484a77e86be0ba6676b1d517620a45703e71fbefef9316f9ea8ae"
+    },
+    "design/v2/five-concepts.jpg": {
+      "bytes": 525091,
+      "sha256": "b2c06d0c968c28e59b9ce9572cfd2065ae88f1f9645605a0749529d874320833"
+    },
+    "design/v3/B-north-bund-after-work.png": {
+      "bytes": 3419396,
+      "sha256": "5c355e2d49b6aecf7f0b04a5dae286e227fd7397a7887c903993e71dd7714dee"
+    },
+    "design/v3/C-wukang-date.png": {
+      "bytes": 3669255,
+      "sha256": "a42f2109a9470417c50def12ce68f5e3d3685304d65df692815a805366f287c1"
+    },
+    "design/v3/E-rooftop-blue-hour.png": {
+      "bytes": 3449335,
+      "sha256": "91ff76c02c96994b873feb7a9cc257bd7cd65aa42aa0f28b3792255b892467d2"
+    },
+    "design/v3/README.md": {
+      "bytes": 5853,
+      "sha256": "8051346b4770728fe8ac11962fb716173ec279385b543c11eb950080a9d0e0ee"
+    },
+    "design/v3/before-after.jpg": {
+      "bytes": 517709,
+      "sha256": "0339edd3aeb5b2274de976b6b291f1f127e6c508db023f73bd0ad853374fe0fa"
+    },
+    "design/v3/details/bund-joggers.png": {
+      "bytes": 2511680,
+      "sha256": "dc3a416de9f14383140a6ebdb6c93749ef91c5d34c3718fa4c4e7a4c3dc7f331"
+    },
+    "design/v3/details/bund-pedestrians.png": {
+      "bytes": 2500763,
+      "sha256": "359a09671c4dc6752776534fdf9a83ba974317ce9b45ce873d4149f2e510d60d"
+    },
+    "design/v3/details/rooftop-clear-terrace.png": {
+      "bytes": 2534475,
+      "sha256": "5e01485343c07be27c3baaa5821172b2beb4452b0d0aaa3a0c3cfe44632346ba"
+    },
+    "design/v3/details/wukang-building-photographers.png": {
+      "bytes": 2462417,
+      "sha256": "e3802a0d49fe0f63c6477f18fe7a56f5207a6a60dd82c0c3873bc5685a8236ff"
+    },
+    "design/v3/details/wukang-reader-bench.png": {
+      "bytes": 2367164,
+      "sha256": "f63fc3a98d413a5c005339f8e0757547f98af2283b59e5f1812713dba504d6de"
+    },
+    "design/v3/three-concepts.jpg": {
+      "bytes": 317489,
+      "sha256": "34f9711b0bbf167a6bf86364dfd8c992ad3d42b409ed09dc07f6001f24b625cb"
+    },
+    "design/v4/C-wukang-date.png": {
+      "bytes": 3680201,
+      "sha256": "34a905dc2bfbb2fead59fd2e4d08c64c4845f4b7558b2fe02dc471be1f728c87"
+    },
+    "design/v4/README.md": {
+      "bytes": 7547,
+      "sha256": "de11c5ccaed087c2e3968d43ed53d389be0a496ae35bb4c5f875b20d934dcf07"
+    },
+    "design/v4/four-details.jpg": {
+      "bytes": 483037,
+      "sha256": "8c911e31c787487327c33c46d0712508b5268e45d3a4606893cf4978a1488ec0"
+    },
+    "design/v4/originals/lujiazui-three-towers.png": {
+      "bytes": 2502075,
+      "sha256": "77ab73e705fbb3ddff5a767595a9004837947c017529258d97fc3fb980f1f693"
+    },
+    "design/v4/originals/pastry-shop-artists.png": {
+      "bytes": 2659085,
+      "sha256": "a0cab670850118498048d4b3eb0eb987649bfb6c57acc670cafd7cc26748b8aa"
+    },
+    "design/v4/originals/shanghai-tx4-taxi.png": {
+      "bytes": 2435217,
+      "sha256": "ba7b4c886d8156a447db5d3b63d731e32ac15ddbb970018253ef832493446bf6"
+    },
+    "design/v4/originals/wukang-top-balcony.png": {
+      "bytes": 2854530,
+      "sha256": "9dbeafdb51f572031f335a285d7fd81b4485ab3f0feeb75a1047c8d95cd3ed8a"
+    },
+    "design/v4/phone-390.png": {
+      "bytes": 578935,
+      "sha256": "183f4b91f6894a40eb403124e66e968d95a7428e52174e02cba2b3574fa5eafb"
+    },
+    "design/v4/source-index.json": {
+      "bytes": 1872,
+      "sha256": "35e705db8ed86693acef07b58e3cb3b95852bbba0232342b5d9b49df20ce4946"
+    },
+    "design/v5/B-north-bund-after-work.png": {
+      "bytes": 3421476,
+      "sha256": "9e9aa785a82ce1ce09018b457c4a9f639cdf7e7ce702a7d1543e7d664f93ffb4"
+    },
+    "design/v5/README.md": {
+      "bytes": 3316,
+      "sha256": "faeb602b9b04de7308c6ee17f86588e97331cb24e189e93ef14833cf0f386bc3"
+    },
+    "design/v5/details.jpg": {
+      "bytes": 93303,
+      "sha256": "6e24a7afb4799b4d86a696b298e912399379adb584759c9ce52c48405236a375"
+    },
+    "design/v5/originals/bund-running-partners.png": {
+      "bytes": 2400635,
+      "sha256": "03c041e6b5fcc11a78999bee6812c3ee134cb310fe5f71979785a8d2a46dfb7f"
+    },
+    "design/v5/originals/promenade-grooming-cats.png": {
+      "bytes": 2218438,
+      "sha256": "aa4ba3bd38dc76009b746509ba0a1821f7cf7d268c2c6dfab5b2be663f20c01b"
+    },
+    "design/v5/phone-390.png": {
+      "bytes": 533561,
+      "sha256": "b085db793ad89028b85b1b6e0ed4cdf2699c12ba83246c3778a739474d5ce036"
+    },
+    "design/v5/source-index.json": {
+      "bytes": 1098,
+      "sha256": "5ad130f19de130c5fea5af193c63d808a59939e80545c003799d14db2cb7112b"
+    },
+    "design/v6/B-north-bund-after-work.png": {
+      "bytes": 3417099,
+      "sha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8"
+    },
+    "design/v6/README.md": {
+      "bytes": 3316,
+      "sha256": "37fcfc030ca3cc45afcaaa8111434bea87a2e584adad38ce8dd84fc24948fe04"
+    },
+    "design/v6/annotated-map.png": {
+      "bytes": 3249458,
+      "sha256": "4f9372958215d88fbc5723f05c8d5f1c6ba85abc671bd4c1f2bd20f7f8413f4b"
+    },
+    "design/v6/elements.json": {
+      "bytes": 26900,
+      "sha256": "656e41701e5a5c24f1b17198168ab265d1e3e528093cf3215ba2cf0f9755068b"
+    },
+    "design/v6/index.html": {
+      "bytes": 39426,
+      "sha256": "3f4bc6680bbfa7616f0ec477845b0089fb2ec19b2d88bb2926cb2080a12142a9"
+    },
+    "design/v6/originals/bund-selfie-couple.png": {
+      "bytes": 2471699,
+      "sha256": "446452629f27c3a7cf09fb1b61d1f8febc80e4bf6ff82e87e3a483e846668f9b"
+    },
+    "design/v6/phone-390.png": {
+      "bytes": 470824,
+      "sha256": "0a500dc350be3b8bf1d7656d29f7125d95a121dbcda67c380efb18017867603d"
+    },
+    "design/v6/production/README.md": {
+      "bytes": 4138,
+      "sha256": "eb43402a3e57ab61daaf6cec81e9941e1415a744dc7a1953bda761be68929af0"
+    },
+    "design/v6/production/element-owners.json": {
+      "bytes": 4839,
+      "sha256": "4537ad28db96b42409a605bfa63e8709d1398344cff1e9c3cbe22770ed2c68f7"
+    },
+    "design/v6/production/group-plan.json": {
+      "bytes": 8389,
+      "sha256": "c4b13da68df6f253e42adc041dea170761d21bef3390e270576f8bc17272e572"
+    },
+    "design/v6/production/progression/assemble.py": {
+      "bytes": 6435,
+      "sha256": "6eff794991ab81a94a9488263a11413b5d29f8900c90ccf1b594992f0b421851"
+    },
+    "design/v6/production/progression/index.html": {
+      "bytes": 5185,
+      "sha256": "c6638f557b225dc83080ef0286b6732dc512d593d2d53a12fb26558cb00e0c0c"
+    },
+    "design/v6/production/progression/manifest.js": {
+      "bytes": 5804,
+      "sha256": "1a4b1cefbb77fd11c0388857982e2bac53a02117a0344d25cbb5acbc3588de08"
+    },
+    "design/v6/production/progression/plates/bottom.png": {
+      "bytes": 1789644,
+      "sha256": "24320640135cf3a87dc8d24de37ab754aab3e00adbea1a0ecd443c4b87e3eac8"
+    },
+    "design/v6/production/progression/plates/flowerbed.png": {
+      "bytes": 847559,
+      "sha256": "1d4bcc2fdb722689020a4e26c9ba9f612792063e5c5800cd3f75da4ab0e5a84e"
+    },
+    "design/v6/production/progression/plates/hand.png": {
+      "bytes": 76237,
+      "sha256": "42508b6d43b458354d5d2ff9f11458fea66142d1bff5db9fd3eda44822185238"
+    },
+    "design/v6/production/progression/plates/street.png": {
+      "bytes": 717372,
+      "sha256": "f69f99f111f91812b14749b914694d0e0c724edff822addb452dbdd99ad0ba80"
+    },
+    "design/v6/production/progression/plates/terrace.png": {
+      "bytes": 305770,
+      "sha256": "3f74ada7b96c0f419d393b1875728c415608eb38b58688b09fba6e2cbb62be4c"
+    },
+    "design/v6/production/progression/plates/top.png": {
+      "bytes": 848111,
+      "sha256": "6c610ce8abbd14068c00b5ec7f19d0ac38c4cf27e8bface1732c1fd34fa5da38"
+    },
+    "design/v6/production/progression/player.js": {
+      "bytes": 5058,
+      "sha256": "f818e7b14bba3cc136712171ff9cdf8ee0ea75be3888b83688f481983a8ff4e4"
+    },
+    "design/v6/production/runtime/export.py": {
+      "bytes": 7042,
+      "sha256": "0e71c5d0605b3468b07f942d6b00a3c9a12dcd713206f4f6bde58b27b7caa3ee"
+    },
+    "design/v6/production/runtime/finger.py": {
+      "bytes": 2644,
+      "sha256": "95ca1972b6b5cd3c8b9c2017579511d17c812ab9b39b6fc8428442c6f9e1cf6f"
+    },
+    "design/v6/production/runtime/foreground-coverage.png": {
+      "bytes": 50397,
+      "sha256": "a6d5f0961c56f7b94c676259f82a77ac067dbf9bc91a06376748fc50b2cf30af"
+    },
+    "design/v6/production/runtime/layers/after-work-couple.png": {
+      "bytes": 1555604,
+      "sha256": "15f410090264b96775f792abb7e195da4024223fe098b4459d60107dd6e68052"
+    },
+    "design/v6/production/runtime/layers/base-1.png": {
+      "bytes": 1355142,
+      "sha256": "9fd73acca5bfe4b3467c0f76f6caba51fb957323944e539ba5d63eacb4153022"
+    },
+    "design/v6/production/runtime/layers/base-2.png": {
+      "bytes": 1490745,
+      "sha256": "68210db7f23f5e216dd23533ce76c0c370cf3a8db7e92d90407125fe1536f36d"
+    },
+    "design/v6/production/runtime/layers/bund-clock.png": {
+      "bytes": 20332,
+      "sha256": "fe812369d9cd05608bbd7119ee5a0b628d4f6e36f445376ee9b5cdf7f32fc215"
+    },
+    "design/v6/production/runtime/layers/bund-ferry.png": {
+      "bytes": 51292,
+      "sha256": "f0e5b96ada0daa3b3327224a381bcdf31803baa6e669b538aa2fcaa8742b6b73"
+    },
+    "design/v6/production/runtime/layers/bund-joggers.png": {
+      "bytes": 79949,
+      "sha256": "09f4f17654f0a09acee2264f26c95c2acda020a68fb374a14d25288ab10986ac"
+    },
+    "design/v6/production/runtime/layers/bund-pedestrians.png": {
+      "bytes": 47388,
+      "sha256": "e4b76d39074afdf356b437ec9ec01087eaef398d6e8c78a3a3d5824c7846e38d"
+    },
+    "design/v6/production/runtime/layers/bund-running-partners.png": {
+      "bytes": 37565,
+      "sha256": "7259cc70754f5de74b7ee865366011136ae2576d07854cd1e621dc04303b9625"
+    },
+    "design/v6/production/runtime/layers/bund-selfie-couple.png": {
+      "bytes": 132865,
+      "sha256": "44e3e2a78bc08938cc93ff35c6f7e910947528d553ee2d52b2a71eda47a14759"
+    },
+    "design/v6/production/runtime/layers/evening-canopy.png": {
+      "bytes": 424797,
+      "sha256": "bc12b507bb705cb45670d02f3a33973d5f409d8afe4d03c21b4bdbe7d4e22f61"
+    },
+    "design/v6/production/runtime/layers/hydrangea-bed.png": {
+      "bytes": 794467,
+      "sha256": "4f2c17880dad2115be96442aaa197cf53eae437dea86e1728d20f7aede1baf53"
+    },
+    "design/v6/production/runtime/layers/lujiazui-trio.png": {
+      "bytes": 299273,
+      "sha256": "637f451b39a380480eda9f0952aea6f35e52c155d989432b3208e8d84081556e"
+    },
+    "design/v6/production/runtime/layers/manifest.json": {
+      "bytes": 4857,
+      "sha256": "b56306ca3dc7fbf6bd173b865220510031d500068c35e1326ee26829b89ce7dd"
+    },
+    "design/v6/production/runtime/layers/oriental-pearl.png": {
+      "bytes": 122915,
+      "sha256": "d572378f58f1f57c04707c3bfb53b1a727a503eb91ded2e9d94e34b6c24e1fd3"
+    },
+    "design/v6/production/runtime/layers/promenade-grooming-cats.png": {
+      "bytes": 23310,
+      "sha256": "ecbdae59c1bedb9a26e960ca37bf1873fe63d1f6e3dafaff239fbc968dd8cb25"
+    },
+    "design/v6/production/runtime/layers/quayside-workers.png": {
+      "bytes": 171647,
+      "sha256": "16b410f099c9f8f79dd5476ad9a8d118eaa9e98cead1ef925c4049c523969c77"
+    },
+    "design/v6/production/runtime/layers/terrace-snacks.png": {
+      "bytes": 399107,
+      "sha256": "0083fe0c4ec53b20cf620c0cc64f599515b872c00c5c43611a6ab823d9d427fb"
+    },
+    "design/v6/selfie-detail.png": {
+      "bytes": 219190,
+      "sha256": "1a6cdac526d3359b25764ae7cde876233109d18bbbd6b3bf3423ea40e8d2df2c"
+    },
+    "design/v6/source-index.json": {
+      "bytes": 624,
+      "sha256": "0a428cc9d930cd064096cad54614d65e7698db01b8c690e55d8cf3c6c31f1ad9"
+    },
+    "layers/after-work-couple.png": {
+      "bytes": 1555604,
+      "sha256": "15f410090264b96775f792abb7e195da4024223fe098b4459d60107dd6e68052"
+    },
+    "layers/base-1.png": {
+      "bytes": 1355142,
+      "sha256": "9fd73acca5bfe4b3467c0f76f6caba51fb957323944e539ba5d63eacb4153022"
+    },
+    "layers/base-2.png": {
+      "bytes": 1490745,
+      "sha256": "68210db7f23f5e216dd23533ce76c0c370cf3a8db7e92d90407125fe1536f36d"
+    },
+    "layers/bund-clock.png": {
+      "bytes": 20332,
+      "sha256": "fe812369d9cd05608bbd7119ee5a0b628d4f6e36f445376ee9b5cdf7f32fc215"
+    },
+    "layers/bund-ferry.png": {
+      "bytes": 51292,
+      "sha256": "f0e5b96ada0daa3b3327224a381bcdf31803baa6e669b538aa2fcaa8742b6b73"
+    },
+    "layers/bund-joggers.png": {
+      "bytes": 79949,
+      "sha256": "09f4f17654f0a09acee2264f26c95c2acda020a68fb374a14d25288ab10986ac"
+    },
+    "layers/bund-pedestrians.png": {
+      "bytes": 47388,
+      "sha256": "e4b76d39074afdf356b437ec9ec01087eaef398d6e8c78a3a3d5824c7846e38d"
+    },
+    "layers/bund-running-partners.png": {
+      "bytes": 37565,
+      "sha256": "7259cc70754f5de74b7ee865366011136ae2576d07854cd1e621dc04303b9625"
+    },
+    "layers/bund-selfie-couple.png": {
+      "bytes": 132865,
+      "sha256": "44e3e2a78bc08938cc93ff35c6f7e910947528d553ee2d52b2a71eda47a14759"
+    },
+    "layers/evening-canopy.png": {
+      "bytes": 424797,
+      "sha256": "bc12b507bb705cb45670d02f3a33973d5f409d8afe4d03c21b4bdbe7d4e22f61"
+    },
+    "layers/hydrangea-bed.png": {
+      "bytes": 794467,
+      "sha256": "4f2c17880dad2115be96442aaa197cf53eae437dea86e1728d20f7aede1baf53"
+    },
+    "layers/lujiazui-trio.png": {
+      "bytes": 299273,
+      "sha256": "637f451b39a380480eda9f0952aea6f35e52c155d989432b3208e8d84081556e"
+    },
+    "layers/manifest.json": {
+      "bytes": 4857,
+      "sha256": "b56306ca3dc7fbf6bd173b865220510031d500068c35e1326ee26829b89ce7dd"
+    },
+    "layers/oriental-pearl.png": {
+      "bytes": 122915,
+      "sha256": "d572378f58f1f57c04707c3bfb53b1a727a503eb91ded2e9d94e34b6c24e1fd3"
+    },
+    "layers/promenade-grooming-cats.png": {
+      "bytes": 23310,
+      "sha256": "ecbdae59c1bedb9a26e960ca37bf1873fe63d1f6e3dafaff239fbc968dd8cb25"
+    },
+    "layers/quayside-workers.png": {
+      "bytes": 171647,
+      "sha256": "16b410f099c9f8f79dd5476ad9a8d118eaa9e98cead1ef925c4049c523969c77"
+    },
+    "layers/terrace-snacks.png": {
+      "bytes": 399107,
+      "sha256": "0083fe0c4ec53b20cf620c0cc64f599515b872c00c5c43611a6ab823d9d427fb"
+    },
+    "master/scene.png": {
+      "bytes": 3417099,
+      "sha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8"
+    },
+    "notes/overlap-four-states.jpg": {
+      "bytes": 293572,
+      "sha256": "5c5f1bc376269e86d826930b055d611704c2f02e6e43c5e6281dd91ea5ce933b"
+    },
+    "originals/bund-after-work-concept.png": {
+      "bytes": 3124005,
+      "sha256": "a69414084cb0fa697a86f584368820b5ca4bb3476a4790c22a5dd54472930c7f"
+    },
+    "originals/bund-evening-master.png": {
+      "bytes": 3417099,
+      "sha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8"
+    },
+    "originals/bund-joggers.png": {
+      "bytes": 2511680,
+      "sha256": "dc3a416de9f14383140a6ebdb6c93749ef91c5d34c3718fa4c4e7a4c3dc7f331"
+    },
+    "originals/bund-pedestrians.png": {
+      "bytes": 2500763,
+      "sha256": "359a09671c4dc6752776534fdf9a83ba974317ce9b45ce873d4149f2e510d60d"
+    },
+    "originals/bund-running-partners.png": {
+      "bytes": 2400635,
+      "sha256": "03c041e6b5fcc11a78999bee6812c3ee134cb310fe5f71979785a8d2a46dfb7f"
+    },
+    "originals/bund-selfie-couple.png": {
+      "bytes": 2471699,
+      "sha256": "446452629f27c3a7cf09fb1b61d1f8febc80e4bf6ff82e87e3a483e846668f9b"
+    },
+    "originals/index.json": {
+      "bytes": 3350,
+      "sha256": "6962860f54dea3d4f51bdf49f0fad5077e52ad8ee54a16c5d3a7f68547e80227"
+    },
+    "originals/promenade-grooming-cats.png": {
+      "bytes": 2218438,
+      "sha256": "aa4ba3bd38dc76009b746509ba0a1821f7cf7d268c2c6dfab5b2be663f20c01b"
+    },
+    "runtime/after-work-couple.99c736ecd1618a71.png": {
+      "bytes": 1566853,
+      "sha256": "99c736ecd1618a71f5d3e10e0a95d35e8d54469b8ff3dddd43cb7e701f66d76e"
+    },
+    "runtime/base-1.4d7afe01936f6d43.jpg": {
+      "bytes": 206292,
+      "sha256": "4d7afe01936f6d436c71f64e4133cdf8ba1cc676bfcd9bbdc7f95bbaffdee987"
+    },
+    "runtime/base-2.4472e19ca83b283a.jpg": {
+      "bytes": 197892,
+      "sha256": "4472e19ca83b283aca4ea1e065f8d3a480b6682244814270cc42492ca2c116b2"
+    },
+    "runtime/bund-clock.fe812369d9cd0560.png": {
+      "bytes": 20332,
+      "sha256": "fe812369d9cd05608bbd7119ee5a0b628d4f6e36f445376ee9b5cdf7f32fc215"
+    },
+    "runtime/bund-ferry.f0e5b96ada0daa3b.png": {
+      "bytes": 51292,
+      "sha256": "f0e5b96ada0daa3b3327224a381bcdf31803baa6e669b538aa2fcaa8742b6b73"
+    },
+    "runtime/bund-joggers.09f4f17654f0a09a.png": {
+      "bytes": 79949,
+      "sha256": "09f4f17654f0a09acee2264f26c95c2acda020a68fb374a14d25288ab10986ac"
+    },
+    "runtime/bund-pedestrians.e4b76d39074afdf3.png": {
+      "bytes": 47388,
+      "sha256": "e4b76d39074afdf356b437ec9ec01087eaef398d6e8c78a3a3d5824c7846e38d"
+    },
+    "runtime/bund-running-partners.7259cc70754f5de7.png": {
+      "bytes": 37565,
+      "sha256": "7259cc70754f5de74b7ee865366011136ae2576d07854cd1e621dc04303b9625"
+    },
+    "runtime/bund-selfie-couple.44e3e2a78bc08938.png": {
+      "bytes": 132865,
+      "sha256": "44e3e2a78bc08938cc93ff35c6f7e910947528d553ee2d52b2a71eda47a14759"
+    },
+    "runtime/evening-canopy.e868d319926b7e39.png": {
+      "bytes": 432599,
+      "sha256": "e868d319926b7e390b650c95d0e26add9eb185d2f03885bdc615abf8db32a65a"
+    },
+    "runtime/glass.a4a6eabf99c86ec1.jpg": {
+      "bytes": 4752,
+      "sha256": "a4a6eabf99c86ec1f4aa14d7f08ebb9604f57b293f09c9695c5d8135899748c8"
+    },
+    "runtime/hydrangea-bed.b08574f6a043204d.png": {
+      "bytes": 804275,
+      "sha256": "b08574f6a043204d2ac5133bd7a60d93567ce2831f6a1ab58eb807a07c6567d0"
+    },
+    "runtime/lujiazui-trio.62e0efb1a98f87e4.png": {
+      "bytes": 306030,
+      "sha256": "62e0efb1a98f87e4672f2a76264bdd1a1d5e5118f7426783825fa8569fa9939e"
+    },
+    "runtime/manifest.json": {
+      "bytes": 12304,
+      "sha256": "17f0d7a9ce10164e7b10807bcb6c9ed7a517fb0debd98c362d81d9e6c4428245"
+    },
+    "runtime/oriental-pearl.f3555afaca35a225.png": {
+      "bytes": 127030,
+      "sha256": "f3555afaca35a2250a07ae826065ebd6b94ec754c47f4f0a616a806135bfef32"
+    },
+    "runtime/promenade-grooming-cats.ecbdae59c1bedb9a.png": {
+      "bytes": 23310,
+      "sha256": "ecbdae59c1bedb9a26e960ca37bf1873fe63d1f6e3dafaff239fbc968dd8cb25"
+    },
+    "runtime/quayside-workers.16b410f099c9f8f7.png": {
+      "bytes": 171647,
+      "sha256": "16b410f099c9f8f79dd5476ad9a8d118eaa9e98cead1ef925c4049c523969c77"
+    },
+    "runtime/rim-bottom.b952dfbae2e95740.png": {
+      "bytes": 78111,
+      "sha256": "b952dfbae2e95740bc7b85339a217fd36b3d6e0f6ad1f33a9f67dbe00bea4ea5"
+    },
+    "runtime/rim-top.1fc0016164aaac5d.png": {
+      "bytes": 51316,
+      "sha256": "1fc0016164aaac5d816ec47cd935eeff36f99b9c7e64d739ba6f931d6c2ee3cb"
+    },
+    "runtime/terrace-snacks.0083fe0c4ec53b20.png": {
+      "bytes": 399107,
+      "sha256": "0083fe0c4ec53b20cf620c0cc64f599515b872c00c5c43611a6ab823d9d427fb"
+    },
+    "runtime/window-bund-clock.6d4f1d1340c694c0.png": {
+      "bytes": 6838,
+      "sha256": "6d4f1d1340c694c0944f6bfa5088d98325793bcf171ab534adac0f04d4f64620"
+    },
+    "runtime/window-bund-ferry.6fe2b860651476ad.png": {
+      "bytes": 14548,
+      "sha256": "6fe2b860651476adde5838721e54bb1358884d35b948ee146cca568d9d7324b3"
+    },
+    "runtime/window-bund-joggers.c2eed51a7445fac8.png": {
+      "bytes": 16587,
+      "sha256": "c2eed51a7445fac8266114ee907a955180c428015d81c3b261f91ec0d6019793"
+    },
+    "runtime/window-bund-pedestrians.ef091339bc6fb6fe.png": {
+      "bytes": 13893,
+      "sha256": "ef091339bc6fb6fe1e1fd39c35cd2dd9b62b8bf9bf4ca3f6779d47690bd4ccd1"
+    },
+    "runtime/window-bund-running-partners.874c59ca9e0b517d.png": {
+      "bytes": 8381,
+      "sha256": "874c59ca9e0b517da0de9ad747e281efed89256f2080726594fb72d905ef79da"
+    },
+    "runtime/window-bund-selfie-couple.96afbc887403d511.png": {
+      "bytes": 9833,
+      "sha256": "96afbc887403d511f3ef81c0478d7e1a4f4c43e749f250802982f44349ab3beb"
+    },
+    "runtime/window-evening-canopy.eb48469f282ccabe.png": {
+      "bytes": 74330,
+      "sha256": "eb48469f282ccabe944ca95d0bb026307ea3262b10d7ae03a3a23729fd848e6d"
+    },
+    "runtime/window-lujiazui-trio.3993bbf4843a054e.png": {
+      "bytes": 61300,
+      "sha256": "3993bbf4843a054e3cc342bce3390aef4683a6bbdd7fd4745595e0461bc2d54c"
+    },
+    "runtime/window-oriental-pearl.e6495c288cda2772.png": {
+      "bytes": 33382,
+      "sha256": "e6495c288cda27722baad0b62a1562e86d2cf929d0fb5f7a01bbf1e833669d45"
+    },
+    "runtime/window-quayside-workers.4be72eee313a979b.png": {
+      "bytes": 27293,
+      "sha256": "4be72eee313a979bc97ca20bf156b8715294bc5f8fa58c9eb07adfb2b282a066"
+    },
+    "runtime/window-terrace-snacks.3b556e32928ebeae.png": {
+      "bytes": 14695,
+      "sha256": "3b556e32928ebeae2bef6b645d4ccdbb2739948eb288216f6c704b02413e2111"
+    },
+    "runtime/window.53de1688a74bea17.jpg": {
+      "bytes": 51066,
+      "sha256": "53de1688a74bea171835c53f2143bd0d97f1ec7ff6cb40b0492988edb0d05f5e"
+    }
+  }
+}

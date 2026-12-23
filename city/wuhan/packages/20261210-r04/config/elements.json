@@ -1,0 +1,786 @@
+{
+  "cityId": "wuhan",
+  "elements": [
+    {
+      "id": "river-ferry",
+      "name": "沿岸客船",
+      "art": "layers/river-ferry.png",
+      "marker": {
+        "x": 249,
+        "y": 933
+      },
+      "placement": {
+        "x": 0,
+        "y": 901,
+        "width": 307,
+        "height": 99
+      },
+      "paintOrder": 54,
+      "description": "白船从近岸经过。一层层舷窗在水上移动，身后拖出两道越来越宽的白浪。 贴着船尾的两道白浪挨得很近，向后散开，很快就融进江面的细纹。",
+      "pointIds": [
+        "river-ferry",
+        "ferry-wake"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "evening-cloud",
+      "name": "天边的晚霞",
+      "art": "layers/evening-cloud.png",
+      "marker": {
+        "x": 818,
+        "y": 219
+      },
+      "placement": {
+        "x": 571,
+        "y": 30,
+        "width": 370,
+        "height": 316
+      },
+      "paintOrder": 2,
+      "description": "右边一大团云托着最后一点日光，往下看，江面也亮起了同样的颜色。",
+      "pointIds": [
+        "evening-cloud"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "flower-border",
+      "name": "台阶边的花丛",
+      "art": "layers/flower-border.png",
+      "marker": {
+        "x": 536,
+        "y": 1217
+      },
+      "placement": {
+        "x": 433,
+        "y": 1135,
+        "width": 508,
+        "height": 227
+      },
+      "paintOrder": 18,
+      "description": "下了几级台阶，身旁这道绿篱开满了橙红色的小花，一直开到平台边。",
+      "pointIds": [
+        "flower-border"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "west-towers",
+      "name": "江边的高楼",
+      "art": "layers/west-towers.png",
+      "marker": {
+        "x": 57,
+        "y": 388
+      },
+      "placement": {
+        "x": 0,
+        "y": 341,
+        "width": 146,
+        "height": 99
+      },
+      "paintOrder": 3,
+      "description": "一排楼靠着江边站开。夕阳从侧面照过去，给每扇朝西的窗子镶了金边。",
+      "pointIds": [
+        "west-towers"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "grass-leaves",
+      "name": "落在草坡上的叶子",
+      "art": "layers/grass-leaves.png",
+      "marker": {
+        "x": 297,
+        "y": 1608
+      },
+      "placement": {
+        "x": 0,
+        "y": 1270,
+        "width": 472,
+        "height": 402
+      },
+      "paintOrder": 17,
+      "description": "几片红叶在草尖上打了个滚。离得近了，叶脉和锯齿都看得清。",
+      "pointIds": [
+        "grass-leaves"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "name": "陪你踩一下水",
+      "art": "layers/mother-daughter-puddle.png",
+      "marker": {
+        "x": 775,
+        "y": 1405
+      },
+      "placement": {
+        "x": 499,
+        "y": 1197,
+        "width": 442,
+        "height": 336
+      },
+      "paintOrder": 115,
+      "description": "妈妈在水洼边蹲下来，目光正好与女儿相遇。她留出一点距离，让那一脚自己踩下去。 右边那只靴子稳稳站着，另一只踢起水花。两条小腿和各自的靴口都能顺着看清。 鞋尖落下的地方溅起白色水珠，圆圆的水纹向外推开，把红色倒影揉碎了。",
+      "pointIds": [
+        "mother-daughter-puddle",
+        "red-boots",
+        "puddle-splash"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-kite.png",
+        "originals/hanyang-family-crayfish.png",
+        "originals/quiet-landing.png",
+        "originals/terrace-furniture.png"
+      ],
+      "storyIds": [
+        "two-pairs-of-shoes"
+      ]
+    },
+    {
+      "id": "river-light",
+      "name": "一江碎金",
+      "art": "layers/river-light.png",
+      "marker": {
+        "x": 864,
+        "y": 631
+      },
+      "placement": {
+        "x": 760,
+        "y": 488,
+        "width": 181,
+        "height": 275
+      },
+      "paintOrder": 8,
+      "description": "落日把江面照出一条金色的小路。水波一动，整条路就散成了碎金。",
+      "pointIds": [
+        "river-light"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "west-cloud",
+      "name": "江面上方的云朵",
+      "art": "layers/west-cloud.png",
+      "marker": {
+        "x": 200,
+        "y": 291
+      },
+      "placement": {
+        "x": 0,
+        "y": 216,
+        "width": 448,
+        "height": 134
+      },
+      "paintOrder": 1,
+      "description": "几朵小云顺着江的方向排开，最亮的那一笔，刚好落在云边。",
+      "pointIds": [
+        "west-cloud"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "island-street",
+      "name": "洲头小街",
+      "art": "layers/island-street.png",
+      "marker": {
+        "x": 211,
+        "y": 618
+      },
+      "placement": {
+        "x": 0,
+        "y": 534,
+        "width": 404,
+        "height": 146
+      },
+      "paintOrder": 10,
+      "description": "白墙和瓦顶沿着窄窄的岸线向前伸，到了洲头，让出一小片树荫。",
+      "pointIds": [
+        "island-street"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "slope-homes",
+      "name": "半山楼院",
+      "art": "layers/slope-homes.png",
+      "marker": {
+        "x": 804,
+        "y": 817
+      },
+      "placement": {
+        "x": 607,
+        "y": 744,
+        "width": 334,
+        "height": 197
+      },
+      "paintOrder": 12,
+      "description": "顺着坡望下去，楼房一层比一层低。站在这儿，一眼就能望过屋顶看见江。",
+      "pointIds": [
+        "slope-homes"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "autumn-canopy",
+      "name": "探进画框的秋枝",
+      "art": "layers/autumn-canopy.png",
+      "marker": {
+        "x": 159,
+        "y": 98
+      },
+      "placement": {
+        "x": 0,
+        "y": 0,
+        "width": 519,
+        "height": 330
+      },
+      "paintOrder": 65,
+      "description": "左上角的枝条朝江面伸出。抬头先看见透亮的叶尖，再往外就是蓝天。",
+      "pointIds": [
+        "maple-leaves"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "left-bush",
+      "name": "坡边的红叶",
+      "art": "layers/left-bush.png",
+      "marker": {
+        "x": 89,
+        "y": 1130
+      },
+      "placement": {
+        "x": 0,
+        "y": 974,
+        "width": 399,
+        "height": 295
+      },
+      "paintOrder": 15,
+      "description": "最靠近草坡的这一丛叶子已经红透了，沿着石阶往下走，还是满眼的绿。",
+      "pointIds": [
+        "left-bush"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "hill-homes",
+      "name": "山脚下的人家",
+      "art": "layers/hill-homes.png",
+      "marker": {
+        "x": 755,
+        "y": 452
+      },
+      "placement": {
+        "x": 539,
+        "y": 343,
+        "width": 402,
+        "height": 147
+      },
+      "paintOrder": 7,
+      "description": "江对面的屋子顺着山脚排开，红瓦掩在树里。这会儿，有人该推开窗喊家里人吃饭了。",
+      "pointIds": [
+        "hill-homes"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-clock",
+      "name": "江岸钟楼",
+      "art": "layers/bund-clock.png",
+      "marker": {
+        "x": 165,
+        "y": 446
+      },
+      "placement": {
+        "x": 139,
+        "y": 392,
+        "width": 168,
+        "height": 107
+      },
+      "paintOrder": 6,
+      "description": "从左岸的一排屋顶里，找出尖尖的钟楼。隔着这么宽的江，仿佛也听得到报时声。",
+      "pointIds": [
+        "bund-clock"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "gold-tree",
+      "name": "石阶旁的银杏色秋树",
+      "art": "layers/gold-tree.png",
+      "marker": {
+        "x": 549,
+        "y": 953
+      },
+      "placement": {
+        "x": 280,
+        "y": 805,
+        "width": 456,
+        "height": 342
+      },
+      "paintOrder": 14,
+      "description": "树枝在石阶上方撑开一片金黄。风从江上来，光斑就在地上跑。",
+      "pointIds": [
+        "gold-tree"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bank-skyline",
+      "name": "汉口沿岸楼群",
+      "art": "layers/bank-skyline.png",
+      "marker": {
+        "x": 277,
+        "y": 382
+      },
+      "placement": {
+        "x": 120,
+        "y": 324,
+        "width": 466,
+        "height": 135
+      },
+      "paintOrder": 4,
+      "description": "沿着堤岸看过去，两座高楼从远山前探出头来，楼群在江弯处慢慢变小。",
+      "pointIds": [
+        "bank-skyline"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "river-foam",
+      "name": "江心白浪",
+      "art": "layers/river-foam.png",
+      "marker": {
+        "x": 572,
+        "y": 754
+      },
+      "placement": {
+        "x": 412,
+        "y": 671,
+        "width": 342,
+        "height": 148
+      },
+      "paintOrder": 9,
+      "description": "一弯白浪从洲头绕了出来。船已经走远了，水面还记得它拐过的弯。",
+      "pointIds": [
+        "river-foam"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "terrace-awning",
+      "name": "坡上凉棚",
+      "art": "layers/terrace-awning.png",
+      "marker": {
+        "x": 867,
+        "y": 1008
+      },
+      "placement": {
+        "x": 707,
+        "y": 848,
+        "width": 234,
+        "height": 364
+      },
+      "paintOrder": 13,
+      "description": "藤叶爬上架子，浅色的布篷在风里兜了个弯。走累了，来这里找一块阴凉。",
+      "pointIds": [
+        "terrace-awning"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "red-roofs",
+      "name": "近岸的红瓦屋",
+      "art": "layers/red-roofs.png",
+      "marker": {
+        "x": 100,
+        "y": 749
+      },
+      "placement": {
+        "x": 0,
+        "y": 690,
+        "width": 233,
+        "height": 139
+      },
+      "paintOrder": 11,
+      "description": "几座红屋顶藏在金黄的树梢里。再往下看，临江的小路正好绕着它们拐了个弯。",
+      "pointIds": [
+        "red-roofs"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "stair-walker",
+      "name": "石阶上的行人",
+      "art": "layers/stair-walker.png",
+      "marker": {
+        "x": 392,
+        "y": 1192
+      },
+      "placement": {
+        "x": 360,
+        "y": 1139,
+        "width": 65,
+        "height": 140
+      },
+      "paintOrder": 95,
+      "description": "一位行人背向草坡往下走。他踩过的窄台阶，到了孩子脚边就展开成宽平台。",
+      "pointIds": [
+        "stair-walker"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/quiet-landing.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "wildflowers",
+      "name": "石阶下的小花",
+      "art": "layers/wildflowers.png",
+      "marker": {
+        "x": 635,
+        "y": 1556
+      },
+      "placement": {
+        "x": 604,
+        "y": 1512,
+        "width": 337,
+        "height": 160
+      },
+      "paintOrder": 16,
+      "description": "石阶下有一小丛花，开得比台阶还高。小朋友蹲下来，刚好能和它们打个照面。",
+      "pointIds": [
+        "wildflowers"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/slope-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "plane-trail",
+      "name": "越过江城的客机",
+      "art": "layers/plane-trail.png",
+      "marker": {
+        "x": 442,
+        "y": 125
+      },
+      "placement": {
+        "x": 159,
+        "y": 111,
+        "width": 315,
+        "height": 82
+      },
+      "paintOrder": 66,
+      "description": "客机从红燕子左侧飞过。两样东西都在天上，机翼已经小到只有几笔。 越靠近飞机，白线越细；向左回望，末端已经散进云色。",
+      "pointIds": [
+        "plane-trail",
+        "vapor-trail"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-kite.png",
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "yellow-crane-tower",
+      "name": "远望黄鹤楼",
+      "art": "layers/yellow-crane-tower.png",
+      "marker": {
+        "x": 850,
+        "y": 369
+      },
+      "placement": {
+        "x": 815,
+        "y": 328,
+        "width": 69,
+        "height": 77
+      },
+      "paintOrder": 38,
+      "description": "在大桥的武昌一侧，蛇山托起黄鹤楼。缩小画面，层层伸出的屋檐仍能从树梢间认出来。",
+      "pointIds": [
+        "yellow-crane-tower"
+      ],
+      "originalFiles": [
+        "originals/hanyang-kite-concept.png",
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "bund-houses",
+      "name": "沿江的街坊",
+      "art": "layers/bund-houses.png",
+      "marker": {
+        "x": 66,
+        "y": 475
+      },
+      "placement": {
+        "x": 0,
+        "y": 411,
+        "width": 152,
+        "height": 120
+      },
+      "paintOrder": 5,
+      "description": "江边一栋挨一栋的小楼，在树影里只露出几扇窗。沿着这排窗走，就到了钟楼。",
+      "pointIds": [
+        "bund-houses"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-quiet.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "hill-pavilion",
+      "name": "临水的楼阁",
+      "art": "layers/hill-pavilion.png",
+      "marker": {
+        "x": 260,
+        "y": 745
+      },
+      "placement": {
+        "x": 189,
+        "y": 679,
+        "width": 142,
+        "height": 133
+      },
+      "paintOrder": 47,
+      "description": "近岸树丛里有一座红柱楼阁。从它的翘檐看向对岸，能找到另一座金色屋顶。",
+      "pointIds": [
+        "waterside-pavilion"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "river-barge",
+      "name": "横过桥下的长船",
+      "art": "layers/river-barge.png",
+      "marker": {
+        "x": 700,
+        "y": 631
+      },
+      "placement": {
+        "x": 574,
+        "y": 599,
+        "width": 201,
+        "height": 55
+      },
+      "paintOrder": 51,
+      "description": "细长的船身压得很低，和远处横向铺开的桥面几乎平行。",
+      "pointIds": [
+        "working-barge"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "umbrella-table",
+      "name": "小阳伞下歇脚",
+      "art": "layers/umbrella-table.png",
+      "marker": {
+        "x": 489,
+        "y": 1124
+      },
+      "placement": {
+        "x": 408,
+        "y": 1047,
+        "width": 145,
+        "height": 150
+      },
+      "paintOrder": 80,
+      "description": "浅色伞撑在树下，只盖住一张小桌。沿伞杆往下看，能找到休息的人。 几个人在小桌边歇脚。树干、石阶和前面的花叶让这处茶座藏得很安静。",
+      "pointIds": [
+        "tea-parasol",
+        "small-tea-party"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/quiet-landing.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "hillside-tea-table",
+      "name": "坡上吃小龙虾",
+      "art": "layers/hillside-tea-table.png",
+      "marker": {
+        "x": 837,
+        "y": 1208
+      },
+      "placement": {
+        "x": 517,
+        "y": 1011,
+        "width": 424,
+        "height": 540
+      },
+      "paintOrder": 90,
+      "description": "桌边穿绿衣的人举起相机。饭还热着，先把天空中的红燕子留下来。 有人抬起头，有人转向同桌，桌上的杯子刚好围成一圈。 热气从锅沿上方飘起，红亮的虾钳和一节节卷起的尾壳叠在一起，大勺就搭在锅边。 勺柄斜向伸出锅沿。靠近桌边看，勺头落在带壳小龙虾之间。",
+      "pointIds": [
+        "table-camera",
+        "table-company",
+        "crayfish-pot",
+        "table-ladle"
+      ],
+      "originalFiles": [
+        "originals/hanyang-family-crayfish.png",
+        "originals/wuhan-crayfish-pot.png",
+        "originals/quiet-landing.png",
+        "originals/terrace-furniture.png"
+      ],
+      "storyIds": [
+        "a-seat-for-you"
+      ]
+    },
+    {
+      "id": "yangtze-bridge",
+      "name": "武汉长江大桥",
+      "art": "layers/yangtze-bridge.png",
+      "marker": {
+        "x": 514,
+        "y": 524
+      },
+      "placement": {
+        "x": 0,
+        "y": 474,
+        "width": 941,
+        "height": 133
+      },
+      "paintOrder": 45,
+      "description": "武汉长江大桥上层走汽车，下层通火车。画里一格格钢桁梁横过水面，把两岸接在一起。 桥头的浅色塔楼立在岸边，桥面从门洞所在的高度向江心伸去。 钢梁下方，粗短的桥墩一座接一座。水纹到了墩脚，颜色就深了一层。",
+      "pointIds": [
+        "yangtze-bridge",
+        "bridge-towers",
+        "bridge-pier"
+      ],
+      "originalFiles": [
+        "originals/hanyang-kite-concept.png",
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png"
+      ],
+      "storyIds": []
+    },
+    {
+      "id": "father-son-kite",
+      "name": "一起放飞红燕子",
+      "art": "layers/father-son-kite.png",
+      "marker": {
+        "x": 397,
+        "y": 1317
+      },
+      "placement": {
+        "x": 0,
+        "y": 45,
+        "width": 784,
+        "height": 1606
+      },
+      "paintOrder": 120,
+      "description": "燕子的翅膀撑得很开，深色的头迎着风。顺着肚子下面的线，能找到草坡上拿线轴的人。 两条红飘带弯出不同的弧度，把风吹来的方向画了出来。 爸爸仰头笑着，两手刚刚松开。儿子接过放线的活儿，攥紧了手中的线轴。 小手握紧线轴，眼睛却追着天上的燕子。那根长线把江面的上下两端连在一起。 一只鞋底翻起来，另一只脚刚要迈出去。只看这两步，也知道孩子想追上风。",
+      "pointIds": [
+        "swallow-kite",
+        "kite-ribbons",
+        "father-son-kite",
+        "kite-reel",
+        "running-shoe"
+      ],
+      "originalFiles": [
+        "originals/hanyang-kite-concept.png",
+        "originals/hanyang-family-kite.png",
+        "originals/hanyang-family-crayfish.png",
+        "originals/river-and-sky.png",
+        "originals/quiet-landing.png"
+      ],
+      "storyIds": [
+        "one-more-turn"
+      ]
+    }
+  ]
+}

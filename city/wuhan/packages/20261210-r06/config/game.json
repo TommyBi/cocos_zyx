@@ -1,0 +1,299 @@
+{
+  "stage": "production",
+  "game": {
+    "id": "wuhan",
+    "name": "武汉",
+    "region": "华中",
+    "caption": "过早了冇？走，我请客！",
+    "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+    "shareFocus": 0.775,
+    "entryCost": 50,
+    "tier": "second",
+    "tierBudget": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "basePricing": {
+      "tier": "second",
+      "videoPercent": 30,
+      "elementPrices": {
+        "river-ferry": 5,
+        "evening-cloud": 2,
+        "flower-border": 4,
+        "west-towers": 5,
+        "grass-leaves": 2,
+        "mother-daughter-puddle": 7,
+        "river-light": 4,
+        "west-cloud": 2,
+        "island-street": 5,
+        "slope-homes": 5,
+        "autumn-canopy": 2,
+        "left-bush": 4,
+        "hill-homes": 5,
+        "bund-clock": 2,
+        "gold-tree": 6,
+        "bank-skyline": 5,
+        "river-foam": 2,
+        "terrace-awning": 5,
+        "red-roofs": 5,
+        "stair-walker": 2,
+        "wildflowers": 4,
+        "plane-trail": 4,
+        "yellow-crane-tower": 2,
+        "bund-houses": 4,
+        "hill-pavilion": 7,
+        "river-barge": 4,
+        "umbrella-table": 2,
+        "hillside-tea-table": 7,
+        "yangtze-bridge": 8,
+        "father-son-kite": 9
+      },
+      "videoElements": [
+        "evening-cloud",
+        "grass-leaves",
+        "west-cloud",
+        "autumn-canopy",
+        "bund-clock",
+        "river-foam",
+        "stair-walker",
+        "yellow-crane-tower",
+        "umbrella-table"
+      ],
+      "beanIncreases": {
+        "river-ferry": 1,
+        "flower-border": 1,
+        "west-towers": 1,
+        "river-light": 1,
+        "island-street": 1,
+        "slope-homes": 1,
+        "left-bush": 1,
+        "hill-homes": 1,
+        "gold-tree": 1,
+        "bank-skyline": 1,
+        "terrace-awning": 1,
+        "red-roofs": 1,
+        "wildflowers": 1,
+        "plane-trail": 1,
+        "bund-houses": 1,
+        "hill-pavilion": 1,
+        "river-barge": 1,
+        "hillside-tea-table": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "river-ferry",
+        "label": "沿岸客船",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "evening-cloud",
+        "label": "天边的晚霞",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "flower-border",
+        "label": "台阶边的花丛",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "west-towers",
+        "label": "江边的高楼",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "grass-leaves",
+        "label": "落在草坡上的叶子",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "mother-daughter-puddle",
+        "label": "陪你踩一下水",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "river-light",
+        "label": "一江碎金",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "west-cloud",
+        "label": "江面上方的云朵",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "island-street",
+        "label": "洲头小街",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "slope-homes",
+        "label": "半山楼院",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "autumn-canopy",
+        "label": "探进画框的秋枝",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "left-bush",
+        "label": "坡边的红叶",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "hill-homes",
+        "label": "山脚下的人家",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "bund-clock",
+        "label": "江岸钟楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "gold-tree",
+        "label": "石阶旁的银杏色秋树",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "bank-skyline",
+        "label": "汉口沿岸楼群",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "river-foam",
+        "label": "江心白浪",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "terrace-awning",
+        "label": "坡上凉棚",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "red-roofs",
+        "label": "近岸的红瓦屋",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "stair-walker",
+        "label": "石阶上的行人",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "wildflowers",
+        "label": "石阶下的小花",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "plane-trail",
+        "label": "越过江城的客机",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "yellow-crane-tower",
+        "label": "远望黄鹤楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "bund-houses",
+        "label": "沿江的街坊",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "hill-pavilion",
+        "label": "临水的楼阁",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "river-barge",
+        "label": "横过桥下的长船",
+        "unlockMethod": "beans",
+        "beanCost": 5
+      },
+      {
+        "id": "umbrella-table",
+        "label": "小阳伞下歇脚",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "hillside-tea-table",
+        "label": "坡上吃小龙虾",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "yangtze-bridge",
+        "label": "武汉长江大桥",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "father-son-kite",
+        "label": "一起放飞红燕子",
+        "unlockMethod": "beans",
+        "beanCost": 9
+      }
+    ]
+  },
+  "order": [
+    "river-ferry",
+    "evening-cloud",
+    "flower-border",
+    "west-towers",
+    "grass-leaves",
+    "mother-daughter-puddle",
+    "river-light",
+    "west-cloud",
+    "island-street",
+    "slope-homes",
+    "autumn-canopy",
+    "left-bush",
+    "hill-homes",
+    "bund-clock",
+    "gold-tree",
+    "bank-skyline",
+    "river-foam",
+    "terrace-awning",
+    "red-roofs",
+    "stair-walker",
+    "wildflowers",
+    "plane-trail",
+    "yellow-crane-tower",
+    "bund-houses",
+    "hill-pavilion",
+    "river-barge",
+    "umbrella-table",
+    "hillside-tea-table",
+    "yangtze-bridge",
+    "father-son-kite"
+  ],
+  "orderKind": "game"
+}

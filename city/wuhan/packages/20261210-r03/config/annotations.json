@@ -1,0 +1,1080 @@
+{
+  "cityId": "wuhan",
+  "revision": "hanyang-family-crayfish-e3",
+  "title": "龟山把风筝托起来",
+  "image": "../master/scene.png",
+  "imageSha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "zones": [
+    {
+      "id": "sky",
+      "name": "抬头看风"
+    },
+    {
+      "id": "bank",
+      "name": "山与城"
+    },
+    {
+      "id": "river",
+      "name": "桥下行船"
+    },
+    {
+      "id": "path",
+      "name": "草坡与石阶"
+    },
+    {
+      "id": "table",
+      "name": "坡上开席"
+    },
+    {
+      "id": "family",
+      "name": "一家人的下午"
+    }
+  ],
+  "sources": {
+    "bridge": {
+      "title": "武汉市人民政府 · 武汉长江大桥",
+      "url": "https://www.wuhan.gov.cn/ztzl/25zt/qiao/whzjdq/index.shtml"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "maple-leaves",
+      "zone": "sky",
+      "name": "橙红的枝叶",
+      "anchor": [
+        141,
+        83
+      ],
+      "bounds": [
+        0,
+        0,
+        466,
+        282
+      ],
+      "owner": "autumn-canopy",
+      "includes": "探进画框的秋枝",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大橙红的枝叶，读这一处画面。",
+        "copy": "左上角的枝条朝江面伸出。抬头先看见透亮的叶尖，再往外就是蓝天。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 2,
+      "id": "plane-trail",
+      "zone": "sky",
+      "name": "天空中的客机",
+      "anchor": [
+        441,
+        125
+      ],
+      "bounds": [
+        399,
+        105,
+        473,
+        146
+      ],
+      "owner": "plane-trail",
+      "includes": "越过江城的客机",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大天空中的客机，读这一处画面。",
+        "copy": "客机从红燕子左侧飞过。两样东西都在天上，机翼已经小到只有几笔。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "vapor-trail",
+        "swallow-kite"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "vapor-trail",
+      "zone": "sky",
+      "name": "淡去的白尾迹",
+      "anchor": [
+        299,
+        159
+      ],
+      "bounds": [
+        195,
+        129,
+        427,
+        185
+      ],
+      "owner": "plane-trail",
+      "includes": "越过江城的客机",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大淡去的白尾迹，读这一处画面。",
+        "copy": "越靠近飞机，白线越细；向左回望，末端已经散进云色。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "plane-trail"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "swallow-kite",
+      "zone": "sky",
+      "name": "红燕子风筝",
+      "anchor": [
+        655,
+        129
+      ],
+      "bounds": [
+        538,
+        83,
+        725,
+        216
+      ],
+      "owner": "father-son-kite",
+      "includes": "一起放飞红燕子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大红燕子风筝，读这一处画面。",
+        "copy": "燕子的翅膀撑得很开，深色的头迎着风。顺着肚子下面的线，能找到草坡上拿线轴的人。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "kite-reel",
+        "kite-ribbons"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "kite-ribbons",
+      "zone": "sky",
+      "name": "风筝的双飘带",
+      "anchor": [
+        530,
+        218
+      ],
+      "bounds": [
+        450,
+        151,
+        648,
+        254
+      ],
+      "owner": "father-son-kite",
+      "includes": "一起放飞红燕子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大风筝的双飘带，读这一处画面。",
+        "copy": "两条红飘带弯出不同的弧度，把风吹来的方向画了出来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "swallow-kite"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "evening-cloud",
+      "zone": "sky",
+      "name": "云底的一层暖光",
+      "anchor": [
+        799,
+        271
+      ],
+      "bounds": [
+        685,
+        203,
+        940,
+        331
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大云底的一层暖光，读这一处画面。",
+        "copy": "江城上空的云从蓝灰转成暖黄，水面朝光的一侧也亮起来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "river-light"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "bank-skyline",
+      "zone": "bank",
+      "name": "汉口沿岸楼群",
+      "anchor": [
+        253,
+        414
+      ],
+      "bounds": [
+        0,
+        340,
+        400,
+        490
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大汉口沿岸楼群，读这一处画面。",
+        "copy": "江边低楼把一排窗户朝向水面，往街区深处看，楼房渐渐高起来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 8,
+      "id": "river-bend",
+      "zone": "bank",
+      "name": "远处的江湾",
+      "anchor": [
+        488,
+        457
+      ],
+      "bounds": [
+        355,
+        414,
+        614,
+        495
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大远处的江湾，读这一处画面。",
+        "copy": "两岸在这里收拢，水面变成一条窄窄的亮带，把视线引向更远的街区。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 9,
+      "id": "yellow-crane-tower",
+      "zone": "bank",
+      "name": "山上的黄鹤楼",
+      "anchor": [
+        849,
+        369
+      ],
+      "bounds": [
+        819,
+        332,
+        883,
+        404
+      ],
+      "owner": "yellow-crane-tower",
+      "includes": "远望黄鹤楼",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大山上的黄鹤楼，读这一处画面。",
+        "copy": "在大桥的武昌一侧，蛇山托起黄鹤楼。缩小画面，层层伸出的屋檐仍能从树梢间认出来。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "bridge"
+      ],
+      "related": [
+        "yangtze-bridge"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "waterside-pavilion",
+      "zone": "bank",
+      "name": "绿瓦红柱的临江阁",
+      "anchor": [
+        259,
+        741
+      ],
+      "bounds": [
+        200,
+        686,
+        329,
+        804
+      ],
+      "owner": "hill-pavilion",
+      "includes": "临水的楼阁",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大绿瓦红柱的临江阁，读这一处画面。",
+        "copy": "近岸树丛里有一座红柱楼阁。从它的翘檐看向对岸，能找到另一座金色屋顶。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "yellow-crane-tower"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "bank-wall",
+      "zone": "bank",
+      "name": "转弯的护岸",
+      "anchor": [
+        307,
+        875
+      ],
+      "bounds": [
+        73,
+        813,
+        403,
+        922
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大转弯的护岸，读这一处画面。",
+        "copy": "浅色护岸绕着树丛转了个弯。即使船已经驶过，这条岸线也还在那里。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "river-ferry"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "yangtze-bridge",
+      "zone": "river",
+      "name": "跨江的钢桁梁",
+      "anchor": [
+        510,
+        527
+      ],
+      "bounds": [
+        303,
+        493,
+        808,
+        555
+      ],
+      "owner": "yangtze-bridge",
+      "includes": "武汉长江大桥",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大跨江的钢桁梁，读这一处画面。",
+        "copy": "武汉长江大桥上层走汽车，下层通火车。画里一格格钢桁梁横过水面，把两岸接在一起。"
+      },
+      "contentKind": "城市地标与画面解读",
+      "sourceKeys": [
+        "bridge"
+      ],
+      "related": [
+        "bridge-towers",
+        "bridge-pier"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "bridge-towers",
+      "zone": "river",
+      "name": "桥头的门洞",
+      "anchor": [
+        247,
+        538
+      ],
+      "bounds": [
+        196,
+        486,
+        286,
+        588
+      ],
+      "owner": "yangtze-bridge",
+      "includes": "武汉长江大桥",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大桥头的门洞，读这一处画面。",
+        "copy": "桥头的浅色塔楼立在岸边，桥面从门洞所在的高度向江心伸去。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "yangtze-bridge"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "bridge-pier",
+      "zone": "river",
+      "name": "水中的桥墩",
+      "anchor": [
+        433,
+        559
+      ],
+      "bounds": [
+        404,
+        530,
+        456,
+        598
+      ],
+      "owner": "yangtze-bridge",
+      "includes": "武汉长江大桥",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大水中的桥墩，读这一处画面。",
+        "copy": "钢梁下方，粗短的桥墩一座接一座。水纹到了墩脚，颜色就深了一层。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "yangtze-bridge"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "working-barge",
+      "zone": "river",
+      "name": "桥下的长船",
+      "anchor": [
+        699,
+        630
+      ],
+      "bounds": [
+        637,
+        605,
+        764,
+        656
+      ],
+      "owner": "river-barge",
+      "includes": "横过桥下的长船",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大桥下的长船，读这一处画面。",
+        "copy": "细长的船身压得很低，和远处横向铺开的桥面几乎平行。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "river-ferry"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "river-light",
+      "zone": "river",
+      "name": "向阳的水面",
+      "anchor": [
+        900,
+        684
+      ],
+      "bounds": [
+        803,
+        568,
+        941,
+        763
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大向阳的水面，读这一处画面。",
+        "copy": "右侧江面碎金一样的光到了背阴处，渐渐变成冷蓝。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 17,
+      "id": "river-ferry",
+      "zone": "river",
+      "name": "白色客船",
+      "anchor": [
+        251,
+        935
+      ],
+      "bounds": [
+        199,
+        900,
+        302,
+        965
+      ],
+      "owner": "river-ferry",
+      "includes": "沿岸客船",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大白色客船，读这一处画面。",
+        "copy": "白船从近岸经过。一层层舷窗在水上移动，身后拖出两道越来越宽的白浪。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ferry-wake"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "ferry-wake",
+      "zone": "river",
+      "name": "散开的船尾浪",
+      "anchor": [
+        158,
+        976
+      ],
+      "bounds": [
+        62,
+        945,
+        237,
+        1019
+      ],
+      "owner": "river-ferry",
+      "includes": "沿岸客船",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大散开的船尾浪，读这一处画面。",
+        "copy": "贴着船尾的两道白浪挨得很近，向后散开，很快就融进江面的细纹。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "river-ferry"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "gold-tree",
+      "zone": "path",
+      "name": "石阶旁的金黄树冠",
+      "anchor": [
+        565,
+        947
+      ],
+      "bounds": [
+        365,
+        834,
+        773,
+        1083
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大石阶旁的金黄树冠，读这一处画面。",
+        "copy": "树冠从江面下方伸出来。阳光穿在叶片之间，枝干从空隙里露出。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 20,
+      "id": "stair-rail",
+      "zone": "path",
+      "name": "石柱与扶手",
+      "anchor": [
+        334,
+        1162
+      ],
+      "bounds": [
+        252,
+        1119,
+        435,
+        1247
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大石柱与扶手，读这一处画面。",
+        "copy": "扶手沿坡一段段降低。顺着石柱往下找，能看见有人正走过一段窄梯。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "stair-walker"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "stair-walker",
+      "zone": "path",
+      "name": "走下台阶的人",
+      "anchor": [
+        393,
+        1199
+      ],
+      "bounds": [
+        365,
+        1147,
+        418,
+        1272
+      ],
+      "owner": "stair-walker",
+      "includes": "石阶上的行人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大走下台阶的人，读这一处画面。",
+        "copy": "一位行人背向草坡往下走。他踩过的窄台阶，到了孩子脚边就展开成宽平台。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "landing"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "landing",
+      "zone": "path",
+      "name": "阶间的小平台",
+      "anchor": [
+        537,
+        1395
+      ],
+      "bounds": [
+        454,
+        1314,
+        635,
+        1456
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大阶间的小平台，读这一处画面。",
+        "copy": "石阶在这里让出一块平地。妈妈能蹲下陪孩子，雨水也有地方浅浅地积起来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "puddle-splash"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "flower-border",
+      "zone": "path",
+      "name": "台阶边的花丛",
+      "anchor": [
+        563,
+        1169
+      ],
+      "bounds": [
+        467,
+        1129,
+        648,
+        1269
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大台阶边的花丛，读这一处画面。",
+        "copy": "一带橙红小花把茶桌和台阶隔开，石柱从花丛前面露出。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 24,
+      "id": "grass-leaves",
+      "zone": "path",
+      "name": "落在草坡上的叶子",
+      "anchor": [
+        299,
+        1590
+      ],
+      "bounds": [
+        137,
+        1500,
+        498,
+        1669
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大落在草坡上的叶子，读这一处画面。",
+        "copy": "枫叶落在向阳的草坡上。顺着斜坡往回看，爸爸与儿子都在朝同一个方向抬头。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "maple-leaves"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "tea-parasol",
+      "zone": "table",
+      "name": "小阳伞",
+      "anchor": [
+        476,
+        1077
+      ],
+      "bounds": [
+        411,
+        1044,
+        548,
+        1118
+      ],
+      "owner": "umbrella-table",
+      "includes": "小阳伞下歇脚",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大小阳伞，读这一处画面。",
+        "copy": "浅色伞撑在树下，只盖住一张小桌。沿伞杆往下看，能找到休息的人。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "small-tea-party"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "small-tea-party",
+      "zone": "table",
+      "name": "伞下的小桌",
+      "anchor": [
+        479,
+        1138
+      ],
+      "bounds": [
+        436,
+        1107,
+        550,
+        1189
+      ],
+      "owner": "umbrella-table",
+      "includes": "小阳伞下歇脚",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大伞下的小桌，读这一处画面。",
+        "copy": "几个人在小桌边歇脚。树干、石阶和前面的花叶让这处茶座藏得很安静。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "tea-parasol"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "terrace-awning",
+      "zone": "table",
+      "name": "坡上凉棚",
+      "anchor": [
+        840,
+        1008
+      ],
+      "bounds": [
+        689,
+        959,
+        941,
+        1055
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大坡上凉棚，读这一处画面。",
+        "copy": "米色棚布伸到桌面上方，几根支撑杆顺着坡地落下，遮住一小块晒得到的地方。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 28,
+      "id": "table-camera",
+      "zone": "table",
+      "name": "举起的相机",
+      "anchor": [
+        730,
+        1061
+      ],
+      "bounds": [
+        700,
+        1037,
+        793,
+        1154
+      ],
+      "owner": "hillside-tea-table",
+      "includes": "坡上吃小龙虾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大举起的相机，读这一处画面。",
+        "copy": "桌边穿绿衣的人举起相机。饭还热着，先把天空中的红燕子留下来。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "swallow-kite"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "table-company",
+      "zone": "table",
+      "name": "围桌说笑的人",
+      "anchor": [
+        833,
+        1111
+      ],
+      "bounds": [
+        634,
+        1068,
+        941,
+        1212
+      ],
+      "owner": "hillside-tea-table",
+      "includes": "坡上吃小龙虾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大围桌说笑的人，读这一处画面。",
+        "copy": "有人抬起头，有人转向同桌，桌上的杯子刚好围成一圈。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "table-camera",
+        "crayfish-pot"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "crayfish-pot",
+      "zone": "table",
+      "name": "锅里的小龙虾",
+      "anchor": [
+        838,
+        1206
+      ],
+      "bounds": [
+        760,
+        1163,
+        929,
+        1258
+      ],
+      "owner": "hillside-tea-table",
+      "includes": "坡上吃小龙虾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大锅里的小龙虾，读这一处画面。",
+        "copy": "热气从锅沿上方飘起，红亮的虾钳和一节节卷起的尾壳叠在一起，大勺就搭在锅边。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "table-ladle"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "table-ladle",
+      "zone": "table",
+      "name": "锅边的大勺",
+      "anchor": [
+        893,
+        1165
+      ],
+      "bounds": [
+        861,
+        1148,
+        909,
+        1214
+      ],
+      "owner": "hillside-tea-table",
+      "includes": "坡上吃小龙虾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大锅边的大勺，读这一处画面。",
+        "copy": "勺柄斜向伸出锅沿。靠近桌边看，勺头落在带壳小龙虾之间。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "crayfish-pot"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "father-son-kite",
+      "zone": "family",
+      "name": "爸爸松开的手",
+      "anchor": [
+        196,
+        1061
+      ],
+      "bounds": [
+        48,
+        1004,
+        286,
+        1235
+      ],
+      "owner": "father-son-kite",
+      "includes": "一起放飞红燕子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大爸爸松开的手，读这一处画面。",
+        "copy": "爸爸仰头笑着，两手刚刚松开。儿子接过放线的活儿，攥紧了手中的线轴。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "kite-reel",
+        "swallow-kite"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "kite-reel",
+      "zone": "family",
+      "name": "儿子手里的线轴",
+      "anchor": [
+        437,
+        1320
+      ],
+      "bounds": [
+        408,
+        1296,
+        460,
+        1366
+      ],
+      "owner": "father-son-kite",
+      "includes": "一起放飞红燕子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大儿子手里的线轴，读这一处画面。",
+        "copy": "小手握紧线轴，眼睛却追着天上的燕子。那根长线把江面的上下两端连在一起。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "swallow-kite"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "running-shoe",
+      "zone": "family",
+      "name": "跑起来的鞋底",
+      "anchor": [
+        301,
+        1449
+      ],
+      "bounds": [
+        281,
+        1409,
+        388,
+        1537
+      ],
+      "owner": "father-son-kite",
+      "includes": "一起放飞红燕子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大跑起来的鞋底，读这一处画面。",
+        "copy": "一只鞋底翻起来，另一只脚刚要迈出去。只看这两步，也知道孩子想追上风。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "kite-reel"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "mother-daughter-puddle",
+      "zone": "family",
+      "name": "妈妈蹲下来看",
+      "anchor": [
+        653,
+        1261
+      ],
+      "bounds": [
+        559,
+        1218,
+        698,
+        1437
+      ],
+      "owner": "mother-daughter-puddle",
+      "includes": "陪你踩一下水",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大妈妈蹲下来看，读这一处画面。",
+        "copy": "妈妈在水洼边蹲下来，目光正好与女儿相遇。她留出一点距离，让那一脚自己踩下去。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "red-boots"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "red-boots",
+      "zone": "family",
+      "name": "一双红雨靴",
+      "anchor": [
+        786,
+        1431
+      ],
+      "bounds": [
+        713,
+        1385,
+        828,
+        1474
+      ],
+      "owner": "mother-daughter-puddle",
+      "includes": "陪你踩一下水",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大一双红雨靴，读这一处画面。",
+        "copy": "右边那只靴子稳稳站着，另一只踢起水花。两条小腿和各自的靴口都能顺着看清。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "puddle-splash"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "puddle-splash",
+      "zone": "family",
+      "name": "水花和涟漪",
+      "anchor": [
+        742,
+        1461
+      ],
+      "bounds": [
+        659,
+        1390,
+        872,
+        1500
+      ],
+      "owner": "mother-daughter-puddle",
+      "includes": "陪你踩一下水",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大水花和涟漪，读这一处画面。",
+        "copy": "鞋尖落下的地方溅起白色水珠，圆圆的水纹向外推开，把红色倒影揉碎了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "red-boots",
+        "landing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cityId": "wuhan",
+  "kind": "情境创作",
+  "synopsis": "雨停了，一家人在龟山的石阶边停下脚步。儿子追着风往坡上跑，女儿在水洼里踩出了第二个太阳。",
+  "stories": [
+    {
+      "id": "one-more-turn",
+      "title": "再放一圈",
+      "kind": "情境创作",
+      "elementIds": [
+        "father-son-kite",
+        "kite-reel",
+        "swallow-kite",
+        "kite-ribbons"
+      ],
+      "text": "爸爸说，再放一圈线就回家。儿子低头看了看线轴，慢慢转了半圈。爸爸笑了，松开手，让他自己挑个风大的时候。"
+    },
+    {
+      "id": "two-pairs-of-shoes",
+      "title": "鞋子已经湿了",
+      "kind": "情境创作",
+      "elementIds": [
+        "mother-daughter-puddle",
+        "puddle-splash",
+        "red-boots",
+        "landing"
+      ],
+      "text": "一脚下去，水花溅到了妈妈的鞋尖。女儿愣了一下。妈妈把另一只脚也往前送了送，说，来，这只还没洗呢。"
+    },
+    {
+      "id": "a-seat-for-you",
+      "title": "留个位子",
+      "kind": "情境创作",
+      "elementIds": [
+        "table-camera",
+        "table-company",
+        "crayfish-pot",
+        "table-ladle"
+      ],
+      "text": "朋友举起相机，喊大家往中间靠一靠。桌边的人反倒往两边挪，给他空出一张椅子。有人接过相机，按下了十秒倒计时。"
+    }
+  ]
+}

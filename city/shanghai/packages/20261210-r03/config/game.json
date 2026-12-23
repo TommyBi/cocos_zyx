@@ -1,0 +1,155 @@
+{
+  "stage": "review-candidate",
+  "game": {
+    "id": "shanghai",
+    "name": "上海",
+    "region": "华东",
+    "caption": "侬好呀！欢迎侬来上海！",
+    "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+    "shareFocus": 0.6,
+    "entryCost": 50,
+    "tier": "first",
+    "tierBudget": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "basePricing": {
+      "tier": "first",
+      "elementPrices": {
+        "bund-ferry": 6,
+        "promenade-grooming-cats": 3,
+        "terrace-snacks": 7,
+        "oriental-pearl": 9,
+        "bund-pedestrians": 6,
+        "bund-joggers": 7,
+        "bund-clock": 3,
+        "quayside-workers": 7,
+        "hydrangea-bed": 7,
+        "bund-running-partners": 6,
+        "lujiazui-trio": 9,
+        "bund-selfie-couple": 3,
+        "evening-canopy": 7,
+        "after-work-couple": 10
+      },
+      "videoElements": [
+        "promenade-grooming-cats",
+        "bund-clock",
+        "bund-selfie-couple"
+      ],
+      "beanIncreases": {
+        "bund-ferry": 1,
+        "terrace-snacks": 1,
+        "oriental-pearl": 1,
+        "bund-joggers": 1,
+        "quayside-workers": 1,
+        "hydrangea-bed": 1,
+        "bund-running-partners": 1,
+        "lujiazui-trio": 1,
+        "after-work-couple": 1
+      }
+    },
+    "offers": [
+      {
+        "id": "bund-ferry",
+        "label": "驶过的白绿渡轮",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "promenade-grooming-cats",
+        "label": "路边舔爪的双猫",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "terrace-snacks",
+        "label": "分享生煎的朋友",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "oriental-pearl",
+        "label": "东方明珠",
+        "unlockMethod": "beans",
+        "beanCost": 10
+      },
+      {
+        "id": "bund-pedestrians",
+        "label": "相向而行的街坊",
+        "unlockMethod": "beans",
+        "beanCost": 6
+      },
+      {
+        "id": "bund-joggers",
+        "label": "沿栏背跑的两人",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "bund-clock",
+        "label": "外滩钟楼",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "quayside-workers",
+        "label": "下班路上的同伴",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "hydrangea-bed",
+        "label": "扶手下的绣球",
+        "unlockMethod": "beans",
+        "beanCost": 8
+      },
+      {
+        "id": "bund-running-partners",
+        "label": "擦肩而过的跑友",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "lujiazui-trio",
+        "label": "陆家嘴三座高楼",
+        "unlockMethod": "beans",
+        "beanCost": 10
+      },
+      {
+        "id": "bund-selfie-couple",
+        "label": "倚栏自拍的情侣",
+        "unlockMethod": "video",
+        "beanCost": 0
+      },
+      {
+        "id": "evening-canopy",
+        "label": "落日下的树冠",
+        "unlockMethod": "beans",
+        "beanCost": 7
+      },
+      {
+        "id": "after-work-couple",
+        "label": "一起吹江风的两个人",
+        "unlockMethod": "beans",
+        "beanCost": 11
+      }
+    ]
+  },
+  "order": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks",
+    "oriental-pearl",
+    "bund-pedestrians",
+    "bund-joggers",
+    "bund-clock",
+    "quayside-workers",
+    "hydrangea-bed",
+    "bund-running-partners",
+    "lujiazui-trio",
+    "bund-selfie-couple",
+    "evening-canopy",
+    "after-work-couple"
+  ],
+  "orderKind": "game"
+}

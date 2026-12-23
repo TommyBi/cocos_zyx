@@ -1,0 +1,436 @@
+{
+  "id": "shanghai",
+  "name": "上海",
+  "title": "下班，去江边吹风",
+  "route": "华东",
+  "station": 1,
+  "revision": "20261210-r06",
+  "stage": "production",
+  "master": "docs/art-sources/utopia-shanghai-20261209/v6/B-north-bund-after-work.png",
+  "masterSha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+  "annotations": "docs/art-sources/utopia-shanghai-20261209/v6/elements.json",
+  "ownership": "docs/art-sources/utopia-shanghai-20261209/v6/production/element-owners.json",
+  "elementGroups": "docs/art-sources/utopia-shanghai-20261209/v6/production/group-plan.json",
+  "originals": "city/shanghai/originals/index.json",
+  "stories": "city/shanghai/stories.json",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/A-shikumen-breakfast.png",
+      "path": "design/A-shikumen-breakfast.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/B-huangpu-ferry.png",
+      "path": "design/B-huangpu-ferry.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/C-wukang-corner.png",
+      "path": "design/C-wukang-corner.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/D-suzhou-creek.png",
+      "path": "design/D-suzhou-creek.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/E-longtang-rooftop.png",
+      "path": "design/E-longtang-rooftop.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/README.md",
+      "path": "design/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/five-concepts.jpg",
+      "path": "design/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/prompts.md",
+      "path": "design/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/A-longtang-breakfast.png",
+      "path": "design/v2/A-longtang-breakfast.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/B-north-bund-after-work.png",
+      "path": "design/v2/B-north-bund-after-work.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/C-wukang-date.png",
+      "path": "design/v2/C-wukang-date.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/D-creek-gallery.png",
+      "path": "design/v2/D-creek-gallery.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/E-rooftop-blue-hour.png",
+      "path": "design/v2/E-rooftop-blue-hour.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/README.md",
+      "path": "design/v2/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v2/five-concepts.jpg",
+      "path": "design/v2/five-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/B-north-bund-after-work.png",
+      "path": "design/v3/B-north-bund-after-work.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/C-wukang-date.png",
+      "path": "design/v3/C-wukang-date.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/E-rooftop-blue-hour.png",
+      "path": "design/v3/E-rooftop-blue-hour.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/README.md",
+      "path": "design/v3/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/before-after.jpg",
+      "path": "design/v3/before-after.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/bund-joggers.png",
+      "path": "design/v3/details/bund-joggers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/bund-pedestrians.png",
+      "path": "design/v3/details/bund-pedestrians.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/rooftop-clear-terrace.png",
+      "path": "design/v3/details/rooftop-clear-terrace.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/wukang-building-photographers.png",
+      "path": "design/v3/details/wukang-building-photographers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/details/wukang-reader-bench.png",
+      "path": "design/v3/details/wukang-reader-bench.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v3/three-concepts.jpg",
+      "path": "design/v3/three-concepts.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/C-wukang-date.png",
+      "path": "design/v4/C-wukang-date.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/README.md",
+      "path": "design/v4/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/four-details.jpg",
+      "path": "design/v4/four-details.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/originals/lujiazui-three-towers.png",
+      "path": "design/v4/originals/lujiazui-three-towers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/originals/pastry-shop-artists.png",
+      "path": "design/v4/originals/pastry-shop-artists.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/originals/shanghai-tx4-taxi.png",
+      "path": "design/v4/originals/shanghai-tx4-taxi.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/originals/wukang-top-balcony.png",
+      "path": "design/v4/originals/wukang-top-balcony.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/phone-390.png",
+      "path": "design/v4/phone-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v4/source-index.json",
+      "path": "design/v4/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/B-north-bund-after-work.png",
+      "path": "design/v5/B-north-bund-after-work.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/README.md",
+      "path": "design/v5/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/details.jpg",
+      "path": "design/v5/details.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/originals/bund-running-partners.png",
+      "path": "design/v5/originals/bund-running-partners.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/originals/promenade-grooming-cats.png",
+      "path": "design/v5/originals/promenade-grooming-cats.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/phone-390.png",
+      "path": "design/v5/phone-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v5/source-index.json",
+      "path": "design/v5/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/B-north-bund-after-work.png",
+      "path": "design/v6/B-north-bund-after-work.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/README.md",
+      "path": "design/v6/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/annotated-map.png",
+      "path": "design/v6/annotated-map.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/elements.json",
+      "path": "design/v6/elements.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/index.html",
+      "path": "design/v6/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/originals/bund-selfie-couple.png",
+      "path": "design/v6/originals/bund-selfie-couple.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/phone-390.png",
+      "path": "design/v6/phone-390.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/README.md",
+      "path": "design/v6/production/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/element-owners.json",
+      "path": "design/v6/production/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/group-plan.json",
+      "path": "design/v6/production/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/selfie-detail.png",
+      "path": "design/v6/selfie-detail.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/source-index.json",
+      "path": "design/v6/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/element-owners.json",
+      "path": "config/element-owners.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/group-plan.json",
+      "path": "config/group-plan.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/index.html",
+      "path": "design/v6/production/progression/index.html"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/player.js",
+      "path": "design/v6/production/progression/player.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/manifest.js",
+      "path": "design/v6/production/progression/manifest.js"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/assemble.py",
+      "path": "design/v6/production/progression/assemble.py"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/export.py",
+      "path": "design/v6/production/runtime/export.py"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/finger.py",
+      "path": "design/v6/production/runtime/finger.py"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/foreground-coverage.png",
+      "path": "design/v6/production/runtime/foreground-coverage.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/bottom.png",
+      "path": "design/v6/production/progression/plates/bottom.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/flowerbed.png",
+      "path": "design/v6/production/progression/plates/flowerbed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/hand.png",
+      "path": "design/v6/production/progression/plates/hand.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/street.png",
+      "path": "design/v6/production/progression/plates/street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/terrace.png",
+      "path": "design/v6/production/progression/plates/terrace.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/top.png",
+      "path": "design/v6/production/progression/plates/top.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/after-work-couple.png",
+      "path": "design/v6/production/runtime/layers/after-work-couple.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/base-1.png",
+      "path": "design/v6/production/runtime/layers/base-1.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/base-2.png",
+      "path": "design/v6/production/runtime/layers/base-2.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-clock.png",
+      "path": "design/v6/production/runtime/layers/bund-clock.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-ferry.png",
+      "path": "design/v6/production/runtime/layers/bund-ferry.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-joggers.png",
+      "path": "design/v6/production/runtime/layers/bund-joggers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-pedestrians.png",
+      "path": "design/v6/production/runtime/layers/bund-pedestrians.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-running-partners.png",
+      "path": "design/v6/production/runtime/layers/bund-running-partners.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-selfie-couple.png",
+      "path": "design/v6/production/runtime/layers/bund-selfie-couple.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/evening-canopy.png",
+      "path": "design/v6/production/runtime/layers/evening-canopy.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/hydrangea-bed.png",
+      "path": "design/v6/production/runtime/layers/hydrangea-bed.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/lujiazui-trio.png",
+      "path": "design/v6/production/runtime/layers/lujiazui-trio.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/manifest.json",
+      "path": "design/v6/production/runtime/layers/manifest.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/oriental-pearl.png",
+      "path": "design/v6/production/runtime/layers/oriental-pearl.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/promenade-grooming-cats.png",
+      "path": "design/v6/production/runtime/layers/promenade-grooming-cats.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/quayside-workers.png",
+      "path": "design/v6/production/runtime/layers/quayside-workers.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/terrace-snacks.png",
+      "path": "design/v6/production/runtime/layers/terrace-snacks.png"
+    },
+    {
+      "source": "output/shanghai-trial/overlap-four-states.jpg",
+      "path": "notes/overlap-four-states.jpg"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/green-runner.png",
+      "path": "design/v6/production/runtime/layers/green-runner.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/cafe-guests.png",
+      "path": "design/v6/production/runtime/layers/cafe-guests.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/tuxedo-cat.png",
+      "path": "design/v6/production/runtime/layers/tuxedo-cat.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/cream-dress.png",
+      "path": "design/v6/production/runtime/layers/cream-dress.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/river-glow.png",
+      "path": "design/v6/production/runtime/layers/river-glow.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/bund-dome.png",
+      "path": "design/v6/production/runtime/layers/bund-dome.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/terrace-hydrangeas.png",
+      "path": "design/v6/production/runtime/layers/terrace-hydrangeas.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/shanghai-tower.png",
+      "path": "design/v6/production/runtime/layers/shanghai-tower.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/red-runner.png",
+      "path": "design/v6/production/runtime/layers/red-runner.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/skirt-walker.png",
+      "path": "design/v6/production/runtime/layers/skirt-walker.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/distant-boat.png",
+      "path": "design/v6/production/runtime/layers/distant-boat.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/evening-cloud.png",
+      "path": "design/v6/production/runtime/layers/evening-cloud.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/swfc.png",
+      "path": "design/v6/production/runtime/layers/swfc.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/pudong-glass.png",
+      "path": "design/v6/production/runtime/layers/pudong-glass.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/pavilion-lights.png",
+      "path": "design/v6/production/runtime/layers/pavilion-lights.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers/river-lamps.png",
+      "path": "design/v6/production/runtime/layers/river-lamps.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-shanghai-20261209/v6/production/progression/plates/quiet-skyline.png",
+      "path": "design/v6/production/progression/plates/quiet-skyline.png"
+    }
+  ],
+  "scope": "上海本地验收候选，30 组点亮、10 个视频点、43 处讲解、逐件价格与游戏资源",
+  "layers": "docs/art-sources/utopia-shanghai-20261209/v6/production/runtime/layers"
+}

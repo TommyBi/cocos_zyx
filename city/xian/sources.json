@@ -1,0 +1,198 @@
+{
+  "id": "xian",
+  "name": "西安",
+  "revision": "20261212-r01",
+  "stage": "production",
+  "master": "docs/art-sources/utopia-xian-20261211/round-07/B7-noodle-lane.png",
+  "layers": "docs/art-sources/utopia-xian-20261211/round-07/production/layers",
+  "files": [
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/B7-noodle-lane.png",
+      "path": "authoring/B7-noodle-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/assemble.cjs",
+      "path": "authoring/production/assemble.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/pixel-check.json",
+      "path": "authoring/production/pixel-check.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/refine-satchel.cjs",
+      "path": "authoring/production/refine-satchel.cjs"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/regions.json",
+      "path": "authoring/production/regions.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/satchel-occlusion.svg",
+      "path": "authoring/production/satchel-occlusion.svg"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/subjects.json",
+      "path": "authoring/production/subjects.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/behind-bag.png",
+      "path": "authoring/production/plates/behind-bag.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/behind-counter.png",
+      "path": "authoring/production/plates/behind-counter.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/empty-street.png",
+      "path": "authoring/production/plates/empty-street.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/inputs.txt",
+      "path": "authoring/production/plates/inputs.txt"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/open-lane.png",
+      "path": "authoring/production/plates/open-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/photographer.md",
+      "path": "authoring/production/plates/photographer.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/photographer.png",
+      "path": "authoring/production/plates/photographer.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/prompts.md",
+      "path": "authoring/production/plates/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/registered.png",
+      "path": "authoring/production/plates/registered.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/seated-customer.png",
+      "path": "authoring/production/plates/seated-customer.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/plates/separation.md",
+      "path": "authoring/production/plates/separation.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/A-yongning-cyclists.png",
+      "path": "design/round-01/A-yongning-cyclists.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/B-bell-tower-umbrella.png",
+      "path": "design/round-01/B-bell-tower-umbrella.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/C-xiaonanmen-sweet-rice.png",
+      "path": "design/round-01/C-xiaonanmen-sweet-rice.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/D-dayanta-ribbon.png",
+      "path": "design/round-01/D-dayanta-ribbon.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/E-bahe-frisbee.png",
+      "path": "design/round-01/E-bahe-frisbee.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/prompts.md",
+      "path": "design/round-01/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-01/source-index.json",
+      "path": "design/round-01/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/A-terrace.png",
+      "path": "design/round-06/A-terrace.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/B-noodle-lane.png",
+      "path": "design/round-06/B-noodle-lane.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/C-city-wall.png",
+      "path": "design/round-06/C-city-wall.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/D-pagoda.png",
+      "path": "design/round-06/D-pagoda.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/E-rabbit-lamps.png",
+      "path": "design/round-06/E-rabbit-lamps.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/prompts.md",
+      "path": "design/round-06/prompts.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/source-index.json",
+      "path": "design/round-06/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/prompt.md",
+      "path": "design/round-07/prompt.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/source-index.json",
+      "path": "design/round-07/source-index.json"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/README.md",
+      "path": "design/round-07/README.md"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-06/sources/B-lettering.svg",
+      "path": "design/lettering/noodle-sign-and-bottle.svg"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/proofs/satchel-comparison.png",
+      "path": "design/proofs/satchel-comparison.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/proofs/bag-detail-customer.png",
+      "path": "design/proofs/bag-detail-customer.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/proofs/step-0.png",
+      "path": "design/proofs/step-0.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/proofs/step-13.png",
+      "path": "design/proofs/step-13.png"
+    },
+    {
+      "source": "docs/art-sources/utopia-xian-20261211/round-07/production/proofs/step-26.png",
+      "path": "design/proofs/step-26.png"
+    },
+    {
+      "source": "output/xian-trial/satchel-fix/in-game.json",
+      "path": "notes/validation/in-game.json"
+    },
+    {
+      "source": "output/xian-trial/satchel-fix/station-320.png",
+      "path": "notes/validation/station-320.png"
+    },
+    {
+      "source": "output/xian-trial/satchel-fix/ending-320.png",
+      "path": "notes/validation/ending-320.png"
+    },
+    {
+      "source": "output/xian-trial/satchel-fix/satchel-320.png",
+      "path": "notes/validation/satchel-320.png"
+    },
+    {
+      "source": "output/xian-trial/satchel-fix/cocos/results.json",
+      "path": "notes/validation/cocos/results.json"
+    },
+    {
+      "source": "server/src/footprints-content/xian.json",
+      "path": "config/published-source.json"
+    }
+  ]
+}

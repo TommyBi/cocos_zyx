@@ -1,0 +1,43 @@
+{
+  "cityId": "xian",
+  "name": "西安",
+  "title": "等面的时候",
+  "stage": "production",
+  "revision": "20261212-r01",
+  "archive": "xian-20261212-r01.zip",
+  "assets": 142,
+  "elements": 26,
+  "points": 26,
+  "originals": 9,
+  "stories": 2,
+  "files": {
+    "config/city.json": {
+      "bytes": 724,
+      "sha256": "4d04f31a1e3bca538a802c282b81f7ff2e6a76f25363283c8cd6c77bc8d4960d"
+    },
+    "config/elements.json": {
+      "bytes": 16255,
+      "sha256": "418ba664e2003552419e42bf00a0677499f07cb78db84e6d782ace7a6d24b46a"
+    },
+    "config/game.json": {
+      "bytes": 6142,
+      "sha256": "e7d94c2819c7aee3a56a250cdb0058c74c44d2ffb40cb826da8a57617b1f7f84"
+    },
+    "config/published-source.json": {
+      "bytes": 2200,
+      "sha256": "645c1c7fc659c8b356057346138fcb6ae89d23a83370097c3e4d002ca5e8e40d"
+    },
+    "config/stories.json": {
+      "bytes": 864,
+      "sha256": "adf2a376f91bd622bed3f43f42ff6432f9dc77ea19a063aecacdc6f946782a58"
+    },
+    "inventory.json": {
+      "bytes": 22210,
+      "sha256": "aab3eb26b6265309f9519e226d2250af0b1f9116d065d143e0a3e8780cf3471c"
+    },
+    "xian-20261212-r01.zip": {
+      "bytes": 178046143,
+      "sha256": "2af8f48936c5bf623785559ea3f1612c214b583ad48044189dec66232c81583d"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "environment": "production",
+  "checkedAt": "2026-12-10T12:09:07.837Z",
+  "revision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "previous": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+  "priorCitiesIdentical": true,
+  "api": 43,
+  "schema": 17,
+  "cities": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai",
+    "wuhan"
+  ],
+  "caption": "过早了冇？走，我请客！",
+  "completionQuote": "白云悠悠过千年，\n你我何妨闲半天？",
+  "entryCost": 50,
+  "decorationCost": 130,
+  "unlocks": 30,
+  "video": [
+    "evening-cloud",
+    "grass-leaves",
+    "west-cloud",
+    "autumn-canopy",
+    "bund-clock",
+    "river-foam",
+    "stair-walker",
+    "yellow-crane-tower",
+    "umbrella-table"
+  ],
+  "cdnVerified": 56,
+  "publicRevision": "97efa502b24a4d197b253afbaa26ad62ddd7ba4ad0f3fe27bd05771ac9922b73",
+  "publicFootprintsWithoutWechatLogin": 401
+}

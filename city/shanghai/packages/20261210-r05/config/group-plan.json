@@ -1,0 +1,610 @@
+{
+  "cityId": "shanghai",
+  "revision": "north-bund-after-work-v6",
+  "imageSha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8",
+  "units": "母图左上原点，像素",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "bank-edge",
+      "paving",
+      "near-rail"
+    ],
+    "retain": "江岸树线、街巷轮廓、基础水面、石板步道、固定栏杆和花池绿叶。"
+  },
+  "groups": [
+    {
+      "id": "bund-ferry",
+      "label": "驶过的白绿渡轮",
+      "order": 1,
+      "paintOrder": 22,
+      "marker": {
+        "x": 930,
+        "y": 512
+      },
+      "pointIds": [
+        "cross-river-ferry",
+        "ferry-wake"
+      ],
+      "include": "船体、上层客舱和近侧尾浪。",
+      "restore": "留出连续的江面碎光。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "promenade-grooming-cats",
+      "label": "舔着前爪的橘猫",
+      "order": 2,
+      "paintOrder": 64,
+      "marker": {
+        "x": 851,
+        "y": 978
+      },
+      "pointIds": [
+        "cat-ginger"
+      ],
+      "include": "橘猫和爪边的短影。",
+      "restore": "沿石砖还原猫身下的步道。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "promenade-grooming-cats.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "terrace-snacks",
+      "label": "分享生煎的朋友",
+      "order": 3,
+      "paintOrder": 73,
+      "marker": {
+        "x": 169,
+        "y": 649
+      },
+      "pointIds": [
+        "snack-company",
+        "snack-box",
+        "hat-brim"
+      ],
+      "include": "三位朋友、桌椅、小食和纸袋。",
+      "restore": "连同栏杆背后的椅脚一起补回露台。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "oriental-pearl",
+      "label": "东方明珠",
+      "order": 4,
+      "paintOrder": 14,
+      "marker": {
+        "x": 724,
+        "y": 258
+      },
+      "pointIds": [
+        "pearl-spire",
+        "pearl-spheres"
+      ],
+      "include": "塔尖、双球和三根塔脚。",
+      "restore": "留出楼群和江岸树线。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-pedestrians",
+      "label": "提袋走来的西装客",
+      "order": 5,
+      "paintOrder": 34,
+      "marker": {
+        "x": 263,
+        "y": 553
+      },
+      "pointIds": [
+        "backpack-walk"
+      ],
+      "include": "西装客、购物袋和鞋影。",
+      "restore": "沿行人两侧接回铺地。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-joggers",
+      "label": "沿栏远去的蓝衣跑者",
+      "order": 6,
+      "paintOrder": 54,
+      "marker": {
+        "x": 538,
+        "y": 565
+      },
+      "pointIds": [
+        "blue-runner"
+      ],
+      "include": "蓝衣男子和脚下的落影。",
+      "restore": "以栏杆为准，排除左侧看江的人。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-joggers.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-clock",
+      "label": "外滩钟楼",
+      "order": 7,
+      "paintOrder": 12,
+      "marker": {
+        "x": 309,
+        "y": 302
+      },
+      "pointIds": [
+        "clock-face"
+      ],
+      "include": "钟面、楼冠和红旗。",
+      "restore": "接回楼顶后的天空。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "green-runner",
+      "label": "迎风扬起的马尾",
+      "order": 8,
+      "paintOrder": 53,
+      "marker": {
+        "x": 694,
+        "y": 628
+      },
+      "pointIds": [
+        "green-runner"
+      ],
+      "include": "绿衫跑者的背影和落地影子。",
+      "restore": "补好栏灯旁的砖缝。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-joggers.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "cafe-guests",
+      "label": "玻璃窗边的食客",
+      "order": 9,
+      "paintOrder": 38,
+      "marker": {
+        "x": 83,
+        "y": 509
+      },
+      "pointIds": [
+        "cafe-guests"
+      ],
+      "include": "窗边几桌客人和侍者。",
+      "restore": "恢复玻璃窗、灯影和座位前的花丛。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "tuxedo-cat",
+      "label": "低头洗脸的黑白猫",
+      "order": 10,
+      "paintOrder": 63,
+      "marker": {
+        "x": 940,
+        "y": 1004
+      },
+      "pointIds": [
+        "cat-tuxedo"
+      ],
+      "include": "黑白猫和脚边投影。",
+      "restore": "露出两只猫之间的石板。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "promenade-grooming-cats.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "lujiazui-trio",
+      "label": "金茂大厦",
+      "order": 11,
+      "paintOrder": 16,
+      "marker": {
+        "x": 832,
+        "y": 315
+      },
+      "pointIds": [
+        "jin-mao"
+      ],
+      "include": "逐级收窄的塔冠和竖向塔身。",
+      "restore": "保留两边的独立高楼。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "cream-dress",
+      "label": "沿街散步的白裙姑娘",
+      "order": 12,
+      "paintOrder": 37,
+      "marker": {
+        "x": 184,
+        "y": 535
+      },
+      "pointIds": [
+        "cream-dress"
+      ],
+      "include": "白裙姑娘和遮阳伞下的客人。",
+      "restore": "露出花箱和树池。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "river-glow",
+      "label": "江上的落日余晖",
+      "order": 13,
+      "paintOrder": 19,
+      "marker": {
+        "x": 752,
+        "y": 521
+      },
+      "pointIds": [
+        "huangpu"
+      ],
+      "include": "江心倒映的金色光带。",
+      "restore": "保留晚霞下的水纹。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-running-partners",
+      "label": "擦肩而过的灰衣跑友",
+      "order": 14,
+      "paintOrder": 56,
+      "marker": {
+        "x": 578,
+        "y": 588
+      },
+      "pointIds": [
+        "grey-runner"
+      ],
+      "include": "灰衣跑者、手臂和鞋底。",
+      "restore": "从未加跑友的底稿取回横杆。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-running-partners.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-dome",
+      "label": "外滩的铜色穹顶",
+      "order": 15,
+      "paintOrder": 13,
+      "marker": {
+        "x": 247,
+        "y": 292
+      },
+      "pointIds": [
+        "bund-facades"
+      ],
+      "include": "石柱上的穹顶、顶灯和立面。",
+      "restore": "顺着檐口补回天空。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "terrace-hydrangeas",
+      "label": "露台边的紫绣球",
+      "order": 16,
+      "paintOrder": 75,
+      "marker": {
+        "x": 125,
+        "y": 1102
+      },
+      "pointIds": [
+        "terrace-hydrangeas"
+      ],
+      "include": "花池靠露台一侧的紫色花簇。",
+      "restore": "露出花丛下的绿叶。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "shanghai-tower",
+      "label": "上海中心大厦",
+      "order": 17,
+      "paintOrder": 18,
+      "marker": {
+        "x": 969,
+        "y": 166
+      },
+      "pointIds": [
+        "shanghai-tower"
+      ],
+      "include": "旋转上升的轮廓和玻璃塔冠。",
+      "restore": "接好对岸较矮的楼群。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "red-runner",
+      "label": "迎面而来的红衣跑友",
+      "order": 18,
+      "paintOrder": 57,
+      "marker": {
+        "x": 625,
+        "y": 628
+      },
+      "pointIds": [
+        "red-runner"
+      ],
+      "include": "向前跑来的女子和地面短影。",
+      "restore": "补回扶手、江水和路面。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-running-partners.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "skirt-walker",
+      "label": "背着肩包的女孩",
+      "order": 19,
+      "paintOrder": 35,
+      "marker": {
+        "x": 313,
+        "y": 590
+      },
+      "pointIds": [
+        "skirt-walker"
+      ],
+      "include": "浅色上衣、半裙和垂在身侧的包。",
+      "restore": "保留前面西装客的完整轮廓。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "distant-boat",
+      "label": "江心的白色小船",
+      "order": 20,
+      "paintOrder": 21,
+      "marker": {
+        "x": 598,
+        "y": 472
+      },
+      "pointIds": [
+        "distant-boat"
+      ],
+      "include": "远处的白色客船和贴水细浪。",
+      "restore": "保留对岸与航道间的水面。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "evening-cloud",
+      "label": "江上的粉霞",
+      "order": 21,
+      "paintOrder": 6,
+      "marker": {
+        "x": 523,
+        "y": 185
+      },
+      "pointIds": [
+        "evening-cloud"
+      ],
+      "include": "日落时分的粉色云带。",
+      "restore": "还原云后的淡紫色天空。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "quayside-workers",
+      "label": "下班路上的同伴",
+      "order": 22,
+      "paintOrder": 52,
+      "marker": {
+        "x": 436,
+        "y": 638
+      },
+      "pointIds": [
+        "briefcase-walk",
+        "phone-walk"
+      ],
+      "include": "结伴下班的两人和他们身后看江的行人。",
+      "restore": "整段补回江岸和步道，人物归入同一层。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-pedestrians.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "swfc",
+      "label": "环球金融中心",
+      "order": 23,
+      "paintOrder": 17,
+      "marker": {
+        "x": 891,
+        "y": 217
+      },
+      "pointIds": [
+        "swfc"
+      ],
+      "include": "梯形开口和蓝灰色楼身。",
+      "restore": "接回楼后的天空。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "hydrangea-bed",
+      "label": "扶手下的绣球",
+      "order": 24,
+      "paintOrder": 76,
+      "marker": {
+        "x": 408,
+        "y": 1400
+      },
+      "pointIds": [
+        "flower-heads"
+      ],
+      "include": "近处的粉紫色花团与叶影。",
+      "restore": "保留花池、绿叶和固定栏杆。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "pudong-glass",
+      "label": "浦东写字楼群",
+      "order": 25,
+      "paintOrder": 31,
+      "marker": {
+        "x": 586,
+        "y": 372
+      },
+      "pointIds": [
+        "pudong-glass"
+      ],
+      "include": "掩映在江边的玻璃幕墙和高楼。",
+      "restore": "露出远处的低楼和天光。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "pavilion-lights",
+      "label": "玻璃露台的暖灯",
+      "order": 26,
+      "paintOrder": 24,
+      "marker": {
+        "x": 66,
+        "y": 427
+      },
+      "pointIds": [
+        "glass-pavilion"
+      ],
+      "include": "檐下的吊灯和窗里的暖色光晕。",
+      "restore": "保留玻璃窗的反光和窗框。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "bund-selfie-couple",
+      "label": "倚栏自拍的情侣",
+      "order": 27,
+      "paintOrder": 65,
+      "marker": {
+        "x": 926,
+        "y": 639
+      },
+      "pointIds": [
+        "selfie-clothes",
+        "selfie-phone"
+      ],
+      "include": "自拍两人、手机、肩包和鞋影。",
+      "restore": "从指尖后补回完整的裤腿和石板。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-selfie-couple.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "evening-canopy",
+      "label": "落日下的树冠",
+      "order": 28,
+      "paintOrder": 28,
+      "marker": {
+        "x": 224,
+        "y": 85
+      },
+      "pointIds": [
+        "gold-leaves",
+        "old-branch"
+      ],
+      "include": "树干、枝条和透光的叶子。",
+      "restore": "接回云层、檐角和屋顶。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "river-lamps",
+      "label": "沿江亮起的栏灯",
+      "order": 29,
+      "paintOrder": 25,
+      "marker": {
+        "x": 837,
+        "y": 623
+      },
+      "pointIds": [
+        "river-lamp"
+      ],
+      "include": "步道边从远到近的几盏暖灯。",
+      "restore": "保留灯柱、金属框和日落时的天光。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    },
+    {
+      "id": "after-work-couple",
+      "label": "一起吹江风的两个人",
+      "order": 30,
+      "paintOrder": 95,
+      "marker": {
+        "x": 553,
+        "y": 855
+      },
+      "pointIds": [
+        "office-folio",
+        "smile-at-river",
+        "pointing-hand",
+        "shoulder-bag"
+      ],
+      "include": "两位主角、前伸的手、文件夹和肩包。",
+      "restore": "整跨对齐扶手、立柱和花池，补好头发后的步道。",
+      "originals": [
+        "bund-after-work-concept.png",
+        "bund-evening-master.png"
+      ]
+    }
+  ]
+}

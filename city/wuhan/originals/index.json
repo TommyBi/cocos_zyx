@@ -1,0 +1,194 @@
+[
+  {
+    "id": "hanyang-kite-concept",
+    "file": "hanyang-kite-concept.png",
+    "label": "初稿 E · 龟山望江与燕子风筝",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-01/E-hanyang-kite.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "766e985b7a965076fa8f32d7efb654e3946e9f52ebbf46f34a65430f389c8b68",
+    "elementIds": [
+      "father-son-kite",
+      "yangtze-bridge",
+      "yellow-crane-tower"
+    ]
+  },
+  {
+    "id": "hanyang-family-kite",
+    "file": "hanyang-family-kite.png",
+    "label": "入选 E2 · 父子放风筝和母女踩水",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-04/E2-hanyang-family-kite.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "d422a574b84a5a818c3e117e9e20d7c9f30212dd8b449eb8e70350137ceacbfc",
+    "elementIds": [
+      "father-son-kite",
+      "mother-daughter-puddle",
+      "plane-trail"
+    ]
+  },
+  {
+    "id": "hanyang-family-crayfish",
+    "file": "hanyang-family-crayfish.png",
+    "label": "定稿 E3 · 龟山把风筝托起来",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/E3-hanyang-family-crayfish.png",
+    "size": [
+      941,
+      1672
+    ],
+    "sha256": "9a36b3304c1166b142937de50f347aab36dfc1b06a003c20414e342161e262a8",
+    "elementIds": [
+      "river-ferry",
+      "evening-cloud",
+      "flower-border",
+      "west-towers",
+      "grass-leaves",
+      "mother-daughter-puddle",
+      "river-light",
+      "west-cloud",
+      "island-street",
+      "slope-homes",
+      "autumn-canopy",
+      "left-bush",
+      "hill-homes",
+      "bund-clock",
+      "gold-tree",
+      "bank-skyline",
+      "river-foam",
+      "terrace-awning",
+      "red-roofs",
+      "stair-walker",
+      "wildflowers",
+      "plane-trail",
+      "yellow-crane-tower",
+      "bund-houses",
+      "hill-pavilion",
+      "river-barge",
+      "umbrella-table",
+      "hillside-tea-table",
+      "yangtze-bridge",
+      "father-son-kite"
+    ]
+  },
+  {
+    "id": "wuhan-crayfish-pot",
+    "file": "wuhan-crayfish-pot.png",
+    "label": "小龙虾锅和汤勺局部原稿",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/details/wuhan-crayfish-pot.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "sha256": "85b63bdf9da34af307c0745d036a32452630f6e55ef159af3919b760b34d9d8b",
+    "elementIds": [
+      "hillside-tea-table"
+    ],
+    "pointIds": [
+      "crayfish-pot",
+      "table-ladle"
+    ]
+  },
+  {
+    "id": "river-and-sky",
+    "file": "river-and-sky.png",
+    "label": "江面、山脊和天空补画",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/upper.png",
+    "size": [
+      1204,
+      1306
+    ],
+    "sha256": "d7d662352e8a8cbaf929765d17a79369e35919e1757c0997e0c5f9104dc35723",
+    "elementIds": [
+      "river-ferry",
+      "autumn-canopy",
+      "hill-pavilion",
+      "plane-trail",
+      "river-barge",
+      "yellow-crane-tower",
+      "yangtze-bridge",
+      "father-son-kite"
+    ]
+  },
+  {
+    "id": "quiet-landing",
+    "file": "quiet-landing.png",
+    "label": "草坡、石阶平台和水洼空景补画",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/empty-foreground.png",
+    "size": [
+      1410,
+      1115
+    ],
+    "sha256": "deb6d465c5034d830f0d6e85dd89c488eabf43b4c8f21d5f2fc914a26709b289",
+    "elementIds": [
+      "father-son-kite",
+      "mother-daughter-puddle",
+      "stair-walker",
+      "umbrella-table",
+      "hillside-tea-table"
+    ]
+  },
+  {
+    "id": "terrace-furniture",
+    "file": "terrace-furniture.png",
+    "label": "小龙虾锅架、座椅及花坛后沿补画",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/without-family.png",
+    "size": [
+      1410,
+      1115
+    ],
+    "sha256": "82e385b3fedf5c52ca6845599ce8cf537623351df92f941e9270bbb0cece60a0",
+    "elementIds": [
+      "mother-daughter-puddle",
+      "hillside-tea-table"
+    ]
+  },
+  {
+    "id": "river-quiet",
+    "file": "river-quiet.png",
+    "label": "空景补画 · 两岸与江湾",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/river-quiet.png",
+    "size": [
+      1330,
+      1182
+    ],
+    "sha256": "0f259dbcd0b06814274e7dd298e59b525ff1f60b159f492fe06c9f249ef093b7",
+    "elementIds": [
+      "west-cloud",
+      "evening-cloud",
+      "west-towers",
+      "bank-skyline",
+      "bund-houses",
+      "bund-clock",
+      "hill-homes",
+      "river-light",
+      "river-foam",
+      "island-street",
+      "red-roofs",
+      "slope-homes"
+    ]
+  },
+  {
+    "id": "slope-quiet",
+    "file": "slope-quiet.png",
+    "label": "空景补画 · 坡地和平台",
+    "source": "docs/art-sources/utopia-wuhan-20261209/round-05/production/progression/plates/slope-quiet.png",
+    "size": [
+      1330,
+      1182
+    ],
+    "sha256": "9059f21079a0e9037cc5d21b90f7c9533f7743fad73a107966e9bc4ce3827fa7",
+    "elementIds": [
+      "slope-homes",
+      "terrace-awning",
+      "gold-tree",
+      "left-bush",
+      "wildflowers",
+      "grass-leaves",
+      "flower-border"
+    ]
+  }
+]

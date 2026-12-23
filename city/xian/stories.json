@@ -1,0 +1,27 @@
+{
+  "cityId": "xian",
+  "kind": "创作提案",
+  "synopsis": "夏夜的鼓楼亮了灯。面馆窗口，师傅把面抻开，年轻人握着冰峰等面，母女牵着手从街口走过。",
+  "stories": [
+    {
+      "id": "waiting-at-the-counter",
+      "title": "等面的小会儿",
+      "text": "师傅把面带抻到两臂之间。男孩正要喝汽水，看见面条一荡，又把瓶子放低了一点。",
+      "elementIds": [
+        "noodle-maker",
+        "drum-noodle-counter",
+        "belt-noodles"
+      ]
+    },
+    {
+      "id": "a-seat-for-the-bag",
+      "title": "给书包留个座",
+      "text": "书包占了圆凳，猫在桌下睡觉。男孩把垂下来的肩带往回收了收，省得小姑娘提着兔灯经过时绊脚。",
+      "elementIds": [
+        "satchel",
+        "sleepy-cat",
+        "rabbit-walk"
+      ]
+    }
+  ]
+}
