@@ -1,0 +1,80 @@
+[结算校验] 玩家 guest_052152fc0687f428430da42dc17a87c79507 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (276.504666ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 424.744791
+[结算校验] 玩家 guest_0e3513582d20fe4f33f394fb1395cd193cb1 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (214.884083ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 307.731584
+[结算校验] 玩家 guest_cb27c270688304ac325c2708f0fe99e03ad5 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (226.591667ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 315.119417
+[结算校验] 玩家 guest_fd87842cb66d97bed56ffb510066fd4a711f 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (231.322708ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 328.3745
+[结算校验] 玩家 guest_741b7b59e0a5bfdad4a6c5acf4e0370b2d3f 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (208.490125ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 305.342875
+[结算校验] 玩家 guest_9c660cee2da8ecfb6ce0c80423f44eba0dbe 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (220.150292ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 310.28375
+[结算校验] 玩家 guest_a18743ff5118b2ce1279353521be6754d51a 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (217.217333ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 306.848458
+[结算校验] 玩家 guest_d7ebd39eb7b305a8fcd6dbcc49138118eb58 局 tasks_tutorial_1 重放不一致: 提交 score=37 beans=5, 重放 score=36 beans=5
+✔ 主玩法只按安全重放的结算行数累计，存档、伪报、重复上传不增加进度，次日只清每日 (222.392334ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.761542

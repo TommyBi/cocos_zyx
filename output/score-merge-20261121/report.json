@@ -1,0 +1,113 @@
+{
+  "raises": [
+    {
+      "nickname": "善良的小熊",
+      "from": 4355,
+      "to": 7984
+    },
+    {
+      "nickname": "机灵的小海豚",
+      "from": 0,
+      "to": 30
+    },
+    {
+      "nickname": "活泼的小柴犬",
+      "from": 5110,
+      "to": 22884
+    },
+    {
+      "nickname": "YOYO-YIYI妈咪",
+      "from": 11375,
+      "to": 41738
+    },
+    {
+      "nickname": "Chloe杨",
+      "from": 2710,
+      "to": 3020
+    },
+    {
+      "nickname": "恬静的小企鹅",
+      "from": 1695,
+      "to": 3034
+    }
+  ],
+  "inserts": [
+    {
+      "nickname": "善良的小松鼠",
+      "score": 30
+    },
+    {
+      "nickname": "快乐的小松鼠",
+      "score": 20
+    },
+    {
+      "nickname": "机灵的小熊猫",
+      "score": 1408
+    },
+    {
+      "nickname": "机灵的小天鹅",
+      "score": 10
+    },
+    {
+      "nickname": "机灵的小熊",
+      "score": 12
+    },
+    {
+      "nickname": "机灵的小考拉",
+      "score": 20
+    },
+    {
+      "nickname": "快乐的小兔子",
+      "score": 125
+    }
+  ],
+  "playerCountBefore": 165,
+  "playerCountAfter": 172,
+  "unchangedTables": [
+    "game_rounds",
+    "release_resets",
+    "reward_intents",
+    "risk_admin_events",
+    "risk_events",
+    "risk_reviews",
+    "round_checkpoints",
+    "round_settlements",
+    "stamina_share_claims",
+    "tool_inventory_refunds",
+    "tool_transactions"
+  ],
+  "top": [
+    {
+      "nickname": "YOYO-YIYI妈咪",
+      "score": 41738
+    },
+    {
+      "nickname": "就不告诉你",
+      "score": 28660
+    },
+    {
+      "nickname": "姚",
+      "score": 26190
+    },
+    {
+      "nickname": "活泼的小柴犬",
+      "score": 22884
+    },
+    {
+      "nickname": "善良的小熊",
+      "score": 7984
+    },
+    {
+      "nickname": "快乐的小鹿",
+      "score": 7650
+    },
+    {
+      "nickname": "可爱的小鹿",
+      "score": 7125
+    },
+    {
+      "nickname": "幸运的小天鹅",
+      "score": 6460
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "buttonHeight": 96,
+    "buttonGap": 32,
+    "balloonActionsAndVideo": true,
+    "compactMessage": true,
+    "reviveRivalScenarios": 4,
+    "reviveMessage": {
+      "text": "好遗憾！\n快来复活挑战更高记录吧",
+      "lineHeight": 52,
+      "dx": 0,
+      "dy": 0
+    },
+    "reviveGreen": true,
+    "revive": [
+      {
+        "text": "复活",
+        "fontSize": 44,
+        "labelScale": 1,
+        "width": 480,
+        "height": 128,
+        "x": 0,
+        "y": -106,
+        "video": true,
+        "card": false,
+        "videoOnRight": true,
+        "labelY": 2,
+        "plain": false
+      },
+      {
+        "text": "下次吧",
+        "fontSize": 28,
+        "labelScale": 1,
+        "width": 192,
+        "height": 88,
+        "x": 0,
+        "y": -220,
+        "video": false,
+        "card": false,
+        "videoOnRight": false,
+        "labelY": 12,
+        "plain": true
+      }
+    ],
+    "reviveGap": 6,
+    "bottomInset": 0,
+    "demo": "resumed",
+    "cancelRestoresPrompt": true,
+    "reviveTouchBranches": true,
+    "gapDoesNotClick": true,
+    "userAudioExactBytes": true,
+    "pageErrors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "buttonHeight": 96,
+    "buttonGap": 32,
+    "balloonActionsAndVideo": true,
+    "compactMessage": true,
+    "reviveRivalScenarios": 4,
+    "reviveMessage": {
+      "text": "好遗憾！\n快来复活挑战更高记录吧",
+      "lineHeight": 52,
+      "dx": 0,
+      "dy": 0
+    },
+    "reviveGreen": true,
+    "revive": [
+      {
+        "text": "复活",
+        "fontSize": 44,
+        "labelScale": 1,
+        "width": 480,
+        "height": 128,
+        "x": 0,
+        "y": -106,
+        "video": true,
+        "card": false,
+        "videoOnRight": true,
+        "labelY": 2,
+        "plain": false
+      },
+      {
+        "text": "下次吧",
+        "fontSize": 28,
+        "labelScale": 1,
+        "width": 192,
+        "height": 88,
+        "x": 0,
+        "y": -220,
+        "video": false,
+        "card": false,
+        "videoOnRight": false,
+        "labelY": 12,
+        "plain": true
+      }
+    ],
+    "reviveGap": 6,
+    "bottomInset": 0,
+    "demo": "settled",
+    "cancelRestoresPrompt": true,
+    "reviveTouchBranches": true,
+    "gapDoesNotClick": true,
+    "userAudioExactBytes": true,
+    "pageErrors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "buttonHeight": 96,
+    "buttonGap": 32,
+    "balloonActionsAndVideo": true,
+    "compactMessage": true,
+    "reviveRivalScenarios": 4,
+    "reviveMessage": {
+      "text": "好遗憾！\n快来复活挑战更高记录吧",
+      "lineHeight": 52,
+      "dx": 0,
+      "dy": 0
+    },
+    "reviveGreen": true,
+    "revive": [
+      {
+        "text": "复活",
+        "fontSize": 44,
+        "labelScale": 1,
+        "width": 480,
+        "height": 128,
+        "x": 0,
+        "y": -106,
+        "video": true,
+        "card": false,
+        "videoOnRight": true,
+        "labelY": 2,
+        "plain": false
+      },
+      {
+        "text": "下次吧",
+        "fontSize": 28,
+        "labelScale": 1,
+        "width": 192,
+        "height": 88,
+        "x": 0,
+        "y": -220,
+        "video": false,
+        "card": false,
+        "videoOnRight": false,
+        "labelY": 12,
+        "plain": true
+      }
+    ],
+    "reviveGap": 6,
+    "bottomInset": 0,
+    "demo": "resumed",
+    "cancelRestoresPrompt": true,
+    "reviveTouchBranches": true,
+    "gapDoesNotClick": true,
+    "userAudioExactBytes": true,
+    "pageErrors": []
+  }
+]

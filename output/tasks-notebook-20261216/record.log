@@ -1,0 +1,9 @@
+Temporary API prepared, 6 sign-ins and two tutorial moves confirmed 2026-12-16 21
+web [.WebGL-0x10400bc6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+web [.WebGL-0x10400bc6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+web [.WebGL-0x10400bc6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+web [.WebGL-0x10400bc6c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+render [ 780, 1688, 60 ]
+Cocos samples 81 jump [ Infinity, -Infinity ] glow [ 50, 254.98388111704165 ] swap [ 0, 1.1012658227848102 ] frame delays p50/p95/max 70.10000002384186 93.40000003576279 154.5
+Output 5.933333333333334 seconds, distinct frames 81 / 178
+/Users/liuyang/Documents/private/cocos_zyx/output/tasks-notebook-20261216/motion.mp4 /Users/liuyang/Documents/private/cocos_zyx/build/tasks-strip-20261216/motion-fMdklC 1664527

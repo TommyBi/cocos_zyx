@@ -1,0 +1,16 @@
+Task screenshots /Users/liuyang/Documents/private/cocos_zyx/build/tasks-strip-20261216/states-4cPNAh
+Isolated account reached beginner-checkin-1
+Server supplied {
+  beans: 1,
+  completed: {
+    id: 'beginner-checkin-1',
+    kind: 'checkin',
+    title: '每日签到',
+    description: '累计签到1次',
+    target: 1,
+    progress: 1,
+    reward: 1,
+    claimed: false
+  }
+}
+{"state37":{"text":"37/100 +3 消除心情块","track":{"x":269.36,"y":589.4488,"width":76.96000000000001,"height":26},"fill":{"x":269.36,"y":594.1288,"width":28.475199999999997,"height":16.64},"ratio":0.37,"title":{"x":269.36,"y":569.1687999999999,"width":76.96000000000001,"height":28.08000000000003},"reward":{"x":351.52000000000004,"y":576.4487999999999,"width":33.28,"height":34.71000000000003},"textRect":{"x":272.48,"y":589.4488,"width":70.72,"height":26},"slot":{"x":209.04000000000002,"y":560.8488,"width":180.96,"height":64.48000000000003},"checked":false},"beginnerPanel":"37/100 消除心情块 累计消除100行并结算 +3 任务奖励 开心豆 前往 新手任务","dailyPanel":"奖励已领 1/4 1/1 +2 已领取 签到1次 37/100 +2 前往 消除100行并结算 2/2 +2 领取 点亮2个场景元素 0/3 +2 前往 通关心情收纳铺3关 每日任务 每天零点刷新","daily":[{"name":"daily-checkin","words":"1/1 +2 已领取 签到1次","bar":{"x":57.72,"y":338.28,"width":140.4,"height":26},"ratio":1,"reward":{"x":206.96,"y":316.9599999999999,"width":43.68,"height":45.5},"action":{"x":259.48,"y":319.03999999999996,"width":73.84,"height":39.52}},{"name":"daily-clear","words":"37/100 +2 前往 消除100行并结算","bar":{"x":57.71999999999999,"y":417.84,"width":140.4,"height":26},"ratio":0.37,"reward":{"x":206.96,"y":396.52,"width":43.68,"height":45.5},"action":{"x":259.48,"y":398.59999999999997,"width":73.84,"height":39.52}},{"name":"daily-element","words":"2/2 +2 领取 点亮2个场景元素","bar":{"x":57.72,"y":497.4,"width":140.4,"height":26},"ratio":1,"reward":{"x":206.96,"y":476.08,"width":43.68,"height":45.5},"action":{"x":259.48,"y":478.15999999999997,"width":73.84,"height":39.52}},{"name":"daily-night","words":"0/3 +2 前往 通关心情收纳铺3关","bar":{"x":57.72,"y":576.96,"width":140.4,"height":26},"ratio":0,"reward":{"x":206.96,"y":555.64,"width":43.68,"height":45.5},"action":{"x":259.48,"y":557.72,"width":73.84,"height":39.52}}],"state100":{"text":"100/100 +3 消除心情块","track":{"x":269.36,"y":589.4488,"width":76.96000000000001,"height":26},"fill":{"x":269.36,"y":594.1288,"width":76.96000000000001,"height":16.64},"ratio":1,"title":{"x":269.36,"y":569.1687999999999,"width":76.96000000000001,"height":28.08000000000003},"reward":{"x":351.52000000000004,"y":576.4487999999999,"width":33.28,"height":34.71000000000003},"textRect":{"x":272.48,"y":589.4488,"width":70.72,"height":26},"slot":{"x":209.04000000000002,"y":560.8488,"width":189.28,"height":64.48000000000003},"checked":true},"checkinPanel":"第 1 天 ×1 第 2 天 ×2 第 3 天 ×3 第 4 天 ×4 第 5 天 ×5 第 6 天 ×6 第 7 天 开心豆 ×10 签到领 1 个开心豆 七日签到 签满 7 天，共得 31 个开心豆 漏签保留进度，签满 7 天再开一轮","claim":{"beans":1,"completed":{"id":"beginner-checkin-1","kind":"checkin","title":"每日签到","description":"累计签到1次","target":1,"progress":1,"reward":1,"claimed":false}},"prompts":["+1 新手任务完成 每日签到 · 首页可领","获得 1 个开心豆"],"promptCount":89,"smallestGap":23.865924618923344,"promptSample":{"a":{"x":61.36,"y":385.08,"width":267.28000000000003,"height":73.84},"b":{"x":117,"y":489.08,"width":156,"height":37.44},"gap":30.159999999999997,"taskAlpha":255,"toastAlpha":255}}

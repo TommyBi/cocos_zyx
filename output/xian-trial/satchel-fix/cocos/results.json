@@ -1,0 +1,1532 @@
+{
+  "cityId": "xian",
+  "origin": "http://127.0.0.1:7683",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [
+    {
+      "count": 0,
+      "topLeft": [
+        -2.34,
+        92.76127703398565
+      ],
+      "bottomRight": [
+        392.34,
+        751.2387229660144
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "0-390x844@2-actual.png",
+      "expected": "0-390x844@2-reference.png",
+      "total": 922708,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.2629374536705131,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -1.9199999999999853,
+        13.85540679711633
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        554.1445932028836
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "0-320x568@2-actual.png",
+      "expected": "0-320x568@2-reference.png",
+      "total": 620136,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.2485512984255744,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 0,
+      "topLeft": [
+        -11.651999999999854,
+        -19.44000000000002
+      ],
+      "bottomRight": [
+        1953.652,
+        3259.44
+      ],
+      "isWebGl": true,
+      "ids": [],
+      "width": 1942,
+      "height": 3240,
+      "viewport": {
+        "width": 1942,
+        "height": 3240,
+        "dpr": 1
+      },
+      "actual": "0-1942x3240@1-actual.png",
+      "expected": "0-1942x3240@1-reference.png",
+      "total": 5730760,
+      "largeErrors": 0,
+      "largeErrorRatio": 0,
+      "meanToneError": 1.243076768700419,
+      "edgePixels": 0,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 0,
+      "elements": {}
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -2.34,
+        92.76127703398565
+      ],
+      "bottomRight": [
+        392.34,
+        751.2387229660144
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "22-390x844@2-actual.png",
+      "expected": "22-390x844@2-reference.png",
+      "total": 922708,
+      "largeErrors": 6,
+      "largeErrorRatio": 0.000006502598872015849,
+      "meanToneError": 0.8422794795326357,
+      "edgePixels": 54983,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 6,
+      "elements": {
+        "bench-friends": {
+          "samples": 1365,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 4221,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 926,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 2608,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-tower": {
+          "samples": 3874,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 4857,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 2979,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 2549,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 937,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 938,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 2131,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 3369,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 2011,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 3537,
+          "darkSamples": 0,
+          "brightSamples": 6
+        },
+        "roujiamo": {
+          "samples": 1917,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 1615,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 2474,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 1466,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 3695,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "twin-lamps": {
+          "samples": 2421,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 1378,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 6819,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -1.9199999999999853,
+        13.85540679711633
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        554.1445932028836
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "22-320x568@2-actual.png",
+      "expected": "22-320x568@2-reference.png",
+      "total": 620136,
+      "largeErrors": 53,
+      "largeErrorRatio": 0.00008546512377930002,
+      "meanToneError": 0.8704156797861992,
+      "edgePixels": 41277,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 3,
+      "elements": {
+        "bench-friends": {
+          "samples": 1038,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 3165,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 714,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 1903,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-tower": {
+          "samples": 2753,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 3575,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 2264,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 1940,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 731,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 746,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 1581,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 2423,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 1492,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 2810,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "roujiamo": {
+          "samples": 1442,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 1198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 2008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 1075,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 2839,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "twin-lamps": {
+          "samples": 1813,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 1052,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 5232,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 22,
+      "topLeft": [
+        -11.651999999999854,
+        -19.44000000000002
+      ],
+      "bottomRight": [
+        1953.652,
+        3259.44
+      ],
+      "isWebGl": true,
+      "ids": [
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 1942,
+      "height": 3240,
+      "viewport": {
+        "width": 1942,
+        "height": 3240,
+        "dpr": 1
+      },
+      "actual": "22-1942x3240@1-actual.png",
+      "expected": "22-1942x3240@1-reference.png",
+      "total": 5730760,
+      "largeErrors": 24,
+      "largeErrorRatio": 0.000004187926208740202,
+      "meanToneError": 0.7772978706201564,
+      "edgePixels": 230986,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 24,
+      "elements": {
+        "bench-friends": {
+          "samples": 5570,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 17138,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 3963,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 11269,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-tower": {
+          "samples": 17645,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 20106,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 12280,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 9791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 3631,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 3827,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 8355,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 14357,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 8834,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 13224,
+          "darkSamples": 0,
+          "brightSamples": 24
+        },
+        "roujiamo": {
+          "samples": 7752,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 6895,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 9646,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 5883,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 14331,
+          "darkSamples": 0,
+          "brightSamples": 7
+        },
+        "twin-lamps": {
+          "samples": 10370,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 5757,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 27572,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -2.34,
+        92.76127703398565
+      ],
+      "bottomRight": [
+        392.34,
+        751.2387229660144
+      ],
+      "isWebGl": true,
+      "ids": [
+        "belt-noodles",
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-noodle-counter",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "noodle-maker",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "satchel",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 780,
+      "height": 1688,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "actual": "26-390x844@2-actual.png",
+      "expected": "26-390x844@2-reference.png",
+      "total": 922708,
+      "largeErrors": 8,
+      "largeErrorRatio": 0.000008670131829354465,
+      "meanToneError": 0.6128743372768436,
+      "edgePixels": 70083,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 8,
+      "elements": {
+        "belt-noodles": {
+          "samples": 2639,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bench-friends": {
+          "samples": 1365,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 4221,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 926,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 2608,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-noodle-counter": {
+          "samples": 6830,
+          "darkSamples": 0,
+          "brightSamples": 2
+        },
+        "drum-tower": {
+          "samples": 3874,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 4857,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 2979,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 2549,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 937,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 938,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 2131,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "noodle-maker": {
+          "samples": 4731,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 3369,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 2011,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 3537,
+          "darkSamples": 0,
+          "brightSamples": 6
+        },
+        "roujiamo": {
+          "samples": 1917,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "satchel": {
+          "samples": 2052,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 1615,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 2474,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 1466,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 3695,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "twin-lamps": {
+          "samples": 2421,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 1378,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 6819,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -1.9199999999999853,
+        13.85540679711633
+      ],
+      "bottomRight": [
+        321.91999999999996,
+        554.1445932028836
+      ],
+      "isWebGl": true,
+      "ids": [
+        "belt-noodles",
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-noodle-counter",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "noodle-maker",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "satchel",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 640,
+      "height": 1136,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "actual": "26-320x568@2-actual.png",
+      "expected": "26-320x568@2-reference.png",
+      "total": 620136,
+      "largeErrors": 53,
+      "largeErrorRatio": 0.00008546512377930002,
+      "meanToneError": 0.6531612420499397,
+      "edgePixels": 52738,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 3,
+      "elements": {
+        "belt-noodles": {
+          "samples": 2003,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bench-friends": {
+          "samples": 1038,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 3165,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 714,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 1903,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-noodle-counter": {
+          "samples": 5226,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-tower": {
+          "samples": 2753,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 3575,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 2264,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 1940,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 731,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 746,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 1581,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "noodle-maker": {
+          "samples": 3585,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 2423,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 1492,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 2810,
+          "darkSamples": 0,
+          "brightSamples": 3
+        },
+        "roujiamo": {
+          "samples": 1442,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "satchel": {
+          "samples": 1615,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 1198,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 2008,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 1075,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 2839,
+          "darkSamples": 0,
+          "brightSamples": 1
+        },
+        "twin-lamps": {
+          "samples": 1813,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 1052,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 5232,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    },
+    {
+      "count": 26,
+      "topLeft": [
+        -11.651999999999854,
+        -19.44000000000002
+      ],
+      "bottomRight": [
+        1953.652,
+        3259.44
+      ],
+      "isWebGl": true,
+      "ids": [
+        "belt-noodles",
+        "bench-friends",
+        "biang-sign",
+        "blue-bus",
+        "chili-chopsticks",
+        "drum-noodle-counter",
+        "drum-tower",
+        "evening-walk",
+        "flower-sill",
+        "flower-stall",
+        "garlic",
+        "green-taxi",
+        "kitchen-shelf",
+        "noodle-maker",
+        "parked-bikes",
+        "pomegranates",
+        "rabbit-walk",
+        "roujiamo",
+        "satchel",
+        "sleepy-cat",
+        "soup-stove",
+        "spring-onions",
+        "tang-portrait",
+        "twin-lamps",
+        "white-dog",
+        "window-dinner"
+      ],
+      "width": 1942,
+      "height": 3240,
+      "viewport": {
+        "width": 1942,
+        "height": 3240,
+        "dpr": 1
+      },
+      "actual": "26-1942x3240@1-actual.png",
+      "expected": "26-1942x3240@1-reference.png",
+      "total": 5730760,
+      "largeErrors": 33,
+      "largeErrorRatio": 0.000005758398537017777,
+      "meanToneError": 0.533384161441834,
+      "edgePixels": 290766,
+      "darkEdgePixels": 0,
+      "brightEdgePixels": 33,
+      "elements": {
+        "belt-noodles": {
+          "samples": 10515,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "bench-friends": {
+          "samples": 5570,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "biang-sign": {
+          "samples": 17138,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "blue-bus": {
+          "samples": 3963,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "chili-chopsticks": {
+          "samples": 11269,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "drum-noodle-counter": {
+          "samples": 25265,
+          "darkSamples": 0,
+          "brightSamples": 9
+        },
+        "drum-tower": {
+          "samples": 17645,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "evening-walk": {
+          "samples": 20106,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-sill": {
+          "samples": 12280,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "flower-stall": {
+          "samples": 9791,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "garlic": {
+          "samples": 3631,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "green-taxi": {
+          "samples": 3827,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "kitchen-shelf": {
+          "samples": 8355,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "noodle-maker": {
+          "samples": 19631,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "parked-bikes": {
+          "samples": 14357,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "pomegranates": {
+          "samples": 8834,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "rabbit-walk": {
+          "samples": 13224,
+          "darkSamples": 0,
+          "brightSamples": 24
+        },
+        "roujiamo": {
+          "samples": 7752,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "satchel": {
+          "samples": 7216,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "sleepy-cat": {
+          "samples": 6895,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "soup-stove": {
+          "samples": 9646,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "spring-onions": {
+          "samples": 5883,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "tang-portrait": {
+          "samples": 14331,
+          "darkSamples": 0,
+          "brightSamples": 7
+        },
+        "twin-lamps": {
+          "samples": 10370,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "white-dog": {
+          "samples": 5757,
+          "darkSamples": 0,
+          "brightSamples": 0
+        },
+        "window-dinner": {
+          "samples": 27572,
+          "darkSamples": 0,
+          "brightSamples": 0
+        }
+      }
+    }
+  ],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.01013234654086,
+          "y": 5.691932901611627,
+          "opacity": 239.58836719090016
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.9192722346539083,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.979882579363778,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 0.9439279263955325,
+          "darkPixels": 1,
+          "brightPixels": 2,
+          "largeErrorRatio": 0.000021137478157939236
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 0.97020219928142,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000007045826052646412
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.944665836100231,
+          "y": 5.663291303293851,
+          "opacity": 239.62314627457175
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 0.9384517369867305,
+          "darkPixels": 0,
+          "brightPixels": 65,
+          "largeErrorRatio": 0.000682543682795699
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.9984072878707094,
+          "darkPixels": 0,
+          "brightPixels": 80,
+          "largeErrorRatio": 0.0008400537634408602
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 0.9619109523235003,
+          "darkPixels": 0,
+          "brightPixels": 67,
+          "largeErrorRatio": 0.0007035450268817205
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 0.9952462599226922,
+          "darkPixels": 0,
+          "brightPixels": 89,
+          "largeErrorRatio": 0.000934559811827957
+        }
+      ],
+      "opacityErrors": 186,
+      "opacityErrorRatio": 0.001953125
+    },
+    {
+      "count": 26,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004045,
+          "y": 5.69176222256427,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-26-390x844@2-start-actual.png",
+          "expected": "home-26-390x844@2-start-reference.png",
+          "meanToneError": 0.4592174686818392,
+          "darkPixels": 1,
+          "brightPixels": 9,
+          "largeErrorRatio": 0.00007045826052646413
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-26-390x844@2-start-opaque-actual.png",
+          "expected": "home-26-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.4908805866526391,
+          "darkPixels": 3,
+          "brightPixels": 11,
+          "largeErrorRatio": 0.00009864156473704977
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-26-390x844@2-middle-actual.png",
+          "expected": "home-26-390x844@2-middle-reference.png",
+          "meanToneError": 0.4766284306341501,
+          "darkPixels": 2,
+          "brightPixels": 2,
+          "largeErrorRatio": 0.000028183304210585648
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-26-390x844@2-end-actual.png",
+          "expected": "home-26-390x844@2-end-reference.png",
+          "meanToneError": 0.49264100028029256,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000007045826052646412
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 26,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94427190999916,
+          "y": 5.663118960624632,
+          "opacity": 239.62335554781293
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-26-320x568@2-start-actual.png",
+          "expected": "home-26-320x568@2-start-reference.png",
+          "meanToneError": 0.603270296421694,
+          "darkPixels": 2,
+          "brightPixels": 74,
+          "largeErrorRatio": 0.0007980510752688173
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-26-320x568@2-start-opaque-actual.png",
+          "expected": "home-26-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.6421166819352224,
+          "darkPixels": 2,
+          "brightPixels": 97,
+          "largeErrorRatio": 0.0010395665322580645
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-26-320x568@2-middle-actual.png",
+          "expected": "home-26-320x568@2-middle-reference.png",
+          "meanToneError": 0.6206632207768541,
+          "darkPixels": 1,
+          "brightPixels": 84,
+          "largeErrorRatio": 0.0008925571236559139
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-26-320x568@2-end-actual.png",
+          "expected": "home-26-320x568@2-end-reference.png",
+          "meanToneError": 0.6252315488280694,
+          "darkPixels": 0,
+          "brightPixels": 94,
+          "largeErrorRatio": 0.0009870631720430107
+        }
+      ],
+      "opacityErrors": 166,
+      "opacityErrorRatio": 0.001743111559139785
+    }
+  ],
+  "failures": []
+}
