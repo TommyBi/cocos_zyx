@@ -1,0 +1,49 @@
+{
+  "cityId": "harbin",
+  "stage": "round-03",
+  "date": "2026-12-11",
+  "status": "awaiting-art-approval",
+  "source": "ImageGen",
+  "prompts": "prompt.md",
+  "originals": [
+    {
+      "file": "A3-sophia-ice-pops.png",
+      "title": "下着雪，吃根冰棍",
+      "elementId": "sophia-ice-pops",
+      "subject": "索菲亚广场雪中举起冰棍的好友",
+      "width": 941,
+      "height": 1670,
+      "sourceFile": "exec-654f7c54-af16-40d6-ad78-1bf74cb59d66.png",
+      "sha256": "80d56c72508be9f33ccd2de83504a7411b049bae894e1a61376c4f83002f2734",
+      "editSource": "originals/reader-puppy-and-photos.png",
+      "designReference": "../round-02/A2-sophia-ice-pops.png",
+      "motifs": {
+        "ice-swan": "天鹅冰雕",
+        "ice-festival-tower": "冰雪大世界主塔与冰建",
+        "snowflake-wheel": "雪花摩天轮",
+        "songhua-skating": "封江后的滑冰人群",
+        "songhua-sled": "江面红爬犁",
+        "binzhou-bridge": "老江桥意象",
+        "harbin-sausages": "秋林里道斯红肠陈列",
+        "green-postbox": "长椅右侧的覆雪绿邮筒",
+        "reader-puppy": "读书人脚边朝鸽子叫的小狗",
+        "church-photos": "教堂前的合影与自拍"
+      }
+    },
+    {
+      "file": "originals/reader-puppy-and-photos.png",
+      "sourceFile": "exec-4c5e0dc4-766a-4af6-afb1-dee7a27c5b3f.png",
+      "title": "读书人脚边的小狗与教堂前的游客",
+      "elementId": "reader-puppy",
+      "relatedElementIds": [
+        "green-postbox",
+        "church-photos"
+      ],
+      "width": 941,
+      "height": 1671,
+      "sha256": "7fd8f0a942940c124481aacce7fd0bed05a0aea68bfdbd57684864ea1184cb3e",
+      "editSource": "../round-02/A2-sophia-ice-pops.png",
+      "role": "intermediate"
+    }
+  ]
+}

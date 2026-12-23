@@ -1,0 +1,191 @@
+{
+  "cityId": "harbin",
+  "masterSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "differingPixels": 0,
+  "canvas": {
+    "width": 942,
+    "height": 1670
+  },
+  "checks": [
+    {
+      "step": 1,
+      "id": "globe-lamp",
+      "changed": 23866,
+      "visible": 22101
+    },
+    {
+      "step": 2,
+      "id": "sky-pigeons",
+      "changed": 19817,
+      "visible": 3483
+    },
+    {
+      "step": 3,
+      "id": "green-postbox",
+      "changed": 26209,
+      "visible": 19380
+    },
+    {
+      "step": 4,
+      "id": "harbin-sausages",
+      "changed": 10330,
+      "visible": 8121
+    },
+    {
+      "step": 5,
+      "id": "snow-branch",
+      "changed": 128682,
+      "visible": 44511
+    },
+    {
+      "step": 6,
+      "id": "winter-walk",
+      "changed": 23281,
+      "visible": 15688
+    },
+    {
+      "step": 7,
+      "id": "songhua-skating",
+      "changed": 11150,
+      "visible": 1390
+    },
+    {
+      "step": 8,
+      "id": "bakery-loaves",
+      "changed": 4115,
+      "visible": 3129
+    },
+    {
+      "step": 9,
+      "id": "snow-firs",
+      "changed": 15315,
+      "visible": 8572
+    },
+    {
+      "step": 10,
+      "id": "ice-swan",
+      "changed": 35720,
+      "visible": 16571
+    },
+    {
+      "step": 11,
+      "id": "riverside-taxi",
+      "changed": 3609,
+      "visible": 2483
+    },
+    {
+      "step": 12,
+      "id": "hawthorn-cart",
+      "changed": 32375,
+      "visible": 28270
+    },
+    {
+      "step": 13,
+      "id": "north-skyline",
+      "changed": 12790,
+      "visible": 3574
+    },
+    {
+      "step": 14,
+      "id": "square-selfie",
+      "changed": 5650,
+      "visible": 3774
+    },
+    {
+      "step": 15,
+      "id": "balcony-cafe",
+      "changed": 17859,
+      "visible": 11805
+    },
+    {
+      "step": 16,
+      "id": "river-bus",
+      "changed": 7490,
+      "visible": 5155
+    },
+    {
+      "step": 17,
+      "id": "long-coats",
+      "changed": 18836,
+      "visible": 14744
+    },
+    {
+      "step": 18,
+      "id": "pigeon-feeding",
+      "changed": 27359,
+      "visible": 13265
+    },
+    {
+      "step": 19,
+      "id": "snowflake-wheel",
+      "changed": 10292,
+      "visible": 4118
+    },
+    {
+      "step": 20,
+      "id": "balloon-vendor",
+      "changed": 13041,
+      "visible": 10747
+    },
+    {
+      "step": 21,
+      "id": "winter-portrait",
+      "changed": 31967,
+      "visible": 24220
+    },
+    {
+      "step": 22,
+      "id": "binzhou-bridge",
+      "changed": 15816,
+      "visible": 10532
+    },
+    {
+      "step": 23,
+      "id": "church-photos",
+      "changed": 11551,
+      "visible": 7524
+    },
+    {
+      "step": 24,
+      "id": "reader-puppy",
+      "changed": 46566,
+      "visible": 37016
+    },
+    {
+      "step": 25,
+      "id": "fir-lights",
+      "changed": 22403,
+      "visible": 14197
+    },
+    {
+      "step": 26,
+      "id": "songhua-sled",
+      "changed": 4052,
+      "visible": 1043
+    },
+    {
+      "step": 27,
+      "id": "madier-ice-cream",
+      "changed": 227135,
+      "visible": 202129
+    },
+    {
+      "step": 28,
+      "id": "sophia-windows",
+      "changed": 23707,
+      "visible": 8141
+    },
+    {
+      "step": 29,
+      "id": "ice-festival-tower",
+      "changed": 16391,
+      "visible": 8918
+    },
+    {
+      "step": 30,
+      "id": "sophia-ice-pops",
+      "changed": 510351,
+      "visible": 411463
+    }
+  ]
+}

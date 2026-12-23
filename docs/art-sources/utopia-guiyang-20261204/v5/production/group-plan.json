@@ -1,0 +1,331 @@
+{
+  "cityId": "guiyang",
+  "revision": "hillside-sketch-v5",
+  "imageSha256": "1276fb2719ba4261de568eea067bf9f1073a6e69b009172a82f1fe893272e90a",
+  "units": "母图左上为原点，单位像素。marker 是锁点，image 中各讲解点的 anchor 是取景点。",
+  "source": "../elements.json",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "morning-cloud",
+      "green-ridges",
+      "limestone-face",
+      "valley-river",
+      "frame-canopy",
+      "housing-bank",
+      "wetland-water",
+      "river-lane",
+      "fuyu-crossing",
+      "water-steps",
+      "switchback",
+      "stone-walk",
+      "seat-rock"
+    ],
+    "retain": "天空、地貌、树干绿叶、谷底河道、山路、普通住宅、瓦屋街骨架、河中石台与石拱桥、日常窗色和山台坐石。"
+  },
+  "groups": [
+    {
+      "id": "pencil-roll",
+      "label": "摊开的彩铅卷",
+      "order": 1,
+      "paintOrder": 80,
+      "marker": {
+        "x": 818,
+        "y": 1552
+      },
+      "pointIds": [
+        "canvas-pencil-roll",
+        "colored-pencils"
+      ],
+      "include": "布卷、皮扣、整排彩铅、卷边内的暗部和岩面接触影。",
+      "restore": "补出卷下的石纹与零星草叶，布卷不能带走脚边光斑。",
+      "originals": []
+    },
+    {
+      "id": "blue-bus",
+      "label": "弯道上的蓝公交",
+      "order": 2,
+      "paintOrder": 43,
+      "marker": {
+        "x": 588,
+        "y": 1054
+      },
+      "pointIds": [
+        "blue-city-bus"
+      ],
+      "include": "车体、车轮、窗内座位和车身落在弯道上的短影。",
+      "restore": "补通两段沥青和标线，保留路边护栏。",
+      "originals": []
+    },
+    {
+      "id": "persimmon-fruit",
+      "label": "枝头的秋柿",
+      "order": 3,
+      "paintOrder": 60,
+      "marker": {
+        "x": 754,
+        "y": 155
+      },
+      "pointIds": [
+        "autumn-fruit"
+      ],
+      "include": "右上枝梢的橘色果实、果蒂及果实自有的阴面。",
+      "restore": "枝叶固定，按果实后方分别补叶、天空或细枝。",
+      "originals": []
+    },
+    {
+      "id": "sketch-thermos",
+      "label": "山台上的保温壶",
+      "order": 4,
+      "paintOrder": 72,
+      "marker": {
+        "x": 822,
+        "y": 1394
+      },
+      "pointIds": [
+        "vacuum-flask"
+      ],
+      "include": "瓶盖、提耳、瓶身和紧挨瓶底的影子。",
+      "restore": "补草丛和石面；瓶底压在笔袋后方，先备足瓶身下缘。",
+      "originals": []
+    },
+    {
+      "id": "hill-walkers",
+      "label": "沿栏杆上山的人",
+      "order": 5,
+      "paintOrder": 50,
+      "marker": {
+        "x": 53,
+        "y": 1008
+      },
+      "pointIds": [
+        "backpack-hiker"
+      ],
+      "include": "左侧上坡行人、背包、鞋跟下的接触影。",
+      "restore": "补石阶接缝和栏杆；最下方被奶奶盘帕挡住的部分要补齐。",
+      "originals": []
+    },
+    {
+      "id": "lane-lanterns",
+      "label": "屋檐下的红灯笼",
+      "order": 6,
+      "paintOrder": 37,
+      "marker": {
+        "x": 187,
+        "y": 942
+      },
+      "pointIds": [
+        "wood-lanterns"
+      ],
+      "include": "河街前排木屋外的一排小红灯笼及悬绳。",
+      "restore": "保留木柱和瓦檐，补出灯笼后方窗棂。",
+      "originals": []
+    },
+    {
+      "id": "overlook-friends",
+      "label": "步道上的三个朋友",
+      "order": 7,
+      "paintOrder": 51,
+      "marker": {
+        "x": 247,
+        "y": 1016
+      },
+      "pointIds": [
+        "three-friends"
+      ],
+      "include": "左侧栏杆旁三位停步交谈者及与脚底相连的影子。",
+      "restore": "画全盘帕后面的腿和栏杆。三人同现，人物之间互相遮挡处无需拆开。",
+      "originals": []
+    },
+    {
+      "id": "balcony-laundry",
+      "label": "晾在阳台的衣服",
+      "order": 8,
+      "paintOrder": 44,
+      "marker": {
+        "x": 753,
+        "y": 1045
+      },
+      "pointIds": [
+        "laundry-rail"
+      ],
+      "include": "右侧近景阳台上的粉、蓝、浅色衣物和晾衣杆。",
+      "restore": "补出阳台栏杆与窗下暗面，不移走住宅。",
+      "originals": []
+    },
+    {
+      "id": "lakeside-blossoms",
+      "label": "湖畔的一片花树",
+      "order": 9,
+      "paintOrder": 29,
+      "marker": {
+        "x": 385,
+        "y": 700
+      },
+      "pointIds": [
+        "pink-grove"
+      ],
+      "include": "艺术中心左侧独立的粉色花树冠及贴近枝梢的细花。",
+      "restore": "以绿树和楼群补冠后空隙；远处其他零星花色留在底景。",
+      "originals": []
+    },
+    {
+      "id": "jiaxiu-pavilion",
+      "label": "甲秀楼",
+      "order": 10,
+      "paintOrder": 36,
+      "marker": {
+        "x": 679,
+        "y": 830
+      },
+      "pointIds": [
+        "jiaxiu-eaves",
+        "jiaxiu-reflection"
+      ],
+      "include": "楼阁三层屋檐、红木立面与楼体对应的水中色块。",
+      "restore": "浮玉桥、石台和河岸固定；空景保留可到达的河中石台。",
+      "originals": []
+    },
+    {
+      "id": "river-willows",
+      "label": "红楼旁的垂柳",
+      "order": 11,
+      "paintOrder": 38,
+      "marker": {
+        "x": 782,
+        "y": 857
+      },
+      "pointIds": [
+        "islet-willows"
+      ],
+      "include": "河中楼阁右侧的柳冠、垂枝及自身倒影。",
+      "restore": "补河面与后方岸线，两组前后沿母图轮廓相接。",
+      "originals": []
+    },
+    {
+      "id": "arts-center",
+      "label": "湖边的花果园艺术中心",
+      "order": 12,
+      "paintOrder": 27,
+      "marker": {
+        "x": 659,
+        "y": 649
+      },
+      "pointIds": [
+        "arts-facade",
+        "arts-reflection"
+      ],
+      "include": "阶梯状白色楼体、深色屋顶及其临湖一侧的倒影。",
+      "restore": "旧城河面与湿地分区补画，楼群在后，湖畔树带在前。",
+      "originals": []
+    },
+    {
+      "id": "lake-twin-towers",
+      "label": "花果园双子塔",
+      "order": 13,
+      "paintOrder": 23,
+      "marker": {
+        "x": 836,
+        "y": 515
+      },
+      "pointIds": [
+        "twin-silhouette"
+      ],
+      "include": "两座蓝灰色塔楼成对点亮，拆件保留水平腰线。",
+      "restore": "补两塔后方雾山和住宅；补全被白色建筑和树梢挡住的塔脚。",
+      "originals": []
+    },
+    {
+      "id": "hillside-plumes",
+      "label": "山风里的芒穗",
+      "order": 14,
+      "paintOrder": 68,
+      "marker": {
+        "x": 855,
+        "y": 1229
+      },
+      "pointIds": [
+        "plume-grass"
+      ],
+      "include": "右前景独立的浅色穗头和支撑它们的细长茎。",
+      "restore": "暗绿草丛固定；人物与画本在穗头前方时补出被遮的细梗。",
+      "originals": []
+    },
+    {
+      "id": "distant-viaduct",
+      "label": "雾中的高架桥",
+      "order": 15,
+      "paintOrder": 10,
+      "marker": {
+        "x": 160,
+        "y": 172
+      },
+      "pointIds": [
+        "viaduct-piers"
+      ],
+      "include": "山脊最远的一道弯桥、纤细桥墩及两端短引道。",
+      "restore": "沿画中入山处截断，恢复后方山雾和树冠。",
+      "originals": []
+    },
+    {
+      "id": "canyon-arch",
+      "label": "峡谷中的拱桥",
+      "order": 16,
+      "paintOrder": 11,
+      "marker": {
+        "x": 448,
+        "y": 224
+      },
+      "pointIds": [
+        "steel-arch"
+      ],
+      "include": "第二道桥的桥面、拱肋、立柱与两岸支承处。",
+      "restore": "拱腹内沿留透；遮在红桥塔与斜拉索后的部分须补足。",
+      "originals": []
+    },
+    {
+      "id": "yachi-bridge",
+      "label": "红色鸭池河大桥",
+      "order": 17,
+      "paintOrder": 13,
+      "marker": {
+        "x": 584,
+        "y": 324
+      },
+      "pointIds": [
+        "red-pylons",
+        "stay-fan",
+        "truss-deck"
+      ],
+      "include": "两座红塔、红桁梁、斜拉索及连接两岸的引桥。",
+      "restore": "保留山腰路口，钢索间露出山体。与后方拱桥做两种购买顺序的回叠。",
+      "originals": []
+    },
+    {
+      "id": "family-sketch",
+      "label": "祖孙山台写生",
+      "order": 18,
+      "paintOrder": 75,
+      "marker": {
+        "x": 359,
+        "y": 1419
+      },
+      "pointIds": [
+        "grandmother-profile",
+        "grandmother-wrap",
+        "silver-collar",
+        "sticky-rice",
+        "child-headwrap",
+        "paired-back-panels",
+        "sash-and-pleats",
+        "drawing-hand",
+        "bridge-on-paper"
+      ],
+      "include": "祖孙两人、服饰、手中早点、画本和铅笔同组；保留衣褶间隙与人物专属接触影。",
+      "restore": "补平台、半山步道、坐石与草丛；后方行人、芒穗和右侧笔袋须分别独显。",
+      "originals": [
+        "D-gaopo-grandmother-child-source.png"
+      ]
+    }
+  ]
+}

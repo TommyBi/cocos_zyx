@@ -1,0 +1,67 @@
+{
+  "cityId": "harbin",
+  "stage": "round-04",
+  "date": "2026-12-11",
+  "status": "awaiting-art-approval",
+  "source": "ImageGen",
+  "prompts": "prompt.md",
+  "originals": [
+    {
+      "file": "A4-sophia-ice-pops.png",
+      "title": "下着雪，吃根冰棍",
+      "elementId": "sophia-ice-pops",
+      "subject": "索菲亚广场雪中举起冰棍的好友",
+      "width": 942,
+      "height": 1670,
+      "sourceFile": "exec-72d43189-f0de-4444-be5e-e1d1adc53faf.png",
+      "sha256": "477a25740527c4bb1279b42950004d407a15c15500b4c5a87e1b99efc185555a",
+      "editSource": "originals/lamppost-perspective.png",
+      "designReference": "originals/plaza-winter-portraits.png",
+      "motifs": {
+        "ice-swan": "天鹅冰雕",
+        "ice-festival-tower": "冰雪大世界主塔与冰建",
+        "snowflake-wheel": "雪花摩天轮",
+        "songhua-skating": "封江后的滑冰人群",
+        "songhua-sled": "江面红爬犁",
+        "binzhou-bridge": "老江桥意象",
+        "harbin-sausages": "秋林里道斯红肠陈列",
+        "green-postbox": "长椅右侧的覆雪绿邮筒",
+        "reader-puppy": "读书人脚边朝鸽子叫的小狗",
+        "church-photos": "三人合影、蹲姿摄影师和右后方自拍的两人",
+        "winter-walk": "在广场散步的两位朋友与热饮",
+        "hawthorn-cart": "冰糖葫芦摊与粉衣小顾客",
+        "pigeon-feeding": "喂鸽子的男孩与鸽群",
+        "winter-portrait": "红斗篷模特与拿手机的摄影者"
+      }
+    },
+    {
+      "file": "originals/plaza-winter-portraits.png",
+      "sourceFile": "exec-170c64e9-7e36-47a1-8bfb-1fc65a502e06.png",
+      "sha256": "5b7df277a32846b6c25b63192d9c54c3943fe91846676a81e17344aab942c803",
+      "width": 942,
+      "height": 1670,
+      "role": "intermediate",
+      "elementId": "winter-walk",
+      "subject": "教堂前合影人群与广场冬装行人",
+      "relatedElementIds": [
+        "church-photos",
+        "winter-portrait",
+        "reader-puppy",
+        "pigeon-feeding"
+      ],
+      "editSource": "../round-03/A3-sophia-ice-pops.png",
+      "designReference": "../round-01/A-sophia-ice-pops.png"
+    },
+    {
+      "file": "originals/lamppost-perspective.png",
+      "sourceFile": "exec-7bdf9b39-4a70-4b40-9206-539e301b7de6.png",
+      "sha256": "32377d27cdcba0040975f69e6807eecc1f870d889fbee0b446016652c0d85560",
+      "width": 942,
+      "height": 1670,
+      "role": "intermediate",
+      "elementId": "church-photos",
+      "subject": "清理路灯后过小人影并保留合影区",
+      "editSource": "originals/plaza-winter-portraits.png"
+    }
+  ]
+}

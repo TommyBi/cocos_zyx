@@ -1,0 +1,36 @@
+{
+  "cityId": "guiyang",
+  "masterSha256": "1276fb2719ba4261de568eea067bf9f1073a6e69b009172a82f1fe893272e90a",
+  "points": 44,
+  "fixed": 13,
+  "groups": 18,
+  "method": "项目锁布局函数；设计数据，静态手机视口；未使用游戏运行包",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "first": [
+        "pencil-roll",
+        "blue-bus",
+        "persimmon-fruit"
+      ],
+      "triples": 816,
+      "deferredTriples": 63
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "first": [
+        "pencil-roll",
+        "blue-bus",
+        "persimmon-fruit"
+      ],
+      "triples": 816,
+      "deferredTriples": 47
+    }
+  ]
+}

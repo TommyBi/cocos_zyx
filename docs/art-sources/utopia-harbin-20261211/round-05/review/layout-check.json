@@ -1,0 +1,45 @@
+{
+  "cityId": "harbin",
+  "masterSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "points": 56,
+  "fixed": 8,
+  "groups": 30,
+  "draft": {
+    "tier": "second",
+    "entryCost": 50,
+    "beans": 130,
+    "videos": 9,
+    "total": 180
+  },
+  "method": "项目锁布局函数；设计数据，静态手机视口；未使用游戏运行包",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "adjacentDeferred": [],
+      "first": [
+        "globe-lamp",
+        "sky-pigeons",
+        "green-postbox"
+      ],
+      "triples": 4060,
+      "deferredTriples": 786
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "adjacentDeferred": [],
+      "first": [
+        "globe-lamp",
+        "sky-pigeons",
+        "green-postbox"
+      ],
+      "triples": 4060,
+      "deferredTriples": 786
+    }
+  ]
+}

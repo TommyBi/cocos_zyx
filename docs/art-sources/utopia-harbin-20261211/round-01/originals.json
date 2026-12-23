@@ -1,0 +1,59 @@
+{
+  "cityId": "harbin",
+  "stage": "round-01",
+  "date": "2026-12-11",
+  "source": "ImageGen",
+  "prompts": "prompts.md",
+  "originals": [
+    {
+      "file": "A-sophia-ice-pops.png",
+      "title": "下着雪，吃根冰棍",
+      "elementId": "sophia-ice-pops",
+      "subject": "雪中碰冰棍的好友",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-34761c90-d965-4547-9152-9e34601e3379.png",
+      "sha256": "d40b06cffd5545449f5b1d1643139ba58021d16013710458e062192a30523164"
+    },
+    {
+      "file": "B-songhua-first-glide.png",
+      "title": "松开手，我会滑了",
+      "elementId": "songhua-first-glide",
+      "subject": "独滑的女孩与父亲",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-f715b52c-00db-4c19-b13b-599231b88251.png",
+      "sha256": "f8b16d757eb8883137c49ab7a82d2df012b5b93b0bd35a3c6c9320a4bac773c2"
+    },
+    {
+      "file": "C-ice-swan.png",
+      "title": "冰天鹅醒了",
+      "elementId": "ice-swan",
+      "subject": "冰雕师与天鹅",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-5ab04876-bf78-44c8-8c1f-0a8d79524447.png",
+      "sha256": "8b09b7007bacdbce8ad37522db64c584fd7d927ca5dcbb0bf9a335a7dd18a8cf"
+    },
+    {
+      "file": "D-lilac-balcony.png",
+      "title": "丁香开了，楼下见",
+      "elementId": "lilac-balcony",
+      "subject": "小提琴手和楼下等她的朋友",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-d6c5a6fe-0e5e-4c93-a737-0eaf869e9174.png",
+      "sha256": "90fa251a9eafa7e78fd14e6bb39c050bd3d1fc4f5dfc0410f87654e663671bf6"
+    },
+    {
+      "file": "E-daowai-steam.png",
+      "title": "包子趁热",
+      "elementId": "daowai-steam",
+      "subject": "递早餐的店员与骑车人",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-3ad0075e-38f7-46fa-a75b-c37f011e0a6d.png",
+      "sha256": "88b9deaf6265f1b42ff8c803df231d67248965596eac5438f869cb73f2192149"
+    }
+  ]
+}

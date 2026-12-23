@@ -1,0 +1,491 @@
+{
+  "cityId": "harbin",
+  "revision": "sophia-ice-pops-a5",
+  "imageSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "source": "../elements.json",
+  "units": "母图左上原点，像素。order 是解锁顺位，paintOrder 从远到近。",
+  "base": {
+    "id": "base",
+    "pointIds": [
+      "pink-clouds",
+      "sophia-dome",
+      "sophia-belfry",
+      "sophia-brick",
+      "songhua-river",
+      "corner-cupola",
+      "balcony-rail",
+      "square-paving"
+    ],
+    "retain": "保留粉霞、飘雪、松花江冰面与岸线、广场地砖、沿江道路和栏杆、教堂红砖主体与穹顶、街角建筑、暖窗及不参与解锁的远处行人。"
+  },
+  "groups": [
+    {
+      "id": "globe-lamp",
+      "label": "三盏街灯",
+      "order": 1,
+      "paintOrder": 85,
+      "marker": {
+        "x": 252,
+        "y": 634
+      },
+      "pointIds": [
+        "globe-lamp"
+      ],
+      "include": "三只灯球、灯柱、底座、暖光和落地影。",
+      "restore": "补齐灯柱后的糖葫芦车、松枝和地砖，顾客帽沿盖住柱脚。"
+    },
+    {
+      "id": "sky-pigeons",
+      "label": "掠过穹顶的鸽群",
+      "order": 2,
+      "paintOrder": 14,
+      "marker": {
+        "x": 693,
+        "y": 164
+      },
+      "pointIds": [
+        "sky-pigeons"
+      ],
+      "include": "空中整群白鸽与翼间的雪点。",
+      "restore": "顺云层补淡紫天光，鸽翼之间的天空保持通透。"
+    },
+    {
+      "id": "green-postbox",
+      "label": "寄往下一站",
+      "order": 3,
+      "paintOrder": 94,
+      "marker": {
+        "x": 865,
+        "y": 971
+      },
+      "pointIds": [
+        "green-postbox"
+      ],
+      "include": "绿色邮筒、雪帽、投信口与底座的雪圈。",
+      "restore": "接通后排栏杆、路面和气球贩被遮住的衣摆。"
+    },
+    {
+      "id": "harbin-sausages",
+      "label": "橱窗里的红肠",
+      "order": 4,
+      "paintOrder": 40,
+      "marker": {
+        "x": 79,
+        "y": 688
+      },
+      "pointIds": [
+        "harbin-sausages"
+      ],
+      "include": "成排的熏肠与挂绳。",
+      "restore": "保留上方吊杆、橱窗灯色和下层面包架，去净挂绳。"
+    },
+    {
+      "id": "snow-branch",
+      "label": "枝头一捧雪",
+      "order": 5,
+      "paintOrder": 47,
+      "marker": {
+        "x": 190,
+        "y": 84
+      },
+      "pointIds": [
+        "snow-branch"
+      ],
+      "include": "从左上伸进画面的枯枝、枝杈与枝上积雪。",
+      "restore": "顺着淡蓝天空和街角塔楼的圆顶补画，保留小枝之间的天光。"
+    },
+    {
+      "id": "winter-walk",
+      "label": "边走边聊的朋友",
+      "order": 6,
+      "paintOrder": 70,
+      "marker": {
+        "x": 457,
+        "y": 822
+      },
+      "pointIds": [
+        "winter-walk",
+        "red-beanie"
+      ],
+      "include": "黄围巾与红帽子两人、背包、鞋底和并行的影子。",
+      "restore": "续上身后淡紫铺石，补出被男孩帽子遮挡的鞋边与地面。"
+    },
+    {
+      "id": "songhua-skating",
+      "label": "松花江冰场",
+      "order": 7,
+      "paintOrder": 18,
+      "marker": {
+        "x": 697,
+        "y": 533
+      },
+      "pointIds": [
+        "songhua-skating"
+      ],
+      "include": "冰上分散的滑行人群和贴身浅影。",
+      "restore": "还原水平冰纹与冰面色阶，右侧爬犁活动留在独立组。"
+    },
+    {
+      "id": "bakery-loaves",
+      "label": "一炉大列巴",
+      "order": 8,
+      "paintOrder": 39,
+      "marker": {
+        "x": 74,
+        "y": 758
+      },
+      "pointIds": [
+        "bakery-loaves"
+      ],
+      "include": "同一层陈列的几只金黄圆面包。",
+      "restore": "留好木架和橱窗暖光，补齐积雪枝叶遮住的面包边。"
+    },
+    {
+      "id": "snow-firs",
+      "label": "教堂旁的雪松",
+      "order": 9,
+      "paintOrder": 31,
+      "marker": {
+        "x": 483,
+        "y": 603
+      },
+      "pointIds": [
+        "snow-firs"
+      ],
+      "include": "入口两侧覆雪的常青树与根部雪堆。",
+      "restore": "补回墙砖、台阶、行人背后的积雪和树脚投影底色。"
+    },
+    {
+      "id": "ice-swan",
+      "label": "展翅的冰天鹅",
+      "order": 10,
+      "paintOrder": 62,
+      "marker": {
+        "x": 769,
+        "y": 827
+      },
+      "pointIds": [
+        "ice-swan",
+        "swan-plinth"
+      ],
+      "include": "弯颈的天鹅、分层的羽翼、冰砖底座和淡蓝反光。",
+      "restore": "接通后排栏杆和地面，补齐被摄影者和长椅遮住的冰砖。翅尖之间留透。"
+    },
+    {
+      "id": "riverside-taxi",
+      "label": "黄白出租车",
+      "order": 11,
+      "paintOrder": 26,
+      "marker": {
+        "x": 868,
+        "y": 667
+      },
+      "pointIds": [
+        "riverside-taxi"
+      ],
+      "include": "车身、顶灯、车轮及轮下投影。",
+      "restore": "补连续的车道和路面微光，不带走前景栏杆和气球。"
+    },
+    {
+      "id": "hawthorn-cart",
+      "label": "来一串糖葫芦",
+      "order": 12,
+      "paintOrder": 74,
+      "marker": {
+        "x": 211,
+        "y": 807
+      },
+      "pointIds": [
+        "hawthorn-cart",
+        "pink-customer"
+      ],
+      "include": "摊车、摊主、粉衣女孩、糖葫芦与车轮投影。",
+      "restore": "补全灯柱后的摊车横档、摊主袖口和轮子，恢复车后石路与行人。"
+    },
+    {
+      "id": "north-skyline",
+      "label": "对岸的高楼",
+      "order": 13,
+      "paintOrder": 3,
+      "marker": {
+        "x": 613,
+        "y": 416
+      },
+      "pointIds": [
+        "north-skyline"
+      ],
+      "include": "江北楼群与零星暖窗。",
+      "restore": "补回粉霞下的雾色和树线，冰塔与摩天轮单独覆盖楼影。"
+    },
+    {
+      "id": "square-selfie",
+      "label": "靠近点，拍一张",
+      "order": 14,
+      "paintOrder": 53,
+      "marker": {
+        "x": 591,
+        "y": 679
+      },
+      "pointIds": [
+        "square-selfie"
+      ],
+      "include": "两位靠在一起的游客、扬起的手机与脚下影子。",
+      "restore": "补齐广场地面，复原红斗篷白帽后方的腿脚。"
+    },
+    {
+      "id": "balcony-cafe",
+      "label": "二楼的暖灯",
+      "order": 15,
+      "paintOrder": 44,
+      "marker": {
+        "x": 111,
+        "y": 433
+      },
+      "pointIds": [
+        "balcony-cafe"
+      ],
+      "include": "露台上的几位客人、桌边杯子和座椅。",
+      "restore": "栏杆和顶灯留在建筑上，补出人身后的窗格与空桌面。"
+    },
+    {
+      "id": "river-bus",
+      "label": "沿江公交车",
+      "order": 16,
+      "paintOrder": 25,
+      "marker": {
+        "x": 772,
+        "y": 614
+      },
+      "pointIds": [
+        "river-bus"
+      ],
+      "include": "公交车、车灯、车轮和车底短影。",
+      "restore": "补回车后路缘、沿江栏杆与路面，不能连带抹掉小路灯。"
+    },
+    {
+      "id": "long-coats",
+      "label": "并肩走过街角",
+      "order": 17,
+      "paintOrder": 59,
+      "marker": {
+        "x": 345,
+        "y": 779
+      },
+      "pointIds": [
+        "long-coats"
+      ],
+      "include": "藏青外套和驼色长衣的两位行人、围巾与包。",
+      "restore": "补到摊位和前排朋友身后的衣摆和鞋尖，还原广场铺石。"
+    },
+    {
+      "id": "pigeon-feeding",
+      "label": "撒一把谷粒",
+      "order": 18,
+      "paintOrder": 83,
+      "marker": {
+        "x": 392,
+        "y": 964
+      },
+      "pointIds": [
+        "pigeon-feeding",
+        "ground-pigeons",
+        "pigeon-lift"
+      ],
+      "include": "蹲下的孩子、撒下的谷粒、地鸽、低飞鸽及投影。",
+      "restore": "衔接后排行人的鞋底和长椅旁地砖，不将白狗或黄衣混入鸽群。"
+    },
+    {
+      "id": "snowflake-wheel",
+      "label": "雪花摩天轮",
+      "order": 19,
+      "paintOrder": 7,
+      "marker": {
+        "x": 852,
+        "y": 382
+      },
+      "pointIds": [
+        "snowflake-wheel"
+      ],
+      "include": "完整轮圈、雪花辐条、车厢、支脚和灯点。",
+      "restore": "补齐冰建背后的支脚，轮圈内部留出天空与楼群。"
+    },
+    {
+      "id": "balloon-vendor",
+      "label": "握住一把气球",
+      "order": 20,
+      "paintOrder": 60,
+      "marker": {
+        "x": 881,
+        "y": 749
+      },
+      "pointIds": [
+        "balloons",
+        "balloon-vendor"
+      ],
+      "include": "气球、全部系绳、摊主与随身包。",
+      "restore": "恢复栏杆、路面和摊主在邮筒后方的下身，细线逐根连回手心。"
+    },
+    {
+      "id": "winter-portrait",
+      "label": "红斗篷旅拍",
+      "order": 21,
+      "paintOrder": 73,
+      "marker": {
+        "x": 584,
+        "y": 837
+      },
+      "pointIds": [
+        "winter-portrait",
+        "portrait-phone"
+      ],
+      "include": "红斗篷姑娘、拿手机的摄影者、裙摆、背包和落地影。",
+      "restore": "补回身后冰台与广场，接齐被长椅挡住的摄影者腿脚。"
+    },
+    {
+      "id": "binzhou-bridge",
+      "label": "松花江老江桥",
+      "order": 22,
+      "paintOrder": 12,
+      "marker": {
+        "x": 744,
+        "y": 478
+      },
+      "pointIds": [
+        "binzhou-bridge"
+      ],
+      "include": "整条钢桁梁、桥墩和桥下浅影。",
+      "restore": "续上对岸雪树与冰面，三角桁架的空隙要透出后景。"
+    },
+    {
+      "id": "church-photos",
+      "label": "合影留念",
+      "order": 23,
+      "paintOrder": 52,
+      "marker": {
+        "x": 447,
+        "y": 685
+      },
+      "pointIds": [
+        "church-photos",
+        "crouching-photographer"
+      ],
+      "include": "三位摆姿势的朋友、蹲拍的人和手机。",
+      "restore": "补出石面和台阶前通道，保持与右侧自拍分离。"
+    },
+    {
+      "id": "reader-puppy",
+      "label": "一页书和一声汪",
+      "order": 24,
+      "paintOrder": 92,
+      "marker": {
+        "x": 738,
+        "y": 941
+      },
+      "pointIds": [
+        "reader",
+        "snow-bench",
+        "reader-puppy"
+      ],
+      "include": "长椅、读者、书、鞋边小狗、黄外套与地面接触影。",
+      "restore": "补出椅背后的衣摆和冰台、扶手孔内的铺石，分清白狗和鸽子。"
+    },
+    {
+      "id": "fir-lights",
+      "label": "松树上落了星星",
+      "order": 25,
+      "paintOrder": 32,
+      "marker": {
+        "x": 289,
+        "y": 541
+      },
+      "pointIds": [
+        "fir-lights"
+      ],
+      "include": "带灯饰的整株松树、积雪枝梢与贴地树影。",
+      "restore": "续接教堂左侧窗洞和墙面，枝头与路灯暖光分别处理。"
+    },
+    {
+      "id": "songhua-sled",
+      "label": "红爬犁过江面",
+      "order": 26,
+      "paintOrder": 19,
+      "marker": {
+        "x": 856,
+        "y": 557
+      },
+      "pointIds": [
+        "songhua-sled"
+      ],
+      "include": "一架红爬犁、乘坐者、牵引人和冰上短迹。",
+      "restore": "还原连贯的浅蓝冰面，牵引线和两条细痕收在同一组。"
+    },
+    {
+      "id": "madier-ice-cream",
+      "label": "马迭尔冰激凌",
+      "order": 27,
+      "paintOrder": 103,
+      "marker": {
+        "x": 123,
+        "y": 1058
+      },
+      "pointIds": [
+        "madier-sign",
+        "madier-seller",
+        "madier-ice-cream",
+        "madier-customer",
+        "madier-case"
+      ],
+      "include": "红白小亭、招牌、灯泡、冰柜、售货员、顾客和递出的一支冰棍。",
+      "restore": "前景好友未出现时补全顾客下半身、柜台与摊脚。摊亭移走后补铺石、墙脚、灯座和糖葫芦车。"
+    },
+    {
+      "id": "sophia-windows",
+      "label": "索菲亚亮灯了",
+      "order": 28,
+      "paintOrder": 28,
+      "marker": {
+        "x": 405,
+        "y": 362
+      },
+      "pointIds": [
+        "sophia-windows",
+        "sophia-door"
+      ],
+      "include": "教堂圆鼓座、拱窗和入口由暗至暖的窗光。",
+      "restore": "保留有结构的浅暗窗格、门厅砖拱和环境光，避免窗洞变实心。"
+    },
+    {
+      "id": "ice-festival-tower",
+      "label": "冰雪大世界",
+      "order": 29,
+      "paintOrder": 9,
+      "marker": {
+        "x": 751,
+        "y": 400
+      },
+      "pointIds": [
+        "ice-festival-tower"
+      ],
+      "include": "冰蓝主塔、两侧低冰建与底部灯光。",
+      "restore": "保留江北树线，补出后方楼影与摩天轮下缘，冰建边缘不沾桥梁。"
+    },
+    {
+      "id": "sophia-ice-pops",
+      "label": "下着雪，吃根冰棍",
+      "order": 30,
+      "paintOrder": 115,
+      "marker": {
+        "x": 501,
+        "y": 1277
+      },
+      "pointIds": [
+        "red-scarf",
+        "sophia-ice-pops",
+        "snow-mittens",
+        "earmuffs"
+      ],
+      "include": "前景两位好友、手套、围巾、耳罩、背包和两支奶白冰棍。",
+      "restore": "补齐后方小亭、顾客、邮筒周围积雪和近处整片铺石。飞发、缝隙和围巾流苏逐处留透。"
+    }
+  ]
+}

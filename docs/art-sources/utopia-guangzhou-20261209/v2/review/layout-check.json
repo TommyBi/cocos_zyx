@@ -1,0 +1,35 @@
+{
+  "cityId": "guangzhou",
+  "masterSha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+  "method": "用项目锁布局函数验证静态设计锚点。Chrome 离线审图页逐点点击、搜索、分区及缩放。",
+  "results": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "triples": 816,
+      "deferred": 139,
+      "first": [
+        "tea-service",
+        "lantern-boat",
+        "peony-lantern"
+      ],
+      "reviewedPoints": 40
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "triples": 816,
+      "deferred": 139,
+      "first": [
+        "tea-service",
+        "lantern-boat",
+        "peony-lantern"
+      ],
+      "reviewedPoints": 40
+    }
+  ]
+}

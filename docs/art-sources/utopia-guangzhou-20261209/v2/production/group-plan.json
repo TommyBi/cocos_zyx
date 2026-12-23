@@ -1,0 +1,362 @@
+{
+  "cityId": "guangzhou",
+  "revision": "opera-tea-night-v2",
+  "imageSha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+  "units": "source-pixel",
+  "source": "../E-opera-tea-canton-tower-night.png",
+  "base": {
+    "pointIds": [
+      "eaves",
+      "branch",
+      "drum",
+      "night-rain",
+      "roof",
+      "cafe",
+      "stone-bridge",
+      "rain-rings",
+      "tea-table"
+    ],
+    "include": "木梁、巷屋、石桥、基础灯光、河道雨纹、台面、椅、鼓及前景栏杆。"
+  },
+  "groups": [
+    {
+      "id": "tea-service",
+      "label": "青花茶壶",
+      "order": 1,
+      "paintOrder": 90,
+      "marker": {
+        "x": 415,
+        "y": 1430
+      },
+      "pointIds": [
+        "teapot"
+      ],
+      "include": "青花壶、壶盖、壶柄及桌面接触影。",
+      "restore": "补全壶底桌纹和前景衣摆。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "lantern-boat",
+      "label": "水巷游船",
+      "order": 2,
+      "paintOrder": 34,
+      "marker": {
+        "x": 674,
+        "y": 869
+      },
+      "pointIds": [
+        "boat-canopy",
+        "boat-stern",
+        "boat-ripples"
+      ],
+      "include": "带篷小船、船上所有人、灯、尾波和贴船的金色碎影。",
+      "restore": "接回水纹和岸线；塔的粉紫倒影从船后透出。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "peony-lantern",
+      "label": "檐下牡丹灯",
+      "order": 3,
+      "paintOrder": 76,
+      "marker": {
+        "x": 881,
+        "y": 211
+      },
+      "pointIds": [
+        "lantern",
+        "tassel"
+      ],
+      "include": "整盏灯、吊杆、花纹和流苏。",
+      "restore": "还原木架和夜空，檐下环境暖光保留。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "pastry-plates",
+      "label": "一碟蛋挞",
+      "order": 4,
+      "paintOrder": 92,
+      "marker": {
+        "x": 325,
+        "y": 1487
+      },
+      "pointIds": [
+        "egg-tarts"
+      ],
+      "include": "两只蛋挞连同托碟。",
+      "restore": "补回木纹，保留旁边盘子的边沿。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "lane-bicycle",
+      "label": "岸边单车",
+      "order": 5,
+      "paintOrder": 47,
+      "marker": {
+        "x": 321,
+        "y": 932
+      },
+      "pointIds": [
+        "yellow-bike"
+      ],
+      "include": "单车整车及脚下的短影。",
+      "restore": "接通花坛、石岸与湿地，补出轮辐之间的背景。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "flowers-quay",
+      "label": "岸边簕杜鹃",
+      "order": 6,
+      "paintOrder": 43,
+      "marker": {
+        "x": 333,
+        "y": 825
+      },
+      "pointIds": [
+        "quay-flowers"
+      ],
+      "include": "单车后方花槽里的花簇、绿叶和垂枝。",
+      "restore": "接回石栏和窗台，给先出现的单车留完整后轮。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "dessert-counter",
+      "label": "糖水档口",
+      "order": 7,
+      "paintOrder": 41,
+      "marker": {
+        "x": 140,
+        "y": 783
+      },
+      "pointIds": [
+        "sugar-vendor",
+        "counter-bowls"
+      ],
+      "include": "摊主、顾客、成排瓷碗及递出的托盘。",
+      "restore": "柜面和敞开的店口固定，补全台面和后方储架。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "umbrella-walk",
+      "label": "巷口的花伞",
+      "order": 8,
+      "paintOrder": 31,
+      "marker": {
+        "x": 552,
+        "y": 725
+      },
+      "pointIds": [
+        "pink-umbrella"
+      ],
+      "include": "粉伞与伞下同行人。",
+      "restore": "接起巷道、人行石面和店门，伞下人影随行人。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "tea-cups",
+      "label": "两盏热茶",
+      "order": 9,
+      "paintOrder": 91,
+      "marker": {
+        "x": 512,
+        "y": 1451
+      },
+      "pointIds": [
+        "teacups"
+      ],
+      "include": "妈妈手边与壶旁的两只茶杯及茶水。",
+      "restore": "木桌承托杯底，手指与杯沿分别补齐。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "bridge-company",
+      "label": "桥头避雨的街坊",
+      "order": 10,
+      "paintOrder": 33,
+      "marker": {
+        "x": 865,
+        "y": 618
+      },
+      "pointIds": [
+        "bridge-umbrella"
+      ],
+      "include": "靠桥头的雨伞、持伞人及同伴。",
+      "restore": "补通石栏与桥后夜空。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "round-tower-lights",
+      "label": "圆顶写字楼亮灯",
+      "order": 11,
+      "paintOrder": 8,
+      "marker": {
+        "x": 604,
+        "y": 409
+      },
+      "pointIds": [
+        "round-tower-windows"
+      ],
+      "include": "广州塔左侧圆顶楼和邻楼的分层窗灯。",
+      "restore": "保留楼体和屋脊。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "sesame-and-pudding",
+      "label": "煎堆与双皮奶",
+      "order": 12,
+      "paintOrder": 93,
+      "marker": {
+        "x": 491,
+        "y": 1502
+      },
+      "pointIds": [
+        "sesame-balls",
+        "milk-pudding"
+      ],
+      "include": "芝麻煎堆及碟、双皮奶与瓷匙。",
+      "restore": "还原碗碟下的桌面与接触影。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "stained-glass-light",
+      "paintOrder": 21,
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ],
+      "label": "西关花窗暖灯",
+      "pointIds": [
+        "glass-pane"
+      ],
+      "marker": {
+        "x": 332,
+        "y": 457
+      },
+      "include": "楼上四扇花窗透出的暖光。",
+      "restore": "留住窗棂、窗框与玻璃，空景中压暗室内灯光。",
+      "order": 13
+    },
+    {
+      "id": "opera-case",
+      "label": "后台妆奁与团扇",
+      "order": 14,
+      "paintOrder": 96,
+      "marker": {
+        "x": 226,
+        "y": 1627
+      },
+      "pointIds": [
+        "case",
+        "fan"
+      ],
+      "include": "左下角妆箱、搭布、花饰与团扇。",
+      "restore": "还原柜面与妈妈衣摆，箱扣和扇柄一起出现。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "lit-windows",
+      "label": "江畔高楼亮灯",
+      "order": 15,
+      "paintOrder": 9,
+      "marker": {
+        "x": 834,
+        "y": 446
+      },
+      "pointIds": [
+        "skyline-windows"
+      ],
+      "include": "广州塔右侧楼群的窗灯和楼顶灯线。",
+      "restore": "楼身保留暗色剪影。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "canton-tower",
+      "label": "雨夜广州塔",
+      "order": 16,
+      "paintOrder": 10,
+      "marker": {
+        "x": 693,
+        "y": 382
+      },
+      "pointIds": [
+        "tower-tip",
+        "tower-waist",
+        "tower-water"
+      ],
+      "include": "塔尖、腰身、交叉灯带与水面可见的粉紫碎影。",
+      "restore": "补全远天、楼群和涟漪；近侧屋脊、树叶、游船及其金色灯影各归原位。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "bridge-photographer",
+      "label": "桥上取景人",
+      "order": 17,
+      "paintOrder": 32,
+      "marker": {
+        "x": 756,
+        "y": 620
+      },
+      "pointIds": [
+        "bridge-camera"
+      ],
+      "include": "举手机拍夜景的人和手中手机。",
+      "restore": "石栏完整留在桥上。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    },
+    {
+      "id": "tea-and-opera",
+      "label": "等你收腔",
+      "order": 18,
+      "paintOrder": 70,
+      "marker": {
+        "x": 444,
+        "y": 1103
+      },
+      "pointIds": [
+        "mother",
+        "girl-face",
+        "girl-hand",
+        "performer-hand",
+        "headdress",
+        "water-sleeve"
+      ],
+      "include": "孩子、花旦与妈妈整体出现，连同手势、衣袖、发饰、椅上接触影和孩子的背包。",
+      "restore": "固定木椅、桌体、鼓和栏杆先画全；茶具单独在前层，鼓和前桌沿按原轮廓遮回衣袍。",
+      "originals": [
+        "opera-tea-canton-tower-night"
+      ]
+    }
+  ],
+  "caption": "嗰晚，我望住戏台，阿妈望住我。",
+  "completionQuote": "人一世，讲到尾，都系一个情字。\n慢慢嚟，听我讲落去。"
+}

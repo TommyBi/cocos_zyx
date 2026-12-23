@@ -1,0 +1,321 @@
+{
+  "title": "等你收腔",
+  "canvas": {
+    "width": 940,
+    "height": 1672
+  },
+  "windowCrop": {
+    "x": 30,
+    "y": 816,
+    "width": 880,
+    "height": 564,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 940,
+      "height": 836
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 836,
+      "width": 940,
+      "height": 836
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "tea-service",
+      "label": "青花茶壶",
+      "paintOrder": 90,
+      "marker": {
+        "x": 415,
+        "y": 1430
+      },
+      "layer": {
+        "file": "tea-service.png",
+        "x": 350,
+        "y": 1380,
+        "width": 131,
+        "height": 98
+      }
+    },
+    {
+      "id": "lantern-boat",
+      "label": "水巷游船",
+      "paintOrder": 34,
+      "marker": {
+        "x": 674,
+        "y": 869
+      },
+      "layer": {
+        "file": "lantern-boat.png",
+        "x": 544,
+        "y": 789,
+        "width": 244,
+        "height": 231
+      }
+    },
+    {
+      "id": "peony-lantern",
+      "label": "檐下牡丹灯",
+      "paintOrder": 76,
+      "marker": {
+        "x": 881,
+        "y": 211
+      },
+      "layer": {
+        "file": "peony-lantern.png",
+        "x": 808,
+        "y": 0,
+        "width": 132,
+        "height": 520
+      }
+    },
+    {
+      "id": "pastry-plates",
+      "label": "一碟蛋挞",
+      "paintOrder": 92,
+      "marker": {
+        "x": 325,
+        "y": 1487
+      },
+      "layer": {
+        "file": "pastry-plates.png",
+        "x": 244,
+        "y": 1456,
+        "width": 151,
+        "height": 67
+      }
+    },
+    {
+      "id": "lane-bicycle",
+      "label": "岸边单车",
+      "paintOrder": 47,
+      "marker": {
+        "x": 321,
+        "y": 932
+      },
+      "layer": {
+        "file": "lane-bicycle.png",
+        "x": 256,
+        "y": 851,
+        "width": 128,
+        "height": 153
+      }
+    },
+    {
+      "id": "flowers-quay",
+      "label": "岸边簕杜鹃",
+      "paintOrder": 43,
+      "marker": {
+        "x": 333,
+        "y": 825
+      },
+      "layer": {
+        "file": "flowers-quay.png",
+        "x": 222,
+        "y": 736,
+        "width": 253,
+        "height": 248
+      }
+    },
+    {
+      "id": "dessert-counter",
+      "label": "糖水档口",
+      "paintOrder": 41,
+      "marker": {
+        "x": 140,
+        "y": 783
+      },
+      "layer": {
+        "file": "dessert-counter.png",
+        "x": 68,
+        "y": 699,
+        "width": 178,
+        "height": 182
+      }
+    },
+    {
+      "id": "umbrella-walk",
+      "label": "巷口的花伞",
+      "paintOrder": 31,
+      "marker": {
+        "x": 552,
+        "y": 725
+      },
+      "layer": {
+        "file": "umbrella-walk.png",
+        "x": 500,
+        "y": 690,
+        "width": 90,
+        "height": 126
+      }
+    },
+    {
+      "id": "tea-cups",
+      "label": "两盏热茶",
+      "paintOrder": 91,
+      "marker": {
+        "x": 512,
+        "y": 1451
+      },
+      "layer": {
+        "file": "tea-cups.png",
+        "x": 248,
+        "y": 1421,
+        "width": 296,
+        "height": 55
+      }
+    },
+    {
+      "id": "bridge-company",
+      "label": "桥头避雨的街坊",
+      "paintOrder": 33,
+      "marker": {
+        "x": 865,
+        "y": 618
+      },
+      "layer": {
+        "file": "bridge-company.png",
+        "x": 795,
+        "y": 564,
+        "width": 139,
+        "height": 112
+      }
+    },
+    {
+      "id": "round-tower-lights",
+      "label": "圆顶写字楼亮灯",
+      "paintOrder": 8,
+      "marker": {
+        "x": 604,
+        "y": 409
+      },
+      "layer": {
+        "file": "round-tower-lights.png",
+        "x": 524,
+        "y": 347,
+        "width": 150,
+        "height": 165
+      }
+    },
+    {
+      "id": "sesame-and-pudding",
+      "label": "煎堆与双皮奶",
+      "paintOrder": 93,
+      "marker": {
+        "x": 491,
+        "y": 1502
+      },
+      "layer": {
+        "file": "sesame-and-pudding.png",
+        "x": 375,
+        "y": 1459,
+        "width": 199,
+        "height": 79
+      }
+    },
+    {
+      "id": "stained-glass-light",
+      "label": "西关花窗暖灯",
+      "paintOrder": 21,
+      "marker": {
+        "x": 332,
+        "y": 457
+      },
+      "layer": {
+        "file": "stained-glass-light.png",
+        "x": 234,
+        "y": 392,
+        "width": 186,
+        "height": 129
+      }
+    },
+    {
+      "id": "opera-case",
+      "label": "后台妆奁与团扇",
+      "paintOrder": 96,
+      "marker": {
+        "x": 226,
+        "y": 1627
+      },
+      "layer": {
+        "file": "opera-case.png",
+        "x": 0,
+        "y": 1528,
+        "width": 359,
+        "height": 144
+      }
+    },
+    {
+      "id": "lit-windows",
+      "label": "江畔高楼亮灯",
+      "paintOrder": 9,
+      "marker": {
+        "x": 834,
+        "y": 446
+      },
+      "layer": {
+        "file": "lit-windows.png",
+        "x": 720,
+        "y": 337,
+        "width": 186,
+        "height": 225
+      }
+    },
+    {
+      "id": "canton-tower",
+      "label": "雨夜广州塔",
+      "paintOrder": 10,
+      "marker": {
+        "x": 693,
+        "y": 382
+      },
+      "layer": {
+        "file": "canton-tower.png",
+        "x": 653,
+        "y": 209,
+        "width": 87,
+        "height": 870
+      }
+    },
+    {
+      "id": "bridge-photographer",
+      "label": "桥上取景人",
+      "paintOrder": 32,
+      "marker": {
+        "x": 756,
+        "y": 620
+      },
+      "layer": {
+        "file": "bridge-photographer.png",
+        "x": 720,
+        "y": 576,
+        "width": 81,
+        "height": 103
+      }
+    },
+    {
+      "id": "tea-and-opera",
+      "label": "等你收腔",
+      "paintOrder": 70,
+      "marker": {
+        "x": 444,
+        "y": 1103
+      },
+      "layer": {
+        "file": "tea-and-opera.png",
+        "x": 0,
+        "y": 694,
+        "width": 940,
+        "height": 978
+      }
+    }
+  ]
+}

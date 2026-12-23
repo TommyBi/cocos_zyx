@@ -1,0 +1,246 @@
+{
+  "revision": "opera-tea-night-v2",
+  "source": "../elements.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "eaves",
+      "name": "戏台木雕",
+      "owner": "base"
+    },
+    {
+      "number": 2,
+      "id": "lantern",
+      "name": "牡丹花灯",
+      "owner": "peony-lantern"
+    },
+    {
+      "number": 3,
+      "id": "tassel",
+      "name": "雨檐里的灯穗",
+      "owner": "peony-lantern"
+    },
+    {
+      "number": 4,
+      "id": "branch",
+      "name": "横过夜空的枝叶",
+      "owner": "base"
+    },
+    {
+      "number": 5,
+      "id": "drum",
+      "name": "台前小鼓",
+      "owner": "base"
+    },
+    {
+      "number": 6,
+      "id": "case",
+      "name": "后台妆奁",
+      "owner": "opera-case"
+    },
+    {
+      "number": 7,
+      "id": "fan",
+      "name": "绘花团扇",
+      "owner": "opera-case"
+    },
+    {
+      "number": 8,
+      "id": "night-rain",
+      "name": "雨夜靛蓝",
+      "owner": "base"
+    },
+    {
+      "number": 9,
+      "id": "tower-tip",
+      "name": "广州塔尖",
+      "owner": "canton-tower"
+    },
+    {
+      "number": 10,
+      "id": "tower-waist",
+      "name": "广州塔腰身",
+      "owner": "canton-tower"
+    },
+    {
+      "number": 11,
+      "id": "skyline-windows",
+      "name": "珠江新城灯窗",
+      "owner": "lit-windows"
+    },
+    {
+      "number": 12,
+      "id": "tower-water",
+      "name": "水里的塔色",
+      "owner": "canton-tower"
+    },
+    {
+      "number": 13,
+      "id": "roof",
+      "name": "西关山花",
+      "owner": "base"
+    },
+    {
+      "number": 14,
+      "id": "glass-pane",
+      "name": "彩色花窗",
+      "owner": "stained-glass-light"
+    },
+    {
+      "number": 15,
+      "id": "sugar-vendor",
+      "name": "檐下糖水档",
+      "owner": "dessert-counter"
+    },
+    {
+      "number": 16,
+      "id": "counter-bowls",
+      "name": "柜上的瓷碗",
+      "owner": "dessert-counter"
+    },
+    {
+      "number": 17,
+      "id": "cafe",
+      "name": "临水小桌",
+      "owner": "base"
+    },
+    {
+      "number": 18,
+      "id": "quay-flowers",
+      "name": "岸边簕杜鹃",
+      "owner": "flowers-quay"
+    },
+    {
+      "number": 19,
+      "id": "yellow-bike",
+      "name": "停在雨里的单车",
+      "owner": "lane-bicycle"
+    },
+    {
+      "number": 20,
+      "id": "pink-umbrella",
+      "name": "粉伞下的同行人",
+      "owner": "umbrella-walk"
+    },
+    {
+      "number": 21,
+      "id": "stone-bridge",
+      "name": "水巷石拱桥",
+      "owner": "base"
+    },
+    {
+      "number": 22,
+      "id": "bridge-camera",
+      "name": "桥上取景的人",
+      "owner": "bridge-photographer"
+    },
+    {
+      "number": 23,
+      "id": "bridge-umbrella",
+      "name": "桥头避雨",
+      "owner": "bridge-company"
+    },
+    {
+      "number": 24,
+      "id": "boat-canopy",
+      "name": "灯船与篷顶",
+      "owner": "lantern-boat"
+    },
+    {
+      "number": 25,
+      "id": "boat-stern",
+      "name": "船尾人家",
+      "owner": "lantern-boat"
+    },
+    {
+      "number": 26,
+      "id": "boat-ripples",
+      "name": "桨边碎金",
+      "owner": "lantern-boat"
+    },
+    {
+      "number": 27,
+      "id": "rain-rings",
+      "name": "雨点入水",
+      "owner": "base"
+    },
+    {
+      "number": 28,
+      "id": "mother",
+      "name": "茶桌旁的妈妈",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 29,
+      "id": "girl-face",
+      "name": "仰起的小脸",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 30,
+      "id": "girl-hand",
+      "name": "第一次学转腕",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 31,
+      "id": "performer-hand",
+      "name": "花旦示范的手势",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 32,
+      "id": "headdress",
+      "name": "鬓边珠花",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 33,
+      "id": "water-sleeve",
+      "name": "绣袍与水袖",
+      "owner": "tea-and-opera"
+    },
+    {
+      "number": 34,
+      "id": "tea-table",
+      "name": "圆茶桌",
+      "owner": "base"
+    },
+    {
+      "number": 35,
+      "id": "teapot",
+      "name": "青花茶壶",
+      "owner": "tea-service"
+    },
+    {
+      "number": 36,
+      "id": "teacups",
+      "name": "两盏热茶",
+      "owner": "tea-cups"
+    },
+    {
+      "number": 37,
+      "id": "egg-tarts",
+      "name": "广式蛋挞",
+      "owner": "pastry-plates"
+    },
+    {
+      "number": 38,
+      "id": "sesame-balls",
+      "name": "芝麻煎堆",
+      "owner": "sesame-and-pudding"
+    },
+    {
+      "number": 39,
+      "id": "milk-pudding",
+      "name": "一碗双皮奶",
+      "owner": "sesame-and-pudding"
+    },
+    {
+      "number": 40,
+      "id": "round-tower-windows",
+      "name": "层层亮起的窗灯",
+      "owner": "round-tower-lights"
+    }
+  ]
+}

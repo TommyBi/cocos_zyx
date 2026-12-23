@@ -1,0 +1,1314 @@
+{
+  "cityId": "guiyang",
+  "revision": "hillside-sketch-v5",
+  "title": "把贵阳画进本子里",
+  "image": "D-gaopo-miao-attire.png",
+  "approval": {
+    "date": "2026-12-05",
+    "version": "D 五稿",
+    "stage": "母图已确认，讲解与分组设计"
+  },
+  "imageSha256": "1276fb2719ba4261de568eea067bf9f1073a6e69b009172a82f1fe893272e90a",
+  "canvas": {
+    "width": 941,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "anchor": "[x, y]",
+    "bounds": "[left, top, right, bottom]"
+  },
+  "usage": "编号用于审画。点亮组为设计顺序，拾取框可相交；最终裁片边界以无损拆件为准。",
+  "zones": [
+    {
+      "id": "ridge",
+      "name": "山脊与群桥"
+    },
+    {
+      "id": "new-town",
+      "name": "花果园与湿地"
+    },
+    {
+      "id": "river",
+      "name": "南明河与老街"
+    },
+    {
+      "id": "road",
+      "name": "山路与步道"
+    },
+    {
+      "id": "terrace",
+      "name": "写生的山台"
+    },
+    {
+      "id": "family",
+      "name": "祖孙的衣食与画本"
+    }
+  ],
+  "sources": {
+    "composition": {
+      "title": "贵阳制作单 · 跨地点的艺术取景",
+      "url": "../README.md"
+    },
+    "yachi": {
+      "title": "贵州广播电视台 · 鸭池河大桥",
+      "url": "https://www.gzstv.com/a/30fe749f59504ea18466888b91eafd7f"
+    },
+    "huaguoyuan": {
+      "title": "花果园文化艺术中心湖畔实景",
+      "url": "https://commons.wikimedia.org/wiki/File:贵阳花果园文化艺术中心.jpg"
+    },
+    "towers": {
+      "title": "花果园湿地公园实景",
+      "url": "https://gs.ctrip.com/html5/you/sight/guiyang33/1831301.html"
+    },
+    "jiaxiu": {
+      "title": "贵州日报 · 甲秀楼与浮玉桥",
+      "url": "https://szb.eyesnews.cn/pc/cont/202409/21/content_135152.html"
+    },
+    "gaopo": {
+      "title": "中国网 · 高坡苗族服饰现场摄影",
+      "url": "https://photo.china.com.cn/city/2013-09/12/content_30697515.htm"
+    },
+    "backpanel": {
+      "title": "贵州数字出版云村寨 · 高坡背牌与服饰",
+      "url": "https://www.yuncunzhai.com/book/252067.jhtml"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "morning-cloud",
+      "zone": "ridge",
+      "name": "雨后的晴空",
+      "anchor": [
+        128,
+        68
+      ],
+      "bounds": [
+        0,
+        0,
+        327,
+        148
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "云顶受了暖光，云底还留着山里的蓝。画面用这一层亮色打开群山的纵深。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 2,
+      "id": "green-ridges",
+      "zone": "ridge",
+      "name": "喀斯特山脊",
+      "anchor": [
+        385,
+        158
+      ],
+      "bounds": [
+        278,
+        112,
+        494,
+        209
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "峰顶连成几道深浅不同的折线，楼群与桥都嵌在山势的起伏之间。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 3,
+      "id": "limestone-face",
+      "zone": "ridge",
+      "name": "裸露的浅色岩壁",
+      "anchor": [
+        202,
+        457
+      ],
+      "bounds": [
+        93,
+        405,
+        294,
+        509
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "林冠在陡处让出一截浅色岩面。它给横跨峡谷的红桥提供了高度参照。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 4,
+      "id": "valley-river",
+      "zone": "ridge",
+      "name": "谷底的青绿河道",
+      "anchor": [
+        424,
+        466
+      ],
+      "bounds": [
+        362,
+        424,
+        492,
+        552
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "顺着谷底的水色往回找，才看得出桥面离水有多远。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 5,
+      "id": "viaduct-piers",
+      "zone": "ridge",
+      "name": "远桥的细墩",
+      "anchor": [
+        145,
+        184
+      ],
+      "bounds": [
+        60,
+        144,
+        284,
+        218
+      ],
+      "owner": "distant-viaduct",
+      "includes": "点亮组 · 雾中的高架桥",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "最高一层山脊上的弯桥用一排细墩站稳，远端渐渐隐入雾线。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "composition"
+      ],
+      "related": [
+        "steel-arch",
+        "fuyu-crossing"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "steel-arch",
+      "zone": "ridge",
+      "name": "拱肋与立柱",
+      "anchor": [
+        438,
+        227
+      ],
+      "bounds": [
+        303,
+        199,
+        621,
+        272
+      ],
+      "owner": "canyon-arch",
+      "includes": "点亮组 · 峡谷中的拱桥",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "桥面下方的一道弧线是识别这座桥的线索，拱肋与桥面之间露出山色。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "composition"
+      ],
+      "related": [
+        "fuyu-crossing",
+        "viaduct-piers"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "red-pylons",
+      "zone": "ridge",
+      "name": "鸭池河大桥的红塔",
+      "anchor": [
+        228,
+        277
+      ],
+      "bounds": [
+        198,
+        209,
+        248,
+        380
+      ],
+      "owner": "yachi-bridge",
+      "includes": "点亮组 · 红色鸭池河大桥",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "桥型取自连接贵阳清镇和毕节黔西的鸭池河大桥。两座红塔立起了画中最远也最醒目的路标。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "yachi"
+      ],
+      "related": [
+        "stay-fan",
+        "truss-deck",
+        "bridge-on-paper"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "stay-fan",
+      "zone": "ridge",
+      "name": "扇形斜拉索",
+      "anchor": [
+        517,
+        310
+      ],
+      "bounds": [
+        427,
+        249,
+        578,
+        358
+      ],
+      "owner": "yachi-bridge",
+      "includes": "点亮组 · 红色鸭池河大桥",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "细索从塔身斜向桥面，在山色前张开。女孩把这几组斜线也收进了画本。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "yachi"
+      ],
+      "related": [
+        "red-pylons",
+        "truss-deck",
+        "bridge-on-paper"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "truss-deck",
+      "zone": "ridge",
+      "name": "跨谷的红色桁梁",
+      "anchor": [
+        378,
+        342
+      ],
+      "bounds": [
+        261,
+        318,
+        488,
+        358
+      ],
+      "owner": "yachi-bridge",
+      "includes": "点亮组 · 红色鸭池河大桥",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "横梁下面连续的小三角，让这条远处的横线读得出厚度。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "yachi"
+      ],
+      "related": [
+        "red-pylons",
+        "stay-fan",
+        "bridge-on-paper"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "frame-canopy",
+      "zone": "ridge",
+      "name": "伸进画里的树冠",
+      "anchor": [
+        890,
+        143
+      ],
+      "bounds": [
+        844,
+        44,
+        940,
+        286
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "树枝从身后伸到天空里，提醒我们是站在山上看城。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 11,
+      "id": "autumn-fruit",
+      "zone": "ridge",
+      "name": "橘红的柿子",
+      "anchor": [
+        654,
+        119
+      ],
+      "bounds": [
+        466,
+        0,
+        929,
+        201
+      ],
+      "owner": "persimmon-fruit",
+      "includes": "点亮组 · 枝头的秋柿",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "红塔上方有几枚同色的果实。一近一远，让山风有了秋天的温度。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 12,
+      "id": "housing-bank",
+      "zone": "new-town",
+      "name": "山坡上的花果园住宅",
+      "anchor": [
+        222,
+        616
+      ],
+      "bounds": [
+        30,
+        546,
+        447,
+        686
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "住宅在画里成片铺到山脚。楼层与窗格的密度是识别花果园的重要线索。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "huaguoyuan"
+      ],
+      "related": []
+    },
+    {
+      "number": 13,
+      "id": "twin-silhouette",
+      "zone": "new-town",
+      "name": "并肩的双子塔",
+      "anchor": [
+        829,
+        473
+      ],
+      "bounds": [
+        749,
+        427,
+        896,
+        659
+      ],
+      "owner": "lake-twin-towers",
+      "includes": "点亮组 · 花果园双子塔",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "两栋塔身靠得近，在一片暖色住宅之上留下两条冷色竖线。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "towers"
+      ],
+      "related": []
+    },
+    {
+      "number": 14,
+      "id": "arts-facade",
+      "zone": "new-town",
+      "name": "花果园的“白宫”",
+      "anchor": [
+        659,
+        618
+      ],
+      "bounds": [
+        472,
+        546,
+        810,
+        736
+      ],
+      "owner": "arts-center",
+      "includes": "点亮组 · 湖边的花果园艺术中心",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "一层层退进的白色立面和深色屋顶，取自花果园湿地旁俗称“白宫”的艺术中心。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "huaguoyuan"
+      ],
+      "related": [
+        "arts-reflection",
+        "wetland-water"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "wetland-water",
+      "zone": "new-town",
+      "name": "湿地公园的水光",
+      "anchor": [
+        628,
+        755
+      ],
+      "bounds": [
+        479,
+        735,
+        744,
+        786
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "湖岸的一道亮水，把密集住宅和低处树带分开。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "huaguoyuan"
+      ],
+      "related": [
+        "arts-facade",
+        "arts-reflection"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "arts-reflection",
+      "zone": "new-town",
+      "name": "白楼下的浅色倒影",
+      "anchor": [
+        713,
+        748
+      ],
+      "bounds": [
+        555,
+        735,
+        787,
+        766
+      ],
+      "owner": "arts-center",
+      "includes": "点亮组 · 湖边的花果园艺术中心",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "水里的一小段乳白色跟着楼身一起出现，树影间仍透着湖水的蓝。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "arts-facade",
+        "wetland-water"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "pink-grove",
+      "zone": "new-town",
+      "name": "岸边的粉色树冠",
+      "anchor": [
+        389,
+        703
+      ],
+      "bounds": [
+        332,
+        681,
+        463,
+        744
+      ],
+      "owner": "lakeside-blossoms",
+      "includes": "点亮组 · 湖畔的一片花树",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "从楼群移向湖边，大片绿叶中有一团粉色，是步行视线可以停下来的地方。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 18,
+      "id": "river-lane",
+      "zone": "river",
+      "name": "沿河的灰瓦街屋",
+      "anchor": [
+        301,
+        842
+      ],
+      "bounds": [
+        42,
+        790,
+        481,
+        978
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "沿街木屋一间接一间，屋脊的方向把视线领向河心。沿石岸散步时，木窗和店门离河水只有几步。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 19,
+      "id": "wood-lanterns",
+      "zone": "river",
+      "name": "檐下成串的小灯笼",
+      "anchor": [
+        172,
+        944
+      ],
+      "bounds": [
+        48,
+        903,
+        308,
+        982
+      ],
+      "owner": "lane-lanterns",
+      "includes": "点亮组 · 屋檐下的红灯笼",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "红灯笼落在临街木柱的间隙里，山上也能认出街边有人家。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 20,
+      "id": "fuyu-crossing",
+      "zone": "river",
+      "name": "浮玉桥与石台",
+      "anchor": [
+        563,
+        875
+      ],
+      "bounds": [
+        466,
+        849,
+        656,
+        921
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "石桥串起河岸与甲秀楼的石台。拱洞里的水色让小桥和远山中的拱桥互相呼应。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "jiaxiu"
+      ],
+      "related": [
+        "steel-arch",
+        "viaduct-piers"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "jiaxiu-eaves",
+      "zone": "river",
+      "name": "甲秀楼的三重檐",
+      "anchor": [
+        683,
+        815
+      ],
+      "bounds": [
+        625,
+        764,
+        753,
+        889
+      ],
+      "owner": "jiaxiu-pavilion",
+      "includes": "点亮组 · 甲秀楼",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "三层檐角在水上依次挑开，楼身的红与石栏的白，在树丛中仍然分得清。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "jiaxiu"
+      ],
+      "related": [
+        "jiaxiu-reflection",
+        "islet-willows"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "jiaxiu-reflection",
+      "zone": "river",
+      "name": "河里的红楼影子",
+      "anchor": [
+        684,
+        918
+      ],
+      "bounds": [
+        640,
+        899,
+        739,
+        968
+      ],
+      "owner": "jiaxiu-pavilion",
+      "includes": "点亮组 · 甲秀楼",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "楼身在水面散成一条较软的红褐色影子，和岸上的实线形成呼应。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "jiaxiu-eaves",
+        "islet-willows"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "islet-willows",
+      "zone": "river",
+      "name": "楼右的垂柳",
+      "anchor": [
+        789,
+        864
+      ],
+      "bounds": [
+        744,
+        821,
+        828,
+        942
+      ],
+      "owner": "river-willows",
+      "includes": "点亮组 · 红楼旁的垂柳",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "细柳垂到水边，楼前石台显得更高，水岸的转弯也柔和下来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "jiaxiu-eaves",
+        "jiaxiu-reflection"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "water-steps",
+      "zone": "river",
+      "name": "临水栏杆与石岸",
+      "anchor": [
+        409,
+        924
+      ],
+      "bounds": [
+        339,
+        888,
+        504,
+        959
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "从瓦檐往下看，石岸和栏杆给散步的人留出了一条沿着水走的路。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 25,
+      "id": "switchback",
+      "zone": "road",
+      "name": "绕山的公路",
+      "anchor": [
+        641,
+        1043
+      ],
+      "bounds": [
+        492,
+        995,
+        714,
+        1169
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "弯道两端被树冠挡住，只有车出现时，才容易一眼看明白它的走向。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 26,
+      "id": "blue-city-bus",
+      "zone": "road",
+      "name": "转弯的蓝公交",
+      "anchor": [
+        588,
+        1053
+      ],
+      "bounds": [
+        538,
+        1026,
+        631,
+        1097
+      ],
+      "owner": "blue-bus",
+      "includes": "点亮组 · 弯道上的蓝公交",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "蓝车刚从树后转出来，前轮还在弯里，车尾已经离开阴影。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 27,
+      "id": "laundry-rail",
+      "zone": "road",
+      "name": "楼前晾晒的衣物",
+      "anchor": [
+        744,
+        1042
+      ],
+      "bounds": [
+        700,
+        1017,
+        793,
+        1080
+      ],
+      "owner": "balcony-laundry",
+      "includes": "点亮组 · 晾在阳台的衣服",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "阳台栏杆上晾着浅色衣物。远看是一排住宅，放大看才有一家人的生活。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 28,
+      "id": "stone-walk",
+      "zone": "road",
+      "name": "观景步道与围栏",
+      "anchor": [
+        122,
+        1001
+      ],
+      "bounds": [
+        0,
+        959,
+        339,
+        1130
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "步道边的立柱从近到远一根根变矮，山台下面还有一层可以走到的地方。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 29,
+      "id": "backpack-hiker",
+      "zone": "road",
+      "name": "背包上山的一行人",
+      "anchor": [
+        59,
+        990
+      ],
+      "bounds": [
+        0,
+        941,
+        109,
+        1061
+      ],
+      "owner": "hill-walkers",
+      "includes": "点亮组 · 沿栏杆上山的人",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "左边的背包客走在石阶上。同行的人和脚下的短影一起出现。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 30,
+      "id": "three-friends",
+      "zone": "road",
+      "name": "在栏杆旁合影的朋友",
+      "anchor": [
+        249,
+        1019
+      ],
+      "bounds": [
+        197,
+        983,
+        290,
+        1117
+      ],
+      "owner": "overlook-friends",
+      "includes": "点亮组 · 步道上的三个朋友",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "三个人在栏杆边凑近，身后的城正好收进同一个取景框。合影是为此画拟写的生活片段。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 31,
+      "id": "seat-rock",
+      "zone": "terrace",
+      "name": "可以坐下的山石",
+      "anchor": [
+        579,
+        1622
+      ],
+      "bounds": [
+        387,
+        1553,
+        749,
+        1671
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "场景讲解",
+        "cue": "轻触编号，放大这里的画面。",
+        "copy": "这块石头的平面承着人和画具。它的棱线决定了近景道具的落点。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 32,
+      "id": "plume-grass",
+      "zone": "terrace",
+      "name": "风里的浅色芒穗",
+      "anchor": [
+        864,
+        1220
+      ],
+      "bounds": [
+        653,
+        1162,
+        940,
+        1336
+      ],
+      "owner": "hillside-plumes",
+      "includes": "点亮组 · 山风里的芒穗",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "几枝浅穗从深绿草丛里探出头，弯曲的长茎带着山风的方向。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 33,
+      "id": "vacuum-flask",
+      "zone": "terrace",
+      "name": "伸手可及的保温壶",
+      "anchor": [
+        818,
+        1408
+      ],
+      "bounds": [
+        775,
+        1306,
+        881,
+        1521
+      ],
+      "owner": "sketch-thermos",
+      "includes": "点亮组 · 山台上的保温壶",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "保温壶放在石头的平处，提手朝外，画累了伸手就能够到。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 34,
+      "id": "canvas-pencil-roll",
+      "zone": "terrace",
+      "name": "打开的花布笔袋",
+      "anchor": [
+        842,
+        1540
+      ],
+      "bounds": [
+        647,
+        1476,
+        906,
+        1621
+      ],
+      "owner": "pencil-roll",
+      "includes": "点亮组 · 摊开的彩铅卷",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "花布从两侧卷起，露出一排不同颜色的铅笔，褐色扣带放在旁边。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "colored-pencils",
+        "drawing-hand"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "colored-pencils",
+      "zone": "terrace",
+      "name": "笔卷里的几支颜色",
+      "anchor": [
+        749,
+        1555
+      ],
+      "bounds": [
+        675,
+        1517,
+        825,
+        1595
+      ],
+      "owner": "pencil-roll",
+      "includes": "点亮组 · 摊开的彩铅卷",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "点亮本组时淡入，选中编号后放大局部。",
+        "copy": "蓝和绿可以留给远山，女孩手上那支红色已经派上了用场。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "canvas-pencil-roll",
+        "drawing-hand"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "grandmother-profile",
+      "zone": "family",
+      "name": "奶奶看向山谷的侧脸",
+      "anchor": [
+        189,
+        1198
+      ],
+      "bounds": [
+        0,
+        1024,
+        262,
+        1305
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "奶奶坐在孩子身边，手里的早饭还热着。画里的这一刻，她愿意陪孩子把桥画完。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 37,
+      "id": "grandmother-wrap",
+      "zone": "family",
+      "name": "奶奶的深色盘帕",
+      "anchor": [
+        117,
+        1107
+      ],
+      "bounds": [
+        0,
+        1023,
+        264,
+        1254
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "宽幅盘帕与侧边的布花参考了贵阳花溪高坡苗族服饰的现场照片。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "gaopo"
+      ],
+      "related": [
+        "child-headwrap",
+        "paired-back-panels"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "silver-collar",
+      "zone": "family",
+      "name": "银项圈与耳坠",
+      "anchor": [
+        124,
+        1313
+      ],
+      "bounds": [
+        53,
+        1220,
+        176,
+        1380
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "奶奶转头的时候，层叠项饰贴着领边，侧脸下方露出一只小耳坠。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "gaopo"
+      ],
+      "related": []
+    },
+    {
+      "number": 39,
+      "id": "sticky-rice",
+      "zone": "family",
+      "name": "纸包里的糯米饭",
+      "anchor": [
+        220,
+        1304
+      ],
+      "bounds": [
+        164,
+        1253,
+        272,
+        1361
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "纸角向外翻开，让热气散一散；奶奶把这份山上的早点握在手心。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 40,
+      "id": "child-headwrap",
+      "zone": "family",
+      "name": "孩子盘帕上的布花",
+      "anchor": [
+        326,
+        1138
+      ],
+      "bounds": [
+        268,
+        1050,
+        512,
+        1292
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "孩子的盘帕尺寸小些，布花落在左后侧，低头时能从山色里认出她的轮廓。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "gaopo"
+      ],
+      "related": [
+        "grandmother-wrap",
+        "paired-back-panels"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "paired-back-panels",
+      "zone": "family",
+      "name": "双辫下的挑花背饰",
+      "anchor": [
+        351,
+        1455
+      ],
+      "bounds": [
+        220,
+        1327,
+        463,
+        1574
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "两片背饰从肩头垂下来。画里按儿童身量调整了高坡背牌的比例，腰间的扣饰随着布带落下。"
+      },
+      "contentKind": "实景取材与画面解读",
+      "sourceKeys": [
+        "backpanel"
+      ],
+      "related": [
+        "grandmother-wrap",
+        "child-headwrap"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "sash-and-pleats",
+      "zone": "family",
+      "name": "织带与深色裙褶",
+      "anchor": [
+        383,
+        1583
+      ],
+      "bounds": [
+        232,
+        1522,
+        537,
+        1668
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "腰带压住裙褶，上身的纹样密，膝头的布面静，让握笔的动作更清楚。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": []
+    },
+    {
+      "number": 43,
+      "id": "drawing-hand",
+      "zone": "family",
+      "name": "握住红铅笔的手",
+      "anchor": [
+        633,
+        1438
+      ],
+      "bounds": [
+        605,
+        1390,
+        668,
+        1471
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "笔尖正停在纸上的峡谷边。笔、手、袖口与画本随孩子一起出现。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "canvas-pencil-roll",
+        "colored-pencils"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "bridge-on-paper",
+      "zone": "family",
+      "name": "画本里的同一座桥",
+      "anchor": [
+        577,
+        1360
+      ],
+      "bounds": [
+        475,
+        1260,
+        749,
+        1488
+      ],
+      "owner": "family-sketch",
+      "includes": "点亮组 · 祖孙山台写生",
+      "feedback": {
+        "type": "点亮后讲解",
+        "cue": "全组点亮后，由这处细节进入祖孙的故事。",
+        "copy": "从孩子肩后看去，纸上两座红塔和对岸的桥同向。她已经把眼前的一条路画进了本子。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [],
+      "related": [
+        "red-pylons",
+        "stay-fan",
+        "truss-deck"
+      ]
+    }
+  ]
+}

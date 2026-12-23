@@ -1,0 +1,343 @@
+{
+  "cityId": "harbin",
+  "revision": "sophia-ice-pops-a5",
+  "source": "../elements.json",
+  "points": [
+    {
+      "number": 1,
+      "id": "snow-branch",
+      "name": "枝头一捧雪",
+      "owner": "snow-branch"
+    },
+    {
+      "number": 2,
+      "id": "sky-pigeons",
+      "name": "穹顶外的白鸽",
+      "owner": "sky-pigeons"
+    },
+    {
+      "number": 3,
+      "id": "pink-clouds",
+      "name": "江上的粉霞",
+      "owner": "base"
+    },
+    {
+      "number": 4,
+      "id": "sophia-dome",
+      "name": "索菲亚的绿穹顶",
+      "owner": "base"
+    },
+    {
+      "number": 5,
+      "id": "sophia-belfry",
+      "name": "门楼上的尖顶",
+      "owner": "base"
+    },
+    {
+      "number": 6,
+      "id": "sophia-windows",
+      "name": "一圈金色拱窗",
+      "owner": "sophia-windows"
+    },
+    {
+      "number": 7,
+      "id": "sophia-brick",
+      "name": "红砖上的白线",
+      "owner": "base"
+    },
+    {
+      "number": 8,
+      "id": "sophia-door",
+      "name": "拱门等着谁",
+      "owner": "sophia-windows"
+    },
+    {
+      "number": 9,
+      "id": "snow-firs",
+      "name": "台阶边的常青树",
+      "owner": "snow-firs"
+    },
+    {
+      "number": 10,
+      "id": "fir-lights",
+      "name": "树上也有星星",
+      "owner": "fir-lights"
+    },
+    {
+      "number": 11,
+      "id": "north-skyline",
+      "name": "江北楼影",
+      "owner": "north-skyline"
+    },
+    {
+      "number": 12,
+      "id": "ice-festival-tower",
+      "name": "冰雪大世界",
+      "owner": "ice-festival-tower"
+    },
+    {
+      "number": 13,
+      "id": "snowflake-wheel",
+      "name": "雪花摩天轮",
+      "owner": "snowflake-wheel"
+    },
+    {
+      "number": 14,
+      "id": "binzhou-bridge",
+      "name": "松花江老江桥",
+      "owner": "binzhou-bridge"
+    },
+    {
+      "number": 15,
+      "id": "songhua-river",
+      "name": "冰封的松花江",
+      "owner": "base"
+    },
+    {
+      "number": 16,
+      "id": "songhua-skating",
+      "name": "冰上的弧线",
+      "owner": "songhua-skating"
+    },
+    {
+      "number": 17,
+      "id": "songhua-sled",
+      "name": "坐上红爬犁",
+      "owner": "songhua-sled"
+    },
+    {
+      "number": 18,
+      "id": "river-bus",
+      "name": "沿江的公交车",
+      "owner": "river-bus"
+    },
+    {
+      "number": 19,
+      "id": "riverside-taxi",
+      "name": "一辆黄白出租车",
+      "owner": "riverside-taxi"
+    },
+    {
+      "number": 20,
+      "id": "corner-cupola",
+      "name": "街角的圆塔",
+      "owner": "base"
+    },
+    {
+      "number": 21,
+      "id": "balcony-cafe",
+      "name": "二楼的暖灯",
+      "owner": "balcony-cafe"
+    },
+    {
+      "number": 22,
+      "id": "balcony-rail",
+      "name": "栏杆上的积雪",
+      "owner": "base"
+    },
+    {
+      "number": 23,
+      "id": "globe-lamp",
+      "name": "三盏街灯",
+      "owner": "globe-lamp"
+    },
+    {
+      "number": 24,
+      "id": "harbin-sausages",
+      "name": "秋林里道斯红肠",
+      "owner": "harbin-sausages"
+    },
+    {
+      "number": 25,
+      "id": "bakery-loaves",
+      "name": "一炉大列巴",
+      "owner": "bakery-loaves"
+    },
+    {
+      "number": 26,
+      "id": "hawthorn-cart",
+      "name": "挑一串糖葫芦",
+      "owner": "hawthorn-cart"
+    },
+    {
+      "number": 27,
+      "id": "pink-customer",
+      "name": "粉衣小顾客",
+      "owner": "hawthorn-cart"
+    },
+    {
+      "number": 28,
+      "id": "church-photos",
+      "name": "三个人的合影",
+      "owner": "church-photos"
+    },
+    {
+      "number": 29,
+      "id": "crouching-photographer",
+      "name": "再蹲低一点",
+      "owner": "church-photos"
+    },
+    {
+      "number": 30,
+      "id": "square-selfie",
+      "name": "靠近点，拍一张",
+      "owner": "square-selfie"
+    },
+    {
+      "number": 31,
+      "id": "long-coats",
+      "name": "并肩走过街角",
+      "owner": "long-coats"
+    },
+    {
+      "number": 32,
+      "id": "winter-walk",
+      "name": "黄围巾的朋友",
+      "owner": "winter-walk"
+    },
+    {
+      "number": 33,
+      "id": "red-beanie",
+      "name": "红帽子讲到哪儿了",
+      "owner": "winter-walk"
+    },
+    {
+      "number": 34,
+      "id": "winter-portrait",
+      "name": "雪地里的红斗篷",
+      "owner": "winter-portrait"
+    },
+    {
+      "number": 35,
+      "id": "portrait-phone",
+      "name": "掌心里的取景框",
+      "owner": "winter-portrait"
+    },
+    {
+      "number": 36,
+      "id": "ice-swan",
+      "name": "展翅的冰天鹅",
+      "owner": "ice-swan"
+    },
+    {
+      "number": 37,
+      "id": "swan-plinth",
+      "name": "冰砖里的蓝光",
+      "owner": "ice-swan"
+    },
+    {
+      "number": 38,
+      "id": "balloons",
+      "name": "一束彩色气球",
+      "owner": "balloon-vendor"
+    },
+    {
+      "number": 39,
+      "id": "balloon-vendor",
+      "name": "攥紧气球线",
+      "owner": "balloon-vendor"
+    },
+    {
+      "number": 40,
+      "id": "pigeon-feeding",
+      "name": "蹲下来喂鸽子",
+      "owner": "pigeon-feeding"
+    },
+    {
+      "number": 41,
+      "id": "ground-pigeons",
+      "name": "石缝里的谷粒",
+      "owner": "pigeon-feeding"
+    },
+    {
+      "number": 42,
+      "id": "pigeon-lift",
+      "name": "扑棱一声",
+      "owner": "pigeon-feeding"
+    },
+    {
+      "number": 43,
+      "id": "reader",
+      "name": "长椅上的读书人",
+      "owner": "reader-puppy"
+    },
+    {
+      "number": 44,
+      "id": "snow-bench",
+      "name": "长椅空着的半边",
+      "owner": "reader-puppy"
+    },
+    {
+      "number": 45,
+      "id": "reader-puppy",
+      "name": "脚边传来一声汪",
+      "owner": "reader-puppy"
+    },
+    {
+      "number": 46,
+      "id": "green-postbox",
+      "name": "寄往下一站",
+      "owner": "green-postbox"
+    },
+    {
+      "number": 47,
+      "id": "square-paving",
+      "name": "晚霞落在石路上",
+      "owner": "base"
+    },
+    {
+      "number": 48,
+      "id": "madier-sign",
+      "name": "马迭尔冰激凌",
+      "owner": "madier-ice-cream"
+    },
+    {
+      "number": 49,
+      "id": "madier-seller",
+      "name": "柜台里的一声招呼",
+      "owner": "madier-ice-cream"
+    },
+    {
+      "number": 50,
+      "id": "madier-ice-cream",
+      "name": "冰棍递到手边",
+      "owner": "madier-ice-cream"
+    },
+    {
+      "number": 51,
+      "id": "madier-customer",
+      "name": "轮到蓝帽子了",
+      "owner": "madier-ice-cream"
+    },
+    {
+      "number": 52,
+      "id": "madier-case",
+      "name": "玻璃柜里的下一支",
+      "owner": "madier-ice-cream"
+    },
+    {
+      "number": 53,
+      "id": "red-scarf",
+      "name": "红围巾沾满了雪",
+      "owner": "sophia-ice-pops"
+    },
+    {
+      "number": 54,
+      "id": "sophia-ice-pops",
+      "name": "下着雪，吃根冰棍",
+      "owner": "sophia-ice-pops"
+    },
+    {
+      "number": 55,
+      "id": "snow-mittens",
+      "name": "两双雪花手套",
+      "owner": "sophia-ice-pops"
+    },
+    {
+      "number": 56,
+      "id": "earmuffs",
+      "name": "耳罩挡不住笑声",
+      "owner": "sophia-ice-pops"
+    }
+  ]
+}

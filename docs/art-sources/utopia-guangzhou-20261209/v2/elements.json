@@ -1,0 +1,1208 @@
+{
+  "cityId": "guangzhou",
+  "revision": "opera-tea-night-v2",
+  "title": "等你收腔",
+  "image": "E-opera-tea-canton-tower-night.png",
+  "imageSha256": "30c438a4f28968ed0da85f616370658829777341a500a04330397181c161d4e4",
+  "approval": {
+    "date": "2026-12-09",
+    "version": "E 夜景茶席精修稿",
+    "stage": "母图已确认，标注与分组设计"
+  },
+  "canvas": {
+    "width": 940,
+    "height": 1672,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left, top, right, bottom]"
+  },
+  "zones": [
+    {
+      "id": "arch",
+      "name": "戏台檐下"
+    },
+    {
+      "id": "sky",
+      "name": "广州夜空"
+    },
+    {
+      "id": "lane",
+      "name": "西关街巷"
+    },
+    {
+      "id": "water",
+      "name": "河涌与石桥"
+    },
+    {
+      "id": "family",
+      "name": "妈妈、孩子与花旦"
+    },
+    {
+      "id": "tea",
+      "name": "檐下茶席"
+    }
+  ],
+  "sources": {
+    "xiguan": {
+      "title": "广州市文广旅局 · 西关永庆坊旅游区",
+      "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/4a/content/post_8930795.html"
+    },
+    "yumcha": {
+      "title": "广州市文广旅局 · 广府茶楼文化",
+      "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/whgz/content/post_8832957.html"
+    },
+    "design": {
+      "title": "广州制作单与跨街区取景说明",
+      "url": "../README.md"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "eaves",
+      "zone": "arch",
+      "name": "戏台木雕",
+      "anchor": [
+        201,
+        88
+      ],
+      "bounds": [
+        110,
+        22,
+        414,
+        183
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "牡丹和飞鸟沿弧形木梁排开，画里的人和雨巷像是被同一座戏台框住。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 2,
+      "id": "lantern",
+      "zone": "arch",
+      "name": "牡丹花灯",
+      "anchor": [
+        879,
+        194
+      ],
+      "bounds": [
+        821,
+        55,
+        939,
+        311
+      ],
+      "owner": "peony-lantern",
+      "includes": "檐下牡丹灯",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "花瓣透着暖黄的光。往下看，花旦鬓边也开着一朵粉花。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": [
+        "headdress"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "tassel",
+      "zone": "arch",
+      "name": "雨檐里的灯穗",
+      "anchor": [
+        911,
+        400
+      ],
+      "bounds": [
+        887,
+        293,
+        937,
+        506
+      ],
+      "owner": "peony-lantern",
+      "includes": "檐下牡丹灯",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "两束长穗垂在檐内，雨线落在它们身后的蓝色夜空里。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 4,
+      "id": "branch",
+      "zone": "arch",
+      "name": "横过夜空的枝叶",
+      "anchor": [
+        569,
+        173
+      ],
+      "bounds": [
+        411,
+        108,
+        809,
+        268
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "近处叶片被灯照亮，向枝梢看，颜色渐渐融进夜里。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 5,
+      "id": "drum",
+      "zone": "arch",
+      "name": "台前小鼓",
+      "anchor": [
+        862,
+        1565
+      ],
+      "bounds": [
+        755,
+        1492,
+        939,
+        1671
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "鼓钉围住鼓皮。花旦的水袖从鼓后垂下来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 6,
+      "id": "case",
+      "zone": "arch",
+      "name": "后台妆奁",
+      "anchor": [
+        87,
+        1576
+      ],
+      "bounds": [
+        0,
+        1537,
+        187,
+        1671
+      ],
+      "owner": "opera-case",
+      "includes": "后台妆奁与团扇",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "箱角有金属包边，粉色布料从敞开的箱口垂下。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 7,
+      "id": "fan",
+      "zone": "arch",
+      "name": "绘花团扇",
+      "anchor": [
+        266,
+        1633
+      ],
+      "bounds": [
+        185,
+        1596,
+        359,
+        1671
+      ],
+      "owner": "opera-case",
+      "includes": "后台妆奁与团扇",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "团扇搁在台边，扇面的花色和衣袖上的花相呼应。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 8,
+      "id": "night-rain",
+      "zone": "sky",
+      "name": "雨夜靛蓝",
+      "anchor": [
+        533,
+        317
+      ],
+      "bounds": [
+        487,
+        263,
+        573,
+        384
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "灯照得到的地方，一根根雨丝才从夜色里显出来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 9,
+      "id": "tower-tip",
+      "zone": "sky",
+      "name": "广州塔尖",
+      "anchor": [
+        693,
+        267
+      ],
+      "bounds": [
+        681,
+        225,
+        705,
+        300
+      ],
+      "owner": "canton-tower",
+      "includes": "雨夜广州塔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "越过骑楼山花往上看，一点暖光把塔尖从夜空里勾了出来。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": []
+    },
+    {
+      "number": 10,
+      "id": "tower-waist",
+      "zone": "sky",
+      "name": "广州塔腰身",
+      "anchor": [
+        694,
+        407
+      ],
+      "bounds": [
+        664,
+        293,
+        721,
+        535
+      ],
+      "owner": "canton-tower",
+      "includes": "雨夜广州塔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "交叉的灯线在中段收窄，隔着水巷也能一眼认出广州塔。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": [
+        "tower-water",
+        "skyline-windows"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "skyline-windows",
+      "zone": "sky",
+      "name": "珠江新城灯窗",
+      "anchor": [
+        834,
+        446
+      ],
+      "bounds": [
+        748,
+        344,
+        890,
+        537
+      ],
+      "owner": "lit-windows",
+      "includes": "江畔高楼亮灯",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "窗灯的明暗疏密不同，老屋背后又展开了一座城。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": [
+        "tower-waist"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "tower-water",
+      "zone": "water",
+      "name": "水里的塔色",
+      "anchor": [
+        701,
+        983
+      ],
+      "bounds": [
+        680,
+        943,
+        720,
+        1039
+      ],
+      "owner": "canton-tower",
+      "includes": "雨夜广州塔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "游船旁有一小段粉紫的倒影，抬头就能找到同样颜色的塔身。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": [
+        "tower-waist"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "roof",
+      "zone": "lane",
+      "name": "西关山花",
+      "anchor": [
+        319,
+        276
+      ],
+      "bounds": [
+        226,
+        208,
+        452,
+        374
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "起伏的屋顶沿着水巷一层层退远，花饰把屋脊也变成风景。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 14,
+      "id": "glass-pane",
+      "zone": "lane",
+      "name": "彩色花窗",
+      "anchor": [
+        321,
+        468
+      ],
+      "bounds": [
+        234,
+        397,
+        424,
+        531
+      ],
+      "owner": "stained-glass-light",
+      "includes": "西关花窗暖灯",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "暖光从绿边和琥珀色的玻璃间透出来，楼上也像有人等着开饭。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 15,
+      "id": "sugar-vendor",
+      "zone": "lane",
+      "name": "檐下糖水档",
+      "anchor": [
+        128,
+        774
+      ],
+      "bounds": [
+        81,
+        711,
+        231,
+        839
+      ],
+      "owner": "dessert-counter",
+      "includes": "糖水档口",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "雨落在檐外，店里的人把托盘送到柜前，碗口刚好到接手的高度。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 16,
+      "id": "counter-bowls",
+      "zone": "lane",
+      "name": "柜上的瓷碗",
+      "anchor": [
+        145,
+        849
+      ],
+      "bounds": [
+        83,
+        831,
+        198,
+        871
+      ],
+      "owner": "dessert-counter",
+      "includes": "糖水档口",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "一排小碗沿柜边摆好。目光再往近处走，茶桌上也有一碗甜品。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 17,
+      "id": "cafe",
+      "zone": "lane",
+      "name": "临水小桌",
+      "anchor": [
+        346,
+        749
+      ],
+      "bounds": [
+        283,
+        700,
+        412,
+        784
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "窗扇敞着，里头的人围着小桌坐下。一条水巷容得下好几桌人。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 18,
+      "id": "quay-flowers",
+      "zone": "lane",
+      "name": "岸边簕杜鹃",
+      "anchor": [
+        328,
+        824
+      ],
+      "bounds": [
+        242,
+        764,
+        425,
+        895
+      ],
+      "owner": "flowers-quay",
+      "includes": "岸边簕杜鹃",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "亮粉花簇从石栏边探出来，垂枝一直落到单车上方。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 19,
+      "id": "yellow-bike",
+      "zone": "lane",
+      "name": "停在雨里的单车",
+      "anchor": [
+        318,
+        930
+      ],
+      "bounds": [
+        250,
+        854,
+        381,
+        995
+      ],
+      "owner": "lane-bicycle",
+      "includes": "岸边单车",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "黄车靠在岸边，前轮斜向水巷，湿石板上还留着一点轮影。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 20,
+      "id": "pink-umbrella",
+      "zone": "lane",
+      "name": "粉伞下的同行人",
+      "anchor": [
+        550,
+        728
+      ],
+      "bounds": [
+        515,
+        699,
+        583,
+        808
+      ],
+      "owner": "umbrella-walk",
+      "includes": "巷口的花伞",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "两个人挤在粉伞底下，顺着檐下的暖光往前走。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 21,
+      "id": "stone-bridge",
+      "zone": "water",
+      "name": "水巷石拱桥",
+      "anchor": [
+        787,
+        705
+      ],
+      "bounds": [
+        572,
+        639,
+        939,
+        833
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "石栏顺着桥面拱起，桥洞给游船留下了通往下一段水巷的出口。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 22,
+      "id": "bridge-camera",
+      "zone": "water",
+      "name": "桥上取景的人",
+      "anchor": [
+        762,
+        620
+      ],
+      "bounds": [
+        732,
+        588,
+        790,
+        665
+      ],
+      "owner": "bridge-photographer",
+      "includes": "桥上取景人",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "一位街坊举起手机，取景框朝向雨夜里的灯火。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 23,
+      "id": "bridge-umbrella",
+      "zone": "water",
+      "name": "桥头避雨",
+      "anchor": [
+        879,
+        603
+      ],
+      "bounds": [
+        807,
+        575,
+        929,
+        666
+      ],
+      "owner": "bridge-company",
+      "includes": "桥头避雨的街坊",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "伞沿下露出几张侧脸，几个人挨着石栏停了一会儿。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 24,
+      "id": "boat-canopy",
+      "zone": "water",
+      "name": "灯船与篷顶",
+      "anchor": [
+        651,
+        845
+      ],
+      "bounds": [
+        569,
+        801,
+        732,
+        885
+      ],
+      "owner": "lantern-boat",
+      "includes": "水巷游船",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "一圈小灯照亮了篷下的脸。岸上的店铺也跟着船窗缓缓掠过。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 25,
+      "id": "boat-stern",
+      "zone": "water",
+      "name": "船尾人家",
+      "anchor": [
+        746,
+        867
+      ],
+      "bounds": [
+        720,
+        826,
+        773,
+        908
+      ],
+      "owner": "lantern-boat",
+      "includes": "水巷游船",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "船尾那顶斗笠朝着巷子深处，和篷里坐着的客人隔着一排木栏。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 26,
+      "id": "boat-ripples",
+      "zone": "water",
+      "name": "桨边碎金",
+      "anchor": [
+        609,
+        970
+      ],
+      "bounds": [
+        567,
+        940,
+        667,
+        1004
+      ],
+      "owner": "lantern-boat",
+      "includes": "水巷游船",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "水晃一下，船底的金色就碎成一小截一小截的亮纹。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 27,
+      "id": "rain-rings",
+      "zone": "water",
+      "name": "雨点入水",
+      "anchor": [
+        553,
+        1141
+      ],
+      "bounds": [
+        476,
+        1095,
+        586,
+        1206
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "看两只手之间的水面，雨点正在画一圈又一圈小圆。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 28,
+      "id": "mother",
+      "zone": "family",
+      "name": "茶桌旁的妈妈",
+      "anchor": [
+        127,
+        1082
+      ],
+      "bounds": [
+        0,
+        974,
+        201,
+        1225
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "妈妈的手停在杯旁。女儿刚刚抬手，她已经笑了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": [
+        "girl-hand"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "girl-face",
+      "zone": "family",
+      "name": "仰起的小脸",
+      "anchor": [
+        320,
+        1099
+      ],
+      "bounds": [
+        217,
+        1030,
+        359,
+        1167
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "小姑娘仰头盯着花旦的手，像是在等老师慢一点，再做一次。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 30,
+      "id": "girl-hand",
+      "zone": "family",
+      "name": "第一次学转腕",
+      "anchor": [
+        447,
+        1104
+      ],
+      "bounds": [
+        396,
+        1080,
+        488,
+        1144
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "小手跟着向下弯，指尖还留着一点生疏。她已经抓住那个姿势了。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": [
+        "performer-hand",
+        "mother"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "performer-hand",
+      "zone": "family",
+      "name": "花旦示范的手势",
+      "anchor": [
+        551,
+        1034
+      ],
+      "bounds": [
+        489,
+        994,
+        639,
+        1083
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "水袖往后落，腕和指尖轻轻送出去。花旦的脸也转向了孩子。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": [
+        "girl-hand"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "headdress",
+      "zone": "family",
+      "name": "鬓边珠花",
+      "anchor": [
+        885,
+        861
+      ],
+      "bounds": [
+        794,
+        713,
+        939,
+        950
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "粉花、白珠和垂下来的珠串，衬着花旦侧脸细细的轮廓。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": [
+        "lantern"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "water-sleeve",
+      "zone": "family",
+      "name": "绣袍与水袖",
+      "anchor": [
+        662,
+        1231
+      ],
+      "bounds": [
+        595,
+        1069,
+        804,
+        1412
+      ],
+      "owner": "tea-and-opera",
+      "includes": "等你收腔",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "花枝沿粉色绣袍向上，到了手腕，就让位给垂下的素色长袖。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "xiguan"
+      ],
+      "related": []
+    },
+    {
+      "number": 34,
+      "id": "tea-table",
+      "zone": "tea",
+      "name": "圆茶桌",
+      "anchor": [
+        499,
+        1560
+      ],
+      "bounds": [
+        214,
+        1528,
+        627,
+        1615
+      ],
+      "owner": "base",
+      "includes": "固定底景",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "桌沿顺成一个圆弧，把母女和花旦围进同一处檐下。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": []
+    },
+    {
+      "number": 35,
+      "id": "teapot",
+      "zone": "tea",
+      "name": "青花茶壶",
+      "anchor": [
+        417,
+        1433
+      ],
+      "bounds": [
+        354,
+        1380,
+        478,
+        1478
+      ],
+      "owner": "tea-service",
+      "includes": "青花茶壶",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "小壶放在两盏茶中间，盖钮上方留出空隙，伸手就能再续一杯。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": []
+    },
+    {
+      "number": 36,
+      "id": "teacups",
+      "zone": "tea",
+      "name": "两盏热茶",
+      "anchor": [
+        511,
+        1451
+      ],
+      "bounds": [
+        482,
+        1396,
+        544,
+        1476
+      ],
+      "owner": "tea-cups",
+      "includes": "两盏热茶",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "一盏挨着妈妈，另一盏在壶旁。两盏茶的热气朝雨夜轻轻散开。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": []
+    },
+    {
+      "number": 37,
+      "id": "egg-tarts",
+      "zone": "tea",
+      "name": "广式蛋挞",
+      "anchor": [
+        329,
+        1487
+      ],
+      "bounds": [
+        253,
+        1457,
+        389,
+        1519
+      ],
+      "owner": "pastry-plates",
+      "includes": "一碟蛋挞",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "靠妈妈一侧放着两只蛋挞。金黄的挞心和薄薄的酥边，在灯下分得清楚。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": [
+        "sesame-balls",
+        "milk-pudding"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "sesame-balls",
+      "zone": "tea",
+      "name": "芝麻煎堆",
+      "anchor": [
+        434,
+        1508
+      ],
+      "bounds": [
+        383,
+        1475,
+        485,
+        1530
+      ],
+      "owner": "sesame-and-pudding",
+      "includes": "煎堆与双皮奶",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "两只圆圆的煎堆挨着摆，表面细小的芝麻把它们同旁边的蛋挞区分开。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": [
+        "egg-tarts"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "milk-pudding",
+      "zone": "tea",
+      "name": "一碗双皮奶",
+      "anchor": [
+        525,
+        1505
+      ],
+      "bounds": [
+        485,
+        1462,
+        569,
+        1535
+      ],
+      "owner": "sesame-and-pudding",
+      "includes": "煎堆与双皮奶",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "小瓷匙斜搭在碗边，奶白的甜品接住了桌上最柔的一点灯光。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "yumcha"
+      ],
+      "related": [
+        "egg-tarts"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "round-tower-windows",
+      "zone": "sky",
+      "name": "层层亮起的窗灯",
+      "anchor": [
+        604,
+        409
+      ],
+      "bounds": [
+        534,
+        354,
+        662,
+        496
+      ],
+      "owner": "round-tower-lights",
+      "includes": "圆顶写字楼亮灯",
+      "feedback": {
+        "type": "局部讲解",
+        "cue": "点选后查看原画局部。",
+        "copy": "老屋背后，圆顶写字楼的灯一层一层亮起来，把视线引向广州塔。"
+      },
+      "contentKind": "画面解读与情境创作",
+      "sourceKeys": [
+        "design"
+      ],
+      "related": [
+        "skyline-windows"
+      ]
+    }
+  ]
+}

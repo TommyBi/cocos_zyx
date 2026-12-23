@@ -1,0 +1,32 @@
+{
+  "cityId": "harbin",
+  "stage": "round-02",
+  "date": "2026-12-11",
+  "status": "awaiting-art-approval",
+  "source": "ImageGen",
+  "prompts": "prompt.md",
+  "originals": [
+    {
+      "file": "A2-sophia-ice-pops.png",
+      "title": "下着雪，吃根冰棍",
+      "elementId": "sophia-ice-pops",
+      "subject": "索菲亚广场雪中举起冰棍的好友",
+      "width": 941,
+      "height": 1672,
+      "sourceFile": "exec-efacdba0-6516-4c06-8475-ca660a5dd874.png",
+      "sha256": "645d099e3009ff9101ffc999c5df990851498aac63308c951b4123b03dcca7e3",
+      "editSource": "../round-01/A-sophia-ice-pops.png",
+      "designReference": "../round-01/C-ice-swan.png",
+      "motifs": {
+        "ice-swan": "天鹅冰雕",
+        "ice-festival-tower": "冰雪大世界主塔与冰建",
+        "snowflake-wheel": "雪花摩天轮",
+        "songhua-skating": "封江后的滑冰人群",
+        "songhua-sled": "江面红爬犁",
+        "binzhou-bridge": "老江桥意象",
+        "harbin-sausages": "秋林里道斯红肠陈列",
+        "matryoshka": "彩绘木套娃摊"
+      }
+    }
+  ]
+}

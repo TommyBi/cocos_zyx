@@ -1,0 +1,543 @@
+{
+  "title": "下着雪，吃根冰棍",
+  "canvas": {
+    "width": 942,
+    "height": 1670
+  },
+  "windowCrop": {
+    "x": 0,
+    "y": 283,
+    "width": 942,
+    "height": 604,
+    "pixelWidth": 440,
+    "pixelHeight": 282
+  },
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 942,
+      "height": 835
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 835,
+      "width": 942,
+      "height": 835
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "globe-lamp",
+      "label": "三盏街灯",
+      "order": 1,
+      "paintOrder": 85,
+      "marker": {
+        "x": 252,
+        "y": 634
+      },
+      "layer": {
+        "file": "globe-lamp.png",
+        "x": 180,
+        "y": 538,
+        "width": 146,
+        "height": 515
+      }
+    },
+    {
+      "id": "sky-pigeons",
+      "label": "掠过穹顶的鸽群",
+      "order": 2,
+      "paintOrder": 14,
+      "marker": {
+        "x": 693,
+        "y": 164
+      },
+      "layer": {
+        "file": "sky-pigeons.png",
+        "x": 584,
+        "y": 89,
+        "width": 188,
+        "height": 167
+      }
+    },
+    {
+      "id": "green-postbox",
+      "label": "寄往下一站",
+      "order": 3,
+      "paintOrder": 94,
+      "marker": {
+        "x": 865,
+        "y": 971
+      },
+      "layer": {
+        "file": "green-postbox.png",
+        "x": 812,
+        "y": 852,
+        "width": 119,
+        "height": 256
+      }
+    },
+    {
+      "id": "harbin-sausages",
+      "label": "橱窗里的红肠",
+      "order": 4,
+      "paintOrder": 40,
+      "marker": {
+        "x": 79,
+        "y": 688
+      },
+      "layer": {
+        "file": "harbin-sausages.png",
+        "x": 0,
+        "y": 645,
+        "width": 117,
+        "height": 94
+      }
+    },
+    {
+      "id": "snow-branch",
+      "label": "枝头一捧雪",
+      "order": 5,
+      "paintOrder": 47,
+      "marker": {
+        "x": 190,
+        "y": 84
+      },
+      "layer": {
+        "file": "snow-branch.png",
+        "x": 0,
+        "y": 0,
+        "width": 565,
+        "height": 408
+      }
+    },
+    {
+      "id": "winter-walk",
+      "label": "边走边聊的朋友",
+      "order": 6,
+      "paintOrder": 70,
+      "marker": {
+        "x": 457,
+        "y": 822
+      },
+      "layer": {
+        "file": "winter-walk.png",
+        "x": 392,
+        "y": 734,
+        "width": 140,
+        "height": 209
+      }
+    },
+    {
+      "id": "songhua-skating",
+      "label": "松花江冰场",
+      "order": 7,
+      "paintOrder": 18,
+      "marker": {
+        "x": 697,
+        "y": 533
+      },
+      "layer": {
+        "file": "songhua-skating.png",
+        "x": 637,
+        "y": 504,
+        "width": 254,
+        "height": 71
+      }
+    },
+    {
+      "id": "bakery-loaves",
+      "label": "一炉大列巴",
+      "order": 8,
+      "paintOrder": 39,
+      "marker": {
+        "x": 74,
+        "y": 758
+      },
+      "layer": {
+        "file": "bakery-loaves.png",
+        "x": 0,
+        "y": 735,
+        "width": 118,
+        "height": 41
+      }
+    },
+    {
+      "id": "snow-firs",
+      "label": "教堂旁的雪松",
+      "order": 9,
+      "paintOrder": 31,
+      "marker": {
+        "x": 483,
+        "y": 603
+      },
+      "layer": {
+        "file": "snow-firs.png",
+        "x": 332,
+        "y": 537,
+        "width": 317,
+        "height": 155
+      }
+    },
+    {
+      "id": "ice-swan",
+      "label": "展翅的冰天鹅",
+      "order": 10,
+      "paintOrder": 62,
+      "marker": {
+        "x": 769,
+        "y": 827
+      },
+      "layer": {
+        "file": "ice-swan.png",
+        "x": 628,
+        "y": 651,
+        "width": 225,
+        "height": 238
+      }
+    },
+    {
+      "id": "riverside-taxi",
+      "label": "黄白出租车",
+      "order": 11,
+      "paintOrder": 26,
+      "marker": {
+        "x": 868,
+        "y": 667
+      },
+      "layer": {
+        "file": "riverside-taxi.png",
+        "x": 811,
+        "y": 641,
+        "width": 100,
+        "height": 50
+      }
+    },
+    {
+      "id": "hawthorn-cart",
+      "label": "来一串糖葫芦",
+      "order": 12,
+      "paintOrder": 74,
+      "marker": {
+        "x": 211,
+        "y": 807
+      },
+      "layer": {
+        "file": "hawthorn-cart.png",
+        "x": 141,
+        "y": 716,
+        "width": 189,
+        "height": 247
+      }
+    },
+    {
+      "id": "north-skyline",
+      "label": "对岸的高楼",
+      "order": 13,
+      "paintOrder": 3,
+      "marker": {
+        "x": 613,
+        "y": 416
+      },
+      "layer": {
+        "file": "north-skyline.png",
+        "x": 554,
+        "y": 355,
+        "width": 388,
+        "height": 119
+      }
+    },
+    {
+      "id": "square-selfie",
+      "label": "靠近点，拍一张",
+      "order": 14,
+      "paintOrder": 53,
+      "marker": {
+        "x": 591,
+        "y": 679
+      },
+      "layer": {
+        "file": "square-selfie.png",
+        "x": 547,
+        "y": 638,
+        "width": 74,
+        "height": 101
+      }
+    },
+    {
+      "id": "balcony-cafe",
+      "label": "二楼的暖灯",
+      "order": 15,
+      "paintOrder": 44,
+      "marker": {
+        "x": 111,
+        "y": 433
+      },
+      "layer": {
+        "file": "balcony-cafe.png",
+        "x": 28,
+        "y": 389,
+        "width": 184,
+        "height": 131
+      }
+    },
+    {
+      "id": "river-bus",
+      "label": "沿江公交车",
+      "order": 16,
+      "paintOrder": 25,
+      "marker": {
+        "x": 772,
+        "y": 614
+      },
+      "layer": {
+        "file": "river-bus.png",
+        "x": 726,
+        "y": 578,
+        "width": 121,
+        "height": 78
+      }
+    },
+    {
+      "id": "long-coats",
+      "label": "并肩走过街角",
+      "order": 17,
+      "paintOrder": 59,
+      "marker": {
+        "x": 345,
+        "y": 779
+      },
+      "layer": {
+        "file": "long-coats.png",
+        "x": 270,
+        "y": 672,
+        "width": 131,
+        "height": 224
+      }
+    },
+    {
+      "id": "pigeon-feeding",
+      "label": "撒一把谷粒",
+      "order": 18,
+      "paintOrder": 83,
+      "marker": {
+        "x": 392,
+        "y": 964
+      },
+      "layer": {
+        "file": "pigeon-feeding.png",
+        "x": 310,
+        "y": 882,
+        "width": 274,
+        "height": 166
+      }
+    },
+    {
+      "id": "snowflake-wheel",
+      "label": "雪花摩天轮",
+      "order": 19,
+      "paintOrder": 7,
+      "marker": {
+        "x": 852,
+        "y": 382
+      },
+      "layer": {
+        "file": "snowflake-wheel.png",
+        "x": 787,
+        "y": 316,
+        "width": 125,
+        "height": 118
+      }
+    },
+    {
+      "id": "balloon-vendor",
+      "label": "握住一把气球",
+      "order": 20,
+      "paintOrder": 60,
+      "marker": {
+        "x": 881,
+        "y": 749
+      },
+      "layer": {
+        "file": "balloon-vendor.png",
+        "x": 840,
+        "y": 680,
+        "width": 102,
+        "height": 206
+      }
+    },
+    {
+      "id": "winter-portrait",
+      "label": "红斗篷旅拍",
+      "order": 21,
+      "paintOrder": 73,
+      "marker": {
+        "x": 584,
+        "y": 837
+      },
+      "layer": {
+        "file": "winter-portrait.png",
+        "x": 479,
+        "y": 706,
+        "width": 238,
+        "height": 240
+      }
+    },
+    {
+      "id": "binzhou-bridge",
+      "label": "松花江老江桥",
+      "order": 22,
+      "paintOrder": 12,
+      "marker": {
+        "x": 744,
+        "y": 478
+      },
+      "layer": {
+        "file": "binzhou-bridge.png",
+        "x": 594,
+        "y": 435,
+        "width": 348,
+        "height": 81
+      }
+    },
+    {
+      "id": "church-photos",
+      "label": "合影留念",
+      "order": 23,
+      "paintOrder": 52,
+      "marker": {
+        "x": 447,
+        "y": 685
+      },
+      "layer": {
+        "file": "church-photos.png",
+        "x": 385,
+        "y": 639,
+        "width": 153,
+        "height": 107
+      }
+    },
+    {
+      "id": "reader-puppy",
+      "label": "一页书和一声汪",
+      "order": 24,
+      "paintOrder": 92,
+      "marker": {
+        "x": 738,
+        "y": 941
+      },
+      "layer": {
+        "file": "reader-puppy.png",
+        "x": 551,
+        "y": 821,
+        "width": 283,
+        "height": 267
+      }
+    },
+    {
+      "id": "fir-lights",
+      "label": "松树上落了星星",
+      "order": 25,
+      "paintOrder": 32,
+      "marker": {
+        "x": 289,
+        "y": 541
+      },
+      "layer": {
+        "file": "fir-lights.png",
+        "x": 176,
+        "y": 455,
+        "width": 209,
+        "height": 282
+      }
+    },
+    {
+      "id": "songhua-sled",
+      "label": "红爬犁过江面",
+      "order": 26,
+      "paintOrder": 19,
+      "marker": {
+        "x": 856,
+        "y": 557
+      },
+      "layer": {
+        "file": "songhua-sled.png",
+        "x": 832,
+        "y": 526,
+        "width": 98,
+        "height": 59
+      }
+    },
+    {
+      "id": "madier-ice-cream",
+      "label": "马迭尔冰激凌",
+      "order": 27,
+      "paintOrder": 103,
+      "marker": {
+        "x": 123,
+        "y": 1058
+      },
+      "layer": {
+        "file": "madier-ice-cream.png",
+        "x": 0,
+        "y": 767,
+        "width": 387,
+        "height": 743
+      }
+    },
+    {
+      "id": "sophia-windows",
+      "label": "索菲亚亮灯了",
+      "order": 28,
+      "paintOrder": 28,
+      "marker": {
+        "x": 405,
+        "y": 362
+      },
+      "layer": {
+        "file": "sophia-windows.png",
+        "x": 234,
+        "y": 316,
+        "width": 347,
+        "height": 290
+      }
+    },
+    {
+      "id": "ice-festival-tower",
+      "label": "冰雪大世界",
+      "order": 29,
+      "paintOrder": 9,
+      "marker": {
+        "x": 751,
+        "y": 400
+      },
+      "layer": {
+        "file": "ice-festival-tower.png",
+        "x": 591,
+        "y": 333,
+        "width": 351,
+        "height": 148
+      }
+    },
+    {
+      "id": "sophia-ice-pops",
+      "label": "下着雪，吃根冰棍",
+      "order": 30,
+      "paintOrder": 115,
+      "marker": {
+        "x": 501,
+        "y": 1277
+      },
+      "layer": {
+        "file": "sophia-ice-pops.png",
+        "x": 0,
+        "y": 1070,
+        "width": 942,
+        "height": 600
+      }
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "cityId": "harbin",
+  "revision": "sophia-ice-pops-a5",
+  "title": "下着雪，吃根冰棍",
+  "image": "A5-madier-ice-cream.png",
+  "imageSha256": "16635a1b75fc5eff2eb878c1af0cae379dfc7815db64f7dcf8422c60b3ed5485",
+  "canvas": {
+    "width": 942,
+    "height": 1670,
+    "origin": "top-left",
+    "units": "source-pixel",
+    "bounds": "[left,top,right,bottom)"
+  },
+  "approval": {
+    "date": "2026-12-11",
+    "version": "A5",
+    "stage": "approved-master-annotations"
+  },
+  "usage": "教堂广场、中央大街风格的店面与松花江两岸采用组合取景。标注框供查图，动作与光影是设计建议。",
+  "zones": [
+    {
+      "id": "sophia",
+      "name": "雪落索菲亚"
+    },
+    {
+      "id": "songhua",
+      "name": "冰封的松花江"
+    },
+    {
+      "id": "street",
+      "name": "街角的暖窗"
+    },
+    {
+      "id": "square",
+      "name": "广场上的合影"
+    },
+    {
+      "id": "bench",
+      "name": "长椅和鸽群"
+    },
+    {
+      "id": "ice-pops",
+      "name": "雪里吃冰棍"
+    }
+  ],
+  "sources": {
+    "sophia": {
+      "title": "黑龙江省外办 · 圣索菲亚教堂与建筑艺术馆",
+      "url": "https://fao.hlj.gov.cn/fao/c111834/202206/30672974/files/206c9110bd75c8a2e771b5434ffd70e9.pdf#page=20"
+    },
+    "ice": {
+      "title": "新华社 · 冰雪大世界怎样用松花江天然冰",
+      "url": "https://www.news.cn/local/20261125/461ebcebe9f0412e96cd47008bf1e637/c.html"
+    },
+    "wheel": {
+      "title": "黑龙江省政府 · 冰雪大世界与雪花摩天轮",
+      "url": "https://www.hlj.gov.cn/hlj/c107858/202611/c00_31993830.shtml"
+    },
+    "winter": {
+      "title": "黑龙江省政府 · 松花江冰雪嘉年华",
+      "url": "https://www.hlj.gov.cn/hlj/c107856/202401/c00_31701582.shtml"
+    },
+    "bridge": {
+      "title": "新华社 · 百年老江桥变身步行桥",
+      "url": "https://www.xinhuanet.com/20260427/97a30bdc86f742ee9896fe9fd4faa355/c.html"
+    },
+    "sculpture": {
+      "title": "黑龙江省政府 · 哈尔滨国际冰雕比赛",
+      "url": "https://www.hlj.gov.cn/hlj/c107858/202601/c00_31902082.shtml"
+    },
+    "sausage": {
+      "title": "黑龙江省文旅厅 · 哈尔滨红肠制作技艺",
+      "url": "https://wlt.hlj.gov.cn/wlt/c115580/202212/c00_31464474.shtml"
+    },
+    "bread": {
+      "title": "秋林食品 · 秋林大面包制作技艺",
+      "url": "https://www.qiulinshipin.com/news_details/4.html"
+    },
+    "madier": {
+      "title": "新华社 · 漫步中央大街",
+      "url": "https://www.news.cn/local/20240321/b145041dd4154947b64c57192b5abe34/c.html"
+    },
+    "bridgeName": {
+      "title": "新华网 · 哈尔滨人说的老江桥",
+      "url": "https://www.xinhuanet.com/video/20260802/29cc139c9c9c4d7e8ac74fb6c86355be/c.html"
+    }
+  },
+  "elements": [
+    {
+      "number": 1,
+      "id": "snow-branch",
+      "zone": "sophia",
+      "name": "枝头一捧雪",
+      "anchor": [
+        194,
+        83
+      ],
+      "bounds": [
+        0,
+        0,
+        541,
+        246
+      ],
+      "owner": "snow-branch",
+      "includes": "左上角的枝杈和积雪",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿枝头从粗到细看一遍",
+        "copy": "最细的一根树枝也托住了一线雪。顺着它往右看，枝梢刚好停在金色十字架前。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-dome",
+        "corner-cupola"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "sky-pigeons",
+      "zone": "sophia",
+      "name": "穹顶外的白鸽",
+      "anchor": [
+        686,
+        181
+      ],
+      "bounds": [
+        586,
+        92,
+        766,
+        248
+      ],
+      "owner": "sky-pigeons",
+      "includes": "天空中的鸽群",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "跟着翼尖向右上方取景",
+        "copy": "有的翅膀向上，有的已经收拢。广场那只刚离地的鸽子，下一刻会飞到哪儿？"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "pigeon-lift",
+        "reader-puppy"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "pink-clouds",
+      "zone": "sophia",
+      "name": "江上的粉霞",
+      "anchor": [
+        778,
+        273
+      ],
+      "bounds": [
+        567,
+        215,
+        938,
+        340
+      ],
+      "owner": "base",
+      "includes": "天边粉橘色的云带",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿云带移向对岸",
+        "copy": "太阳藏在画外，最薄的云还有一圈粉色。低头看，脚下的雪也沾了一点。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "north-skyline",
+        "square-paving"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "sophia-dome",
+      "zone": "sophia",
+      "name": "索菲亚的绿穹顶",
+      "anchor": [
+        373,
+        213
+      ],
+      "bounds": [
+        274,
+        75,
+        473,
+        291
+      ],
+      "owner": "base",
+      "includes": "圣索菲亚教堂的洋葱形穹顶和顶十字",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大顶端与覆雪的瓦面",
+        "copy": "认圣索菲亚教堂，可以先找这颗洋葱形的绿穹顶。落雪把弧面上的菱格一排排描了出来。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "sophia"
+      ],
+      "related": [
+        "snow-branch",
+        "corner-cupola",
+        "sophia-belfry",
+        "sophia-windows",
+        "sophia-brick",
+        "sophia-door"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "sophia-belfry",
+      "zone": "sophia",
+      "name": "门楼上的尖顶",
+      "anchor": [
+        505,
+        309
+      ],
+      "bounds": [
+        447,
+        150,
+        571,
+        450
+      ],
+      "owner": "base",
+      "includes": "门楼、尖顶和拱洞",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从拱洞移到尖顶",
+        "copy": "旁边的塔楼尖尖的，窄拱洞一层叠着一层。顺着它往下，就到了大家约好见面的门口。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-dome",
+        "sophia-windows",
+        "sophia-brick",
+        "sophia-door"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "sophia-windows",
+      "zone": "sophia",
+      "name": "一圈金色拱窗",
+      "anchor": [
+        369,
+        353
+      ],
+      "bounds": [
+        294,
+        302,
+        455,
+        396
+      ],
+      "owner": "sophia-windows",
+      "includes": "穹顶下方圆鼓座的窗光",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "让一排窗格由暗转暖",
+        "copy": "天还亮着，圆顶下已经点起了灯。窗子绕过转角，一扇比一扇窄。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-dome",
+        "sophia-belfry",
+        "sophia-brick",
+        "sophia-door",
+        "fir-lights",
+        "globe-lamp"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "sophia-brick",
+      "zone": "sophia",
+      "name": "红砖上的白线",
+      "anchor": [
+        332,
+        445
+      ],
+      "bounds": [
+        271,
+        391,
+        459,
+        483
+      ],
+      "owner": "base",
+      "includes": "教堂红砖、层叠檐口与积雪",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿砖檐横向取景",
+        "copy": "红砖是圣索菲亚教堂醒目的底色。雪只在突出的檐口停住，远看像给整座教堂描了白边。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "sophia"
+      ],
+      "related": [
+        "sophia-dome",
+        "sophia-belfry",
+        "sophia-windows",
+        "sophia-door"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "sophia-door",
+      "zone": "sophia",
+      "name": "拱门等着谁",
+      "anchor": [
+        554,
+        554
+      ],
+      "bounds": [
+        514,
+        487,
+        608,
+        622
+      ],
+      "owner": "sophia-windows",
+      "includes": "金色门厅和层层砖拱",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "由门洞内侧逐渐亮到檐下",
+        "copy": "1997 年，修缮后的圣索菲亚教堂成了哈尔滨市建筑艺术馆。画里的两位游客已经先一步上了台阶。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "sophia"
+      ],
+      "related": [
+        "sophia-dome",
+        "sophia-belfry",
+        "sophia-windows",
+        "sophia-brick",
+        "fir-lights",
+        "globe-lamp"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "snow-firs",
+      "zone": "sophia",
+      "name": "台阶边的常青树",
+      "anchor": [
+        472,
+        589
+      ],
+      "bounds": [
+        426,
+        551,
+        517,
+        652
+      ],
+      "owner": "snow-firs",
+      "includes": "砖墙前的覆雪常青树",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大树冠上层层积雪",
+        "copy": "越靠近树梢，雪帽越小。入口左右的白色树冠之间，刚好留出一条上台阶的路。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "fir-lights"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "fir-lights",
+      "zone": "sophia",
+      "name": "树上也有星星",
+      "anchor": [
+        272,
+        527
+      ],
+      "bounds": [
+        227,
+        473,
+        356,
+        687
+      ],
+      "owner": "fir-lights",
+      "includes": "左侧常青树上的暖灯和覆雪枝叶",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "沿树梢依次点亮几颗小灯",
+        "copy": "天还没黑，这棵树就亮了。隔着一层雪，灯串看起来像一把散在枝头的星星。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-windows",
+        "sophia-door",
+        "globe-lamp",
+        "snow-firs"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "north-skyline",
+      "zone": "songhua",
+      "name": "江北楼影",
+      "anchor": [
+        612,
+        407
+      ],
+      "bounds": [
+        562,
+        372,
+        722,
+        455
+      ],
+      "owner": "north-skyline",
+      "includes": "对岸楼群和薄雾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "由树梢移向远楼",
+        "copy": "最远的一排楼被雾染成了蓝紫色。几扇小窗刚亮起来，对岸也快到晚饭时间了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "pink-clouds",
+        "square-paving",
+        "ice-festival-tower",
+        "snowflake-wheel"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "ice-festival-tower",
+      "zone": "songhua",
+      "name": "冰雪大世界",
+      "anchor": [
+        752,
+        395
+      ],
+      "bounds": [
+        593,
+        337,
+        810,
+        455
+      ],
+      "owner": "ice-festival-tower",
+      "includes": "层叠的蓝色主塔与两边冰建",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "依次照亮冰塔内侧和低处冰墙",
+        "copy": "冰雪大世界的冰建用上了松花江的天然冰。看，江面和冰塔一上一下，留着相近的一抹蓝。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "ice"
+      ],
+      "related": [
+        "north-skyline",
+        "snowflake-wheel",
+        "binzhou-bridge",
+        "songhua-river",
+        "ice-swan"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "snowflake-wheel",
+      "zone": "songhua",
+      "name": "雪花摩天轮",
+      "anchor": [
+        887,
+        369
+      ],
+      "bounds": [
+        797,
+        320,
+        909,
+        442
+      ],
+      "owner": "snowflake-wheel",
+      "includes": "摩天轮轮圈、辐条和小客舱",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "沿轮缘亮起一圈小灯",
+        "copy": "冰雪大世界的摩天轮把一片大雪花放在了正中间。找找外圈的小格子，那才是乘客坐的地方。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "wheel"
+      ],
+      "related": [
+        "north-skyline",
+        "ice-festival-tower"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "binzhou-bridge",
+      "zone": "songhua",
+      "name": "松花江老江桥",
+      "anchor": [
+        728,
+        473
+      ],
+      "bounds": [
+        592,
+        439,
+        942,
+        510
+      ],
+      "owner": "binzhou-bridge",
+      "includes": "横跨江面的钢桁梁和桥墩",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿一排三角形从左移向右",
+        "copy": "桥的原型是哈尔滨人常说的老江桥，也叫滨洲铁路桥。从前火车穿过一格格钢梁，如今大家可以走上桥去看江景。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "bridge",
+        "bridgeName"
+      ],
+      "related": [
+        "ice-festival-tower",
+        "songhua-river",
+        "ice-swan",
+        "river-bus",
+        "riverside-taxi"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "songhua-river",
+      "zone": "songhua",
+      "name": "冰封的松花江",
+      "anchor": [
+        639,
+        540
+      ],
+      "bounds": [
+        598,
+        508,
+        728,
+        577
+      ],
+      "owner": "base",
+      "includes": "桥下浅蓝的冰面和冰纹",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照桥下和岸边的冰色",
+        "copy": "冬天的松花江上会开辟冰雪活动场地。桥下那道浅蓝色的横带，到了近岸就成了画里的大冰场。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "winter"
+      ],
+      "related": [
+        "ice-festival-tower",
+        "binzhou-bridge",
+        "ice-swan",
+        "songhua-skating",
+        "songhua-sled"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "songhua-skating",
+      "zone": "songhua",
+      "name": "冰上的弧线",
+      "anchor": [
+        744,
+        539
+      ],
+      "bounds": [
+        650,
+        506,
+        843,
+        566
+      ],
+      "owner": "songhua-skating",
+      "includes": "分散滑行的人群与弧形冰痕",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "跟随滑冰者转过一道弧线",
+        "copy": "有人两脚分得很开，小心翼翼地往前挪。旁边那位已经能一脚蹬开，滑出一道长弧了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "songhua-river",
+        "songhua-sled"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "songhua-sled",
+      "zone": "songhua",
+      "name": "坐上红爬犁",
+      "anchor": [
+        887,
+        547
+      ],
+      "bounds": [
+        843,
+        529,
+        924,
+        579
+      ],
+      "owner": "songhua-sled",
+      "includes": "红爬犁、乘客和牵引人",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着牵引绳移到前面的人",
+        "copy": "坐在爬犁上的人离冰面很近，只看得见前边的一双靴子。靴子一停，后面的人还要往前滑一点。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "songhua-river",
+        "songhua-skating"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "river-bus",
+      "zone": "songhua",
+      "name": "沿江的公交车",
+      "anchor": [
+        774,
+        616
+      ],
+      "bounds": [
+        728,
+        582,
+        844,
+        653
+      ],
+      "owner": "river-bus",
+      "includes": "蓝绿色公交车和车灯",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "点亮车灯并拉近侧窗",
+        "copy": "坐在这辆车的靠江一侧，窗外会先掠过路灯，再掠过一整排桥墩。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "riverside-taxi",
+        "binzhou-bridge"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "riverside-taxi",
+      "zone": "songhua",
+      "name": "一辆黄白出租车",
+      "anchor": [
+        864,
+        667
+      ],
+      "bounds": [
+        817,
+        636,
+        908,
+        687
+      ],
+      "owner": "riverside-taxi",
+      "includes": "车顶灯和黄白相间的车身",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "在车前铺开一小片暖光",
+        "copy": "公交车还没驶出画面，后面又跟来一辆黄白相间的出租车。前灯把路上的雪照得像奶油。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "river-bus",
+        "binzhou-bridge"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "corner-cupola",
+      "zone": "street",
+      "name": "街角的圆塔",
+      "anchor": [
+        110,
+        179
+      ],
+      "bounds": [
+        0,
+        28,
+        210,
+        310
+      ],
+      "owner": "base",
+      "includes": "街角楼房的圆塔、塔窗与层檐",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照街角小圆顶与教堂大穹顶",
+        "copy": "小圆塔在左边探出半个身子。它离我们更近，连窗框旁一小块未化的雪都能看清。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "snow-branch",
+        "sophia-dome",
+        "balcony-cafe",
+        "balcony-rail"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "balcony-cafe",
+      "zone": "street",
+      "name": "二楼的暖灯",
+      "anchor": [
+        103,
+        431
+      ],
+      "bounds": [
+        31,
+        380,
+        198,
+        513
+      ],
+      "owner": "balcony-cafe",
+      "includes": "靠窗围坐的客人和桌边的杯子",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大桌面与相对而坐的客人",
+        "copy": "有人端起杯子，有人刚把身子往前倾。楼下在排队买冷饮，楼上这一桌还在慢慢聊。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "corner-cupola",
+        "balcony-rail",
+        "madier-sign"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "balcony-rail",
+      "zone": "street",
+      "name": "栏杆上的积雪",
+      "anchor": [
+        151,
+        503
+      ],
+      "bounds": [
+        0,
+        452,
+        215,
+        544
+      ],
+      "owner": "base",
+      "includes": "露台深色铁艺栏杆和积雪",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿栏杆的弧线拉近",
+        "copy": "栏杆底下积了一条白边。透过深色的铁艺花纹，还能看见桌脚和客人的衣摆。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "corner-cupola",
+        "balcony-cafe"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "globe-lamp",
+      "zone": "street",
+      "name": "三盏街灯",
+      "anchor": [
+        208,
+        628
+      ],
+      "bounds": [
+        167,
+        555,
+        331,
+        692
+      ],
+      "owner": "globe-lamp",
+      "includes": "三盏圆灯、灯柱与金属卷花",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "中心灯亮起，接着是左右两盏",
+        "copy": "一盏高，两盏低，雪给每盏灯扣上了小帽子。找不到糖葫芦摊时，先找这三团暖光。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-windows",
+        "sophia-door",
+        "fir-lights",
+        "hawthorn-cart",
+        "pink-customer"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "harbin-sausages",
+      "zone": "street",
+      "name": "秋林里道斯红肠",
+      "anchor": [
+        57,
+        691
+      ],
+      "bounds": [
+        0,
+        631,
+        119,
+        739
+      ],
+      "owner": "harbin-sausages",
+      "includes": "左侧绿窗内悬挂的一排红肠",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从挂绳移到红褐色的肠衣",
+        "copy": "这排红肠取材自秋林里道斯。熏制让肠衣有了深红的颜色，也留下哈尔滨人熟悉的烟熏香。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "sausage"
+      ],
+      "related": [
+        "bakery-loaves",
+        "madier-sign"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "bakery-loaves",
+      "zone": "street",
+      "name": "一炉大列巴",
+      "anchor": [
+        65,
+        759
+      ],
+      "bounds": [
+        0,
+        738,
+        117,
+        785
+      ],
+      "owner": "bakery-loaves",
+      "includes": "木架上的金黄圆面包",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "拉近面包顶上的浅色裂纹",
+        "copy": "哈尔滨人把这种大面包叫作大列巴。秋林的大列巴用啤酒花酵母发酵，烤好的外壳颜色很深。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "bread"
+      ],
+      "related": [
+        "harbin-sausages",
+        "madier-sign"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "hawthorn-cart",
+      "zone": "street",
+      "name": "挑一串糖葫芦",
+      "anchor": [
+        210,
+        808
+      ],
+      "bounds": [
+        146,
+        719,
+        308,
+        927
+      ],
+      "owner": "hawthorn-cart",
+      "includes": "摊主、红白棚子与成把的糖葫芦",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿竹签向上找到一颗颗红果",
+        "copy": "摊主把糖葫芦插成了两把小扇子。站在这儿挑，最难的是看清哪一串的最后一颗也够大。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "globe-lamp",
+        "pink-customer"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "pink-customer",
+      "zone": "street",
+      "name": "粉衣小顾客",
+      "anchor": [
+        305,
+        881
+      ],
+      "bounds": [
+        267,
+        798,
+        334,
+        954
+      ],
+      "owner": "hawthorn-cart",
+      "includes": "粉帽小女孩和她仰头望向摊主的侧脸",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从粉帽檐移向摊主的手",
+        "copy": "粉衣女孩仰起脸，视线正好越过柜台。她盯了这么久，大概早就选好了那一串。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "globe-lamp",
+        "hawthorn-cart"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "church-photos",
+      "zone": "square",
+      "name": "三个人的合影",
+      "anchor": [
+        432,
+        691
+      ],
+      "bounds": [
+        391,
+        639,
+        480,
+        729
+      ],
+      "owner": "church-photos",
+      "includes": "门前三位挽在一起的朋友",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "把三个人和教堂门厅收入同一画框",
+        "copy": "她们贴得很近，外侧两人一人举起一只手。站在中间的朋友只管笑就行了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "crouching-photographer",
+        "square-selfie"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "crouching-photographer",
+      "zone": "square",
+      "name": "再蹲低一点",
+      "anchor": [
+        512,
+        714
+      ],
+      "bounds": [
+        477,
+        668,
+        532,
+        743
+      ],
+      "owner": "church-photos",
+      "includes": "背着包蹲下拍照的游客",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从手机边缘移向三位朋友",
+        "copy": "为了把身后的穹顶一起拍下来，他又往后挪了一小步，蹲得更低了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "church-photos",
+        "square-selfie"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "square-selfie",
+      "zone": "square",
+      "name": "靠近点，拍一张",
+      "anchor": [
+        583,
+        695
+      ],
+      "bounds": [
+        550,
+        642,
+        622,
+        734
+      ],
+      "owner": "square-selfie",
+      "includes": "举手机自拍的两位游客",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "突出手机与两人靠拢的头顶",
+        "copy": "两个人往中间靠了靠。伸出去的那只手还在找角度，另一只手已经搂住了同伴。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "church-photos",
+        "crouching-photographer",
+        "winter-portrait",
+        "portrait-phone"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "long-coats",
+      "zone": "square",
+      "name": "并肩走过街角",
+      "anchor": [
+        348,
+        766
+      ],
+      "bounds": [
+        279,
+        680,
+        395,
+        882
+      ],
+      "owner": "long-coats",
+      "includes": "藏青棉服、驼色大衣和挎包",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "拉近两个人并肩的脚步",
+        "copy": "两个人都把手缩在暖和的地方。路不算窄，他们的肩膀却快挨在一起了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "winter-walk",
+        "red-beanie"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "winter-walk",
+      "zone": "square",
+      "name": "黄围巾的朋友",
+      "anchor": [
+        431,
+        811
+      ],
+      "bounds": [
+        389,
+        740,
+        472,
+        934
+      ],
+      "owner": "winter-walk",
+      "includes": "绿色棉衣与蓬松黄围巾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从黄围巾移向同伴红帽子",
+        "copy": "风把围巾尾巴吹到一边。她正转头听同伴说话，脚下却一步也没慢。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "long-coats",
+        "red-beanie"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "red-beanie",
+      "zone": "square",
+      "name": "红帽子讲到哪儿了",
+      "anchor": [
+        495,
+        781
+      ],
+      "bounds": [
+        454,
+        739,
+        526,
+        936
+      ],
+      "owner": "winter-walk",
+      "includes": "红毛线帽、深蓝外套与肩包",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大两人相对的视线",
+        "copy": "刚才那句话还没说完，听的人已经笑了。她抓紧包带，追上朋友的半步。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "long-coats",
+        "winter-walk"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "winter-portrait",
+      "zone": "square",
+      "name": "雪地里的红斗篷",
+      "anchor": [
+        570,
+        848
+      ],
+      "bounds": [
+        483,
+        707,
+        629,
+        912
+      ],
+      "owner": "winter-portrait",
+      "includes": "红斗篷、白滚边和拖在地上的裙摆",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从白色帽檐往下移动到裙摆",
+        "copy": "她把下巴微微抬起来，让雪落在帽檐上。红裙摆沿着石路铺开，像一把刚打开的扇子。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "square-selfie",
+        "portrait-phone",
+        "ice-swan"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "portrait-phone",
+      "zone": "square",
+      "name": "掌心里的取景框",
+      "anchor": [
+        676,
+        805
+      ],
+      "bounds": [
+        620,
+        736,
+        708,
+        936
+      ],
+      "owner": "winter-portrait",
+      "includes": "摄影者、背包和竖起的手机",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照手机中的红色与眼前的斗篷",
+        "copy": "摄影的人把手机竖起来，退到长椅旁边。这回，白帽檐和长长的裙摆都能装进去了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "square-selfie",
+        "winter-portrait",
+        "ice-swan"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "ice-swan",
+      "zone": "square",
+      "name": "展翅的冰天鹅",
+      "anchor": [
+        762,
+        735
+      ],
+      "bounds": [
+        691,
+        668,
+        838,
+        823
+      ],
+      "owner": "ice-swan",
+      "includes": "弯曲的长颈、喙和透明羽翼",
+      "feedback": {
+        "type": "光影变化",
+        "cue": "沿颈部到翅尖走过一线冰光",
+        "copy": "在哈尔滨，冰雕师会在冬天相聚切磋。画里这只天鹅低下头，翅膀却高高扬起，像要从冰座上飞走。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "sculpture"
+      ],
+      "related": [
+        "ice-festival-tower",
+        "binzhou-bridge",
+        "songhua-river",
+        "winter-portrait",
+        "portrait-phone",
+        "swan-plinth",
+        "balloons",
+        "balloon-vendor"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "swan-plinth",
+      "zone": "square",
+      "name": "冰砖里的蓝光",
+      "anchor": [
+        786,
+        819
+      ],
+      "bounds": [
+        694,
+        792,
+        852,
+        867
+      ],
+      "owner": "ice-swan",
+      "includes": "冰天鹅下方错缝叠起的冰砖",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大冰砖交接处的蓝白亮边",
+        "copy": "下层的砖比上一层多伸出一截。冰砖最厚的地方发蓝，边缘却被灯照得雪白。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ice-swan",
+        "balloons",
+        "balloon-vendor"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "balloons",
+      "zone": "square",
+      "name": "一束彩色气球",
+      "anchor": [
+        887,
+        732
+      ],
+      "bounds": [
+        839,
+        682,
+        942,
+        801
+      ],
+      "owner": "balloon-vendor",
+      "includes": "雪花、花朵图案与彩色气球",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "由最外侧的气球顺绳向下看",
+        "copy": "一整束粉色、橘色的气球浮在白天鹅旁。靠画边的那一只，已经偷偷跑出去半个身子。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ice-swan",
+        "swan-plinth",
+        "balloon-vendor"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "balloon-vendor",
+      "zone": "square",
+      "name": "攥紧气球线",
+      "anchor": [
+        902,
+        811
+      ],
+      "bounds": [
+        842,
+        753,
+        933,
+        886
+      ],
+      "owner": "balloon-vendor",
+      "includes": "卖气球的人和收在手心的线",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "聚焦戴手套的手和交叠的细绳",
+        "copy": "天一刮风，每只气球都想往不同的方向跑。卖气球的人用两只手，才把这束花拢在一起。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ice-swan",
+        "swan-plinth",
+        "balloons"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "pigeon-feeding",
+      "zone": "bench",
+      "name": "蹲下来喂鸽子",
+      "anchor": [
+        379,
+        958
+      ],
+      "bounds": [
+        327,
+        888,
+        427,
+        1012
+      ],
+      "owner": "pigeon-feeding",
+      "includes": "蓝衣男孩的膝盖、手和撒下的谷粒",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿孩子的手势移到地上的谷粒",
+        "copy": "男孩把手放得很低，等最小的那只鸽子走过来。它离他伸出的指尖只差两步了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "ground-pigeons",
+        "pigeon-lift"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "ground-pigeons",
+      "zone": "bench",
+      "name": "石缝里的谷粒",
+      "anchor": [
+        454,
+        1010
+      ],
+      "bounds": [
+        358,
+        969,
+        569,
+        1039
+      ],
+      "owner": "pigeon-feeding",
+      "includes": "两只白鸽、灰鸽和散落的谷粒",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "拉近铺石间的谷粒和鸽子的小红脚",
+        "copy": "谷粒沿着两块石砖之间的缝滚开。白鸽先找到了，灰鸽赶紧跟上。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "pigeon-feeding",
+        "pigeon-lift"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "pigeon-lift",
+      "zone": "bench",
+      "name": "扑棱一声",
+      "anchor": [
+        511,
+        924
+      ],
+      "bounds": [
+        495,
+        914,
+        559,
+        967
+      ],
+      "owner": "pigeon-feeding",
+      "includes": "低空振翅的白鸽",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "拉近刚离地的白鸽与展开的双翅",
+        "copy": "伙伴还在地上找吃的，这一只却先飞了起来。朝长椅脚边看一眼，是谁在叫？"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sky-pigeons",
+        "reader-puppy",
+        "pigeon-feeding",
+        "ground-pigeons"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "reader",
+      "zone": "bench",
+      "name": "长椅上的读书人",
+      "anchor": [
+        773,
+        912
+      ],
+      "bounds": [
+        688,
+        824,
+        819,
+        977
+      ],
+      "owner": "reader-puppy",
+      "includes": "打开的书、格子围巾和低头的读者",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "由格子围巾移向摊开的书页",
+        "copy": "书页被风掀起一点，他用拇指轻轻压住。身边这么热闹，也不知他读到哪一页了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "snow-bench",
+        "reader-puppy",
+        "green-postbox"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "snow-bench",
+      "zone": "bench",
+      "name": "长椅空着的半边",
+      "anchor": [
+        650,
+        973
+      ],
+      "bounds": [
+        592,
+        906,
+        835,
+        1078
+      ],
+      "owner": "reader-puppy",
+      "includes": "木条座面、卷花扶手和薄雪",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从扶手花纹移到椅面余雪",
+        "copy": "长椅的一头已经坐暖了，另一头还积着薄雪。等朋友走近，得先伸手掸一掸。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "reader",
+        "reader-puppy",
+        "green-postbox"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "reader-puppy",
+      "zone": "bench",
+      "name": "脚边传来一声汪",
+      "anchor": [
+        602,
+        1030
+      ],
+      "bounds": [
+        559,
+        972,
+        655,
+        1061
+      ],
+      "owner": "reader-puppy",
+      "includes": "读者鞋边的小白狗、黄色棉衣和翘起的尾巴",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从小狗张开的嘴望向低飞的白鸽",
+        "copy": "小狗贴着读书人的鞋尖，仰头朝鸽群叫了一声。飞起来一只，剩下的还在埋头吃。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sky-pigeons",
+        "pigeon-lift",
+        "reader",
+        "snow-bench",
+        "green-postbox"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "green-postbox",
+      "zone": "bench",
+      "name": "寄往下一站",
+      "anchor": [
+        873,
+        978
+      ],
+      "bounds": [
+        814,
+        856,
+        925,
+        1096
+      ],
+      "owner": "green-postbox",
+      "includes": "绿色邮筒、金边投信口和雪帽",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大积雪下的投信口和信封纹样",
+        "copy": "筒顶落了厚厚一层雪，投信口还露着一道金边。要是现在寄出明信片，它会不会比你先到家？"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "reader",
+        "snow-bench",
+        "reader-puppy"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "square-paving",
+      "zone": "bench",
+      "name": "晚霞落在石路上",
+      "anchor": [
+        487,
+        1106
+      ],
+      "bounds": [
+        404,
+        1047,
+        562,
+        1171
+      ],
+      "owner": "base",
+      "includes": "广场铺石及映在雪上的暖光",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "对照脚下的粉色与天边的霞色",
+        "copy": "雪填平了一道道石缝。灯光照在湿润的砖面上，留下一小片粉金色。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "pink-clouds",
+        "north-skyline",
+        "sophia-ice-pops"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "madier-sign",
+      "zone": "ice-pops",
+      "name": "马迭尔冰激凌",
+      "anchor": [
+        113,
+        926
+      ],
+      "bounds": [
+        4,
+        898,
+        229,
+        1007
+      ],
+      "owner": "madier-ice-cream",
+      "includes": "红白棚檐下的六字招牌",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "拉近招牌，依次看清六个字",
+        "copy": "在哈尔滨中央大街，冬天也有人排队买马迭尔冰棍。画里红底金字的招牌下，又轮到了一位客人。"
+      },
+      "contentKind": "城市取材",
+      "sourceKeys": [
+        "madier"
+      ],
+      "related": [
+        "balcony-cafe",
+        "harbin-sausages",
+        "bakery-loaves",
+        "madier-seller",
+        "madier-ice-cream",
+        "madier-customer",
+        "madier-case",
+        "sophia-ice-pops"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "madier-seller",
+      "zone": "ice-pops",
+      "name": "柜台里的一声招呼",
+      "anchor": [
+        64,
+        1053
+      ],
+      "bounds": [
+        13,
+        996,
+        175,
+        1145
+      ],
+      "owner": "madier-ice-cream",
+      "includes": "米色帽子的售货员、围裙与笑脸",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "沿售货员的视线找到顾客",
+        "copy": "她刚把身子探出柜台，眼睛就笑弯了。对面戴蓝帽子的客人也伸出了手。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "madier-sign",
+        "madier-ice-cream",
+        "madier-customer",
+        "madier-case"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "madier-ice-cream",
+      "zone": "ice-pops",
+      "name": "冰棍递到手边",
+      "anchor": [
+        205,
+        1086
+      ],
+      "bounds": [
+        109,
+        1047,
+        238,
+        1145
+      ],
+      "owner": "madier-ice-cream",
+      "includes": "冰棍、木棒和相接的两只手",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "看木棒旁相接的手指和手套",
+        "copy": "售货员把冰棍斜过来，特意空出一截木棒。戴着厚手套的客人，这下也能稳稳接住了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "madier-sign",
+        "madier-seller",
+        "madier-customer",
+        "madier-case",
+        "sophia-ice-pops"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "madier-customer",
+      "zone": "ice-pops",
+      "name": "轮到蓝帽子了",
+      "anchor": [
+        263,
+        1028
+      ],
+      "bounds": [
+        202,
+        979,
+        367,
+        1147
+      ],
+      "owner": "madier-ice-cream",
+      "includes": "灰蓝毛线帽、围巾与向前探出的上身",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从帽檐移到伸向柜台的手套",
+        "copy": "前面的女孩挡住了他半个身子。认出灰蓝色的毛线帽，就知道柜台里的笑容是给谁的。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "madier-sign",
+        "madier-seller",
+        "madier-ice-cream",
+        "madier-case"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "madier-case",
+      "zone": "ice-pops",
+      "name": "玻璃柜里的下一支",
+      "anchor": [
+        82,
+        1176
+      ],
+      "bounds": [
+        0,
+        1124,
+        191,
+        1228
+      ],
+      "owner": "madier-ice-cream",
+      "includes": "玻璃柜、暖灯和并排的奶白冰棍",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "放大玻璃上的灯光与一排木棒",
+        "copy": "柜台里还有整整一排。隔着玻璃看是暖黄色，拿到雪地里，就和前面两支一样白了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "madier-sign",
+        "madier-seller",
+        "madier-ice-cream",
+        "madier-customer"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "red-scarf",
+      "zone": "ice-pops",
+      "name": "红围巾沾满了雪",
+      "anchor": [
+        234,
+        1332
+      ],
+      "bounds": [
+        24,
+        1215,
+        404,
+        1495
+      ],
+      "owner": "sophia-ice-pops",
+      "includes": "米白棉衣、飞起的发丝与红围巾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "顺着围巾褶皱找到几片雪",
+        "copy": "笑得一仰头，围巾就从下巴上滑了下来。刚落在发梢的雪，还没来得及化。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "sophia-ice-pops",
+        "snow-mittens",
+        "earmuffs"
+      ]
+    },
+    {
+      "number": 54,
+      "id": "sophia-ice-pops",
+      "zone": "ice-pops",
+      "name": "下着雪，吃根冰棍",
+      "anchor": [
+        500,
+        1226
+      ],
+      "bounds": [
+        435,
+        1167,
+        568,
+        1289
+      ],
+      "owner": "sophia-ice-pops",
+      "includes": "两根将要碰在一起的奶白冰棍",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "让画框同时收进两根冰棍和两张笑脸",
+        "copy": "说好像碰杯一样轻轻碰一下。两根冰棍还隔着一指宽，两个人就已经笑得举不稳了。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "square-paving",
+        "madier-sign",
+        "madier-ice-cream",
+        "red-scarf",
+        "snow-mittens",
+        "earmuffs"
+      ]
+    },
+    {
+      "number": 55,
+      "id": "snow-mittens",
+      "zone": "ice-pops",
+      "name": "两双雪花手套",
+      "anchor": [
+        577,
+        1334
+      ],
+      "bounds": [
+        387,
+        1257,
+        640,
+        1408
+      ],
+      "owner": "sophia-ice-pops",
+      "includes": "红白手套、蓝白手套与两截木棒",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "比较两只手套上的雪花针脚",
+        "copy": "一只手套上是红雪花，另一只是白雪花。真雪落在上面，转眼就和针脚混在了一起。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "red-scarf",
+        "sophia-ice-pops",
+        "earmuffs"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "earmuffs",
+      "zone": "ice-pops",
+      "name": "耳罩挡不住笑声",
+      "anchor": [
+        777,
+        1182
+      ],
+      "bounds": [
+        612,
+        1070,
+        910,
+        1275
+      ],
+      "owner": "sophia-ice-pops",
+      "includes": "毛绒耳罩、短发和格子围巾",
+      "feedback": {
+        "type": "局部取景",
+        "cue": "从耳罩移向朋友笑弯的眼睛",
+        "copy": "耳罩把风声挡在了外面。朋友笑得太响，隔着这么厚一层绒毛也听得清。"
+      },
+      "contentKind": "画面解读",
+      "sourceKeys": [],
+      "related": [
+        "red-scarf",
+        "sophia-ice-pops",
+        "snow-mittens"
+      ]
+    }
+  ]
+}
