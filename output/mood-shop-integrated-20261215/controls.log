@@ -1,0 +1,48 @@
+320 568 抽屉按压、取消复位、收起和重新打开通过
+entry {
+  elapsed: 1.0166000000000008,
+  peak: -9.935941828254784,
+  fixedScale: 0.8717310087173101
+}
+swing {
+  scales: [ 0.8717310087173101 ],
+  max: 404.6959244061781,
+  frames: 118,
+  left: 1
+}
+preview promoted 6 frames
+320 568 {
+  min: 0.8162441188509166,
+  max: 0.9694712670143782,
+  origin: 0.96875,
+  scale: 0.96875,
+  blocked: 0,
+  left: 3,
+  count: 0,
+  sheet: 1,
+  center: 0
+}
+390 844 抽屉按压、取消复位、收起和重新打开通过
+entry {
+  elapsed: 1.0000000000000002,
+  peak: -9.980782871977055,
+  fixedScale: 0.8717310087173101
+}
+swing {
+  scales: [ 0.8717310087173101 ],
+  max: 404.62170301242514,
+  frames: 148,
+  left: 1
+}
+preview promoted 7 frames
+390 844 {
+  min: 0.7529456118125876,
+  max: 1.0515275347961004,
+  origin: 0.96875,
+  scale: 0.96875,
+  blocked: 0,
+  left: 3,
+  count: 0,
+  sheet: 1,
+  center: 0
+}

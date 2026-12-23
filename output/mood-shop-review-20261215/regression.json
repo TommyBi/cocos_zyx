@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "clientTests": 334,
+  "serverTests": 131,
+  "box2d": 3600,
+  "extendedRounds": 60,
+  "evidence": {
+    "自动测试": "test-final.log",
+    "模拟": "final-matrix/rotation.md",
+    "扩展关卡": "extended",
+    "活动面板": "activity-controls.log",
+    "触感调用": "mood-shop-haptics.log",
+    "排行榜": "night-leaderboard.log",
+    "视频重试": "verified-retry.log",
+    "音频": "isolated/mood-shop-audio.log",
+    "GM": "serial/mood-shop-gm.log"
+  },
+  "simulatorActivityEntryVerified": false,
+  "wechatDeviceTested": false
+}

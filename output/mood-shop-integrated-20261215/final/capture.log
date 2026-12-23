@@ -1,0 +1,52 @@
+tap activityEntry 
+tap nightButtonsAction 
+tap nightPause 
+tap nightContinue 
+tap pin-0 plate-2
+tap pin-2 plate-2
+tap pin-1 plate-2
+tap hole nightTools
+tap button_模拟观看完成 
+tap clear nightTools
+tap button_模拟观看完成 
+tap pin-0 plate-0
+tap pin-2 plate-0
+tap pin-1 plate-0
+tap melt nightTools
+tap button_模拟观看完成 
+tap nightMeltGuide 
+tap nightContinue 
+tap nightPause 
+tap nightExit 
+state [
+  'main',
+  false,
+  true,
+  'running',
+  undefined,
+  undefined,
+  [
+    [ 'music_mood_shop', true, 0.5, 3762, 2, 62.641633 ],
+    [ 'mood_pick', false, 0.5, 8069, 3, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 8848, 4, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 9653, 5, 0.090998 ],
+    [ 'mood_slot', false, 0.5, 15557, 6, 0.731429 ],
+    [ 'mood_sweep6', false, 0.5, 21664, 7, 0.940408 ],
+    [ 'mood_drop1', false, 0.5, 22313, 8, 0.287347 ],
+    [ 'mood_drop2', false, 0.5, 22406, 9, 0.287347 ],
+    [ 'mood_drop3', false, 0.5, 22455, 10, 0.287347 ],
+    [ 'mood_pick', false, 0.5, 22920, 11, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 23783, 12, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 24575, 13, 0.090998 ],
+    [ 'mood_drop1', false, 0.5, 25675, 14, 0.287347 ],
+    [ 'mood_drop2', false, 0.5, 25720, 15, 0.287347 ],
+    [ 'mood_drop3', false, 0.5, 25765, 16, 0.287347 ],
+    [ 'mood_melt', false, 0.5, 31930, 17, 0.940408 ],
+    [ 'mood_drop1', false, 0.5, 33287, 18, 0.287347 ],
+    [ 'mood_drop2', false, 0.5, 33332, 19, 0.287347 ],
+    [ 'mood_drop3', false, 0.5, 33417, 20, 0.287347 ],
+    [ 'sound_huanhu', false, 0.375, 33418, 21, 2.873469 ],
+    [ 'music_mood_shop', true, 0.5, 37136, 22, 62.641633 ],
+    [ 'music_main', true, 0.5, 39174, 23, 126.040816 ]
+  ]
+]

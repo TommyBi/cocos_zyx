@@ -1,0 +1,2 @@
+PASS: cancel, slots 5-6-7, no third video, restart 390 [ 'hole', 'hole', 'hole' ]
+PASS: cancel, slots 5-6-7, no third video, restart 320 [ 'hole', 'hole', 'hole' ]

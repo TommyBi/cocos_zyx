@@ -1,0 +1,27 @@
+tap activityEntry 
+tap nightButtonsAction 
+tap nightPause 
+tap nightContinue 
+tap hole nightTools
+Failed to load resource: net::ERR_CONNECTION_RESET
+tap button_模拟观看完成 
+tap button_重试 
+重试 prepare
+state [
+  'moodShop',
+  false,
+  true,
+  'running',
+  [ -1, -1, -1, -1, -1 ],
+  [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ],
+  [ [ 'music_mood_shop', true, 0.5, 4098, 2, 62.641633 ] ]
+]
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'convertToWorldSpaceAR')
+    at eval (eval at evaluate (:377:30), <anonymous>:2:55)
+    at UtilityScript.evaluate (<anonymous>:379:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+    at tap (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:54:31)
+    at check (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:150:23)
+    at async /Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:295:9 {
+  log: []
+}

@@ -1,0 +1,17 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   4
+-   2
+  ]
+
+    at check (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-gm.cjs:137:12)
+    at async /Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-gm.cjs:192:81 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

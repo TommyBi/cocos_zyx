@@ -1,0 +1,33 @@
+tap activityEntry 
+tap nightButtonsAction 
+before video event [ 2, 2.2506666666666666, true ]
+suspended [ 2, 2.2506666666666666, false ]
+after recovery [ 3, 0.27200000000000024, true ]
+tap hole nightTools
+tap button_模拟观看完成 
+confirmed before link failed 200 true
+Failed to load resource: net::ERR_CONNECTION_RESET
+after loss { version: 0, slots: 5, retry: false, ad: false }
+tap hole nightTools
+retry via add slot { version: 0, slots: 5, retry: false, ad: true } 2
+tap button_模拟观看完成 
+final { version: 1, slots: 6, retry: false, ad: false } 2
+tap pin-0 plate-0
+pick saved 200
+Failed to load resource: net::ERR_CONNECTION_RESET
+tap button_重试 
+after retry [ 2, 1, 1 ]
+state [
+  'moodShop',
+  false,
+  true,
+  undefined,
+  [ -1, -1, -1, -1, -1, -1 ],
+  [ [ -1, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ],
+  [
+    [ 'music_mood_shop', true, 0.5, 3187, 2, 62.641633 ],
+    [ 'music_mood_shop', true, 0.5, 5810, 3, 62.641633 ],
+    [ 'mood_slot', false, 0.5, 12414, 4, 0.731429 ],
+    [ 'mood_pick', false, 0.5, 13206, 5, 0.090998 ]
+  ]
+]

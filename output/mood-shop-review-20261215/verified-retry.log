@@ -1,0 +1,28 @@
+tap activityEntry 
+tap nightButtonsAction 
+tap nightPause 
+tap nightContinue 
+tap hole nightTools
+Failed to load resource: net::ERR_CONNECTION_RESET
+tap button_模拟观看完成 
+tap button_重试 
+重试 prepare
+Failed to load resource: net::ERR_CONNECTION_RESET
+tap button_重试 
+Failed to load resource: net::ERR_CONNECTION_RESET
+重试 confirm
+tap button_重试 
+重试 step
+完播一次，丢包三次，扩容一次
+state [
+  'moodShop',
+  false,
+  true,
+  'running',
+  [ -1, -1, -1, -1, -1, -1 ],
+  [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ],
+  [
+    [ 'music_mood_shop', true, 0.5, 4253, 2, 62.641633 ],
+    [ 'mood_slot', false, 0.5, 15394, 3, 0.731429 ]
+  ]
+]

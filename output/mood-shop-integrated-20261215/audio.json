@@ -1,0 +1,44 @@
+{
+  "pick": {
+    "gain": 1.25001,
+    "durationMs": 91.0
+  },
+  "drop1": {
+    "gain": 0.74914,
+    "durationMs": 260.0
+  },
+  "drop2": {
+    "gain": 0.74882,
+    "durationMs": 260.0
+  },
+  "drop3": {
+    "gain": 0.74947,
+    "durationMs": 260.0
+  },
+  "slot": {
+    "gain": 0.75124,
+    "durationMs": 680.25
+  },
+  "sweep5": {
+    "gain": 0.75027,
+    "durationMs": 804.99
+  },
+  "sweep6": {
+    "gain": 0.75082,
+    "durationMs": 892.0
+  },
+  "sweep7": {
+    "gain": 0.75001,
+    "durationMs": 979.0
+  },
+  "melt": {
+    "gain": 0.74994,
+    "durationMs": 890.0
+  },
+  "bgm": {
+    "frames": 2761043,
+    "seconds": 62.60868480725624,
+    "peak": 0.4639827311038971,
+    "join": 0.0010904120281338692
+  }
+}

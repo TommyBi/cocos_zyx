@@ -1,0 +1,26 @@
+tap activityEntry 
+tap nightButtonsAction 
+tap nightPause 
+tap nightContinue 
+state [
+  'moodShop',
+  true,
+  false,
+  'running',
+  [ -1, -1, -1, -1, -1 ],
+  [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ],
+  [ [ 'music_mood_shop', true, 0.5, 6756, 2, 62.641633 ] ]
+]
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at check (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:119:16)
+    at async /Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:295:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -1,0 +1,35 @@
+tap activityEntry 
+tap nightButtonsAction 
+tap nightPause 
+tap nightContinue 
+tap pin-0 plate-2
+tap pin-2 plate-2
+tap pin-1 plate-2
+tap hole nightTools
+tap button_模拟观看完成 
+tap clear nightTools
+tap button_模拟观看完成 
+state [
+  'moodShop',
+  false,
+  true,
+  'running',
+  [ -1, -1, -1, -1, -1, -1 ],
+  [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ -1, -1, -1 ] ],
+  [
+    [ 'music_mood_shop', true, 0.5, 5959, 2, 62.641633 ],
+    [ 'mood_pick', false, 0.5, 14199, 3, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 16701, 4, 0.090998 ],
+    [ 'mood_pick', false, 0.5, 19626, 5, 0.090998 ],
+    [ 'mood_slot', false, 0.5, 27087, 6, 0.731429 ],
+    [ 'mood_sweep6', false, 0.5, 34986, 7, 0.940408 ]
+  ]
+]
+page.waitForFunction: Timeout 6500ms exceeded.
+    at settle (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:66:14)
+    at use (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:193:19)
+    at async check (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:207:9)
+    at async /Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:295:9 {
+  log: [],
+  name: 'TimeoutError'
+}

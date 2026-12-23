@@ -1,0 +1,17 @@
+tap activityEntry 
+tap nightButtonsAction 
+state [
+  'moodShop',
+  false,
+  false,
+  'suspended',
+  [ -1, -1, -1, -1, -1 ],
+  [ [ 0, 0, 0 ], [ 1, 1, 1 ], [ 2, 2, 2 ] ],
+  [ [ 'music_mood_shop', true, 0.5, 3737, 1, 62.641633 ] ]
+]
+page.waitForFunction: Timeout 5000ms exceeded.
+    at check (/Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:95:20)
+    at async /Users/liuyang/Documents/private/cocos_zyx/scripts/verify-mood-shop-audio.cjs:295:9 {
+  log: [],
+  name: 'TimeoutError'
+}

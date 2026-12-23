@@ -1,0 +1,8 @@
+confirmed, not consumed, returned after expiry {
+  sameId: true,
+  completed: true,
+  expired: true,
+  result: { status: 409, code: 'REWARD_PROOF_INVALID' }
+}
+[night] Cannot read properties of undefined (reading 'type')
+missing action { status: 500, code: undefined }

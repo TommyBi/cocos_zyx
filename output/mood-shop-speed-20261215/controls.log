@@ -1,0 +1,46 @@
+entry {
+  elapsed: 1.0165000000000004,
+  peak: -9.981351882464708,
+  fixedScale: 0.8717310087173101
+}
+swing {
+  scales: [ 0.8717310087173101 ],
+  max: 404.68991778940347,
+  frames: 159,
+  left: 1
+}
+preview promoted 10 frames
+320 568 {
+  min: 0.7528222898209957,
+  max: 1.0654848869628908,
+  origin: 0.96875,
+  scale: 0.96875,
+  blocked: 0,
+  left: 3,
+  count: 0,
+  sheet: 1,
+  center: 0
+}
+entry {
+  elapsed: 1.0165999999999997,
+  peak: -9.934654259002741,
+  fixedScale: 0.8717310087173101
+}
+swing {
+  scales: [ 0.8717310087173101 ],
+  max: 404.7128003641429,
+  frames: 141,
+  left: 1
+}
+preview promoted 8 frames
+390 844 {
+  min: 0.7386639992267126,
+  max: 1.0627614122462203,
+  origin: 0.96875,
+  scale: 0.96875,
+  blocked: 0,
+  left: 3,
+  count: 0,
+  sheet: 1,
+  center: 0
+}
