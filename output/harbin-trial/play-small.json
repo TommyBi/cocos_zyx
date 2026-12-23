@@ -1,0 +1,51 @@
+{
+  "viewport": {
+    "width": 320,
+    "height": 568
+  },
+  "order": [
+    "globe-lamp",
+    "sky-pigeons",
+    "green-postbox",
+    "harbin-sausages",
+    "snow-branch",
+    "winter-walk",
+    "songhua-skating",
+    "bakery-loaves",
+    "snow-firs",
+    "ice-swan",
+    "riverside-taxi",
+    "hawthorn-cart",
+    "north-skyline",
+    "square-selfie",
+    "balcony-cafe",
+    "river-bus",
+    "long-coats",
+    "pigeon-feeding",
+    "snowflake-wheel",
+    "balloon-vendor",
+    "winter-portrait",
+    "binzhou-bridge",
+    "church-photos",
+    "reader-puppy",
+    "fir-lights",
+    "songhua-sled",
+    "madier-ice-cream",
+    "sophia-windows",
+    "ice-festival-tower",
+    "sophia-ice-pops"
+  ],
+  "firstWindow": [
+    "globe-lamp",
+    "sky-pigeons",
+    "green-postbox"
+  ],
+  "shareCard": true,
+  "city": "harbin",
+  "paid": 180,
+  "stars": 30,
+  "simulatedVideos": 9,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

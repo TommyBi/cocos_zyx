@@ -1,0 +1,326 @@
+{
+  "id": "kunming",
+  "targeted": false,
+  "viewport": "phone",
+  "purchases": [
+    {
+      "mode": "small",
+      "elementId": "winter-gulls",
+      "cost": 0
+    },
+    {
+      "mode": "small",
+      "elementId": "academy",
+      "cost": 4
+    },
+    {
+      "mode": "small",
+      "elementId": "noodle-lamp",
+      "cost": 0
+    },
+    {
+      "mode": "small",
+      "elementId": "noodle-cook",
+      "cost": 6
+    },
+    {
+      "mode": "small",
+      "elementId": "waterside-pavilion",
+      "cost": 6
+    },
+    {
+      "mode": "phone",
+      "elementId": "morning-couple",
+      "cost": 4
+    },
+    {
+      "mode": "phone",
+      "elementId": "flower-bicycle",
+      "cost": 6
+    },
+    {
+      "mode": "phone",
+      "elementId": "bus-and-stop",
+      "cost": 6
+    },
+    {
+      "mode": "phone",
+      "elementId": "camellia",
+      "cost": 0
+    },
+    {
+      "mode": "phone",
+      "elementId": "railcar",
+      "cost": 6
+    },
+    {
+      "mode": "cover",
+      "elementId": "haigeng-watchers",
+      "cost": 4
+    },
+    {
+      "mode": "cover",
+      "elementId": "station-clock",
+      "cost": 0
+    },
+    {
+      "mode": "cover",
+      "elementId": "spring-city-66",
+      "cost": 6
+    },
+    {
+      "mode": "cover",
+      "elementId": "pavilion-promenade",
+      "cost": 5
+    },
+    {
+      "mode": "square",
+      "elementId": "academy-visitors",
+      "cost": 4
+    },
+    {
+      "mode": "square",
+      "elementId": "cuihu-musicians",
+      "cost": 6
+    },
+    {
+      "mode": "square",
+      "elementId": "uphill-walkers",
+      "cost": 0
+    },
+    {
+      "mode": "square",
+      "elementId": "seated-diner",
+      "cost": 6
+    },
+    {
+      "mode": "square",
+      "elementId": "wanda-twins",
+      "cost": 6
+    },
+    {
+      "mode": "wide",
+      "elementId": "museum-walkers",
+      "cost": 4
+    },
+    {
+      "mode": "wide",
+      "elementId": "rail-family",
+      "cost": 6
+    },
+    {
+      "mode": "wide",
+      "elementId": "workshop-lamp",
+      "cost": 3
+    },
+    {
+      "mode": "wide",
+      "elementId": "craftsman",
+      "cost": 6
+    },
+    {
+      "mode": "book",
+      "elementId": "cuihu-listener",
+      "cost": 0
+    },
+    {
+      "mode": "book",
+      "elementId": "lane-crowd",
+      "cost": 6
+    },
+    {
+      "mode": "book",
+      "elementId": "silver-vase",
+      "cost": 6
+    },
+    {
+      "mode": "book",
+      "elementId": "corner-walkers",
+      "cost": 4
+    },
+    {
+      "mode": "book",
+      "elementId": "cap-neighbor",
+      "cost": 4
+    },
+    {
+      "mode": "tabletop",
+      "elementId": "workbench-tools",
+      "cost": 4
+    },
+    {
+      "mode": "tabletop",
+      "elementId": "noodle-stools",
+      "cost": 0
+    },
+    {
+      "mode": "tabletop",
+      "elementId": "waiting-guest",
+      "cost": 6
+    },
+    {
+      "mode": "tabletop",
+      "elementId": "ink-box",
+      "cost": 6
+    }
+  ],
+  "failures": [],
+  "views": [
+    {
+      "mode": "tabletop",
+      "area": {
+        "x": 0,
+        "y": 341.44047619047615,
+        "width": 1143.4285714285713,
+        "height": 651.1190476190477,
+        "top": 309.55952380952385,
+        "bottom": -313.55952380952385,
+        "side": 552.7142857142857
+      },
+      "world": [
+        1143.4285714285713,
+        1334
+      ],
+      "count": 0,
+      "scale": 0.39409837092731836,
+      "expected": 0.39409837092731836
+    },
+    {
+      "mode": "small",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 751.5492957746479,
+        "height": 1334,
+        "top": 651,
+        "bottom": -655,
+        "side": 356.77464788732397
+      },
+      "world": [
+        751.5492957746479,
+        1334
+      ],
+      "count": 0,
+      "scale": 0.807421052631579,
+      "expected": 0.807421052631579
+    },
+    {
+      "mode": "phone",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 750,
+        "height": 1623.076923076923,
+        "top": 795.5384615384615,
+        "bottom": -799.5384615384615,
+        "side": 356
+      },
+      "world": [
+        750,
+        1623.076923076923
+      ],
+      "count": 5,
+      "scale": 0.8065887353878852,
+      "expected": 0.8065887353878852
+    },
+    {
+      "mode": "cover",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 750,
+        "height": 1749.107142857143,
+        "top": 858.5535714285714,
+        "bottom": -862.5535714285714,
+        "side": 356
+      },
+      "world": [
+        750,
+        1749.107142857143
+      ],
+      "count": 10,
+      "scale": 0.8065887353878852,
+      "expected": 0.8065887353878852
+    },
+    {
+      "mode": "square",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 1334,
+        "height": 1334,
+        "top": 651,
+        "bottom": -655,
+        "side": 648
+      },
+      "world": [
+        1334,
+        1334
+      ],
+      "count": 14,
+      "scale": 0.807421052631579,
+      "expected": 0.807421052631579
+    },
+    {
+      "mode": "wide",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 1778.6666666666667,
+        "height": 1334,
+        "top": 651,
+        "bottom": -655,
+        "side": 870.3333333333334
+      },
+      "world": [
+        1778.6666666666667,
+        1334
+      ],
+      "count": 19,
+      "scale": 0.807421052631579,
+      "expected": 0.807421052631579
+    },
+    {
+      "mode": "book",
+      "area": {
+        "x": 388.15694444444443,
+        "y": 0,
+        "width": 780.0194444444444,
+        "height": 1334,
+        "top": 651,
+        "bottom": -655,
+        "side": 371.0097222222222
+      },
+      "world": [
+        1556.3333333333333,
+        1334
+      ],
+      "count": 23,
+      "scale": 0.807421052631579,
+      "expected": 0.807421052631579
+    },
+    {
+      "mode": "tabletop",
+      "area": {
+        "x": 0,
+        "y": 341.44047619047615,
+        "width": 1143.4285714285713,
+        "height": 651.1190476190477,
+        "top": 309.55952380952385,
+        "bottom": -313.55952380952385,
+        "side": 552.7142857142857
+      },
+      "world": [
+        1143.4285714285713,
+        1334
+      ],
+      "count": 28,
+      "scale": 0.39409837092731836,
+      "expected": 0.39409837092731836
+    }
+  ],
+  "final": {
+    "count": 32,
+    "balance": 0
+  }
+}

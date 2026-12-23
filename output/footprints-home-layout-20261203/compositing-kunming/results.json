@@ -1,0 +1,385 @@
+{
+  "cityId": "kunming",
+  "origin": "http://127.0.0.1:7579",
+  "bounds": {
+    "insetX": 12,
+    "insetY": 160,
+    "visibleToneDelta": 16,
+    "maxMeanError": 3,
+    "maxLargeErrorRatio": 0.002,
+    "maxEdgeOutlierRatio": 0.005,
+    "maxElementEdgeOutlierRatio": 0.01,
+    "edgeSampleNoise": 4
+  },
+  "windowBounds": {
+    "visibleToneDelta": 12,
+    "maxMeanError": 4,
+    "maxLargeErrorRatio": 0.01,
+    "opacityToneDelta": 2.5,
+    "maxOpacityErrorRatio": 0.005
+  },
+  "results": [],
+  "homeResults": [
+    {
+      "count": 0,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.1387698305172,
+          "y": 5.748211800851275,
+          "opacity": 239.52002852753773
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-390x844@2-start-actual.png",
+          "expected": "home-0-390x844@2-start-reference.png",
+          "meanToneError": 0.9881860010939443,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-start-opaque-actual.png",
+          "expected": "home-0-390x844@2-start-opaque-reference.png",
+          "meanToneError": 1.0541656317348587,
+          "darkPixels": 0,
+          "brightPixels": 1,
+          "largeErrorRatio": 0.000007045826052646412
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-390x844@2-middle-actual.png",
+          "expected": "home-0-390x844@2-middle-reference.png",
+          "meanToneError": 1.0132488923709488,
+          "darkPixels": 0,
+          "brightPixels": 0,
+          "largeErrorRatio": 0
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-390x844@2-end-actual.png",
+          "expected": "home-0-390x844@2-end-reference.png",
+          "meanToneError": 1.043824613689746,
+          "darkPixels": 2,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000014091652105292824
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 0,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 12.94427190999916,
+          "y": 5.663118960624632,
+          "opacity": 239.62335554781293
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-0-320x568@2-start-actual.png",
+          "expected": "home-0-320x568@2-start-reference.png",
+          "meanToneError": 1.0250907973819678,
+          "darkPixels": 0,
+          "brightPixels": 172,
+          "largeErrorRatio": 0.0018061155913978494
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-start-opaque-actual.png",
+          "expected": "home-0-320x568@2-start-opaque-reference.png",
+          "meanToneError": 1.0878044968621994,
+          "darkPixels": 0,
+          "brightPixels": 145,
+          "largeErrorRatio": 0.001522597446236559
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-0-320x568@2-middle-actual.png",
+          "expected": "home-0-320x568@2-middle-reference.png",
+          "meanToneError": 1.031971488976152,
+          "darkPixels": 0,
+          "brightPixels": 50,
+          "largeErrorRatio": 0.0005250336021505376
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-0-320x568@2-end-actual.png",
+          "expected": "home-0-320x568@2-end-reference.png",
+          "meanToneError": 1.0514706067400796,
+          "darkPixels": 1,
+          "brightPixels": 0,
+          "largeErrorRatio": 0.000010500672043010754
+        }
+      ],
+      "opacityErrors": 218,
+      "opacityErrorRatio": 0.0022891465053763442
+    },
+    {
+      "count": 32,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "width": 452,
+      "height": 314,
+      "clip": {
+        "x": 82,
+        "y": 407,
+        "width": 226,
+        "height": 157
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.010132346540857,
+          "y": 5.691932901611625,
+          "opacity": 239.58836719090016
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-32-390x844@2-start-actual.png",
+          "expected": "home-32-390x844@2-start-reference.png",
+          "meanToneError": 0.8782882995710676,
+          "darkPixels": 6,
+          "brightPixels": 4,
+          "largeErrorRatio": 0.00007045826052646413
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-32-390x844@2-start-opaque-actual.png",
+          "expected": "home-32-390x844@2-start-opaque-reference.png",
+          "meanToneError": 0.9366684642775516,
+          "darkPixels": 7,
+          "brightPixels": 7,
+          "largeErrorRatio": 0.00009864156473704977
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-32-390x844@2-middle-actual.png",
+          "expected": "home-32-390x844@2-middle-reference.png",
+          "meanToneError": 0.9061313752430765,
+          "darkPixels": 4,
+          "brightPixels": 6,
+          "largeErrorRatio": 0.00007045826052646413
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-32-390x844@2-end-actual.png",
+          "expected": "home-32-390x844@2-end-reference.png",
+          "meanToneError": 0.9420429500023273,
+          "darkPixels": 5,
+          "brightPixels": 5,
+          "largeErrorRatio": 0.00007045826052646413
+        }
+      ],
+      "opacityErrors": 0,
+      "opacityErrorRatio": 0
+    },
+    {
+      "count": 32,
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "width": 372,
+      "height": 256,
+      "clip": {
+        "x": 67,
+        "y": 275,
+        "width": 186,
+        "height": 128
+      },
+      "motion": {
+        "from": {
+          "x": 16,
+          "y": 7,
+          "opacity": 238
+        },
+        "to": {
+          "x": 13.009742223004048,
+          "y": 5.691762222564272,
+          "opacity": 239.5885744440291
+        },
+        "withTint": true,
+        "isWebGl": true
+      },
+      "captures": [
+        {
+          "pose": {
+            "label": "start",
+            "x": 16,
+            "y": 7,
+            "opacity": 238
+          },
+          "actual": "home-32-320x568@2-start-actual.png",
+          "expected": "home-32-320x568@2-start-reference.png",
+          "meanToneError": 0.9272948989935401,
+          "darkPixels": 4,
+          "brightPixels": 139,
+          "largeErrorRatio": 0.0015015961021505376
+        },
+        {
+          "pose": {
+            "label": "start-opaque",
+            "x": 16,
+            "y": 7,
+            "opacity": 255
+          },
+          "actual": "home-32-320x568@2-start-opaque-actual.png",
+          "expected": "home-32-320x568@2-start-opaque-reference.png",
+          "meanToneError": 0.9852461656621777,
+          "darkPixels": 5,
+          "brightPixels": 119,
+          "largeErrorRatio": 0.0013020833333333333
+        },
+        {
+          "pose": {
+            "label": "middle",
+            "x": 0,
+            "y": 0,
+            "opacity": 246
+          },
+          "actual": "home-32-320x568@2-middle-actual.png",
+          "expected": "home-32-320x568@2-middle-reference.png",
+          "meanToneError": 0.9612935865215961,
+          "darkPixels": 2,
+          "brightPixels": 71,
+          "largeErrorRatio": 0.0007665490591397849
+        },
+        {
+          "pose": {
+            "label": "end",
+            "x": -16,
+            "y": -7,
+            "opacity": 255
+          },
+          "actual": "home-32-320x568@2-end-actual.png",
+          "expected": "home-32-320x568@2-end-reference.png",
+          "meanToneError": 0.9761179733928823,
+          "darkPixels": 4,
+          "brightPixels": 5,
+          "largeErrorRatio": 0.00009450604838709677
+        }
+      ],
+      "opacityErrors": 175,
+      "opacityErrorRatio": 0.0018376176075268818
+    }
+  ],
+  "failures": []
+}

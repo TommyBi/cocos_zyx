@@ -1,0 +1,38 @@
+{
+  "origin": "http://127.0.0.1:52987",
+  "copy": "人生天地间，如白驹过隙，忽然之间~\n放下手里的花，先别想那么多了，吃完米线吧",
+  "checks": [
+    {
+      "client": "2026.12.04.01 frozen home in Cocos Web",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "centerGlyphs": 37,
+      "footerGlyphs": 37,
+      "smallestFooterGlyph": 13.037631578947355,
+      "share": [
+        500,
+        400
+      ],
+      "frozenLoads": 1
+    },
+    {
+      "client": "2026.12.04.01 frozen home in Cocos Web",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "errors": [],
+      "centerGlyphs": 37,
+      "footerGlyphs": 37,
+      "smallestFooterGlyph": 10.707606722954266,
+      "share": [
+        500,
+        400
+      ],
+      "frozenLoads": 1
+    }
+  ]
+}

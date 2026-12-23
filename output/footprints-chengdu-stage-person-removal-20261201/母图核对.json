@@ -1,0 +1,15 @@
+{
+  "before": "5d51739fe3151b90a85af2d158d3d9d95becd2a5f822478956b4d6987ec16569",
+  "after": "db3473fbf9de871d72e77d65324a88aafb04bb8c18068a26d8adc709ea6a108d",
+  "changedPixels": 2112,
+  "exclusiveBounds": [
+    476,
+    801,
+    523,
+    876
+  ],
+  "otherPixelsPreserved": 1496064,
+  "totalPixels": 1498176,
+  "layerCount": 43,
+  "fullSceneDifferences": 0
+}

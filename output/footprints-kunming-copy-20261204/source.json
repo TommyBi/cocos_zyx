@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-04T08:22:23.701702+00:00",
+  "includes": [
+    "footprints-content"
+  ],
+  "files": {
+    "footprints-content/catalog.json": {
+      "sha256": "4a87527d3d63418701c5e972ebd7dd2b214350caf72c59de974b56f95094414d",
+      "bytes": 992
+    },
+    "footprints-content/chengdu.json": {
+      "sha256": "2c8e653c61ceb83c3899bab6fa1734c281c50ae11ea11d0c5d3ad17731235faf",
+      "bytes": 3291
+    },
+    "footprints-content/chongqing.json": {
+      "sha256": "99d5c92359ad634cea8d28c951b6fd84d4764cae6dd23827260924b4c6e9284f",
+      "bytes": 3249
+    },
+    "footprints-content/kunming.json": {
+      "sha256": "a6a91fa4e0a1e35e46aef26cbddf3d73cdd6ab0c0aec44019e149ed27fb9f10e",
+      "bytes": 2411
+    }
+  },
+  "treeSha256": "a07094da1c6519b6d0c76a518c016283e111c9322cfe4adca82f1463b4f9af69",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

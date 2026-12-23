@@ -1,0 +1,386 @@
+{
+  "320": [
+    {
+      "file": "320-全亮.png",
+      "sizeBefore": [
+        640,
+        1136
+      ],
+      "sizeAfter": [
+        640,
+        1136
+      ],
+      "pixelsChangedAbove10": 4493,
+      "bboxAbove10": [
+        18,
+        39,
+        595,
+        1083
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-全城净画.png",
+      "sizeBefore": [
+        640,
+        1136
+      ],
+      "sizeAfter": [
+        640,
+        1136
+      ],
+      "pixelsChangedAbove10": 908,
+      "bboxAbove10": [
+        325,
+        558,
+        409,
+        619
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-完整茶园.png",
+      "sizeBefore": [
+        640,
+        1136
+      ],
+      "sizeAfter": [
+        640,
+        1136
+      ],
+      "pixelsChangedAbove10": 1393,
+      "bboxAbove10": [
+        318,
+        560,
+        409,
+        619
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-独显-heming-teahouse.png",
+      "sizeBefore": [
+        162,
+        116
+      ],
+      "sizeAfter": [
+        162,
+        116
+      ],
+      "pixelsChangedAbove10": 2072,
+      "bboxAbove10": [
+        14,
+        38,
+        125,
+        101
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-独显-opera-stage.png",
+      "sizeBefore": [
+        370,
+        254
+      ],
+      "sizeAfter": [
+        370,
+        254
+      ],
+      "pixelsChangedAbove10": 932,
+      "bboxAbove10": [
+        48,
+        196,
+        98,
+        254
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-独显-opera-tea-left.png",
+      "sizeBefore": [
+        132,
+        176
+      ],
+      "sizeAfter": [
+        132,
+        176
+      ],
+      "pixelsChangedAbove10": 911,
+      "bboxAbove10": [
+        8,
+        16,
+        86,
+        75
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "320-独显-shrine-near-couple.png",
+      "sizeBefore": [
+        92,
+        132
+      ],
+      "sizeAfter": [
+        92,
+        132
+      ],
+      "pixelsChangedAbove10": 736,
+      "bboxAbove10": [
+        47,
+        26,
+        92,
+        89
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-320x568@2-end-actual.png",
+      "sizeBefore": [
+        372,
+        222
+      ],
+      "sizeAfter": [
+        372,
+        222
+      ],
+      "pixelsChangedAbove10": 318,
+      "bboxAbove10": [
+        117,
+        138,
+        144,
+        179
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-320x568@2-middle-actual.png",
+      "sizeBefore": [
+        372,
+        222
+      ],
+      "sizeAfter": [
+        372,
+        222
+      ],
+      "pixelsChangedAbove10": 455,
+      "bboxAbove10": [
+        131,
+        131,
+        158,
+        173
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-320x568@2-start-actual.png",
+      "sizeBefore": [
+        372,
+        222
+      ],
+      "sizeAfter": [
+        372,
+        222
+      ],
+      "pixelsChangedAbove10": 537,
+      "bboxAbove10": [
+        144,
+        126,
+        175,
+        167
+      ],
+      "exactMatch": false
+    }
+  ],
+  "390": [
+    {
+      "file": "390-全亮.png",
+      "sizeBefore": [
+        780,
+        1688
+      ],
+      "sizeAfter": [
+        780,
+        1688
+      ],
+      "pixelsChangedAbove10": 6416,
+      "bboxAbove10": [
+        22,
+        48,
+        725,
+        1605
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-全城净画.png",
+      "sizeBefore": [
+        780,
+        1688
+      ],
+      "sizeAfter": [
+        780,
+        1688
+      ],
+      "pixelsChangedAbove10": 1357,
+      "bboxAbove10": [
+        396,
+        832,
+        508,
+        906
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-完整茶园.png",
+      "sizeBefore": [
+        780,
+        1688
+      ],
+      "sizeAfter": [
+        780,
+        1688
+      ],
+      "pixelsChangedAbove10": 2104,
+      "bboxAbove10": [
+        387,
+        834,
+        508,
+        907
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-独显-heming-teahouse.png",
+      "sizeBefore": [
+        184,
+        130
+      ],
+      "sizeAfter": [
+        184,
+        130
+      ],
+      "pixelsChangedAbove10": 3095,
+      "bboxAbove10": [
+        9,
+        40,
+        145,
+        117
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-独显-opera-stage.png",
+      "sizeBefore": [
+        446,
+        300
+      ],
+      "sizeAfter": [
+        446,
+        300
+      ],
+      "pixelsChangedAbove10": 1265,
+      "bboxAbove10": [
+        53,
+        234,
+        109,
+        300
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-独显-opera-tea-left.png",
+      "sizeBefore": [
+        150,
+        202
+      ],
+      "sizeAfter": [
+        150,
+        202
+      ],
+      "pixelsChangedAbove10": 1374,
+      "bboxAbove10": [
+        3,
+        14,
+        99,
+        87
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "390-独显-shrine-near-couple.png",
+      "sizeBefore": [
+        102,
+        150
+      ],
+      "sizeAfter": [
+        102,
+        150
+      ],
+      "pixelsChangedAbove10": 1096,
+      "bboxAbove10": [
+        51,
+        26,
+        101,
+        103
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-390x844@2-end-actual.png",
+      "sizeBefore": [
+        452,
+        270
+      ],
+      "sizeAfter": [
+        452,
+        270
+      ],
+      "pixelsChangedAbove10": 478,
+      "bboxAbove10": [
+        142,
+        168,
+        179,
+        218
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-390x844@2-middle-actual.png",
+      "sizeBefore": [
+        452,
+        270
+      ],
+      "sizeAfter": [
+        452,
+        270
+      ],
+      "pixelsChangedAbove10": 683,
+      "bboxAbove10": [
+        159,
+        160,
+        191,
+        211
+      ],
+      "exactMatch": false
+    },
+    {
+      "file": "home-43-390x844@2-start-actual.png",
+      "sizeBefore": [
+        452,
+        270
+      ],
+      "sizeAfter": [
+        452,
+        270
+      ],
+      "pixelsChangedAbove10": 800,
+      "bboxAbove10": [
+        175,
+        153,
+        212,
+        204
+      ],
+      "exactMatch": false
+    }
+  ]
+}

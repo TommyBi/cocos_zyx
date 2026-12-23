@@ -1,0 +1,41 @@
+{
+    "paths": {
+        "1cxtTpvWNCoZY8bbgOFEp/": [
+            "music_game",
+            "cc.AudioClip"
+        ],
+        "75mqfA8x5Bhq5b1K2CW8/l": [
+            "music_main",
+            "cc.AudioClip"
+        ],
+        "01Qj+SA1NI3J1ynXj9Inkw": [
+            "sound_gameover",
+            "cc.AudioClip"
+        ],
+        "da4EsspI5F2prULhAXFKkL": [
+            "sound_huanhu",
+            "cc.AudioClip"
+        ],
+        "9aEc6MVKxJ1YGHOLFl1/ge": [
+            "sound_shandian",
+            "cc.AudioClip"
+        ]
+    },
+    "uuids": [
+        "01Qj+SA1NI3J1ynXj9Inkw",
+        "1cxtTpvWNCoZY8bbgOFEp/",
+        "75mqfA8x5Bhq5b1K2CW8/l",
+        "9aEc6MVKxJ1YGHOLFl1/ge",
+        "da4EsspI5F2prULhAXFKkL"
+    ],
+    "scenes": {},
+    "redirect": [],
+    "deps": [],
+    "packs": {},
+    "name": "music",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

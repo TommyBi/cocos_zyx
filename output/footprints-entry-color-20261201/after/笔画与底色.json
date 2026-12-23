@@ -1,0 +1,162 @@
+[
+  {
+    "viewportWidth": 320,
+    "pose": "start",
+    "label": "足迹",
+    "glyphInteriorSamples": 2185,
+    "p05": 3.39,
+    "median": 5.03,
+    "pctBelow3": 1.3,
+    "pctBelow4.5": 32.8
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "start",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 1398,
+    "p05": 5.14,
+    "median": 7.32,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 1.7
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "middle",
+    "label": "足迹",
+    "glyphInteriorSamples": 2187,
+    "p05": 3.84,
+    "median": 5.35,
+    "pctBelow3": 0.2,
+    "pctBelow4.5": 20.6
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "middle",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 1397,
+    "p05": 4.74,
+    "median": 7.19,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 3.1
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "end",
+    "label": "足迹",
+    "glyphInteriorSamples": 2186,
+    "p05": 4.26,
+    "median": 5.9,
+    "pctBelow3": 0.1,
+    "pctBelow4.5": 7.9
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "end",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 1396,
+    "p05": 4.97,
+    "median": 7.4,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 1.1
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "fallback",
+    "label": "足迹",
+    "glyphInteriorSamples": 2186,
+    "p05": 4.99,
+    "median": 5.88,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 0.0
+  },
+  {
+    "viewportWidth": 320,
+    "pose": "fallback",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 1395,
+    "p05": 5.03,
+    "median": 5.82,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 0.0
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "start",
+    "label": "足迹",
+    "glyphInteriorSamples": 3183,
+    "p05": 3.46,
+    "median": 5.09,
+    "pctBelow3": 0.6,
+    "pctBelow4.5": 32.1
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "start",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 2008,
+    "p05": 5.07,
+    "median": 7.35,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 1.9
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "middle",
+    "label": "足迹",
+    "glyphInteriorSamples": 3183,
+    "p05": 3.85,
+    "median": 5.37,
+    "pctBelow3": 0.1,
+    "pctBelow4.5": 19.5
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "middle",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 2013,
+    "p05": 4.7,
+    "median": 7.2,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 3.6
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "end",
+    "label": "足迹",
+    "glyphInteriorSamples": 3184,
+    "p05": 4.23,
+    "median": 5.96,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 8.7
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "end",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 2016,
+    "p05": 4.91,
+    "median": 7.35,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 1.7
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "fallback",
+    "label": "足迹",
+    "glyphInteriorSamples": 3184,
+    "p05": 5.23,
+    "median": 5.88,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 0.0
+  },
+  {
+    "viewportWidth": 390,
+    "pose": "fallback",
+    "label": "世界这么大，从这里出发",
+    "glyphInteriorSamples": 2015,
+    "p05": 4.94,
+    "median": 5.83,
+    "pctBelow3": 0.0,
+    "pctBelow4.5": 0.0
+  }
+]

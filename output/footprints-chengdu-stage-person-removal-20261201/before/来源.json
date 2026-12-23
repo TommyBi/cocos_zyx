@@ -1,0 +1,87 @@
+{
+  "previousRuntimeManifestSha256": "959f1e360e3c342f667c0d35051898713290c296a95498b61e6744adc86d109b",
+  "previousOutput": "output/footprints-chengdu-rebuild-20261201",
+  "notes": "原有真实 Cocos 截图。完整茶园包含戏台、花栏及邻近茶园物件。",
+  "screenshots": [
+    {
+      "file": "320-全亮.png",
+      "sha256": "b013d8dd0356b4303d51b938a318d12f1a9286dfede6070c445503cbac75d100"
+    },
+    {
+      "file": "320-全城净画.png",
+      "sha256": "3ed1b891497d1183d28e1beccd89cae7a9eaac08191a957fbe84f7bd1c54dff6"
+    },
+    {
+      "file": "320-完整茶园.png",
+      "sha256": "c4cdd74e11f8e0c2ff5d47a4ab29884b824147928142abcc9a4d444befdfb37f"
+    },
+    {
+      "file": "320-独显-heming-teahouse.png",
+      "sha256": "3db06ad825a6f233c79cbf642f3bd9580ef9dc907c8824f735bad45e892033ab"
+    },
+    {
+      "file": "320-独显-opera-stage.png",
+      "sha256": "10054006b260b571c230f76e6b1c4cfa752c5921d15d45605657adba323417a7"
+    },
+    {
+      "file": "320-独显-opera-tea-left.png",
+      "sha256": "6509d83e25350ed0ebc38f699cddb5f2af1c08008e1ee4dd52b29136b15f87e7"
+    },
+    {
+      "file": "320-独显-shrine-near-couple.png",
+      "sha256": "3c75b6c88a7684d84c709a25138093090572fce77c4c7ed425181e357194deee"
+    },
+    {
+      "file": "home-43-320x568@2-start-actual.png",
+      "sha256": "09c8c53a8847db4ba31244e05696b5b4fa622d7f5bdca46ef3c8c63e7f114448"
+    },
+    {
+      "file": "home-43-320x568@2-middle-actual.png",
+      "sha256": "5c1c775a93e243bf4555422ceaa4d1865a8c43e85d567436c8ea8b68cc53482b"
+    },
+    {
+      "file": "home-43-320x568@2-end-actual.png",
+      "sha256": "3f7e2a96fb5a215330343bf999149a7c359f7435f17d4d6114c0cb9e0f6c6820"
+    },
+    {
+      "file": "390-全亮.png",
+      "sha256": "bacbea7e9bf4512ed5a6c3bfb24e6f8e735dc11859ed8484a417a2a3528b5f0a"
+    },
+    {
+      "file": "390-全城净画.png",
+      "sha256": "adb38dd9f6c7f897f6852130511da2f723762946215ffed3291905241e12b15f"
+    },
+    {
+      "file": "390-完整茶园.png",
+      "sha256": "a80eecd310910fff80777e8da9bd878592926b7e405814f7d511545bfaab7b37"
+    },
+    {
+      "file": "390-独显-heming-teahouse.png",
+      "sha256": "8c23e565107784665481f69f86997620c8e4012f6751be86bbbe19c882d5c764"
+    },
+    {
+      "file": "390-独显-opera-stage.png",
+      "sha256": "237093735138e7d675500ba50cc4e92d1bc7fb4327b29af929e3564fb9dc0dc7"
+    },
+    {
+      "file": "390-独显-opera-tea-left.png",
+      "sha256": "8338e74b1768dfdf21f401764e502f15b45b1501767039676104c9f4f12a8bc6"
+    },
+    {
+      "file": "390-独显-shrine-near-couple.png",
+      "sha256": "f79081cf906bc765c7450de700fc7a96d2a953762fc3935eb2379e0d7e5bcf21"
+    },
+    {
+      "file": "home-43-390x844@2-start-actual.png",
+      "sha256": "8a3508bdc979a3975ab52aeadc05c48a4d95211f1eacde5d24b44343696ac1a2"
+    },
+    {
+      "file": "home-43-390x844@2-middle-actual.png",
+      "sha256": "c9fe12f159dfc44257507dc68e0e691f21b0c218ad7e32266167d3d21bcfc98a"
+    },
+    {
+      "file": "home-43-390x844@2-end-actual.png",
+      "sha256": "c75a234c0b318ebbc03e3ab9a00068c9c62875049ac75b93072ae0e14eb52e4c"
+    }
+  ]
+}

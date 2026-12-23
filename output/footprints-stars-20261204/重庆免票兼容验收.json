@@ -1,0 +1,43 @@
+{
+  "source": "本机上一版本试玩库，迁移时快照",
+  "accounts": 2,
+  "accountsCredited": 1,
+  "beansCredited": 50,
+  "missingChongqingPasses": 0,
+  "preserved": [
+    "元素点亮记录",
+    "星星明细",
+    "最近到访城市"
+  ],
+  "integrity": "ok",
+  "uiChecks": [
+    {
+      "client": "Cocos Web Mobile",
+      "zeroBalanceEntered": true,
+      "ticketRequests": 0,
+      "ticketBeans": 0,
+      "elementBeans": 1,
+      "serverCommittedResponseLost": true,
+      "retryAddedStars": 0,
+      "reconnectedStars": 1,
+      "reconnectedCityProgress": "1/48"
+    },
+    {
+      "client": "Cocos Web Mobile + 微信 2026.12.03.03 原冻结 home 脚本",
+      "frozenLoads": 3,
+      "sha256": "4e295a698318b65d3de4bee15a87d313c2352d46e9c4eb6ec09c65baa06cc1ba",
+      "zeroBalanceEntered": true,
+      "ticketRequests": 0,
+      "ticketBeans": 0,
+      "elementBeans": 1,
+      "serverCommittedResponseLost": true,
+      "retryAddedStars": 0,
+      "reconnectedStars": 1,
+      "reconnectedCityProgress": "1/48"
+    }
+  ],
+  "tests": {
+    "clientAndModule": 309,
+    "server": 105
+  }
+}

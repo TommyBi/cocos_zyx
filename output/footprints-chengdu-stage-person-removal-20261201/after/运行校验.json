@@ -1,0 +1,80 @@
+{
+  "manifestSha": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+  "existingLocalTrialUsed": true,
+  "results": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "webgl": true,
+      "owned": 43,
+      "purchaseRequests": 0,
+      "homeOverlayCount": 28,
+      "homePoses": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "cases": [
+        "独显-heming-teahouse",
+        "独显-shrine-near-couple",
+        "独显-opera-tea-left",
+        "独显-opera-stage",
+        "戏台与花栏",
+        "戏台花栏与两组邻客",
+        "完整茶园",
+        "全城净画"
+      ],
+      "fullArtCornersCss": [
+        [
+          -2.34,
+          71.17333333333335
+        ],
+        [
+          392.34,
+          772.8266666666667
+        ]
+      ],
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "dpr": 2,
+      "webgl": true,
+      "owned": 43,
+      "purchaseRequests": 0,
+      "homeOverlayCount": 28,
+      "homePoses": [
+        "start",
+        "middle",
+        "end"
+      ],
+      "cases": [
+        "独显-heming-teahouse",
+        "独显-shrine-near-couple",
+        "独显-opera-tea-left",
+        "独显-opera-stage",
+        "戏台与花栏",
+        "戏台花栏与两组邻客",
+        "完整茶园",
+        "全城净画"
+      ],
+      "fullArtCornersCss": [
+        [
+          -1.6669999999999923,
+          -3.408000000000003
+        ],
+        [
+          321.667,
+          571.408
+        ]
+      ],
+      "errors": []
+    }
+  ]
+}

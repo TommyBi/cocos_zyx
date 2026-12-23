@@ -1,0 +1,40 @@
+{
+  "baseline": "2026.12.03.02 staging/backend-candidate.tar.gz",
+  "snapshotSha256": "c6b47fec81b1869e487ece1231b3a06727289e48de808ddd0f32a06144f34a2b",
+  "pricing": {
+    "beansAndVideo": {
+      "equal": true,
+      "sha256": "5b04f4f5b518d39ee3d6d78f544e62dd2e4c57a635ed6a518b8380f1a08eabd6"
+    },
+    "legacyBeans": {
+      "equal": true,
+      "sha256": "152055e99be0b154a525e1e18d231480968ac2db37dc216319fedf61f5544768"
+    }
+  },
+  "cities": [
+    {
+      "id": "chongqing",
+      "decorations": 48,
+      "videos": 10,
+      "ticket": 0,
+      "total": 110,
+      "files": 67
+    },
+    {
+      "id": "chengdu",
+      "decorations": 43,
+      "videos": 9,
+      "ticket": 100,
+      "total": 230,
+      "files": 77
+    },
+    {
+      "id": "kunming",
+      "decorations": 32,
+      "videos": 7,
+      "ticket": 100,
+      "total": 230,
+      "files": 51
+    }
+  ]
+}

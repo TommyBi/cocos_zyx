@@ -1,0 +1,14 @@
+{
+  "files": 77,
+  "manifestSha256": "2d16b3df4678c1873c204953752f694d55795a03b175fc68a2421a9004315f81",
+  "previousStableIds": 43,
+  "currentStableIds": 43,
+  "changedLayers": [
+    "central-plaza-right",
+    "opera-stage",
+    "heming-teahouse",
+    "shrine-near-couple",
+    "opera-tea-back",
+    "opera-tea-left"
+  ]
+}

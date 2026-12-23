@@ -1,0 +1,18 @@
+{
+    "paths": {},
+    "uuids": [
+        "68ZDCeqINPu68LKW0iee7z"
+    ],
+    "scenes": {
+        "db://assets/scene/game.fire": "68ZDCeqINPu68LKW0iee7z"
+    },
+    "redirect": [],
+    "deps": [],
+    "packs": {},
+    "name": "main",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

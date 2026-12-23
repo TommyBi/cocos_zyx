@@ -1,0 +1,51 @@
+{
+  "runtime": "Cocos Creator 2.4.13 Web Mobile，独立本地 API 和 SQLite",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "stars": 27,
+      "unavailableRetained": "chongqing",
+      "emptyRouteRetained": "chengdu",
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "stars": 27,
+      "unavailableRetained": "chongqing",
+      "emptyRouteRetained": "chengdu",
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "stars": 27,
+      "unavailableRetained": "chongqing",
+      "emptyRouteRetained": "chengdu",
+      "errors": []
+    },
+    {
+      "width": 840,
+      "height": 720,
+      "stars": 27,
+      "unavailableRetained": "chongqing",
+      "emptyRouteRetained": "chengdu",
+      "errors": []
+    }
+  ],
+  "purchaseAndUnlock": {
+    "city": "kunming",
+    "ticketBeans": 50,
+    "starsBefore": 27,
+    "starsAfterTicket": 27,
+    "cityProgressAfterElement": "1/32",
+    "homeStarsAfterElement": 28,
+    "leaderboardSelfStarsAfterElement": 28
+  },
+  "tests": {
+    "clientAndModule": 309,
+    "server": 103
+  },
+  "physicalWeChatTested": false
+}

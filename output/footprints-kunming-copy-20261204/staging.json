@@ -1,0 +1,15 @@
+{
+  "environment": "staging",
+  "clientVersion": "2026.12.04.01",
+  "checkedAt": "2026-12-04T08:23:21.514Z",
+  "endpoint": "https://staging-api.tcjstory.cn/v1/cocos-zyx/footprints",
+  "previousRevision": "c6b47fec81b1869e487ece1231b3a06727289e48de808ddd0f32a06144f34a2b",
+  "revision": "2f7264c6d119b17a3d29adbe5cc6ead2abf9e57b5aac311c6d0cfc823bbcd919",
+  "fields": [
+    "kunming.caption",
+    "kunming.completionQuote"
+  ],
+  "caption": "走，克翠湖边晒太阳嘛。",
+  "completionQuote": "人生天地间，如白驹过隙，忽然之间~\n放下手里的花，先别想那么多了，吃完米线吧",
+  "total": 32
+}

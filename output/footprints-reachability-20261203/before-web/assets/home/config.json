@@ -1,0 +1,163 @@
+{
+    "paths": {
+        "7eD1AFQXBdIaF8EU50a3X6": [
+            "fonts/font-licenses",
+            "cc.TextAsset"
+        ],
+        "43uVyBQ+VZKoX5/N8QW5xX": [
+            "fonts/zyx_happy_round_body_v1",
+            "cc.TTFFont"
+        ],
+        "5ff0hw/mdXO43ubMibORJV": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "66tX4FL3VTPINxS1m3z8cL": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.BitmapFont"
+        ],
+        "9cGdA8Cu5WVKxB0PZJWE0v": [
+            "fonts/zyx_happy_round_display_v1",
+            "cc.Texture2D"
+        ],
+        "10Vtm82jhGHJ4bmjZ0U2rU": [
+            "images/home_studio_bg_v3",
+            "cc.Texture2D"
+        ],
+        "6fELRiq9VP36JuLDBrA2r8": [
+            "images/home_studio_bg_v3",
+            "cc.SpriteFrame",
+            1
+        ],
+        "857ty2bNlP5Y9ml1YVbUQ1": [
+            "images/home_title_logo_v1",
+            "cc.SpriteFrame",
+            1
+        ],
+        "932bHaZHlPCY9b/NBXtI8y": [
+            "images/home_title_logo_v1",
+            "cc.Texture2D"
+        ],
+        "20tpZeh6JJEIh+ITFaVgfw": [
+            "images/leaderboard/podium_bronze_v2",
+            "cc.Texture2D"
+        ],
+        "64WZH82MhLkpuB87l0wmsk": [
+            "images/leaderboard/podium_bronze_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "acE01FvQFNfZMUDhrJ+udU": [
+            "images/leaderboard/podium_gold_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "d1qxhK8ilLzqGUP0L31yad": [
+            "images/leaderboard/podium_gold_v2",
+            "cc.Texture2D"
+        ],
+        "40QH8YwRNF6LaE8/t86yqw": [
+            "images/leaderboard/podium_silver_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "4dxCja+8lJD4+V8xCqnTgf": [
+            "images/leaderboard/podium_silver_v2",
+            "cc.Texture2D"
+        ],
+        "31uoXX1WVMA56tHqHMOZTW": [
+            "images/leaderboard/title_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "e0kuxlsoNLL6OZGJpEOzaK": [
+            "images/leaderboard/title_v2",
+            "cc.Texture2D"
+        ],
+        "04X2XvTapNabz/wwwwEiXg": [
+            "images/rank_entry_trophy_v2",
+            "cc.Texture2D"
+        ],
+        "a63TPUdk1KpYHewyvLmfAR": [
+            "images/rank_entry_trophy_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "19Mq/W+htE+70CclBEmX/M": [
+            "images/start_guide_hand_v3",
+            "cc.SpriteFrame",
+            1
+        ],
+        "5ajYwpOV5J9qiCCavxP5/6": [
+            "images/start_guide_hand_v3",
+            "cc.Texture2D"
+        ],
+        "07xXf6a9lI3JPNF0RADCMP": [
+            "images/start_wordmark_v2",
+            "cc.Texture2D"
+        ],
+        "c7xVDUqAtBs4aDJtV2N0bb": [
+            "images/start_wordmark_v2",
+            "cc.SpriteFrame",
+            1
+        ],
+        "c6uik2inhJoY1sOQYC9gw5": [
+            "sound/footprints_unlock_v1",
+            "cc.AudioClip"
+        ]
+    },
+    "uuids": [
+        "04X2XvTapNabz/wwwwEiXg",
+        "07xXf6a9lI3JPNF0RADCMP",
+        "10Vtm82jhGHJ4bmjZ0U2rU",
+        "19Mq/W+htE+70CclBEmX/M",
+        "20tpZeh6JJEIh+ITFaVgfw",
+        "31uoXX1WVMA56tHqHMOZTW",
+        "40QH8YwRNF6LaE8/t86yqw",
+        "43uVyBQ+VZKoX5/N8QW5xX",
+        "4dxCja+8lJD4+V8xCqnTgf",
+        "5ajYwpOV5J9qiCCavxP5/6",
+        "5ff0hw/mdXO43ubMibORJV",
+        "64WZH82MhLkpuB87l0wmsk",
+        "66tX4FL3VTPINxS1m3z8cL",
+        "6fELRiq9VP36JuLDBrA2r8",
+        "7eD1AFQXBdIaF8EU50a3X6",
+        "857ty2bNlP5Y9ml1YVbUQ1",
+        "932bHaZHlPCY9b/NBXtI8y",
+        "9cGdA8Cu5WVKxB0PZJWE0v",
+        "a63TPUdk1KpYHewyvLmfAR",
+        "acE01FvQFNfZMUDhrJ+udU",
+        "c6uik2inhJoY1sOQYC9gw5",
+        "c7xVDUqAtBs4aDJtV2N0bb",
+        "d1qxhK8ilLzqGUP0L31yad",
+        "e0kuxlsoNLL6OZGJpEOzaK"
+    ],
+    "scenes": {},
+    "redirect": [],
+    "deps": [],
+    "packs": {
+        "0e8ae418a": [
+            "04X2XvTapNabz/wwwwEiXg",
+            "07xXf6a9lI3JPNF0RADCMP",
+            "10Vtm82jhGHJ4bmjZ0U2rU",
+            "20tpZeh6JJEIh+ITFaVgfw",
+            "4dxCja+8lJD4+V8xCqnTgf",
+            "5ajYwpOV5J9qiCCavxP5/6",
+            "932bHaZHlPCY9b/NBXtI8y",
+            "9cGdA8Cu5WVKxB0PZJWE0v",
+            "d1qxhK8ilLzqGUP0L31yad",
+            "e0kuxlsoNLL6OZGJpEOzaK"
+        ],
+        "0f7ee6fff": [
+            "5ff0hw/mdXO43ubMibORJV",
+            "66tX4FL3VTPINxS1m3z8cL"
+        ]
+    },
+    "name": "home",
+    "importBase": "import",
+    "nativeBase": "native",
+    "debug": true,
+    "isZip": false,
+    "encrypted": false
+}

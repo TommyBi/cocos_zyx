@@ -1,0 +1,32 @@
+{
+  "client": "existing build/web-mobile",
+  "viewport": "390x844",
+  "seed": "c6b47fec81b1869e487ece1231b3a06727289e48de808ddd0f32a06144f34a2b",
+  "fixture": "c9621a0d259d2e1729292091ae213124bba2275a5c678a9cc62cdaedd7558ff1",
+  "before": [
+    "chongqing",
+    "chengdu",
+    "kunming"
+  ],
+  "after": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "fixture-city"
+  ],
+  "purchased": {
+    "city": "fixture-city",
+    "count": 1,
+    "balance": 196
+  },
+  "rollback": [
+    "chongqing",
+    "chengdu",
+    "kunming"
+  ],
+  "restored": {
+    "city": "fixture-city",
+    "count": 1,
+    "balance": 196
+  }
+}

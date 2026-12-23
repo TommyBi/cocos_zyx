@@ -1,0 +1,116 @@
+{
+  "id": "chongqing",
+  "targeted": true,
+  "viewport": "tabletop",
+  "purchases": [
+    {
+      "mode": "tabletop",
+      "elementId": "gondola",
+      "cost": 4
+    },
+    {
+      "mode": "tabletop",
+      "elementId": "upper-branches",
+      "cost": 4
+    }
+  ],
+  "failures": [],
+  "views": [
+    {
+      "mode": "square",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 1334,
+        "height": 1334,
+        "top": 651,
+        "bottom": -655,
+        "side": 648
+      },
+      "world": [
+        1334,
+        1334
+      ],
+      "count": 7,
+      "scale": 0.4037105263157895,
+      "expected": 0.4037105263157895
+    },
+    {
+      "mode": "tabletop",
+      "area": {
+        "x": 0,
+        "y": 341.44047619047615,
+        "width": 1143.4285714285713,
+        "height": 651.1190476190477,
+        "top": 309.55952380952385,
+        "bottom": -313.55952380952385,
+        "side": 552.7142857142857
+      },
+      "world": [
+        1143.4285714285713,
+        1334
+      ],
+      "count": 7,
+      "scale": 0.19704918546365918,
+      "expected": 0.19704918546365918
+    }
+  ],
+  "initial": {
+    "count": 7,
+    "balance": 85,
+    "available": [
+      "restaurant-sign",
+      "gondola",
+      "upper-branches"
+    ],
+    "locks": [
+      {
+        "id": "restaurant-sign",
+        "x": 305.9015789473684,
+        "y": 230.31210526315792,
+        "w": 63.59820089955023,
+        "h": 74.93253373313344,
+        "cost": 1
+      },
+      {
+        "id": "gondola",
+        "x": 427.12671052631583,
+        "y": 107.67616191904052,
+        "w": 63.59820089955023,
+        "h": 74.93253373313344,
+        "cost": 4
+      }
+    ],
+    "area": {
+      "x": 0,
+      "y": 341.44047619047615,
+      "width": 1143.4285714285713,
+      "height": 651.1190476190477,
+      "top": 309.55952380952385,
+      "bottom": -313.55952380952385,
+      "side": 552.7142857142857
+    },
+    "scale": 0.19704918546365918,
+    "fit": 0.19471263385737073,
+    "win": [
+      1143.4285714285713,
+      1334
+    ]
+  },
+  "foldRoundTrip": {
+    "sameProgress": true,
+    "expanded": [
+      "restaurant-sign",
+      "gondola",
+      "upper-branches"
+    ],
+    "folded": [
+      "restaurant-sign",
+      "gondola"
+    ]
+  },
+  "final": {
+    "count": 9,
+    "balance": 77
+  }
+}

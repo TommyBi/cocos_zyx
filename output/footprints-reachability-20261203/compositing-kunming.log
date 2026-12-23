@@ -1,0 +1,18 @@
+
+> verify:footprints-compositing
+> node scripts/verify-footprints-compositing.cjs
+
+Home 0/32 at 390x844@2: start 0 dark/0 bright, start-opaque 0 dark/0 bright, middle 0 dark/0 bright, end 1 dark/0 bright; 0 opacity outliers
+0/32 at 390x844@2: mean tone error 1.99, 0 dark and 0 bright edge pixels
+Home 0/32 at 320x568@2: start 0 dark/0 bright, start-opaque 0 dark/0 bright, middle 0 dark/0 bright, end 0 dark/0 bright; 0 opacity outliers
+0/32 at 320x568@2: mean tone error 2.00, 0 dark and 0 bright edge pixels
+0/32 at 941x1672@1: mean tone error 2.00, 0 dark and 0 bright edge pixels
+28/32 at 390x844@2: mean tone error 1.55, 0 dark and 11 bright edge pixels
+28/32 at 320x568@2: mean tone error 1.58, 0 dark and 3 bright edge pixels
+28/32 at 941x1672@1: mean tone error 1.59, 7 dark and 10 bright edge pixels
+Home 32/32 at 390x844@2: start 2 dark/3 bright, start-opaque 3 dark/7 bright, middle 4 dark/2 bright, end 7 dark/6 bright; 0 opacity outliers
+32/32 at 390x844@2: mean tone error 1.53, 0 dark and 12 bright edge pixels
+Home 32/32 at 320x568@2: start 3 dark/4 bright, start-opaque 3 dark/5 bright, middle 4 dark/1 bright, end 4 dark/2 bright; 0 opacity outliers
+32/32 at 320x568@2: mean tone error 1.56, 0 dark and 3 bright edge pixels
+32/32 at 941x1672@1: mean tone error 1.56, 7 dark and 10 bright edge pixels
+Compositing verified. Evidence: /Users/liuyang/Documents/private/cocos_zyx/output/footprints-reachability-20261203/compositing-kunming/results.json
