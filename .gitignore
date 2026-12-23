@@ -15,3 +15,7 @@ tmp/
 private.wxdc39c78bfd045896.key
 .oss.local.env
 server/.env*
+
+# 本地试玩账号和微信预览凭证
+/output/**/*.sqlite
+/output/**/wechat-preview-qr.jpg
