@@ -1,0 +1,16 @@
+{
+  "tiers": {
+    "first": {
+      "entryCost": 150,
+      "totalCost": 240
+    },
+    "second": {
+      "entryCost": 100,
+      "totalCost": 230
+    },
+    "other": {
+      "entryCost": 66,
+      "totalCost": 210
+    }
+  }
+}

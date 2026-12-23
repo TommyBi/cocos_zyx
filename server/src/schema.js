@@ -143,6 +143,7 @@ function migrateSchema(db) {
           WHERE hammer_count > 0 OR wand_count > 0;`);
     }
     if (!roundColumns.includes('security_version')) db.run('ALTER TABLE game_rounds ADD COLUMN security_version INTEGER NOT NULL DEFAULT 0');
+    if (!roundColumns.includes('difficulty_profile_json')) db.run('ALTER TABLE game_rounds ADD COLUMN difficulty_profile_json TEXT');
     db.run(`CREATE TABLE IF NOT EXISTS reward_intents (
       intent_id TEXT PRIMARY KEY, player_id TEXT NOT NULL, round_id TEXT NOT NULL,
       placement TEXT NOT NULL, action_index INTEGER NOT NULL, effect_type TEXT NOT NULL,
@@ -165,7 +166,106 @@ function migrateSchema(db) {
       id INTEGER PRIMARY KEY AUTOINCREMENT, action TEXT NOT NULL, actor TEXT NOT NULL,
       created_at INTEGER NOT NULL, detail_json TEXT NOT NULL
     );`);
-    db.run('PRAGMA user_version = 12');
+    db.run(`CREATE TABLE IF NOT EXISTS footprint_unlocks (
+      player_id TEXT NOT NULL, city_id TEXT NOT NULL, element_id TEXT NOT NULL,
+      paid_beans INTEGER NOT NULL, created_at INTEGER NOT NULL,
+      PRIMARY KEY (player_id, city_id, element_id)
+    );`);
+    db.run(`CREATE TABLE IF NOT EXISTS footprint_city_passes (
+      player_id TEXT NOT NULL, city_id TEXT NOT NULL, paid_beans INTEGER NOT NULL, created_at INTEGER NOT NULL,
+      PRIMARY KEY (player_id, city_id)
+    );
+    CREATE TABLE IF NOT EXISTS footprint_journeys (
+      player_id TEXT PRIMARY KEY, city_id TEXT NOT NULL
+    );`);
+    db.run(`CREATE TABLE IF NOT EXISTS footprint_stars (
+      player_id TEXT NOT NULL, city_id TEXT NOT NULL, element_id TEXT NOT NULL, earned_at INTEGER NOT NULL,
+      PRIMARY KEY (player_id, city_id, element_id)
+    );
+    CREATE TRIGGER IF NOT EXISTS footprint_unlock_star AFTER INSERT ON footprint_unlocks BEGIN
+      INSERT OR IGNORE INTO footprint_stars VALUES (NEW.player_id, NEW.city_id, NEW.element_id, NEW.created_at);
+    END;
+    CREATE TABLE IF NOT EXISTS footprint_ticket_refunds (
+      player_id TEXT NOT NULL, city_id TEXT NOT NULL, beans INTEGER NOT NULL, refunded_at INTEGER NOT NULL,
+      PRIMARY KEY (player_id, city_id)
+    );
+    CREATE TABLE IF NOT EXISTS footprint_legacy_benefits (
+      player_id TEXT PRIMARY KEY, stars INTEGER NOT NULL, beans INTEGER NOT NULL, seen_at INTEGER
+    );
+    CREATE TABLE IF NOT EXISTS footprint_policy_migrations (version INTEGER PRIMARY KEY, applied_at INTEGER NOT NULL);`);
+    if (!db.exec('SELECT 1 FROM footprint_policy_migrations WHERE version=1').length) {
+      const at = Date.now();
+      db.run(`INSERT OR IGNORE INTO footprint_city_passes
+        SELECT player_id, 'chongqing', 0, ? FROM players`, [at]);
+      db.run(`INSERT INTO footprint_ticket_refunds
+        SELECT p.player_id, city_id, paid_beans - 50, ? FROM footprint_city_passes p
+        JOIN players USING (player_id) WHERE paid_beans > 50`, [at]);
+      db.run(`INSERT OR IGNORE INTO footprint_stars
+        SELECT u.player_id, city_id, element_id, u.created_at FROM footprint_unlocks u JOIN players USING (player_id);
+        INSERT INTO footprint_legacy_benefits (player_id, stars, beans)
+          SELECT player_id, (SELECT COUNT(*) FROM footprint_stars s WHERE s.player_id=p.player_id),
+            COALESCE((SELECT SUM(beans) FROM footprint_ticket_refunds r WHERE r.player_id=p.player_id),0)
+          FROM players p WHERE player_id IN (SELECT player_id FROM footprint_stars UNION SELECT player_id FROM footprint_ticket_refunds);
+        UPDATE players SET asset_revision = asset_revision + 1,
+          mood_bean_balance = mood_bean_balance + COALESCE((
+            SELECT SUM(beans) FROM footprint_ticket_refunds WHERE player_id=players.player_id), 0)
+        WHERE player_id IN (SELECT player_id FROM footprint_stars UNION SELECT player_id FROM footprint_ticket_refunds)`);
+      db.run('INSERT INTO footprint_policy_migrations VALUES (1, ?)', [at]);
+    }
+    // 显式零豆通行资格兼容只查询票表的客户端服务版本。
+    db.run(`CREATE TRIGGER IF NOT EXISTS footprint_free_chongqing AFTER INSERT ON players BEGIN
+      INSERT OR IGNORE INTO footprint_city_passes(player_id, city_id, paid_beans, created_at)
+        VALUES (NEW.player_id, 'chongqing', 0, NEW.created_at);
+    END;
+    CREATE TABLE IF NOT EXISTS footprint_chongqing_refunds (
+      player_id TEXT PRIMARY KEY, beans INTEGER NOT NULL CHECK(beans > 0), refunded_at INTEGER NOT NULL
+    );`);
+    if (!db.exec('SELECT 1 FROM footprint_policy_migrations WHERE version=2').length) {
+      const at = Date.now();
+      db.run(`INSERT OR IGNORE INTO footprint_city_passes
+        SELECT player_id, 'chongqing', 0, ? FROM players`, [at]);
+      // 保留原票及此前已经退还的款项，本次仅补足实付与已退款之差。
+      db.run(`INSERT INTO footprint_chongqing_refunds
+        SELECT p.player_id, p.paid_beans - COALESCE(r.beans, 0), ?
+        FROM footprint_city_passes p JOIN players USING(player_id)
+        LEFT JOIN footprint_ticket_refunds r USING(player_id, city_id)
+        WHERE p.city_id='chongqing' AND p.paid_beans > COALESCE(r.beans, 0)`, [at]);
+      db.run(`UPDATE players SET mood_bean_balance = mood_bean_balance +
+          (SELECT beans FROM footprint_chongqing_refunds WHERE player_id=players.player_id),
+          asset_revision = asset_revision + 1
+        WHERE player_id IN (SELECT player_id FROM footprint_chongqing_refunds);
+        INSERT INTO footprint_legacy_benefits(player_id,stars,beans,seen_at)
+          SELECT player_id,0,beans,NULL FROM footprint_chongqing_refunds WHERE beans > 0
+        ON CONFLICT(player_id) DO UPDATE SET
+          stars=CASE WHEN seen_at IS NULL THEN stars ELSE 0 END,
+          beans=excluded.beans + CASE WHEN seen_at IS NULL THEN footprint_legacy_benefits.beans ELSE 0 END,
+          seen_at=NULL;`);
+      db.run('INSERT INTO footprint_policy_migrations VALUES (2, ?)', [at]);
+    }
+    db.run(`CREATE TABLE IF NOT EXISTS night_rounds (
+      player_id TEXT PRIMARY KEY, round_id TEXT NOT NULL, version INTEGER NOT NULL, started_at INTEGER NOT NULL,
+      plan_json TEXT NOT NULL, state_json TEXT NOT NULL, last_action TEXT, last_result TEXT
+    );
+    CREATE TABLE IF NOT EXISTS night_wins (
+      player_id TEXT NOT NULL, level INTEGER NOT NULL, round_id TEXT NOT NULL UNIQUE, beans INTEGER NOT NULL,
+      ads INTEGER NOT NULL, won_at INTEGER NOT NULL, PRIMARY KEY (player_id, level)
+    );`);
+    // 日累计和领取凭据独立于历史对局，旧结算没有可信的满行数，不能按分数倒推。
+    // 空 day_key 表示每个账号限领一次的新手任务。
+    db.run(`CREATE TABLE IF NOT EXISTS task_clears (
+      player_id TEXT NOT NULL, day_key TEXT NOT NULL, cleared_rows INTEGER NOT NULL CHECK(cleared_rows > 0),
+      PRIMARY KEY (player_id, day_key)
+    );
+    CREATE TABLE IF NOT EXISTS task_bombs (
+      player_id TEXT NOT NULL, day_key TEXT NOT NULL, detonated_bombs INTEGER NOT NULL CHECK(detonated_bombs > 0),
+      PRIMARY KEY (player_id, day_key)
+    );
+    CREATE TABLE IF NOT EXISTS task_claims (
+      player_id TEXT NOT NULL, day_key TEXT NOT NULL, task_id TEXT NOT NULL,
+      beans INTEGER NOT NULL CHECK(beans BETWEEN 1 AND 10), claimed_at INTEGER NOT NULL,
+      PRIMARY KEY (player_id, day_key, task_id)
+    );`);
+    db.run('PRAGMA user_version = 20');
     db.run('COMMIT');
   } catch (error) {
     db.run('ROLLBACK');

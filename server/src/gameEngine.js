@@ -339,9 +339,10 @@ function removeTopRows(pieces, rowCount) {
  * @param {Array} actions - 操作序列，每项为 { type: string, ...params }
  * @returns {{ score: number, collectedMoodBeans: number, valid: boolean }}
  */
-function replayRound(seed, isTutorial, actions, rulesVersion, heartEligible = false) {
+function replayRound(seed, isTutorial, actions, rulesVersion, heartEligible = false, difficultyProfile) {
   const version = rulesVersion === undefined ? (actions[0]?.type === 'rules' ? actions[0].version : 1) : rulesVersion;
-  if (Number.isSafeInteger(version) && version >= 2) return require('./replayBoardEngine').replayBoardEngine(seed, isTutorial, actions, version, heartEligible);
+  if (Number.isSafeInteger(version) && version >= 2) return require('./replayBoardEngine').replayBoardEngine(
+    seed, isTutorial, actions, version, heartEligible, false, false, false, difficultyProfile);
   if (version !== 1 || actions[0]?.type === 'rules') return { score: -1, collectedMoodBeans: -1, valid: false };
   const random = createRandom(seed);
   const nextId = { value: 1 };

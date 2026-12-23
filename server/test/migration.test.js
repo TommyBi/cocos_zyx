@@ -115,7 +115,11 @@ test('历史默认昵称升级为小动物，保留自定义昵称且迁移可�
   assert.deepEqual(disk.exec(sql)[0].values, expected);
   assert.equal(disk.exec("SELECT COUNT(*) FROM players WHERE substr(nickname, 1, 3) IN ('狡猾的', '慵懒的')")[0].values[0][0], 0);
   assert.equal(disk.exec("SELECT nickname FROM players WHERE player_id = 'legacy_player'")[0].values[0][0], '旧玩家');
-  assert.equal(disk.exec('PRAGMA user_version')[0].values[0][0], 12);
+  assert.equal(disk.exec('PRAGMA user_version')[0].values[0][0], 20);
+  assert.equal(disk.exec('SELECT count(*) FROM task_bombs')[0].values[0][0], 0);
+  assert.equal(disk.exec('SELECT count(*) FROM task_claims')[0].values[0][0], 0);
+  assert.equal(disk.exec('SELECT count(*) FROM task_clears')[0].values[0][0], 0);
+  assert.equal(disk.exec('SELECT count(*) FROM night_wins')[0].values[0][0], 0);
   disk.close();
 });
 
@@ -155,4 +159,81 @@ test('V12旧锤棒每个退3豆，清库存与凭据原子，重启不重复返�
   assert.deepEqual(db.exec("SELECT hammer_count, wand_count, awarded_beans FROM tool_inventory_refunds WHERE player_id = 'legacy_player'")[0].values[0], [2, 3, 15]);
   migrateSchema(db); assert.deepEqual(db.exec("SELECT token, mood_bean_balance, total_mood_beans, level, experience, highest_single_game_score FROM players WHERE player_id = 'legacy_player'")[0].values[0], after);
   db.close();
+});
+
+test('存量玩家保留重庆；退役、视频、跨城同名逐件补星并按实付退差，重启不重复', async () => {
+  const SQL = await initSqlJs();
+  const db = new SQL.Database();
+  try {
+    migrateSchema(db);
+    db.run(`DROP TRIGGER footprint_free_chongqing; DROP TABLE footprint_chongqing_refunds;
+      DROP TRIGGER footprint_unlock_star; DROP TABLE footprint_stars; DROP TABLE footprint_ticket_refunds;
+      DROP TABLE footprint_policy_migrations; DROP TABLE footprint_legacy_benefits; PRAGMA user_version=15;`);
+    function player(id) {
+      db.run('INSERT INTO players(player_id,device_id,token,nickname,created_at,updated_at,mood_bean_balance,total_mood_beans) VALUES(?,?,?,?,0,0,5,888)', [id,id,id,id]);
+    }
+    player('returning'); player('never-visited'); player('paid-old');
+    db.run("INSERT INTO footprint_city_passes VALUES ('paid-old','chongqing',75,10)");
+    db.run(`INSERT INTO footprint_unlocks VALUES ('returning','chongqing','retired',3,12),
+        ('returning','chengdu','retired',0,45);
+      INSERT INTO footprint_city_passes VALUES ('returning','chengdu',100,10),('returning','kunming',40,11);`);
+    const rows = sql => db.exec(sql)[0]?.values || [];
+    const before = rows("SELECT asset_revision FROM players WHERE player_id='returning'")[0][0];
+    migrateSchema(db);
+    player('new');
+    migrateSchema(db);
+    assert.deepEqual(rows('SELECT city_id,earned_at FROM footprint_stars ORDER BY earned_at'), [['chongqing',12],['chengdu',45]]);
+    assert.deepEqual(rows("SELECT player_id FROM footprint_city_passes WHERE city_id='chongqing' ORDER BY player_id"), [['never-visited'], ['new'], ['paid-old'], ['returning']]);
+    assert.deepEqual(rows('SELECT city_id,beans FROM footprint_ticket_refunds ORDER BY city_id'), [['chengdu',50],['chongqing',25]]);
+    assert.deepEqual(rows("SELECT beans FROM footprint_chongqing_refunds WHERE player_id='paid-old'"), [[50]]);
+    assert.deepEqual(rows("SELECT mood_bean_balance,total_mood_beans FROM players WHERE player_id='paid-old'"), [[80,888]]);
+    assert.deepEqual(rows('SELECT stars,beans,seen_at FROM footprint_legacy_benefits ORDER BY player_id'), [[0,75,null],[2,50,null]]);
+    assert.deepEqual(rows("SELECT mood_bean_balance,total_mood_beans,asset_revision FROM players WHERE player_id='returning'"), [[55,888,before + 1]]);
+    assert.deepEqual(rows("SELECT paid_beans FROM footprint_city_passes WHERE city_id='chengdu'"), [[100]]);
+  } finally { db.close(); }
+});
+
+test('schema 16 试玩档按重庆实付净额退还，已读通知只展示新退差，重启与新建档均幂等', async t => {
+  const SQL = await initSqlJs();
+  const db = new SQL.Database();
+  t.after(() => db.close());
+  migrateSchema(db);
+  db.run(`DROP TRIGGER footprint_free_chongqing;
+    DROP TABLE footprint_chongqing_refunds;
+    DELETE FROM footprint_policy_migrations WHERE version=2;
+    PRAGMA user_version=16;`);
+  for (const id of ['paid','partial','gift','unused']) {
+    db.run('INSERT INTO players(player_id,device_id,token,nickname,created_at,updated_at,mood_bean_balance,total_mood_beans) VALUES(?,?,?,?,0,0,7,380)', [id,id,id,id]);
+  }
+  db.run(`INSERT INTO footprint_city_passes VALUES ('paid','chongqing',50,12),('partial','chongqing',80,14),
+      ('gift','chongqing',0,5),('paid','chengdu',100,16);
+    INSERT INTO footprint_ticket_refunds VALUES ('partial','chongqing',30,19),('paid','chengdu',50,19);
+    INSERT INTO footprint_unlocks VALUES ('paid','chongqing','first',3,27),('partial','chengdu','earlier',0,20);
+    INSERT INTO footprint_legacy_benefits VALUES ('partial',1,30,21),('paid',1,50,NULL);
+    INSERT INTO footprint_journeys VALUES ('partial','chengdu');`);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-free-chongqing-'));
+  t.after(() => fs.rmSync(dir, {recursive:true,force:true}));
+  const beforeFile = path.join(dir, 'before.sqlite'), afterFile = path.join(dir, 'after.sqlite');
+  fs.writeFileSync(beforeFile, Buffer.from(db.export()));
+  migrateSchema(db);
+  const rows = sql => db.exec(sql)[0]?.values || [];
+  const balance = 'SELECT player_id,mood_bean_balance,total_mood_beans,asset_revision FROM players ORDER BY player_id';
+  const expected = [['gift',7,380,0],['paid',57,380,1],['partial',57,380,1],['unused',7,380,0]];
+  assert.deepEqual(rows(balance), expected);
+  assert.deepEqual(rows('SELECT player_id,beans FROM footprint_chongqing_refunds ORDER BY player_id'), [['paid',50],['partial',50]]);
+  assert.deepEqual(rows("SELECT player_id,paid_beans FROM footprint_city_passes WHERE city_id='chongqing' ORDER BY player_id"),
+    [['gift',0],['paid',50],['partial',80],['unused',0]]);
+  assert.deepEqual(rows('SELECT player_id,stars,beans,seen_at FROM footprint_legacy_benefits ORDER BY player_id'), [['paid',1,100,null],['partial',0,50,null]]);
+  assert.deepEqual(rows('SELECT player_id,city_id,element_id,earned_at FROM footprint_stars ORDER BY player_id'),
+    [['paid','chongqing','first',27],['partial','chengdu','earlier',20]]);
+  assert.deepEqual(rows('SELECT * FROM footprint_journeys'), [['partial','chengdu']]);
+  db.run('UPDATE footprint_legacy_benefits SET seen_at=45');
+  migrateSchema(db);
+  assert.deepEqual(rows(balance), expected);
+  assert.deepEqual(rows('SELECT DISTINCT seen_at FROM footprint_legacy_benefits'), [[45]]);
+  fs.writeFileSync(afterFile, Buffer.from(db.export()));
+  const audit = require('node:child_process').execFileSync(process.execPath,
+    [require.resolve('../src/databaseAudit'), beforeFile, afterFile], {encoding:'utf8'});
+  assert.equal(JSON.parse(audit).freeEntryCredits, 100);
+  assert.equal(JSON.parse(audit).missingPasses, 0);
 });

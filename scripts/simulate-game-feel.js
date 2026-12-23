@@ -1,12 +1,15 @@
-/** 无 Cocos/网络依赖的真实操作模拟；node scripts/simulate-game-feel.js [种子数] */
+/** 无 Cocos/网络依赖的真实操作模拟；参数依次为种子数、策略、步数、规则版本、可选出排配置。 */
 const assert = require('node:assert/strict');
 const { performance } = require('node:perf_hooks');
 const { default: BoardEngine, MAX_ACTION_APPENDS, BOARD_RULES_VERSION } = require('../server/src/boardEngine');
 const { replayRound } = require('../server/src/gameEngine');
+const { readDifficultyProfile } = require('../server/src/difficultyConfig');
 const samples = Number(process.argv[2] || 100);
 const policy = process.argv[3] || 'hint';
 const limit = Number(process.argv[4] || 36);
 const rulesVersion = Number(process.argv[5] || BOARD_RULES_VERSION);
+const difficultyProfile = process.argv[6] ? readDifficultyProfile(process.argv[6]) : null;
+if (process.argv[6] && !difficultyProfile) throw new Error('找不到出排配置');
 
 const results = [];
 for (const tutorial of [true, false]) {
@@ -19,7 +22,7 @@ for (const tutorial of [true, false]) {
         const seed = Math.imul(sample, 0x9e3779b1) >>> 0;
         const board = new BoardEngine();
         const start = performance.now();
-        board.resetBoard(seed, tutorial, rulesVersion);
+        board.resetBoard(seed, tutorial, rulesVersion, false, difficultyProfile);
         if (tutorial) {
             for (let step = 0; step < 3; step++) {
                 const move = board.getTutorialMove(step);
@@ -90,7 +93,7 @@ for (const tutorial of [true, false]) {
         if (alive && board.moveCount >= limit) stats.aliveAtLimit++;
         stats.firstMiss.push(firstMiss);
         stats.generationMs.push(performance.now() - start);
-        const replay = replayRound(seed, tutorial, board.roundActions);
+        const replay = replayRound(seed, tutorial, board.roundActions, rulesVersion, false, difficultyProfile);
         if (!replay.valid || replay.score !== board.score || replay.collectedMoodBeans !== board.roundCollectedMoodBeans) stats.replayMismatch++;
         assert.ok(board.pieces.filter(piece => piece.bomb).length <= 3);
     }

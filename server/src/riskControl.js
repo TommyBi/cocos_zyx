@@ -5,6 +5,8 @@ const WEIGHTS = { REPLAY_MISMATCH: 30, REPLAY_INVALID: 20, TOOL_PROOF_REQUIRED: 
   REWARD_CONTEXT_INVALID: 15, PROGRESS_INVALID: 15, PROGRESS_CONFLICT: 5,
   TOOL_PAYLOAD_CONFLICT: 10, ROUND_PAYLOAD_CONFLICT: 5, RATE_LIMITED: 3,
   COLLECTION_COUNT_INVALID: 15, INVALID_ROUND_TIME: 10, INVALID_ROUND_DURATION: 10,
+  NIGHT_TOO_FAST: 3, NIGHT_BAD_ACTION: 15, NIGHT_RATE_LIMITED: 3, NIGHT_COOLDOWN: 10,
+  NIGHT_REGULAR_TIMING: 3, NIGHT_PROGRESS_CONFLICT: 20,
   SECURITY_PROTOCOL_REQUIRED: 0, ROUND_SESSION_CONFLICT: 0 };
 const digest = value => crypto.createHash('sha256').update(String(value)).digest('hex');
 const text = (value, size = 160) => typeof value === 'string' ? value.replace(/[\x00-\x1f\x7f]/g, ' ').slice(0, size) : '';
@@ -62,6 +64,8 @@ function createRiskControl({ app, get, all, run, ensurePersisted, now, fail }) {
     return bucket.count <= max;
   }
   function guard(req, res, user) {
+    // 收纳铺逐块发请求，按接口独立限流，不挤占主页和主玩法的额度。
+    if (res.locals.nightOp && res.locals.nightOp !== 'complete') return true;
     if (process.env.NODE_ENV !== 'production' && process.env.SECURITY_ENFORCE_LIMITS !== '1') return true;
     const heavy = /^\/v1\/cocos-zyx\/games\/(checkpoint|resume|settlements|revive-card|reward-intents)$/.test(req.path);
     if (!allow('user:' + user.player_id + (heavy ? ':heavy' : ':normal'), heavy ? 30 : 180, 60000)) {

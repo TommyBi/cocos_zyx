@@ -282,6 +282,29 @@ test('服务端开局配置在 resetRound 生成棋盘前生效，并且只消�
   assert.strictEqual(module.roundSeed, 99, '下一局不得复用上一局的服务端种子');
 });
 
+test('V25客户端开局和冷恢复都使用该局的出排配置', () => {
+  const { DEFAULT_DIFFICULTY_PROFILE } = require('../../server/src/boardEngine');
+  const store = installCcStub();
+  const live = createModule(store), restored = createModule(store);
+  const seed = 42, difficultyProfile = { ...DEFAULT_DIFFICULTY_PROFILE,
+    openingActions: 0, advancedAction: 1, hardAction: 2, peakPressure: 1, doubleEvery: 1, openingClearRows: 2 };
+  live.setRoundSeed(seed, false, false, difficultyProfile);
+  live.resetRound();
+  const hint = live.findEliminationHint();
+  assert.ok(hint && live.movePiece(hint.id, hint.offset));
+  const { finishTurn } = require('../fixtures/rescue-security-helper.cjs');
+  finishTurn(live);
+  restored.restoreRound({ roundId: 'v25-profile', rulesVersion: 25, seed, isTutorial: false,
+    difficultyProfile, actions: live.roundActions, elapsedMs: 1000 });
+  for (const field of ['pieces', 'nextPieces', 'secondNextPieces', 'score', 'randomState']) {
+    assert.deepStrictEqual(restored[field], live[field]);
+  }
+  assert.equal(live.getGenerationPressure(), Math.min(1, live.roundClearedRows / 2));
+  assert.equal(restored.getGenerationPressure(), live.getGenerationPressure());
+  live.resetRound();
+  assert.equal(live.getRiseRowCount(2), 1);
+});
+
 test('暂停重开语义：只 resetRound 不 finishRound 时余额、经验与待提交队列均不变', () => {
   const store = installCcStub();
   const module = createModule(store);

@@ -1,0 +1,861 @@
+{
+  "version": 1,
+  "title": "春城赶早",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.39b7172686a3cbe7.jpg",
+    "sourceCrop": {
+      "x": 78,
+      "y": 12,
+      "width": 860,
+      "height": 550
+    }
+  },
+  "blur": "glass.a0cfb3f26b8ceb9d.jpg",
+  "bases": [
+    {
+      "file": "base-1.9f2e3dede137d39d.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-top.c18cc5260576ea6f.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 124
+    },
+    {
+      "file": "base-2.12fad463ac345439.jpg",
+      "x": 0,
+      "y": 836,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-bottom.38d33339ae82fc97.png",
+      "x": 0,
+      "y": 1548,
+      "width": 941,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "winter-gulls",
+      "label": "飞过滇池的三只红嘴鸥",
+      "marker": {
+        "x": 642,
+        "y": 111
+      },
+      "paintOrder": 3,
+      "layer": {
+        "file": "winter-gulls.36e5014e5778f2e2.png",
+        "x": 541,
+        "y": 90,
+        "width": 132,
+        "height": 91
+      },
+      "glimpse": {
+        "file": "window-winter-gulls.7f7ee72b342dc656.png",
+        "x": 233,
+        "y": 36,
+        "width": 75,
+        "height": 54
+      }
+    },
+    {
+      "id": "academy",
+      "label": "讲武堂黄楼",
+      "marker": {
+        "x": 237,
+        "y": 261
+      },
+      "paintOrder": 4,
+      "layer": {
+        "file": "academy.abbfff19d6baf374.png",
+        "x": 19,
+        "y": 195,
+        "width": 481,
+        "height": 150
+      },
+      "glimpse": {
+        "file": "window-academy.1fb65c2060e42366.png",
+        "x": 0,
+        "y": 90,
+        "width": 219,
+        "height": 84
+      }
+    },
+    {
+      "id": "noodle-lamp",
+      "label": "米线铺的暖灯",
+      "marker": {
+        "x": 113,
+        "y": 1110
+      },
+      "paintOrder": 21,
+      "layer": {
+        "file": "noodle-lamp.b31bea3f174d047b.png",
+        "x": 54,
+        "y": 1005,
+        "width": 108,
+        "height": 137
+      }
+    },
+    {
+      "id": "spring-city-66",
+      "label": "恒隆办公塔",
+      "marker": {
+        "x": 693,
+        "y": 153
+      },
+      "paintOrder": 1,
+      "layer": {
+        "file": "spring-city-66.cc605531d54af1a9.png",
+        "x": 671,
+        "y": 98,
+        "width": 43,
+        "height": 126
+      },
+      "glimpse": {
+        "file": "window-spring-city-66.e3da5a262aa0a614.png",
+        "x": 300,
+        "y": 41,
+        "width": 29,
+        "height": 71
+      }
+    },
+    {
+      "id": "waterside-pavilion",
+      "label": "翠湖水亭",
+      "marker": {
+        "x": 225,
+        "y": 459
+      },
+      "paintOrder": 6,
+      "layer": {
+        "file": "waterside-pavilion.c9844828e9ddfd35.png",
+        "x": 136,
+        "y": 381,
+        "width": 177,
+        "height": 151
+      },
+      "glimpse": {
+        "file": "window-waterside-pavilion.7302a4c8f90e6dbf.png",
+        "x": 26,
+        "y": 186,
+        "width": 98,
+        "height": 84
+      }
+    },
+    {
+      "id": "bus-and-stop",
+      "label": "进站的公交和候车人",
+      "marker": {
+        "x": 542,
+        "y": 370
+      },
+      "paintOrder": 10,
+      "layer": {
+        "file": "bus-and-stop.9144b3ad76a8b50c.png",
+        "x": 433,
+        "y": 326,
+        "width": 223,
+        "height": 79
+      },
+      "glimpse": {
+        "file": "window-bus-and-stop.46ee6a5f4288f68f.png",
+        "x": 178,
+        "y": 157,
+        "width": 121,
+        "height": 48
+      }
+    },
+    {
+      "id": "flower-bicycle",
+      "label": "花商、玫瑰和送花单车",
+      "marker": {
+        "x": 567,
+        "y": 1008
+      },
+      "paintOrder": 20,
+      "layer": {
+        "file": "flower-bicycle.d3fd1ff3601e958d.png",
+        "x": 435,
+        "y": 935,
+        "width": 279,
+        "height": 283
+      }
+    },
+    {
+      "id": "railcar",
+      "label": "米轨客车",
+      "marker": {
+        "x": 857,
+        "y": 453
+      },
+      "paintOrder": 13,
+      "layer": {
+        "file": "railcar.3cf78444a8acb07d.png",
+        "x": 793,
+        "y": 394,
+        "width": 148,
+        "height": 132
+      },
+      "glimpse": {
+        "file": "window-railcar.d6434968a1dc9507.png",
+        "x": 362,
+        "y": 192,
+        "width": 78,
+        "height": 75
+      }
+    },
+    {
+      "id": "cuihu-musicians",
+      "label": "翠湖琴友与谱架",
+      "marker": {
+        "x": 140,
+        "y": 658
+      },
+      "paintOrder": 8,
+      "layer": {
+        "file": "cuihu-musicians.7c9b7125f8931943.png",
+        "x": 60,
+        "y": 595,
+        "width": 172,
+        "height": 160
+      }
+    },
+    {
+      "id": "noodle-cook",
+      "label": "小锅米线出餐台",
+      "marker": {
+        "x": 144,
+        "y": 1236
+      },
+      "paintOrder": 25,
+      "layer": {
+        "file": "noodle-cook.547c89e6c345a640.png",
+        "x": 0,
+        "y": 1125,
+        "width": 355,
+        "height": 447
+      }
+    },
+    {
+      "id": "wanda-twins",
+      "label": "西山万达双塔",
+      "marker": {
+        "x": 778,
+        "y": 182
+      },
+      "paintOrder": 2,
+      "layer": {
+        "file": "wanda-twins.9c91f01fc11f811f.png",
+        "x": 747,
+        "y": 139,
+        "width": 68,
+        "height": 92
+      },
+      "glimpse": {
+        "file": "window-wanda-twins.1c328d19e2749420.png",
+        "x": 339,
+        "y": 62,
+        "width": 42,
+        "height": 54
+      }
+    },
+    {
+      "id": "craftsman",
+      "label": "乌铜匠人和掌中墨盒",
+      "marker": {
+        "x": 811,
+        "y": 1264
+      },
+      "paintOrder": 24,
+      "layer": {
+        "file": "craftsman.bfa366c705699768.png",
+        "x": 687,
+        "y": 1181,
+        "width": 254,
+        "height": 387
+      }
+    },
+    {
+      "id": "morning-couple",
+      "label": "酒杯楼前迎面走来的两人",
+      "marker": {
+        "x": 318,
+        "y": 938
+      },
+      "paintOrder": 17,
+      "layer": {
+        "file": "morning-couple.4690821a65ba1912.png",
+        "x": 259,
+        "y": 851,
+        "width": 120,
+        "height": 198
+      }
+    },
+    {
+      "id": "camellia",
+      "label": "柜台脚边的红山茶",
+      "marker": {
+        "x": 111,
+        "y": 1578
+      },
+      "paintOrder": 28,
+      "layer": {
+        "file": "camellia.e752533c3849a092.png",
+        "x": 0,
+        "y": 1471,
+        "width": 249,
+        "height": 201
+      }
+    },
+    {
+      "id": "station-clock",
+      "label": "站台挂钟",
+      "marker": {
+        "x": 733,
+        "y": 405
+      },
+      "paintOrder": 11,
+      "layer": {
+        "file": "station-clock.685f77b88c87c827.png",
+        "x": 706,
+        "y": 379,
+        "width": 55,
+        "height": 54
+      },
+      "glimpse": {
+        "file": "window-station-clock.7208a634a96950e2.png",
+        "x": 318,
+        "y": 185,
+        "width": 35,
+        "height": 34
+      }
+    },
+    {
+      "id": "haigeng-watchers",
+      "label": "海埂堤上的观鸥人",
+      "marker": {
+        "x": 877,
+        "y": 192
+      },
+      "paintOrder": 0,
+      "layer": {
+        "file": "haigeng-watchers.040974d6dfabd0ba.png",
+        "x": 739,
+        "y": 169,
+        "width": 202,
+        "height": 40
+      },
+      "glimpse": {
+        "file": "window-haigeng-watchers.f5c575617c97dae5.png",
+        "x": 335,
+        "y": 77,
+        "width": 105,
+        "height": 28
+      }
+    },
+    {
+      "id": "academy-visitors",
+      "label": "走进讲武堂的参观者",
+      "marker": {
+        "x": 333,
+        "y": 348
+      },
+      "paintOrder": 5,
+      "layer": {
+        "file": "academy-visitors.a75c042dfd914499.png",
+        "x": 237,
+        "y": 299,
+        "width": 188,
+        "height": 71
+      },
+      "glimpse": {
+        "file": "window-academy-visitors.40e9ccd28ba2a693.png",
+        "x": 78,
+        "y": 144,
+        "width": 103,
+        "height": 43
+      }
+    },
+    {
+      "id": "pavilion-promenade",
+      "label": "水亭长廊与岸边的游人",
+      "marker": {
+        "x": 83,
+        "y": 596
+      },
+      "paintOrder": 7,
+      "layer": {
+        "file": "pavilion-promenade.084624560fb42c1a.png",
+        "x": 40,
+        "y": 479,
+        "width": 355,
+        "height": 220
+      },
+      "glimpse": {
+        "file": "window-pavilion-promenade.b197dfc2b310b9d4.png",
+        "x": 0,
+        "y": 236,
+        "width": 166,
+        "height": 46
+      }
+    },
+    {
+      "id": "rail-family",
+      "label": "指车的一家人与展牌",
+      "marker": {
+        "x": 761,
+        "y": 500
+      },
+      "paintOrder": 14,
+      "layer": {
+        "file": "rail-family.9f575dbebf8fe222.png",
+        "x": 681,
+        "y": 444,
+        "width": 260,
+        "height": 115
+      },
+      "glimpse": {
+        "file": "window-rail-family.ea1b5cec1aed99b4.png",
+        "x": 305,
+        "y": 218,
+        "width": 135,
+        "height": 64
+      }
+    },
+    {
+      "id": "uphill-walkers",
+      "label": "往翠湖走的街坊",
+      "marker": {
+        "x": 304,
+        "y": 811
+      },
+      "paintOrder": 15,
+      "layer": {
+        "file": "uphill-walkers.8ef56485a30b9ba5.png",
+        "x": 259,
+        "y": 763,
+        "width": 98,
+        "height": 104
+      }
+    },
+    {
+      "id": "workshop-lamp",
+      "label": "作坊吊灯",
+      "marker": {
+        "x": 835,
+        "y": 1159
+      },
+      "paintOrder": 22,
+      "layer": {
+        "file": "workshop-lamp.f049f80db5dae91d.png",
+        "x": 790,
+        "y": 1063,
+        "width": 93,
+        "height": 135
+      }
+    },
+    {
+      "id": "seated-diner",
+      "label": "埋头吃米线的客人和桌凳",
+      "marker": {
+        "x": 292,
+        "y": 1201
+      },
+      "paintOrder": 23,
+      "layer": {
+        "file": "seated-diner.7e04292d24a921b0.png",
+        "x": 204,
+        "y": 1130,
+        "width": 196,
+        "height": 277
+      }
+    },
+    {
+      "id": "silver-vase",
+      "label": "银花乌铜瓶",
+      "marker": {
+        "x": 693,
+        "y": 1517
+      },
+      "paintOrder": 29,
+      "layer": {
+        "file": "silver-vase.ee5364503e4f9e3e.png",
+        "x": 633,
+        "y": 1430,
+        "width": 122,
+        "height": 157
+      }
+    },
+    {
+      "id": "lane-crowd",
+      "label": "灰瓦街巷里的赶早人",
+      "marker": {
+        "x": 756,
+        "y": 773
+      },
+      "paintOrder": 16,
+      "layer": {
+        "file": "lane-crowd.dece62f6d411aee4.png",
+        "x": 517,
+        "y": 686,
+        "width": 295,
+        "height": 311
+      }
+    },
+    {
+      "id": "cuihu-listener",
+      "label": "石凳上的听曲人",
+      "marker": {
+        "x": 255,
+        "y": 683
+      },
+      "paintOrder": 9,
+      "layer": {
+        "file": "cuihu-listener.aaef61f8f7769e1d.png",
+        "x": 200,
+        "y": 626,
+        "width": 90,
+        "height": 124
+      }
+    },
+    {
+      "id": "museum-walkers",
+      "label": "展棚下的参观者",
+      "marker": {
+        "x": 677,
+        "y": 470
+      },
+      "paintOrder": 12,
+      "layer": {
+        "file": "museum-walkers.0b62d3e3ed234c13.png",
+        "x": 632,
+        "y": 435,
+        "width": 170,
+        "height": 92
+      },
+      "glimpse": {
+        "file": "window-museum-walkers.78e256b66c6e8891.png",
+        "x": 280,
+        "y": 213,
+        "width": 94,
+        "height": 55
+      }
+    },
+    {
+      "id": "corner-walkers",
+      "label": "右街口的晨行人",
+      "marker": {
+        "x": 765,
+        "y": 916
+      },
+      "paintOrder": 19,
+      "layer": {
+        "file": "corner-walkers.4387ea15e29f6b26.png",
+        "x": 700,
+        "y": 830,
+        "width": 140,
+        "height": 197
+      }
+    },
+    {
+      "id": "cap-neighbor",
+      "label": "戴帽子的老街坊",
+      "marker": {
+        "x": 436,
+        "y": 993
+      },
+      "paintOrder": 18,
+      "layer": {
+        "file": "cap-neighbor.d1560b8ad96d4ca8.png",
+        "x": 387,
+        "y": 905,
+        "width": 91,
+        "height": 177
+      }
+    },
+    {
+      "id": "workbench-tools",
+      "label": "作坊案头的手工具",
+      "marker": {
+        "x": 901,
+        "y": 1601
+      },
+      "paintOrder": 31,
+      "layer": {
+        "file": "workbench-tools.a1d65e11bb562fb7.png",
+        "x": 587,
+        "y": 1451,
+        "width": 354,
+        "height": 208
+      }
+    },
+    {
+      "id": "noodle-stools",
+      "label": "柜台边的木凳",
+      "marker": {
+        "x": 307,
+        "y": 1577
+      },
+      "paintOrder": 26,
+      "layer": {
+        "file": "noodle-stools.54b987e0b9bb99e8.png",
+        "x": 188,
+        "y": 1490,
+        "width": 171,
+        "height": 182
+      }
+    },
+    {
+      "id": "waiting-guest",
+      "label": "系围巾的等餐人",
+      "marker": {
+        "x": 372,
+        "y": 1322
+      },
+      "paintOrder": 27,
+      "layer": {
+        "file": "waiting-guest.6276b11c90a84239.png",
+        "x": 291,
+        "y": 1193,
+        "width": 172,
+        "height": 479
+      }
+    },
+    {
+      "id": "ink-box",
+      "label": "银竹圆墨盒",
+      "marker": {
+        "x": 821,
+        "y": 1553
+      },
+      "paintOrder": 30,
+      "layer": {
+        "file": "ink-box.bba30f56e5a7b92f.png",
+        "x": 748,
+        "y": 1497,
+        "width": 137,
+        "height": 97
+      }
+    }
+  ],
+  "files": {
+    "window.39b7172686a3cbe7.jpg": {
+      "sha256": "39b7172686a3cbe7fc777cca69806b89c79c923e101caea052df4d107c7e925e",
+      "bytes": 84552
+    },
+    "glass.a0cfb3f26b8ceb9d.jpg": {
+      "sha256": "a0cfb3f26b8ceb9de16a5afde921f9bef65886bb943c51384532052ee30847c0",
+      "bytes": 5635
+    },
+    "winter-gulls.36e5014e5778f2e2.png": {
+      "sha256": "36e5014e5778f2e2a73e26d62b614a9b85a5e014741ae1871c2471abf42a1706",
+      "bytes": 11492
+    },
+    "window-winter-gulls.7f7ee72b342dc656.png": {
+      "sha256": "7f7ee72b342dc6565af058d9331bab8721f538bda1818efe49a27cdc85435479",
+      "bytes": 5162
+    },
+    "academy.abbfff19d6baf374.png": {
+      "sha256": "abbfff19d6baf37471d186421710ee14db7c1a7427958fb26e24c2bf56d0532c",
+      "bytes": 152826
+    },
+    "window-academy.1fb65c2060e42366.png": {
+      "sha256": "1fb65c2060e423669c578530088455290f0f749a93d0c832f254214a7ec76158",
+      "bytes": 43781
+    },
+    "noodle-lamp.b31bea3f174d047b.png": {
+      "sha256": "b31bea3f174d047bfd6656503e2a49598cb3f1d26601c9829b336f7f2d1a68a2",
+      "bytes": 24031
+    },
+    "spring-city-66.cc605531d54af1a9.png": {
+      "sha256": "cc605531d54af1a92f5356fa3e549d0ad01a08fc68bb4d2cdb2b9adcd0336f9e",
+      "bytes": 10845
+    },
+    "window-spring-city-66.e3da5a262aa0a614.png": {
+      "sha256": "e3da5a262aa0a614597654cf1f2a1c27ed5183227d431b6aa586f624bc5baf19",
+      "bytes": 4329
+    },
+    "waterside-pavilion.c9844828e9ddfd35.png": {
+      "sha256": "c9844828e9ddfd354fef761ce2fc5437ce7bc2b0016e29f9232450e2d02f9c35",
+      "bytes": 51796
+    },
+    "window-waterside-pavilion.7302a4c8f90e6dbf.png": {
+      "sha256": "7302a4c8f90e6dbfe2c979f72f9c0fb1d86b9702f622b6a7a92891c10773310d",
+      "bytes": 18455
+    },
+    "bus-and-stop.9144b3ad76a8b50c.png": {
+      "sha256": "9144b3ad76a8b50c87e414107a304825bd2ddbcc942b204f73375797f4cc8868",
+      "bytes": 40686
+    },
+    "window-bus-and-stop.46ee6a5f4288f68f.png": {
+      "sha256": "46ee6a5f4288f68f800ea5d8ec1fb7db41ace9203c5bc1c672d9451169d58dd9",
+      "bytes": 14345
+    },
+    "flower-bicycle.d3fd1ff3601e958d.png": {
+      "sha256": "d3fd1ff3601e958d9ba400caab9c0ab99c06bff7ee33fbffbb1a6395d63b6ebc",
+      "bytes": 162970
+    },
+    "railcar.3cf78444a8acb07d.png": {
+      "sha256": "3cf78444a8acb07d6c025b39e65fbefc5dc19d0f2451fb2be4dcf4cf40a4d4e2",
+      "bytes": 46345
+    },
+    "window-railcar.d6434968a1dc9507.png": {
+      "sha256": "d6434968a1dc9507a055f41d7bf8cad21f6cf5c854f724705c6a44154c0efcae",
+      "bytes": 15656
+    },
+    "cuihu-musicians.7c9b7125f8931943.png": {
+      "sha256": "7c9b7125f8931943893217aeeae4bc46d596c4967fc4a82223158209bc51084f",
+      "bytes": 53108
+    },
+    "noodle-cook.547c89e6c345a640.png": {
+      "sha256": "547c89e6c345a64050f362601639ed54cd7a88c2c10bcfaf0e830efe2cd14f2a",
+      "bytes": 263756
+    },
+    "wanda-twins.9c91f01fc11f811f.png": {
+      "sha256": "9c91f01fc11f811f66ef51fffa5394e7503daee44bd730e4a4b5c2c62160ca3f",
+      "bytes": 12251
+    },
+    "window-wanda-twins.1c328d19e2749420.png": {
+      "sha256": "1c328d19e274942066ecb2640fc7fabdd72190013d9f220a201b430e0c056e2e",
+      "bytes": 5046
+    },
+    "craftsman.bfa366c705699768.png": {
+      "sha256": "bfa366c705699768799024bc296466264ad8a906d9a6ebd9c7172f621df0d434",
+      "bytes": 213729
+    },
+    "morning-couple.4690821a65ba1912.png": {
+      "sha256": "4690821a65ba1912196286cdec5c6a60fd6d1891fea31e75b97636af80057c98",
+      "bytes": 51144
+    },
+    "camellia.e752533c3849a092.png": {
+      "sha256": "e752533c3849a09244fd33ddd9a380d5f1ca508b50f2a2ee983d91b25985224d",
+      "bytes": 117444
+    },
+    "station-clock.685f77b88c87c827.png": {
+      "sha256": "685f77b88c87c827ace725ca43de1af0f58f81535e2326e828fff428f70b87e2",
+      "bytes": 7512
+    },
+    "window-station-clock.7208a634a96950e2.png": {
+      "sha256": "7208a634a96950e205b9621397c8a36bacea717d08f5da7b957b7bc8e96a77a0",
+      "bytes": 3042
+    },
+    "haigeng-watchers.040974d6dfabd0ba.png": {
+      "sha256": "040974d6dfabd0ba23dbd1b028fba0261e8406fc1ad5cdb9bf5208c18b611d6b",
+      "bytes": 17753
+    },
+    "window-haigeng-watchers.f5c575617c97dae5.png": {
+      "sha256": "f5c575617c97dae54a9922f47a354e466a3bdada67a32be51ffdb278c17df4db",
+      "bytes": 7104
+    },
+    "academy-visitors.a75c042dfd914499.png": {
+      "sha256": "a75c042dfd9144993a273590f160532b2966d81eb12b3069cad9b88cf38b49c0",
+      "bytes": 20475
+    },
+    "window-academy-visitors.40e9ccd28ba2a693.png": {
+      "sha256": "40e9ccd28ba2a69301598b720843fb8a58294835949fac027cd6879c55b6664b",
+      "bytes": 8393
+    },
+    "pavilion-promenade.084624560fb42c1a.png": {
+      "sha256": "084624560fb42c1ade799fd38d03f94530999981f8fd27e7db06cdddbf17eecb",
+      "bytes": 48105
+    },
+    "window-pavilion-promenade.b197dfc2b310b9d4.png": {
+      "sha256": "b197dfc2b310b9d41b0d73326f4c1f0567304bed5c3e4cb9590e66dc2c75875a",
+      "bytes": 10824
+    },
+    "rail-family.9f575dbebf8fe222.png": {
+      "sha256": "9f575dbebf8fe222e6345bb8d32e67b49d05b9ed62305105f5ca3f14c5f1a737",
+      "bytes": 48111
+    },
+    "window-rail-family.ea1b5cec1aed99b4.png": {
+      "sha256": "ea1b5cec1aed99b4583dc537a7855eddebab9ac17fd7ab9b28da23ebe3816516",
+      "bytes": 16925
+    },
+    "uphill-walkers.8ef56485a30b9ba5.png": {
+      "sha256": "8ef56485a30b9ba51b4395c5eac6883ddd155ed2ad0d6aba39f1b2c1ee5516fd",
+      "bytes": 22221
+    },
+    "workshop-lamp.f049f80db5dae91d.png": {
+      "sha256": "f049f80db5dae91dcdb3ebc29068e536a870d8ac423ded07e16b16794ad2eb4e",
+      "bytes": 20498
+    },
+    "seated-diner.7e04292d24a921b0.png": {
+      "sha256": "7e04292d24a921b0d35167a6b85e7f60e21e1d6abca4177cd5a843aa2ff1ffee",
+      "bytes": 115185
+    },
+    "silver-vase.ee5364503e4f9e3e.png": {
+      "sha256": "ee5364503e4f9e3ee50cd79291a1bd0babe7c8e096c7a74521434fdaae9648fd",
+      "bytes": 47328
+    },
+    "lane-crowd.dece62f6d411aee4.png": {
+      "sha256": "dece62f6d411aee46b4710ec57eba0d95c239bc2b9cb8b1afea4d78fca3ca814",
+      "bytes": 82830
+    },
+    "cuihu-listener.aaef61f8f7769e1d.png": {
+      "sha256": "aaef61f8f7769e1de84d2e287060887f1514543e66e92de427a9ee5196773815",
+      "bytes": 20438
+    },
+    "museum-walkers.0b62d3e3ed234c13.png": {
+      "sha256": "0b62d3e3ed234c1329ad633ca83198011cbf6046fac5b038dfcf29b5872178f1",
+      "bytes": 22558
+    },
+    "window-museum-walkers.78e256b66c6e8891.png": {
+      "sha256": "78e256b66c6e88910b688b3ab5874bede123bec81c9863ec7218decffdf0fe5a",
+      "bytes": 8932
+    },
+    "corner-walkers.4387ea15e29f6b26.png": {
+      "sha256": "4387ea15e29f6b2693eef2e47a5026ee48df8c0f39d20b73648044f27ffc00e3",
+      "bytes": 46795
+    },
+    "cap-neighbor.d1560b8ad96d4ca8.png": {
+      "sha256": "d1560b8ad96d4ca841b662b0f14541cd52b7258ece0e1f86dfa228e98d722711",
+      "bytes": 32487
+    },
+    "workbench-tools.a1d65e11bb562fb7.png": {
+      "sha256": "a1d65e11bb562fb77a341b5b36040145877e1938aa63aca67a6759e198fa0a9f",
+      "bytes": 67878
+    },
+    "noodle-stools.54b987e0b9bb99e8.png": {
+      "sha256": "54b987e0b9bb99e8fcc02b747622adcd9f8ae88db5410b7db519970ff2127bc6",
+      "bytes": 54725
+    },
+    "waiting-guest.6276b11c90a84239.png": {
+      "sha256": "6276b11c90a84239b333dec7827454c1078735190367654add9d19721b4e12cb",
+      "bytes": 178805
+    },
+    "ink-box.bba30f56e5a7b92f.png": {
+      "sha256": "bba30f56e5a7b92f865fee2269996b53216bc42fef9930d3ff3eed359526e7bc",
+      "bytes": 32546
+    },
+    "base-1.9f2e3dede137d39d.jpg": {
+      "sha256": "9f2e3dede137d39d5b1e6e5d4e1d7b2dfcc2200bfd8ad6b671a44c5d796748d7",
+      "bytes": 303987
+    },
+    "rim-top.c18cc5260576ea6f.png": {
+      "sha256": "c18cc5260576ea6f61179400cab6e68d74a3a683ad0c513a7986989f8c519411",
+      "bytes": 69549
+    },
+    "base-2.12fad463ac345439.jpg": {
+      "sha256": "12fad463ac345439461ea7f34ef09ee7dd1e40d89758448b537e37fec77d2b8e",
+      "bytes": 215793
+    },
+    "rim-bottom.38d33339ae82fc97.png": {
+      "sha256": "38d33339ae82fc97170974f2898851311128e662641a6f16d7ccc58c82781f42",
+      "bytes": 68550
+    }
+  }
+}

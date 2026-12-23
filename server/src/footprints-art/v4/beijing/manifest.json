@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "title": "胡同望国贸",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.3e7b5049bd115e00.jpg",
+    "sourceCrop": {
+      "x": 0,
+      "y": 226,
+      "width": 1882,
+      "height": 1206
+    }
+  },
+  "blur": "glass.c294e3910dbf0366.jpg",
+  "bases": [
+    {
+      "file": "base-1.43f2edc4ca8b292c.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 1882,
+      "height": 1548
+    },
+    {
+      "file": "rim-top.62bcd8efb0c9036d.png",
+      "x": 0,
+      "y": 0,
+      "width": 1882,
+      "height": 124
+    },
+    {
+      "file": "base-2.ecc9560ad44ab564.jpg",
+      "x": 0,
+      "y": 1672,
+      "width": 1882,
+      "height": 1548
+    },
+    {
+      "file": "rim-bottom.4a781d168ba0361b.png",
+      "x": 0,
+      "y": 3220,
+      "width": 1882,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "canal-ferry",
+      "label": "运河上的红白游船",
+      "order": 1,
+      "paintOrder": 84,
+      "marker": {
+        "x": 1612,
+        "y": 1632
+      },
+      "layer": {
+        "file": "canal-ferry.c492ab00699af3b4.png",
+        "x": 1319,
+        "y": 1533,
+        "width": 480,
+        "height": 230
+      }
+    },
+    {
+      "id": "door-leaves",
+      "label": "风吹过朱门",
+      "order": 2,
+      "paintOrder": 91,
+      "marker": {
+        "x": 752,
+        "y": 2068
+      },
+      "layer": {
+        "file": "door-leaves.63a43b1786943c03.png",
+        "x": 397,
+        "y": 1933,
+        "width": 426,
+        "height": 354
+      }
+    },
+    {
+      "id": "east-glass",
+      "label": "国贸新老楼群",
+      "order": 3,
+      "paintOrder": 82,
+      "marker": {
+        "x": 1587,
+        "y": 556
+      },
+      "layer": {
+        "x": 1218,
+        "y": 256,
+        "width": 543,
+        "height": 512,
+        "file": "east-glass.ad09401353f6ea03.png"
+      },
+      "glimpse": {
+        "file": "window-east-glass.4bd97291e76bd125.png",
+        "x": 281,
+        "y": 4,
+        "width": 134,
+        "height": 126
+      }
+    },
+    {
+      "id": "canal-photo",
+      "label": "一起拍张秋日照",
+      "order": 4,
+      "paintOrder": 98,
+      "marker": {
+        "x": 1108,
+        "y": 2050
+      },
+      "layer": {
+        "file": "canal-photo.e41b5fbc36d53707.png",
+        "x": 943,
+        "y": 1890,
+        "width": 283,
+        "height": 406
+      }
+    },
+    {
+      "id": "west-taxi",
+      "label": "桥头的两辆小车",
+      "order": 5,
+      "paintOrder": 81,
+      "marker": {
+        "x": 910,
+        "y": 1338
+      },
+      "layer": {
+        "file": "west-taxi.7955ad8db4212604.png",
+        "x": 777,
+        "y": 1275,
+        "width": 226,
+        "height": 108
+      },
+      "glimpse": {
+        "file": "window-west-taxi.967669d180055e8b.png",
+        "x": 178,
+        "y": 242,
+        "width": 60,
+        "height": 32
+      }
+    },
+    {
+      "id": "temple-of-heaven",
+      "label": "银杏林里的祈年殿",
+      "order": 6,
+      "paintOrder": 78,
+      "marker": {
+        "x": 362,
+        "y": 736
+      },
+      "layer": {
+        "file": "temple-of-heaven.29e791d08883b2e0.png",
+        "x": 181,
+        "y": 617,
+        "width": 350,
+        "height": 218
+      },
+      "glimpse": {
+        "file": "window-temple-of-heaven.214a28b720994991.png",
+        "x": 39,
+        "y": 88,
+        "width": 89,
+        "height": 58
+      }
+    },
+    {
+      "id": "shop-open",
+      "label": "推开早点铺的窗",
+      "order": 7,
+      "paintOrder": 89,
+      "marker": {
+        "x": 212,
+        "y": 1920
+      },
+      "layer": {
+        "file": "shop-open.958cb7eabc121e47.png",
+        "x": 0,
+        "y": 1675,
+        "width": 393,
+        "height": 684
+      }
+    },
+    {
+      "id": "autumn-clouds",
+      "label": "高楼间的薄云",
+      "order": 8,
+      "paintOrder": 76,
+      "marker": {
+        "x": 1038,
+        "y": 302
+      },
+      "layer": {
+        "file": "autumn-clouds.ca975a13f316a82d.png",
+        "x": 641,
+        "y": 105,
+        "width": 1241,
+        "height": 286
+      },
+      "glimpse": {
+        "file": "window-autumn-clouds.699de0c6063fe74c.png",
+        "x": 146,
+        "y": 0,
+        "width": 294,
+        "height": 42
+      }
+    },
+    {
+      "id": "city-bus",
+      "label": "蓝白公交车",
+      "order": 9,
+      "paintOrder": 83,
+      "marker": {
+        "x": 1686,
+        "y": 1300
+      },
+      "layer": {
+        "file": "city-bus.dc9a4dfa441d794b.png",
+        "x": 1497,
+        "y": 1229,
+        "width": 385,
+        "height": 162
+      },
+      "glimpse": {
+        "file": "window-city-bus.79690cbf57ebbdfc.png",
+        "x": 346,
+        "y": 231,
+        "width": 94,
+        "height": 45
+      }
+    },
+    {
+      "id": "painted-gate",
+      "label": "垂花门上的彩画",
+      "order": 10,
+      "paintOrder": 87,
+      "marker": {
+        "x": 680,
+        "y": 1720
+      },
+      "layer": {
+        "file": "painted-gate.d59eab30409726ab.png",
+        "x": 517,
+        "y": 1577,
+        "width": 316,
+        "height": 354
+      }
+    },
+    {
+      "id": "red-scarf",
+      "label": "栏边的红围巾",
+      "order": 11,
+      "paintOrder": 94,
+      "marker": {
+        "x": 1236,
+        "y": 1878
+      },
+      "layer": {
+        "file": "red-scarf.ff36e48209539d43.png",
+        "x": 1179,
+        "y": 1819,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "id": "ginkgo-sky",
+      "label": "伸进蓝天的银杏",
+      "order": 12,
+      "paintOrder": 77,
+      "marker": {
+        "x": 312,
+        "y": 244
+      },
+      "layer": {
+        "file": "ginkgo-sky.a0214ca57e0e1b29.png",
+        "x": 0,
+        "y": 0,
+        "width": 1177,
+        "height": 557
+      },
+      "glimpse": {
+        "file": "window-ginkgo-sky.50d51cb66f2b59f1.png",
+        "x": 0,
+        "y": 0,
+        "width": 279,
+        "height": 81
+      }
+    },
+    {
+      "id": "flowerpots",
+      "label": "门边的金黄秋菊",
+      "order": 13,
+      "paintOrder": 97,
+      "marker": {
+        "x": 882,
+        "y": 2230
+      },
+      "layer": {
+        "file": "flowerpots.700b6ee869856827.png",
+        "x": 747,
+        "y": 2125,
+        "width": 242,
+        "height": 262
+      }
+    },
+    {
+      "id": "west-office",
+      "label": "电视塔与水立方",
+      "order": 14,
+      "paintOrder": 80,
+      "marker": {
+        "x": 488,
+        "y": 578
+      },
+      "layer": {
+        "x": 429,
+        "y": 352,
+        "width": 110,
+        "height": 371,
+        "file": "west-office.be863b477dd0a03b.png"
+      },
+      "glimpse": {
+        "file": "window-west-office.728f36d9bb440739.png",
+        "x": 97,
+        "y": 26,
+        "width": 33,
+        "height": 94
+      }
+    },
+    {
+      "id": "subway",
+      "label": "高架上的地铁",
+      "order": 15,
+      "paintOrder": 82,
+      "marker": {
+        "x": 1318,
+        "y": 1018
+      },
+      "layer": {
+        "file": "subway.e4fc27fccb4637bc.png",
+        "x": 773,
+        "y": 899,
+        "width": 1070,
+        "height": 274
+      },
+      "glimpse": {
+        "file": "window-subway.f0ed908f2fe383c9.png",
+        "x": 177,
+        "y": 154,
+        "width": 257,
+        "height": 71
+      }
+    },
+    {
+      "id": "promenade",
+      "label": "树下的街坊",
+      "order": 16,
+      "paintOrder": 93,
+      "marker": {
+        "x": 1026,
+        "y": 1818
+      },
+      "layer": {
+        "file": "promenade.88f3c235792b9fe2.png",
+        "x": 873,
+        "y": 1671,
+        "width": 212,
+        "height": 290
+      }
+    },
+    {
+      "id": "east-taxi",
+      "label": "黄车穿过拱桥",
+      "order": 17,
+      "paintOrder": 80,
+      "marker": {
+        "x": 1402,
+        "y": 1358
+      },
+      "layer": {
+        "file": "east-taxi.0d7332eb04ea1dac.png",
+        "x": 1295,
+        "y": 1299,
+        "width": 214,
+        "height": 108
+      },
+      "glimpse": {
+        "file": "window-east-taxi.c4a7e31866dfb82e.png",
+        "x": 299,
+        "y": 247,
+        "width": 57,
+        "height": 33
+      }
+    },
+    {
+      "id": "shaobing",
+      "label": "刚出炉的芝麻烧饼",
+      "order": 18,
+      "paintOrder": 90,
+      "marker": {
+        "x": 184,
+        "y": 2114
+      },
+      "layer": {
+        "file": "shaobing.5bb97f6c6c7f8757.png",
+        "x": 0,
+        "y": 1849,
+        "width": 343,
+        "height": 468
+      }
+    },
+    {
+      "id": "eaves-ginkgo",
+      "label": "瓦檐前的一枝金黄",
+      "order": 19,
+      "paintOrder": 88,
+      "marker": {
+        "x": 286,
+        "y": 1438
+      },
+      "layer": {
+        "file": "eaves-ginkgo.c80f6f36752cbeb8.png",
+        "x": 0,
+        "y": 1075,
+        "width": 607,
+        "height": 668
+      },
+      "glimpse": {
+        "file": "window-eaves-ginkgo.d45d49182707f5a5.png",
+        "x": 0,
+        "y": 195,
+        "width": 145,
+        "height": 87
+      }
+    },
+    {
+      "id": "brick-carving",
+      "label": "胡同砖雕",
+      "order": 20,
+      "paintOrder": 86,
+      "marker": {
+        "x": 474,
+        "y": 1978
+      },
+      "layer": {
+        "file": "brick-carving.9b1f4a5441985046.png",
+        "x": 419,
+        "y": 1803,
+        "width": 116,
+        "height": 360
+      }
+    },
+    {
+      "id": "cctv",
+      "label": "央视总部大楼",
+      "order": 21,
+      "paintOrder": 75,
+      "marker": {
+        "x": 1036,
+        "y": 466
+      },
+      "layer": {
+        "file": "cctv.ee7440af3b56d746.png",
+        "x": 865,
+        "y": 363,
+        "width": 356,
+        "height": 350
+      },
+      "glimpse": {
+        "file": "window-cctv.996792031debb00e.png",
+        "x": 199,
+        "y": 29,
+        "width": 90,
+        "height": 88
+      }
+    },
+    {
+      "id": "canvas-tote",
+      "label": "帆布袋与橄榄绿外套",
+      "order": 22,
+      "paintOrder": 96,
+      "marker": {
+        "x": 974,
+        "y": 1982
+      },
+      "layer": {
+        "file": "canvas-tote.eb7aff9b437bc4a0.png",
+        "x": 943,
+        "y": 1891,
+        "width": 70,
+        "height": 166
+      }
+    },
+    {
+      "id": "white-car",
+      "label": "白色小轿车",
+      "order": 23,
+      "paintOrder": 79,
+      "marker": {
+        "x": 1134,
+        "y": 1324
+      },
+      "layer": {
+        "file": "white-car.41ef9ac07a27e2ab.png",
+        "x": 1041,
+        "y": 1227,
+        "width": 190,
+        "height": 148
+      },
+      "glimpse": {
+        "file": "window-white-car.744b95694848bd18.png",
+        "x": 240,
+        "y": 231,
+        "width": 51,
+        "height": 41
+      }
+    },
+    {
+      "id": "china-zun",
+      "label": "中国尊",
+      "order": 24,
+      "paintOrder": 73,
+      "marker": {
+        "x": 1372,
+        "y": 344
+      },
+      "layer": {
+        "file": "china-zun.af4adf929dc2dc96.png",
+        "x": 1281,
+        "y": 67,
+        "width": 176,
+        "height": 592
+      },
+      "glimpse": {
+        "file": "window-china-zun.fb9296462fbf8d47.png",
+        "x": 296,
+        "y": 0,
+        "width": 48,
+        "height": 105
+      }
+    },
+    {
+      "id": "paving-leaves",
+      "label": "青石路上的金扇子",
+      "order": 25,
+      "paintOrder": 85,
+      "marker": {
+        "x": 1522,
+        "y": 3012
+      },
+      "layer": {
+        "file": "paving-leaves.b12e9d63ac21d932.png",
+        "x": 1243,
+        "y": 2715,
+        "width": 639,
+        "height": 629
+      }
+    },
+    {
+      "id": "drum-stone",
+      "label": "门前抱鼓石",
+      "order": 26,
+      "paintOrder": 92,
+      "marker": {
+        "x": 682,
+        "y": 2244
+      },
+      "layer": {
+        "file": "drum-stone.67af4a36567513aa.png",
+        "x": 597,
+        "y": 2121,
+        "width": 172,
+        "height": 264
+      }
+    },
+    {
+      "id": "hutong-rickshaw",
+      "label": "师傅，您讲到哪儿了？",
+      "order": 27,
+      "paintOrder": 99,
+      "marker": {
+        "x": 1542,
+        "y": 2182
+      },
+      "layer": {
+        "file": "hutong-rickshaw.7dbd2f24c45c7c69.png",
+        "x": 1169,
+        "y": 1849,
+        "width": 713,
+        "height": 1076
+      }
+    },
+    {
+      "id": "river-date",
+      "label": "沿河散步的两个人",
+      "order": 28,
+      "paintOrder": 95,
+      "marker": {
+        "x": 1128,
+        "y": 1870
+      },
+      "layer": {
+        "file": "river-date.075f4947f5933071.png",
+        "x": 1078,
+        "y": 1806,
+        "width": 104,
+        "height": 149
+      }
+    },
+    {
+      "id": "east-tower",
+      "label": "奥林匹克塔与鸟巢",
+      "order": 29,
+      "paintOrder": 81,
+      "marker": {
+        "x": 623,
+        "y": 623
+      },
+      "layer": {
+        "x": 526,
+        "y": 455,
+        "width": 182,
+        "height": 280,
+        "file": "east-tower.82d7b3544f4ad5ea.png"
+      },
+      "glimpse": {
+        "file": "window-east-tower.2ab03e1a8bd97319.png",
+        "x": 119,
+        "y": 50,
+        "width": 50,
+        "height": 73
+      }
+    },
+    {
+      "id": "photo-friends",
+      "label": "这张拍得真好",
+      "order": 30,
+      "paintOrder": 100,
+      "marker": {
+        "x": 564,
+        "y": 2728
+      },
+      "layer": {
+        "file": "photo-friends.51a0bff467b951d5.png",
+        "x": 0,
+        "y": 2225,
+        "width": 1415,
+        "height": 1119
+      }
+    }
+  ],
+  "files": {
+    "window.3e7b5049bd115e00.jpg": {
+      "sha256": "3e7b5049bd115e00b263503186a89a8f0e7fa4d9cb68f906edff71d43e5483af",
+      "bytes": 81736
+    },
+    "glass.c294e3910dbf0366.jpg": {
+      "sha256": "c294e3910dbf0366969d5007c687e9abc1abda96d8864df7c524e90890e8c2fe",
+      "bytes": 4418
+    },
+    "canal-ferry.c492ab00699af3b4.png": {
+      "sha256": "c492ab00699af3b41b925d7e6c159071f7ee0720d4aa8431a9eee8d5d46b5443",
+      "bytes": 180112
+    },
+    "door-leaves.63a43b1786943c03.png": {
+      "sha256": "63a43b1786943c03235613ff3932ef60ed15bc3fbf5b91487be5136e33519300",
+      "bytes": 88480
+    },
+    "east-glass.ad09401353f6ea03.png": {
+      "sha256": "ad09401353f6ea0319ec43894e36acb856a79cb04b7ed4201be66d772a45abf7",
+      "bytes": 322926
+    },
+    "window-east-glass.4bd97291e76bd125.png": {
+      "sha256": "4bd97291e76bd1258a716c8a7187e0cef56e6faa9f70bfeecbee99afb182ad87",
+      "bytes": 25160
+    },
+    "canal-photo.e41b5fbc36d53707.png": {
+      "sha256": "e41b5fbc36d5370751d84dd9734320e2383c01db9b8c861a5f081d4b0a7e3d04",
+      "bytes": 184200
+    },
+    "west-taxi.7955ad8db4212604.png": {
+      "sha256": "7955ad8db42126043195a20e7611532e69605af14e5b6e7cb3aad82a63c4e009",
+      "bytes": 44405
+    },
+    "window-west-taxi.967669d180055e8b.png": {
+      "sha256": "967669d180055e8be27a6938f10eb8f0f3419cc274ee0bfa3e5ae0b0c2506d22",
+      "bytes": 4481
+    },
+    "temple-of-heaven.29e791d08883b2e0.png": {
+      "sha256": "29e791d08883b2e0a45bb813cbc70a69dcce420814a48b11e4c5c26d93f0116f",
+      "bytes": 115686
+    },
+    "window-temple-of-heaven.214a28b720994991.png": {
+      "sha256": "214a28b720994991ca414f818d30c0221da028292a5610fc9d72c9d6f15b5389",
+      "bytes": 9661
+    },
+    "shop-open.958cb7eabc121e47.png": {
+      "sha256": "958cb7eabc121e47b82ec00ceb14b83c8d79f354091ba972151f2d87d23ef034",
+      "bytes": 405367
+    },
+    "autumn-clouds.ca975a13f316a82d.png": {
+      "sha256": "ca975a13f316a82d7032e0be39a7a1a1755a19377462e628a33a3fcbf47177f7",
+      "bytes": 312298
+    },
+    "window-autumn-clouds.699de0c6063fe74c.png": {
+      "sha256": "699de0c6063fe74cf65d4caf72e01201f7bbdbdc10d62e8b8da9455714d0edf6",
+      "bytes": 16136
+    },
+    "city-bus.dc9a4dfa441d794b.png": {
+      "sha256": "dc9a4dfa441d794b38a61978c7dec981c037cafde33e01b0e1b7b3cfff65bacd",
+      "bytes": 133912
+    },
+    "window-city-bus.79690cbf57ebbdfc.png": {
+      "sha256": "79690cbf57ebbdfc04a7299ca4be25be5f618adc05067b098611e7332446b7e8",
+      "bytes": 11150
+    },
+    "painted-gate.d59eab30409726ab.png": {
+      "sha256": "d59eab30409726ab91585a4bb5860738d5f89dbc3eee9849139fc5c5a17aa486",
+      "bytes": 196938
+    },
+    "red-scarf.ff36e48209539d43.png": {
+      "sha256": "ff36e48209539d43ff6eebfb48aada15753cd32d2931e2d52a038cf088ac925f",
+      "bytes": 36259
+    },
+    "ginkgo-sky.a0214ca57e0e1b29.png": {
+      "sha256": "a0214ca57e0e1b29ba0da17ce321b3796d9a2f783cf8b959a39f910aa88563b9",
+      "bytes": 998470
+    },
+    "window-ginkgo-sky.50d51cb66f2b59f1.png": {
+      "sha256": "50d51cb66f2b59f13c4c63d8ccfd780cd7b6d65201c86618eeb588ee4d07d696",
+      "bytes": 26099
+    },
+    "flowerpots.700b6ee869856827.png": {
+      "sha256": "700b6ee8698568276127ba6e5c3a9c3a7c4e255d00b3dbad3cb90c21dfc656ec",
+      "bytes": 124361
+    },
+    "west-office.be863b477dd0a03b.png": {
+      "sha256": "be863b477dd0a03b7959ebacaf77d6a3d35bf3f15203df5ffa59c56221e1f6e0",
+      "bytes": 45157
+    },
+    "window-west-office.728f36d9bb440739.png": {
+      "sha256": "728f36d9bb4407395e5b987ebd1ba556ecc453552a1ef2c780015ffa7076f45a",
+      "bytes": 5206
+    },
+    "subway.e4fc27fccb4637bc.png": {
+      "sha256": "e4fc27fccb4637bc52409ab2fd614f662d819af4a9b4820dc0c4d8cd431cc5f4",
+      "bytes": 557209
+    },
+    "window-subway.f0ed908f2fe383c9.png": {
+      "sha256": "f0ed908f2fe383c9bc4f4905a2075bbd0a7507ca9d8dde8863a58a072f73977e",
+      "bytes": 41461
+    },
+    "promenade.88f3c235792b9fe2.png": {
+      "sha256": "88f3c235792b9fe2cf96f30cfccfec051e37dade54a4b0069cf2057fdf0e12f5",
+      "bytes": 99796
+    },
+    "east-taxi.0d7332eb04ea1dac.png": {
+      "sha256": "0d7332eb04ea1dace810c70a2287acfaadac579b4ac7e296c1c96c371096efb2",
+      "bytes": 45916
+    },
+    "window-east-taxi.c4a7e31866dfb82e.png": {
+      "sha256": "c4a7e31866dfb82efd770551e44c2b7a596f7f71bdf64f9b9e3800104cb36391",
+      "bytes": 4519
+    },
+    "shaobing.5bb97f6c6c7f8757.png": {
+      "sha256": "5bb97f6c6c7f87574f63362122bc42b7d738e29bf2570d23036a7c1d83d79fe6",
+      "bytes": 312625
+    },
+    "eaves-ginkgo.c80f6f36752cbeb8.png": {
+      "sha256": "c80f6f36752cbeb8a93c60dc710877279539127009dbce0a856589356c964ffd",
+      "bytes": 761251
+    },
+    "window-eaves-ginkgo.d45d49182707f5a5.png": {
+      "sha256": "d45d49182707f5a5cb3e0195fc7bcd1065f940481cb1442041c59089a4db7af8",
+      "bytes": 27981
+    },
+    "brick-carving.9b1f4a5441985046.png": {
+      "sha256": "9b1f4a54419850460652045678c776d7a348d64c9a16e130f462964bd131a3ff",
+      "bytes": 97651
+    },
+    "cctv.ee7440af3b56d746.png": {
+      "sha256": "ee7440af3b56d7460bdfe449b6105cbf21df737690936d747017f7e277d63371",
+      "bytes": 254439
+    },
+    "window-cctv.996792031debb00e.png": {
+      "sha256": "996792031debb00e4a3ab68dd6a4ba668408eda65299d43311d763570e0801f6",
+      "bytes": 17873
+    },
+    "canvas-tote.eb7aff9b437bc4a0.png": {
+      "sha256": "eb7aff9b437bc4a054a3371ebcbc67e6ccb233c5d9c4d0ee26ef10b6458da721",
+      "bytes": 22942
+    },
+    "white-car.41ef9ac07a27e2ab.png": {
+      "sha256": "41ef9ac07a27e2aba1b2eead1c74091c80960d9b4abec076d4171019ff806f4e",
+      "bytes": 62676
+    },
+    "window-white-car.744b95694848bd18.png": {
+      "sha256": "744b95694848bd1897652fd44a7171993b6b14f7a26a0c9394ebf41e838cca12",
+      "bytes": 5610
+    },
+    "china-zun.af4adf929dc2dc96.png": {
+      "sha256": "af4adf929dc2dc96b043c830358ac2a9e66c702a31bfa70874fa100c0d6eb71d",
+      "bytes": 198133
+    },
+    "window-china-zun.fb9296462fbf8d47.png": {
+      "sha256": "fb9296462fbf8d47cac1c108822f431594dcfa69c01097988d6b431dc7ccc54f",
+      "bytes": 9726
+    },
+    "paving-leaves.b12e9d63ac21d932.png": {
+      "sha256": "b12e9d63ac21d9328295c90e36d42b1bf777964345fd94f92be23b01e697aa3b",
+      "bytes": 613986
+    },
+    "drum-stone.67af4a36567513aa.png": {
+      "sha256": "67af4a36567513aa5d6e4a607ed4d568a5cb3e7b83f5f882682c857acbdbc3e3",
+      "bytes": 90549
+    },
+    "hutong-rickshaw.7dbd2f24c45c7c69.png": {
+      "sha256": "7dbd2f24c45c7c69e471a1e8af3c19492729b8c9d1aa3e819618bd4bab9b513b",
+      "bytes": 1380770
+    },
+    "river-date.075f4947f5933071.png": {
+      "sha256": "075f4947f5933071b5e4be32b335f8281568bce58a0b0fc5041d4fb33cd0ff88",
+      "bytes": 30375
+    },
+    "east-tower.82d7b3544f4ad5ea.png": {
+      "sha256": "82d7b3544f4ad5ea9f130909adb1255d8efcd30773a7063a505309f018c954df",
+      "bytes": 64704
+    },
+    "window-east-tower.2ab03e1a8bd97319.png": {
+      "sha256": "2ab03e1a8bd97319b26be5c9b5db418f0dd83914c6b6b608d496cdb6b896d6fa",
+      "bytes": 6309
+    },
+    "photo-friends.51a0bff467b951d5.png": {
+      "sha256": "51a0bff467b951d5de01385c240a5bd43783b665debd92af3062fafce6916ed8",
+      "bytes": 2855989
+    },
+    "base-1.43f2edc4ca8b292c.jpg": {
+      "sha256": "43f2edc4ca8b292c01a34bc413854d19be9334cadc8dd808598b4623141e6def",
+      "bytes": 979239
+    },
+    "rim-top.62bcd8efb0c9036d.png": {
+      "sha256": "62bcd8efb0c9036da80d108f9c733e0c7a1802815a04605de1344b5ccaa8d7a3",
+      "bytes": 91533
+    },
+    "base-2.ecc9560ad44ab564.jpg": {
+      "sha256": "ecc9560ad44ab56435c1a179276b5a145366f16d675b478edd971ba2f82063dd",
+      "bytes": 653519
+    },
+    "rim-bottom.4a781d168ba0361b.png": {
+      "sha256": "4a781d168ba0361bc950dc8ed84c5855c779d5fb80d4625256347bceb81875f5",
+      "bytes": 119424
+    }
+  }
+}

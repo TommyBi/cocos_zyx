@@ -5,6 +5,7 @@ const os = require('node:os');
 const path = require('node:path');
 const vm = require('node:vm');
 const { execFileSync } = require('node:child_process');
+const boardEngine = require('../../server/src/boardEngine');
 let gameSource;
 let responsiveLayout;
 let balloonSource;
@@ -46,7 +47,9 @@ function harness(deps = {}, storage = {}) {
                 tweens.push(tween); return tween;
             },
         },
-        require: (name) => name.endsWith('ResponsiveLayout') ? responsiveLayout : deps[name] || (name.endsWith('RoundProgress') ? { roundProgress: { token: 'test-session' } } : {}),
+        require: (name) => name.endsWith('ResponsiveLayout') ? responsiveLayout : deps[name]
+            || (name.endsWith('BoardEngine') ? boardEngine
+                : name.endsWith('RoundProgress') ? { roundProgress: { token: 'test-session' } } : {}),
     });
     const game = new exported.default();
     game.node = { isValid: true, width: 750 };
@@ -56,8 +59,50 @@ function harness(deps = {}, storage = {}) {
     return { game, tweens, events, prompt, drawer, explanation, mask };
 }
 
+test('V34只剩一排空间时先抬升并等待掉落消除，稳定后才判定失败', () => {
+    const makePiece = (col, size) => ({ col, size, color: 1, stampMood: 0, stampCell: 0,
+        collectibleType: 0, collectibleCell: 0 });
+    for (const canClear of [true, false]) {
+        const board = new boardEngine.default();
+        board.resetBoard(42, false, 34);
+        board.score = 18000;
+        board.pieces = Array.from({ length: 9 }, (_, index) => ({
+            ...makePiece(0, 1), row: index + 1, id: index + 100,
+        }));
+        board.nextPieces = canClear ? [makePiece(1, 3), makePiece(4, 4)] : [makePiece(0, 3)];
+        board.beginPlayerAction();
+        const { game, events } = harness({
+            '../dataModule/ZyxGameModule': { ...boardEngine, zyxGameModule: board },
+            '../manager/GameSettings': { gameSettings: { vibrateLight() {} } },
+        });
+        const callbacks = [];
+        game.animateAppendedRow = (done, rows) => {
+            assert.equal(rows, 1);
+            events.push('rise');
+            callbacks.push(done);
+        };
+        game.animateGravityMoves = (_moves, done) => { events.push('fall'); callbacks.push(done); };
+        game.animateElimination = (_result, done) => { events.push('clear'); callbacks.push(done); };
+        game.updateBoardDangerState = () => {};
+        game.completePlayerAction = () => { board.finishPlayerAction(); events.push('finish'); };
+        game.handleChallengeFailed = () => events.push('failed');
+        game.locked = true;
+        game.appendNextRowAndResolve();
+        assert.equal(board.isGameOver(), true, '刚抬升时暂时占到顶行');
+        assert.deepEqual(events, ['rise']);
+        while (callbacks.length) callbacks.shift()();
+        assert.deepEqual(events, canClear ? ['rise', 'fall', 'clear', 'fall', 'finish'] : ['rise', 'finish', 'failed']);
+        assert.equal(game.locked, !canClear);
+        assert.equal(board.isGameOver(), !canClear);
+    }
+});
+
 test('底部提示完整8秒周期：渐入1.5秒、停留5秒、渐出1.5秒；暂停冻结', () => {
-    const { game } = harness({ '../dataModule/ZyxGameModule': { zyxGameModule: { challengeCount: 20 } } });
+    const typography = [];
+    const { game } = harness({
+        '../dataModule/ZyxGameModule': { zyxGameModule: { challengeCount: 20 } },
+        '../manager/UIManager': { uimanager: { applyTypography: label => typography.push(label.string) } },
+    });
     game.moodStageLabel = { string: '', node: { opacity: 0 } };
     game.isTutorialGuidedStep = () => false;
     game.updateRotatingTip(0.75); assert.ok(Math.abs(game.moodStageLabel.node.opacity - 128) <= 1);
@@ -70,6 +115,7 @@ test('底部提示完整8秒周期：渐入1.5秒、停留5秒、渐出1.5秒；
     const text = game.moodStageLabel.string;
     game.updateRotatingTip(0.75); assert.equal(game.moodStageLabel.node.opacity, 0);
     assert.notEqual(game.moodStageLabel.string, text);
+    assert.equal(typography.at(-1), game.moodStageLabel.string, '轮换文字后重新检查字库覆盖并应用回退字体');
 });
 
 test('免费气球点击谢谢后立即锁住操作，投心及补排完成前不能拖拽', () => {
@@ -133,6 +179,30 @@ test('取消清屏分享恢复同一个按钮与剩余倒计时，成功回调�
     assert.equal(game.roundRescueInteractive, true); assert.equal(game.locked, false);
     game.balloonPhase = 'dialog'; game.requestRoundRescue(); callbacks[1](true); callbacks[1](true);
     assert.equal(cleared, 1);
+});
+
+test('复活提示固定两行，视频取消后恢复同一绿色主按钮和下次吧', () => {
+    const green = {}, modals = [];
+    const { game } = harness({
+        '../manager/UIManager': { BUTTON_COLORS: { green }, uimanager: {
+            showToast() {},
+            showModal(title, message, actions) { modals.push({ title, message, actions }); },
+        } },
+        './MoodArt': { MOOD_COLORS: { cocoaSoft: {} } },
+        '../manager/ShareReward': { getRewardOfferFailToast: () => '' },
+    });
+    game.showRewardOffer = done => done(false);
+    game.showReviveModal('触顶');
+    modals[0].actions[0].onClick();
+    assert.equal(modals.length, 2);
+    for (const { title, message, actions } of modals) {
+        assert.equal(title, '复活');
+        assert.equal(message, '好遗憾！\n快来复活挑战更高记录吧');
+        assert.equal(actions[0].text, '复活');
+        assert.equal(actions[0].color, green);
+        assert.equal(actions[1].text, '下次吧');
+        assert.equal(actions[1].stackStyle, 'text');
+    }
 });
 
 test('热气球点击只打开一次弹窗，拒绝后保留剩余飞行时间并恢复输入', () => {
@@ -216,6 +286,46 @@ test('V16闲置自动检测，不符合就等20秒，暂停和结算演出不弹
     assert.deepEqual(board.roundActions.filter(action => action.type === 'rescueOffer').map(action => action.kind), ['clear', 'balloon']);
 });
 
+test('V26普通救场在第8排首次立即弹出，后续须同时满足高度和20秒冷却', () => {
+    const rules = require('../../server/src/boardEngine');
+    const board = new rules.default();
+    board.resetBoard(42, false, 26);
+    board.pieces = [{ id: 1, row: 3, col: 0, size: 1 }];
+    const { game, prompt } = harness({ '../dataModule/ZyxGameModule': { ...rules, zyxGameModule: board },
+        './RescueBalloon': { RescueBalloon: class { update() { return false; } } } });
+    let clock = 0;
+    game.getRoundElapsedMs = () => clock;
+    game.captureProgress = game.updateRotatingTip = game.markInteraction = () => {};
+    game.isTutorialGuidedStep = () => false;
+    game.showScreenClearRescuePrompt = () => { game.roundRescuePrompt = prompt; };
+    const frame = time => { clock = time; game.update(0); };
+
+    frame(700);
+    assert.equal(game.roundRescuePrompt, null);
+    board.pieces[0].row = 2;
+    game.locked = true;
+    frame(1200);
+    assert.equal(game.roundRescuePrompt, null);
+    game.locked = false;
+    frame(1300);
+    assert.equal(game.roundRescuePrompt, prompt);
+    frame(5700);
+    game.dismissRoundRescuePrompt(false);
+    assert.equal(board.getRoundRescueReadyAt(), 25700);
+    frame(25699);
+    assert.equal(game.rescueBalloon, null);
+    board.pieces[0].row = 3;
+    frame(25700);
+    assert.equal(game.rescueBalloon, null);
+    board.pieces[0].row = 2;
+    frame(25900);
+    assert.ok(game.rescueBalloon);
+    assert.deepEqual(board.roundActions.filter(action => action.type === 'rescueOffer'), [
+        { type: 'rescueOffer', elapsedMs: 1300, kind: 'clear' },
+        { type: 'rescueOffer', elapsedMs: 25900, kind: 'balloon' },
+    ]);
+});
+
 test('气球全部落地200ms后同步播放标准范围爆炸，全部受击块使用同一爆破结果', () => {
     const blasts = [], shatters = [], scheduled = [], drops = [];
     const targets = [{id: 1, row: 5, col: 2, size: 1}, {id: 2, row: 6, col: 3, size: 1}];
@@ -289,7 +399,7 @@ test('矢量序列飞行恰好15秒，暂停保留姿态、时间与剩余航程
     Node.EventType = { TOUCH_END: 'touchend' };
     const exports = {};
     vm.runInNewContext(balloonSource, {exports, Math, cc: {Node, Graphics, Color: class {}, isValid: () => true},
-        require: () => ({MOOD_COLORS: {}})});
+        require: () => ({uimanager: {addPressButton() {}}})});
     const b = new exports.RescueBalloon({addChild() {}}, 76, () => {});
     assert.equal(b.update(4, true), false);
     const pose = [b.root.x, b.root.y, b.root.angle]; b.update(60, false);
@@ -307,7 +417,8 @@ test('气球炸弹是抛物线，落点精确，爆炸渐隐不被每帧位置�
     class Node {constructor() {this.isValid = true;} setContentSize() {} addComponent() {return new Graphics();} on() {}}
     Node.EventType = {TOUCH_END: 'touchend'};
     const exports = {};
-    vm.runInNewContext(balloonSource, {exports, Math, cc: {Node, Graphics, Color: class {}, v2: (x, y) => ({x, y})}, require: () => ({})});
+    vm.runInNewContext(balloonSource, {exports, Math, cc: {Node, Graphics, Color: class {}, v2: (x, y) => ({x, y})},
+        require: () => ({uimanager: {addPressButton() {}}})});
     const from = {x: -180, y: 250}, to = {x: 220, y: -250};
     const position = t => exports.getBalloonBombPosition(from, to, t);
     assert.deepEqual({...position(0)}, from); assert.deepEqual({...position(1)}, to);
@@ -479,6 +590,24 @@ test('暂停时间不写入保存时长，后台时间只在未暂停时扣除�
     game.captureProgress(true);assert.ok(Math.abs(captured[0][2]-100000)<100);
     game.resumeAfterBackground(60000);assert.equal(board.roundStartedAt,clock-400000);
     game.pauseMenuOpen=false;game.resumeAfterBackground(60000);assert.equal(board.roundStartedAt,clock-340000);
+    game.pauseStartedAt=0;
+    const started=board.roundStartedAt;
+    game.beginRewardVideo();
+    const frozen=game.rewardVideoElapsed;
+    game.resumeAfterBackground(30000);assert.equal(board.roundStartedAt,started);
+    assert.equal(game.getRoundElapsedMs(),frozen);
+    const marked=Date.now()-75000;
+    game.rewardVideoStartedAt=marked;
+    game.endRewardVideo();
+    const held=Date.now()-marked;
+    assert.ok(Math.abs(board.roundStartedAt-(started+held))<30);
+    assert.ok(Math.abs(game.getRoundElapsedMs()-(frozen-held))<30);
+    game.beginRewardVideo();
+    game.pauseMenuOpen=true;
+    game.rewardVideoStartedAt=Date.now()-30000;
+    const paused=board.roundStartedAt;
+    game.endRewardVideo();
+    assert.equal(board.roundStartedAt,paused);
 });
 
 test('进入锁定立即取消所有已按住色块和道具拖拽，重复锁定不改动演出位置', () => {

@@ -39,18 +39,17 @@ import {
 } from './GlyphFactory';
 import {
     createMoodBean,
+    createSettlementMoodReward,
     createMoodStamp,
-    drawMoodFace,
     drawMoodBlockMaterial,
     getMoodColor,
     getMoodName,
     MOOD_COLORS,
 } from './MoodArt';
 import { calculateGameLayout, calculateGameHudLayout } from '../manager/ResponsiveLayout';
-import { getRoundToolLimit, HAMMER_SCORE_V18, SCORING_RULES_VERSION, TAP_LIGHTNING_RULES_VERSION, WAND_SCORE_V18 } from '../dataModule/BoardEngine';
-import { CloudProfile, cloudService, LeaderboardEntry, ResumeRoundResult } from '../manager/CloudService';
+import { EIGHT_ROW_RESCUE_RULES_VERSION, getRoundToolLimit, HAMMER_SCORE_V18, LIGHTNING_TOOL_LIMIT, LIGHTNING_TOOL_RULES_VERSION, SCORING_RULES_VERSION, TAP_LIGHTNING_RULES_VERSION, WAND_SCORE_V18 } from '../dataModule/BoardEngine';
+import { CloudProfile, cloudService, LeaderboardEntry, ResumeRoundResult, RewardIntent } from '../manager/CloudService';
 import RankChaseView from './RankChaseView';
-import { getReviveChaseMessage } from '../dataModule/RankChase';
 import BeanCollectionHud, { applyHudFont, formatHudScore } from './BeanCollectionHud';
 import { createBombBadge, createComboArt, createScoreArt } from './RewardArt';
 import { createGamePanel } from './GamePanel';
@@ -122,6 +121,8 @@ export default class ZyxGame extends cc.Component {
     private purifierButton: cc.Node = null;
     private purifierIcon: cc.Node = null;
     private purifierCountLabel: cc.Label = null;
+    private lightningButton: cc.Node = null;
+    private lightningCountLabel: cc.Label = null;
     private moodBeanHudIcon: cc.Node = null;
     private toolDragFollower: cc.Node = null;
     private toolSelectionPrompt: cc.Node = null;
@@ -181,7 +182,6 @@ export default class ZyxGame extends cc.Component {
     private rankChase: RankChaseView = null;
     private rankChaseProfile: CloudProfile = null;
     private rankChaseSnapshot: Promise<LeaderboardEntry[]> = null;
-    private rankChaseEntries: LeaderboardEntry[] = [];
     private rankExpanded = false;
     private rankExpansion = { progress: 0 };
     private tipIndex: number = 0;
@@ -203,11 +203,38 @@ export default class ZyxGame extends cc.Component {
     private savedActionLength = 0;
     private onSaveAndExit: () => void = null;
 
+    private rewardVideoOpen = false;
+    private rewardVideoStartedAt = 0;
+    private rewardVideoElapsed = 0;
+
+    /** 激励视频从点击起冻结本局时长；关闭时一次性扣掉观看和未及时关闭的时间。 */
+    public isRewardVideoOpen(): boolean { return this.rewardVideoOpen; }
+
+    public beginRewardVideo(): void {
+        if (this.rewardVideoOpen) return;
+        this.rewardVideoElapsed = this.getRoundElapsedMs();
+        this.rewardVideoStartedAt = Date.now();
+        this.rewardVideoOpen = true;
+    }
+
+    public endRewardVideo(): void {
+        if (!this.rewardVideoStartedAt) {
+            this.rewardVideoOpen = false;
+            return;
+        }
+        const held = Math.max(0, Date.now() - this.rewardVideoStartedAt);
+        this.rewardVideoStartedAt = 0;
+        this.rewardVideoOpen = false;
+        if (!this.pauseMenuOpen) zyxGameModule.roundStartedAt += held;
+    }
+
     public resumeAfterBackground(hiddenMs: number): void {
-        if (!this.pauseMenuOpen) zyxGameModule.roundStartedAt += hiddenMs;
+        if (this.rewardVideoOpen || this.pauseMenuOpen) return;
+        zyxGameModule.roundStartedAt += hiddenMs;
     }
 
     private getRoundElapsedMs(): number {
+        if (this.rewardVideoOpen) return this.rewardVideoElapsed;
         const now = this.pauseStartedAt || Date.now();
         return Math.max(0, now - zyxGameModule.roundStartedAt);
     }
@@ -254,12 +281,8 @@ export default class ZyxGame extends cc.Component {
         this.bombGuideCount = Math.min(5, Math.max(0, Number(cc.sys.localStorage.getItem(this.bombGuideKey)) || 0));
         this.bombGuideIds.clear();
         // 每局只在开局读取一次榜单；教学期间预取数据但不展示，后续纯本地追赶。
-        this.rankChaseEntries = [];
         this.rankChaseSnapshot = cloudService.getLeaderboard('power')
-            .then((result) => {
-                this.rankChaseEntries = result.entries.map(entry => ({ ...entry }));
-                return this.rankChaseEntries;
-            })
+            .then(result => result.entries.map(entry => ({ ...entry })))
             .catch(() => []);
         this.settlementReported = false;
         this.node.setAnchorPoint(0.5, 0.5);
@@ -483,7 +506,6 @@ export default class ZyxGame extends cc.Component {
         const tipX = tipRight - tipWidth / 2;
         const tipPill = uimanager.createRect(this.footerRoot, 'tipPill', tipWidth, 48, new cc.Color(255, 249, 232), 218, 22, tipX, bottomTipY);
         this.moodStageLabel = uimanager.createLabel(tipPill, '拖动心情块左右移动，填满一行就能消除', 0, 0, 18, HUD_VALUE_COLOR, tipWidth - 36, 34);
-        uimanager.applyTypography(this.moodStageLabel);
 
         this.createBoard();
         this.createNextRowPreview();
@@ -624,7 +646,6 @@ export default class ZyxGame extends cc.Component {
             382,
             70,
         );
-        uimanager.applyTypography(this.tutorialSpeechLabel);
     }
 
     /** 弯眼、张嘴和腮红让 NPC 明确传达“开心”，避免之前近似困倦的表情。 */
@@ -778,6 +799,7 @@ export default class ZyxGame extends cc.Component {
         this.setRankExpanded(true, 0.76);
         if (this.moodStageLabel) {
             this.moodStageLabel.string = '快乐时间开始啦：留意下一排，继续填满整行';
+            uimanager.applyTypography(this.moodStageLabel);
             this.moodStageLabel.node.opacity = 255;
         }
         this.updateHud();
@@ -1089,13 +1111,14 @@ export default class ZyxGame extends cc.Component {
         this.nextLayer.zIndex = 5;
         root.addChild(this.nextLayer);
         uimanager.createRect(root, 'nextRowLabelBg', 128, 32, new cc.Color(255, 249, 232), 255, 16, 0, -34);
-        const nextLabel = this.nextRowLabel = uimanager.createLabel(root, '下一排', 0, -34, 18, new cc.Color(45, 42, 39), 120, 30);
-        uimanager.applyTypography(nextLabel);
+        this.nextRowLabel = uimanager.createLabel(root, '下一排', 0, -34, 18, new cc.Color(45, 42, 39), 120, 30);
     }
 
     private createToolBar(): void {
         const dockY = this.layout.toolY;
-        const dock = createGamePanel(this.node, 'toolDock', 292, 128, 0, dockY);
+        const hasLightning = zyxGameModule.rulesVersion >= LIGHTNING_TOOL_RULES_VERSION;
+        const toolSpacing = 128;
+        const dock = createGamePanel(this.node, 'toolDock', hasLightning ? 442 : 292, 128, 0, dockY);
         dock.zIndex = 90;
         this.hammerButton = uimanager.createRect(
             dock,
@@ -1105,10 +1128,10 @@ export default class ZyxGame extends cc.Component {
             BUTTON_COLORS.yellow,
             255,
             23,
-            -53,
+            hasLightning ? -toolSpacing : -53,
             -10,
         );
-        uimanager.drawButtonSurface(this.hammerButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, BUTTON_COLORS.yellow, 23);
+        uimanager.drawButtonSurface(this.hammerButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, BUTTON_COLORS.yellow, 23, hasLightning);
         this.hammerButton.addComponent(cc.Button);
         this.hammerButton.name = 'hammerToolButton';
         this.hammerIcon = createHammerGlyph(this.hammerButton, 0, -1, 0.84);
@@ -1122,20 +1145,45 @@ export default class ZyxGame extends cc.Component {
             BUTTON_COLORS.green,
             255,
             23,
-            53,
+            hasLightning ? 0 : 53,
             -10,
         );
-        uimanager.drawButtonSurface(this.purifierButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, BUTTON_COLORS.green, 23);
+        uimanager.drawButtonSurface(this.purifierButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, BUTTON_COLORS.green, 23, hasLightning);
         this.purifierButton.addComponent(cc.Button);
         this.purifierIcon = createPurifierGlyph(this.purifierButton, 0, -1, 0.84);
         this.purifierCountLabel = this.createToolCountBadge(this.purifierButton, 'purifierCountBadge');
 
-        for (const button of [this.hammerButton, this.purifierButton]) {
+        if (hasLightning) {
+            const lavender = new cc.Color(174, 151, 204);
+            this.lightningButton = uimanager.createRect(dock, 'lightningToolButton',
+                TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, lavender, 255, 23, toolSpacing, -10);
+            uimanager.drawButtonSurface(this.lightningButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, lavender, 23, true);
+            uimanager.addPressButton(this.lightningButton);
+            this.createLightningToolGlyph(this.lightningButton);
+            this.lightningCountLabel = this.createToolCountBadge(this.lightningButton, 'lightningCountBadge');
+            this.lightningCountLabel.node.opacity = 0;
+            this.lightningButton.on(cc.Node.EventType.TOUCH_END, () => this.showLightningTool());
+        }
+        for (const button of [this.hammerButton, this.purifierButton, this.lightningButton].filter(Boolean)) {
             const shade = uimanager.createRect(button, 'toolUsedShade', TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, new cc.Color(45, 39, 46), 125, 23);
             shade.zIndex = 20; shade.active = false;
         }
         this.bindToolGestures();
         this.bindPurifierGesture();
+    }
+
+    private createLightningToolGlyph(button: cc.Node): void {
+        const shadow = new cc.Node('lightningToolShadow');
+        button.addChild(shadow);
+        const shade = shadow.addComponent(cc.Graphics);
+        shade.fillColor = new cc.Color(73, 48, 68, 38);
+        shade.ellipse(0, -28, 21, 4);
+        shade.fill();
+        const glyph = new cc.Node('lightningToolIcon');
+        glyph.y = 5;
+        glyph.angle = -12;
+        button.addChild(glyph);
+        this.drawLightningSymbol(glyph.addComponent(cc.Graphics), 70);
     }
 
     private createToolCountBadge(button: cc.Node, name: string): cc.Label {
@@ -1169,8 +1217,7 @@ export default class ZyxGame extends cc.Component {
             this.markInteraction();
             this.toolDragging = false;
             this.toolTouchStart = event.touch.getLocation();
-            cc.tween(this.hammerButton).stop();
-            cc.tween(this.hammerButton).to(0.07, { scale: 0.96 }).start();
+            uimanager.animateButtonPress(this.hammerButton, true);
         }, this);
         this.hammerButton.on(cc.Node.EventType.TOUCH_MOVE, (event: cc.Event.EventTouch) => {
             if (!this.toolTouchStart || this.locked || zyxGameModule.hammerCount <= 0) return;
@@ -1185,8 +1232,7 @@ export default class ZyxGame extends cc.Component {
             this.showToolDragFollower(point);
         }, this);
         this.hammerButton.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
-            cc.tween(this.hammerButton).stop();
-            cc.tween(this.hammerButton).to(0.1, { scale: 1 }).start();
+            uimanager.animateButtonPress(this.hammerButton, false);
             if (!this.toolTouchStart) return;
             if (this.toolDragging) {
                 const targetId = this.findPieceAtWorldPoint(event.touch.getLocation());
@@ -1207,8 +1253,7 @@ export default class ZyxGame extends cc.Component {
             this.toolTouchStart = null;
             this.toolDragging = false;
             this.clearToolDragFollower();
-            cc.tween(this.hammerButton).stop();
-            cc.tween(this.hammerButton).to(0.1, { scale: 1 }).start();
+            uimanager.animateButtonPress(this.hammerButton, false);
         }, this);
     }
 
@@ -1220,17 +1265,14 @@ export default class ZyxGame extends cc.Component {
                 return;
             }
             this.markInteraction();
-            cc.tween(this.purifierButton).stop();
-            cc.tween(this.purifierButton).to(0.07, { scale: 0.96 }).start();
+            uimanager.animateButtonPress(this.purifierButton, true);
         }, this);
         this.purifierButton.on(cc.Node.EventType.TOUCH_END, () => {
-            cc.tween(this.purifierButton).stop();
-            cc.tween(this.purifierButton).to(0.1, { scale: 1 }).start();
+            uimanager.animateButtonPress(this.purifierButton, false);
             if (!this.locked && !this.isTutorialGuidedStep()) this.showToolInfoModal('magicWand');
         }, this);
         this.purifierButton.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.tween(this.purifierButton).stop();
-            cc.tween(this.purifierButton).to(0.1, { scale: 1 }).start();
+            uimanager.animateButtonPress(this.purifierButton, false);
         }, this);
     }
 
@@ -1306,11 +1348,12 @@ export default class ZyxGame extends cc.Component {
             this.toolWiggleNodes.push(node);
             cc.tween(node)
                 .delay((index % 6) * 0.018)
-                .repeatForever(
+                // 首次错峰等待结束后再启动最外层循环，避免 RepeatForever 被包进 Sequence。
+                .call(() => cc.tween(node).repeatForever(
                     cc.tween()
                         .to(0.13, { angle: -direction * 1.25 }, { easing: 'sineInOut' })
                         .to(0.13, { angle: direction * 1.05 }, { easing: 'sineInOut' }),
-                )
+                ).start())
                 .start();
         });
     }
@@ -1351,7 +1394,7 @@ export default class ZyxGame extends cc.Component {
     }
 
     private loadEffectAssets(): void {
-        this.clearSpineData = getSkeletonData('game', ASSET_PATHS.game.rewardSpine);
+        this.clearSpineData = getSkeletonData('effects', ASSET_PATHS.effects.rewardSpine);
     }
 
     private renderAll(): void {
@@ -1522,9 +1565,11 @@ export default class ZyxGame extends cc.Component {
         const x = Math.max(-halfBoard + bubbleWidth / 2 + 4,
             Math.min(halfBoard - bubbleWidth / 2 - 4, node.x)) - node.x;
         const paper = new cc.Color(255, 248, 229);
-        const bubble = uimanager.createRect(node, 'lightningTapGuide', bubbleWidth, bubbleHeight,
-            paper, 255, 12, x, node.height / 2 + 22);
-        bubble.zIndex = 30;
+        const pulse = new cc.Node('lightningTapGuide');
+        pulse.setPosition(x, node.height / 2 + 22);
+        pulse.zIndex = 30;
+        node.addChild(pulse);
+        const bubble = uimanager.createRect(pulse, 'lightningTapGuideButton', bubbleWidth, bubbleHeight, paper, 255, 12);
         const graphics = bubble.getComponent(cc.Graphics);
         graphics.strokeColor = new cc.Color(131, 108, 168);
         graphics.lineWidth = 1.5;
@@ -1537,6 +1582,12 @@ export default class ZyxGame extends cc.Component {
         graphics.lineTo(tailX, -bubbleHeight / 2 - 7);
         graphics.close(); graphics.fill();
         uimanager.createLabel(bubble, '点我放电', 0, 0, 18, HUD_VALUE_COLOR, bubbleWidth - 8, bubbleHeight);
+        if (zyxGameModule.rulesVersion >= LIGHTNING_TOOL_RULES_VERSION) {
+            cc.tween(pulse).repeatForever(cc.tween()
+                .to(0.75, { scale: 1.07 }, { easing: 'sineInOut' })
+                .to(0.75, { scale: 1 }, { easing: 'sineInOut' })).start();
+        }
+        uimanager.addPressButton(bubble);
         bubble.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
             event.stopPropagation();
             this.useLightning(id);
@@ -1679,6 +1730,7 @@ export default class ZyxGame extends cc.Component {
         const direction = below ? 1 : -1;
         g.moveTo(-5, direction * 14); g.lineTo(0, direction * 22); g.lineTo(5, direction * 14); g.fill();
         uimanager.createLabel(bubble, '点我引爆', 0, 0, 18, MOOD_COLORS.cocoa, 92, 28);
+        uimanager.addPressButton(bubble);
         bubble.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
             event.stopPropagation();
             if (!this.locked && !this.isTutorialGuidedStep()) this.useBomb(piece.id);
@@ -2675,6 +2727,10 @@ export default class ZyxGame extends cc.Component {
             || this.hammerMode || this.purifierMode || this.toolTouchStart || this.dragColumnPieceId
             || this.isTutorialGuidedStep()) return;
         const elapsedMs = this.getRoundElapsedMs();
+        if (zyxGameModule.rulesVersion >= EIGHT_ROW_RESCUE_RULES_VERSION) {
+            if (elapsedMs >= zyxGameModule.getRoundRescueReadyAt()) this.tryShowRoundRescue(elapsedMs);
+            return;
+        }
         if (elapsedMs < Math.max(this.roundRescueRetryAt, zyxGameModule.getRoundRescueReadyAt())) return;
         if (!this.tryShowRoundRescue(elapsedMs)) this.roundRescueRetryAt = elapsedMs + ROUND_RESCUE_COOLDOWN_MS;
     }
@@ -2720,8 +2776,7 @@ export default class ZyxGame extends cc.Component {
         const icon = new cc.Node('roundRescueCountdownButton');
         icon.setContentSize(122, 122);
         drawer.addChild(icon);
-        const iconButton = icon.addComponent(cc.Button);
-        iconButton.transition = cc.Button.Transition.NONE;
+        const iconButton = uimanager.addPressButton(icon);
         iconButton.interactable = false;
         icon.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
             event.stopPropagation();
@@ -2955,7 +3010,8 @@ export default class ZyxGame extends cc.Component {
         const elapsedMs = this.getRoundElapsedMs();
         const ordinary = !this.warmBalloonActive && (this.rescueBalloon || this.roundRescuePrompt);
         const restartCooldown = (): void => {
-            if (ordinary && zyxGameModule.rulesVersion >= AUTO_RESCUE_RULES_VERSION) {
+            if (ordinary && zyxGameModule.rulesVersion >= AUTO_RESCUE_RULES_VERSION
+                && zyxGameModule.rulesVersion < EIGHT_ROW_RESCUE_RULES_VERSION) {
                 this.roundRescueRetryAt = this.getRoundElapsedMs() + ROUND_RESCUE_COOLDOWN_MS;
             }
         };
@@ -3199,11 +3255,11 @@ export default class ZyxGame extends cc.Component {
         this.scoreLabel.fontSize = this.scoreLabel.string.length >= 6 ? 34 : 46;
         this.updateRecordTag(isNewRecord);
         const hammerColor = this.hammerMode ? BUTTON_COLORS.green : BUTTON_COLORS.yellow;
-        uimanager.drawButtonSurface(this.hammerButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, hammerColor, 23);
+        uimanager.drawButtonSurface(this.hammerButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, hammerColor, 23, !!this.lightningButton);
         if (this.hammerIcon) this.hammerIcon.angle = this.hammerMode ? -8 : 0;
         if (this.hammerCountLabel) this.hammerCountLabel.string = zyxGameModule.hammerCount > 0 ? String(zyxGameModule.hammerCount) : '+';
         const purifierColor = this.purifierMode ? BUTTON_COLORS.yellow : BUTTON_COLORS.green;
-        uimanager.drawButtonSurface(this.purifierButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, purifierColor, 23);
+        uimanager.drawButtonSurface(this.purifierButton, TOOL_BUTTON_SIZE, TOOL_BUTTON_SIZE, purifierColor, 23, !!this.lightningButton);
         if (this.purifierIcon) this.purifierIcon.angle = this.purifierMode ? -8 : 0;
         if (this.purifierCountLabel) this.purifierCountLabel.string = zyxGameModule.colorPurifierCount > 0 ? String(zyxGameModule.colorPurifierCount) : '+';
         for (const [button, label, exhausted] of [
@@ -3219,6 +3275,12 @@ export default class ZyxGame extends cc.Component {
         const toolOpacity = this.isTutorialGuidedStep() ? 118 : 255;
         if (this.hammerButton) this.hammerButton.opacity = toolOpacity;
         if (this.purifierButton) this.purifierButton.opacity = toolOpacity;
+        if (this.lightningButton) {
+            const exhausted = zyxGameModule.lightningToolUses >= LIGHTNING_TOOL_LIMIT;
+            this.lightningButton.getChildByName('toolUsedShade').active = exhausted;
+            this.lightningCountLabel.node.parent.active = !exhausted;
+            this.lightningButton.opacity = toolOpacity;
+        }
     }
 
     private setLabelTone(label: cc.Label, color: cc.Color): void {
@@ -3562,26 +3624,77 @@ export default class ZyxGame extends cc.Component {
         }, placement);
     }
 
+    private showLightningTool(): void {
+        if (this.locked || this.rewardedAdLoading || this.isTutorialGuidedStep()) return;
+        const remaining = LIGHTNING_TOOL_LIMIT - zyxGameModule.lightningToolUses;
+        if (remaining <= 0) { uimanager.showToast('闪电每局最多领取 5 次'); return; }
+        if (!zyxGameModule.canGrantLightningTool()) { uimanager.showToast('当前没有可转化的普通色块'); return; }
+        this.setToolSelectionMode(null);
+        this.markInteraction();
+        this.locked = true;
+        uimanager.showModal('闪电', '随机把一个普通色块变成闪电格，点按放电', [
+            { text: `视频获得（${remaining}/${LIGHTNING_TOOL_LIMIT}）`, color: BUTTON_COLORS.green,
+                icon: button => decorateActionButton(button, 'video'),
+                onClick: () => {
+                    this.rewardedAdLoading = true;
+                    this.showRewardOffer(rewarded => {
+                        this.rewardedAdLoading = false;
+                        this.locked = false;
+                        if (rewarded) this.captureProgress(true);
+                        else uimanager.showToast(getRewardOfferFailToast('tool', 'lightning', zyxGameModule.rulesVersion));
+                    }, 'lightning');
+                } },
+            { text: '不，谢谢', color: BUTTON_COLORS.yellow, onClick: () => { this.locked = false; } },
+        ], null, 0, false, true, 560, { onDismiss: () => { this.locked = false; } });
+    }
+
     /** 局内所有奖励点位共用管理器的分享/激励视频双通道。 */
     private showRewardOffer(onResult: (rewarded: boolean) => void, placement: RewardPlacement = 'rescue'): void {
         const roundId = zyxGameModule.cloudRoundId, token = roundProgress.token;
         const current = (): boolean => cc.isValid(this.node) && !this.settlementReported
             && roundId === zyxGameModule.cloudRoundId && token === roundProgress.token;
+        let pendingLightning: RewardIntent;
+        const complete = async (intent: RewardIntent): Promise<void> => {
+            if (!current()) return;
+            const lightning = placement === 'lightning';
+            if (lightning) pendingLightning = intent;
+            const result = await cloudService.completeRewardIntent(intent, token, lightning);
+            if (!current()) return;
+            if (placement === 'hammer' || placement === 'tool') cloudService.rememberRewardIntent(placement, intent.intentId);
+            if (lightning) {
+                if (!Number.isSafeInteger(result?.pieceId) || zyxGameModule.grantLightningTool(result.pieceId) === null) {
+                    roundProgress.invalidateSession();
+                    return;
+                }
+                this.renderBoard();
+                this.updateHud();
+            }
+        };
+        const succeed = (rewarded: boolean): void => { if (current()) onResult(rewarded); };
         const fail = (error: any): void => {
             if (!current()) return;
-            if (error && error.businessCode === 'ROUND_SESSION_CONFLICT') { roundProgress.invalidateSession(); return; }
+            if (error && (error.businessCode === 'ROUND_SESSION_CONFLICT' || (pendingLightning && error.businessCode === 'PROGRESS_CONFLICT'))) {
+                roundProgress.invalidateSession();
+                return;
+            }
+            if (pendingLightning && (!error?.status || error.status >= 500 || error.businessCode === 'REWARD_TOO_EARLY')) {
+                uimanager.showModal('闪电待确认', '视频已完成，联网后可继续确认领取', [
+                    { text: '重新确认', color: BUTTON_COLORS.green,
+                        onClick: () => void complete(pendingLightning).then(() => succeed(true)).catch(fail) },
+                ]);
+                return;
+            }
             onResult(false);
             uimanager.showToast(error && error.message || '奖励尚未确认，请联网重试');
         };
+        const video = getRewardOfferIcon(placement, zyxGameModule.rulesVersion) === 'video';
+        if (video) this.beginRewardVideo();
         const record = { roundId, sessionToken: token,
             actions: zyxGameModule.roundActions.slice(), elapsedMs: this.getRoundElapsedMs() };
         void playVerifiedRewardVideo('一次机会', placement, () => cloudService.prepareRewardIntent(placement, record, false),
-            async intent => {
-                if (!current()) return;
-                await cloudService.completeRewardIntent(intent, token);
-                if (current() && (placement === 'hammer' || placement === 'tool')) cloudService.rememberRewardIntent(placement, intent.intentId);
-            }, zyxGameModule.rulesVersion)
-            .then(rewarded => { if (current()) onResult(rewarded); }).catch(fail);
+            complete, zyxGameModule.rulesVersion).then(succeed).catch(fail).finally(() => {
+            if (video) this.endRewardVideo();
+        });
     }
 
     private markInteraction(): void {
@@ -3687,6 +3800,7 @@ export default class ZyxGame extends cc.Component {
     private restoreDefaultPlayTip(): void {
         if (!this.moodStageLabel || this.moodStageLabel.string) return;
         this.moodStageLabel.string = '左右拖动心情块，填满一行就能消除';
+        uimanager.applyTypography(this.moodStageLabel);
         this.moodStageLabel.node.opacity = 0;
         this.tipSeconds = 0;
     }
@@ -3703,11 +3817,14 @@ export default class ZyxGame extends cc.Component {
         };
         const previous = this.tipSeconds;
         this.tipSeconds += dt;
-        if (this.tipSeconds >= 8) {
-            this.tipSeconds %= 8;
-            this.tipIndex = (this.tipIndex + 1) % source.length;
+        if (this.tipSeconds >= 8 || previous === 0) {
+            if (this.tipSeconds >= 8) {
+                this.tipSeconds %= 8;
+                this.tipIndex = (this.tipIndex + 1) % source.length;
+            }
             this.moodStageLabel.string = getTip();
-        } else if (previous === 0) this.moodStageLabel.string = getTip();
+            uimanager.applyTypography(this.moodStageLabel);
+        }
         const t = this.tipSeconds;
         const progress = t < 1.5 ? t / 1.5 : t <= 6.5 ? 1 : (8 - t) / 1.5;
         const alpha = 0.5 - Math.cos(Math.PI * progress) / 2;
@@ -3840,25 +3957,14 @@ export default class ZyxGame extends cc.Component {
 
     private showReviveModal(reason: string): void {
         this.locked = true;
-        const message = getReviveChaseMessage(this.rankChaseEntries,
-            this.rankChaseProfile ? this.rankChaseProfile.playerId : '', zyxGameModule.score);
-        const modal = uimanager.showModal('复活', message, [
-            { text: '复活', color: BUTTON_COLORS.yellow, onClick: () => this.requestRevive(reason),
-                icon: button => decorateActionButton(button, getRewardOfferIcon('revive')) },
-            { text: '不需要', color: BUTTON_COLORS.red, onClick: () => this.finishGame(reason) },
+        uimanager.showModal('复活', '好遗憾！\n快来复活挑战更高记录吧', [
+            { text: '复活', stackStyle: 'primary', color: BUTTON_COLORS.green, onClick: () => this.requestRevive(reason),
+                icon: button => decorateActionButton(button, getRewardOfferIcon('revive'), 44, 'right') },
+            { text: '下次吧', stackStyle: 'text', color: MOOD_COLORS.cocoaSoft, onClick: () => this.finishGame(reason) },
         ], null, 0, false, false, 560, {
-            messageHeight: 148, messageFontSize: 28, messageLineHeight: 52,
-            buttonHeight: 96, buttonFontSize: 26,
+            messageHeight: 104, messageFontSize: 28, messageLineHeight: 52,
+            buttonHeight: 128, buttonFontSize: 44,
         });
-        if (modal && message.endsWith('这怎么能忍！')) {
-            const panel = modal.getChildByName('panel');
-            const body = panel.children.map(node => node.getComponent(cc.Label)).find(label => label && label.string === message);
-            for (const side of [-1, 1]) {
-                const face = drawMoodFace(panel, 29, 50, MOOD_COLORS.cocoa);
-                face.name = side < 0 ? 'revivePleadingLeft' : 'revivePleadingRight';
-                face.zIndex = 65; face.setPosition(side * 144, body.node.y - 52 + 2);
-            }
-        }
     }
 
     private requestRevive(reason: string): void {
@@ -4220,38 +4326,12 @@ export default class ZyxGame extends cc.Component {
             score.node.scale = 0.72;
             cc.tween(score.node).to(0.3, { scale: 1 }, { easing: 'backOut' }).start();
 
-            const moodChip = uimanager.createRect(
-                panel,
-                'settlementMoodReward',
-                260,
-                84,
-                new cc.Color(255, 239, 203),
-                255,
-                20,
-                0,
-                centerY - 112,
-            );
-            const rewardCaption = uimanager.createLabel(panel, '本局收获 · 开心豆', 0, centerY - 44, 28, HUD_LABEL_COLOR, 360, 40);
-            uimanager.applyTypography(rewardCaption);
-            const rewardContent = new cc.Node('settlementRewardContent');
-            moodChip.addChild(rewardContent);
-            const beanSize = 56;
-            const gap = 10;
-            const bean = createMoodBean(rewardContent, 1, 0, 0, beanSize);
-            const moodValue = uimanager.createLabel(rewardContent, `×${settlement.roundEarnedMoodBeans}`, 0, 0, 36, HUD_VALUE_COLOR, 160, 48);
-            moodValue.overflow = cc.Label.Overflow.NONE;
-            moodValue.enableWrapText = false;
-            uimanager.applyTypography(moodValue);
-            (moodValue as any)._forceUpdateRenderData();
-            const contentWidth = beanSize + gap + moodValue.node.width;
-            rewardContent.scale = Math.min(1, (moodChip.width - 32) / contentWidth);
-            bean.x = -(moodValue.node.width + gap) / 2;
-            moodValue.node.x = (beanSize + gap) / 2;
+            createSettlementMoodReward(panel, settlement.roundEarnedMoodBeans, centerY - 112);
             if (settlement.roundBonusMoodBeans > 0) {
                 // 额外奖励必须单列展示，不能伪装成局内单颗豆的倍率。
                 const bonus = uimanager.createLabel(
                     panel,
-                    `含结算额外奖励 +${settlement.roundBonusMoodBeans}`,
+                    `含结算额外奖励 ×${settlement.roundBonusMoodBeans}`,
                     0,
                     centerY - 174,
                     21,

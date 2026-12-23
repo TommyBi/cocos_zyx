@@ -4,10 +4,10 @@ const { replayRound } = require('./gameEngine');
 const { replayBoardEngine } = require('./replayBoardEngine');
 parentPort.on('message', ({ id, input }) => {
   try {
-    const { seed, tutorial, actions, version, heartEligible, checkpoint, includeBoard, strict } = input;
+    const { seed, tutorial, actions, version, heartEligible, checkpoint, includeBoard, strict, difficultyProfile } = input;
     const result = checkpoint
-      ? replayBoardEngine(seed, tutorial, actions, version, heartEligible, true, includeBoard, strict)
-      : replayRound(seed, tutorial, actions, version, heartEligible);
+      ? replayBoardEngine(seed, tutorial, actions, version, heartEligible, true, includeBoard, strict, difficultyProfile)
+      : replayRound(seed, tutorial, actions, version, heartEligible, difficultyProfile);
     if (result.board) result.board.takeLightningEffects();
     parentPort.postMessage({ id, result });
   } catch (_) { parentPort.postMessage({ id, result: { valid: false, score: -1, collectedMoodBeans: -1 } }); }

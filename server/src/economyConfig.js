@@ -11,6 +11,7 @@ function collectedBlocksToBeans(blocks, rule = MOOD_COLLECTION_RULE) {
 }
 const MIN_ROUND_DURATION_MS = 5 * 1000;
 const MAX_ROUND_DURATION_MS = 4 * 60 * 60 * 1000;
+// 本机可比服务端墙钟超前两分钟：30 秒激励视频，加上未马上关闭或多看一会儿。
 const MAX_FUTURE_SKEW_MS = 2 * 60 * 1000;
 const MAX_OFFLINE_SETTLEMENT_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 

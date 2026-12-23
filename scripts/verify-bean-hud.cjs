@@ -3,7 +3,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_PATH || 'playwright');
-const out = path.resolve('output/unified-ui-verification');
+const out = path.resolve(process.env.QA_OUTPUT || 'output/unified-ui-verification');
+const origin = 'http://127.0.0.1:' + Number(process.env.PREVIEW_PORT || 7457);
 fs.mkdirSync(out, { recursive: true });
 
 (async () => {
@@ -25,7 +26,7 @@ fs.mkdirSync(out, { recursive: true });
                     { playerId: 'visual-below', rank: 3, nickname: '顺心朋友', value: 2000, avatarUrl: '' },
                 ], self: { rank: null, bestScore: 0, onBoard: false },
             } } }));
-            await page.goto('http://localhost:7457/?localApi=1', { waitUntil: 'load' });
+            await page.goto(origin + '/?localApi=1&autostart=1', { waitUntil: 'load' });
             await page.waitForFunction(() => {
                 function find(n) {
                     const c = (n._components || []).find(c => c.beanCollectionHud);
@@ -82,7 +83,7 @@ fs.mkdirSync(out, { recursive: true });
                 const beanUuid = hud.icon.getComponent(cc.Sprite).spriteFrame._uuid;
                 const mascots = [];
                 function collect(n) {
-                    if (n.name === 'moodBeanMascot') {
+                    if (n.name === 'moodBeanMascot' || (n.name === 'placeholder' && n.parent?.name === 'portrait')) {
                         const sprite = n.getComponent(cc.Sprite);
                         mascots.push({ name: n.name, uuid: sprite && sprite.spriteFrame._uuid });
                     }
@@ -100,6 +101,8 @@ fs.mkdirSync(out, { recursive: true });
                         width: (b.x - a.x) / visible.width * rect.width,
                         height: (b.y - a.y) / visible.height * rect.height },
                     percent: hud.percent.string, count: hud.count.string,
+                    centered: hud.icon.x === hud.ringNode.x && hud.icon.y === hud.ringNode.y,
+                    hasTimes: !!hud.count.font?._fntConfig?.fontDefDictionary['×'.codePointAt(0)],
                     font: hud.percent.font && hud.percent.font.name,
                     header, board, rank, beanUuid, mascots, sharedPanel: panelFrames.every(f => f === panelFrames[0]),
                     bounds: [hud.percent, hud.count, g.scoreLabel, g.bestLabel].map(l => ({
@@ -110,7 +113,9 @@ fs.mkdirSync(out, { recursive: true });
                 };
             });
             assert.equal(dimensions.percent, '37%');
-            assert.equal(dimensions.count, '本局 +3');
+            assert.equal(dimensions.count, '本局 ×3');
+            assert.ok(dimensions.centered, '开心豆需位于收集环中心');
+            assert.ok(dimensions.hasTimes, '本局数量字库必须含有乘号');
             assert.ok(dimensions.bounds.every(b => b.bitmapFont), 'HUD 必须实际使用位图字体');
             assert.ok(dimensions.bounds.every(b => Math.abs(b.x) + b.width / 2 <= b.parentWidth / 2 + 1));
             assert.ok(dimensions.sharedPanel, '顶部两卡、道具栏和下一排必须共用同一背板');
@@ -146,13 +151,15 @@ fs.mkdirSync(out, { recursive: true });
                     const seen = [];
                     for (let i = 0; i < 32; i++) {
                         await new Promise(r => setTimeout(r, 60));
-                        seen.push({ percent: hud.percent.string, count: hud.count.string });
+                        seen.push({ percent: hud.percent.string, count: hud.count.string,
+                            reward: hud.reward?.getComponent(cc.Label)?.string });
                     }
                     return { seen, percent: hud.percent.string, count: hud.count.string };
                 });
-                assert.equal(animation.count, '本局 +2');
+                assert.equal(animation.count, '本局 ×2');
                 assert.equal(animation.percent, '1%');
                 assert.ok(animation.seen.some(s => s.percent === '100%'));
+                assert.ok(animation.seen.some(s => s.reward === '开心豆 ×1'));
                 results.push({ animation });
                 await page.evaluate(() => {
                     const g = window.__beanQaGame;

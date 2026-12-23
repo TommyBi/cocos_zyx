@@ -6,6 +6,10 @@ const root = path.resolve(process.env.PREVIEW_BUILD_DIR || path.join(__dirname, 
 const port = Number(process.env.PREVIEW_PORT || 7458);
 const apiPort = Number(process.env.PREVIEW_API_PORT || 8080);
 const demoOrigin = process.env.PREVIEW_DEMO_PORT ? 'http://127.0.0.1:' + Number(process.env.PREVIEW_DEMO_PORT) : '';
+const footprintsMusic = require('../../assets/bundles/home/FootprintsMusic');
+const previewMusic = Object.fromEntries(footprintsMusic.tracks.map(({ file }) => [
+    '/' + footprintsMusic.prefix + file, path.join(__dirname, '../../music-assets/footprints', file),
+]));
 const types = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json',
     '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.wasm': 'application/wasm', '.fnt': 'text/plain'};
 http.createServer((req, res) => {
@@ -32,11 +36,16 @@ http.createServer((req, res) => {
         proxy.on('error', () => {res.writeHead(502); res.end('Local API is unavailable');});
         req.pipe(proxy); return;
     }
-    const previewFiles = {'/__balloon_demo.js': path.join(__dirname, 'balloon-demo.js'),
+    const previewFiles = {...previewMusic, '/__balloon_demo.js': path.join(__dirname, 'balloon-demo.js'),
         '/acceptance.html': path.join(__dirname, 'acceptance.html'),
+        ...(process.env.PREVIEW_FOOTPRINTS_TRIAL === '1' ? {
+            '/footprints-v4.html': path.join(__dirname, 'footprints-v4.html'),
+        } : {}),
         '/__preview/scoring-demo.js': path.join(__dirname, 'scoring-demo.js'),
         '/__preview/tool-visuals.js': path.join(__dirname, 'tool-visuals.js'),
         '/__preview/friends-demo.js': path.join(__dirname, 'friends-demo.js'),
+        '/openDataContext/footprint_star.png': path.join(__dirname, '../../assets/bundles/game/images/formal/footprint_star.png'),
+        '/openDataContext/travel_portrait.png': path.join(__dirname, '../../assets/bundles/game/images/formal/travel_portrait.png'),
         '/__preview/friends-source.js': path.join(__dirname, '../../wechat-open-data/index.js'),
         '/__preview/friends-ranking.js': path.join(__dirname, '../../wechat-open-data/ranking.js'),
         '/__balloon_fixture.json': path.join(__dirname, '../fixtures/board-v8-balloon-replay.json'),
@@ -49,7 +58,7 @@ http.createServer((req, res) => {
     fs.readFile(file, (error, data) => {
         if (error) {res.writeHead(404); res.end(); return;}
         res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
-        res.setHeader('Cache-Control', 'no-store');
+        res.setHeader('Cache-Control', previewMusic[url.pathname] ? 'public, max-age=31536000, immutable' : 'no-store');
         if (path.extname(file) === '.html') {
             const rewrite = `<script>(function(){var original=window.fetch;window.fetch=function(input,options){if(typeof input==='string'&&input.indexOf('http://127.0.0.1:8080/v1/cocos-zyx')===0)input=location.origin+input.slice('http://127.0.0.1:8080'.length);return original.call(this,input,options);};})();</script>`;
             const demo = url.searchParams.get('balloonDemo') === '1' ? '<script defer src="/__balloon_demo.js"></script>' : '';

@@ -1,6 +1,17 @@
 # 项目协作约定
 
-先读 `docs/CHANGELOG.md` 和 `docs/agent-handoff-phase-a.md`。任何视觉设计、图片生成、美术资源选择或 UI 改动，还必须读 `docs/art-direction.md`。
+先读 `docs/CHANGELOG.md` 和 `docs/agent-handoff-phase-a.md`。执行任何提审、上传或正式发布前，还必须读 `docs/release-policy.md`。任何视觉设计、图片生成、美术资源选择或 UI 改动，还必须读 `docs/art-direction.md`。
+
+## 微信发布硬性流程（所有 Agent／模型必须遵守）
+
+- **提审包就是正式包。** 禁止使用 `WECHAT_REVIEW_BUILD`、`__ZYX_WECHAT_REVIEW_BUILD__` 或任何替代标记制作固定 Staging 的审核包；禁止提审一套产物、正式发布再换另一套产物。
+- **唯一运行时路由：** `develop/trial → Staging`，`release`、未知环境、缺少环境接口及读取异常 → Production；好友成绩 key 必须同步使用对应环境。任何编译期配置都不得覆盖该规则。
+- **唯一标准构建上传入口：** `npm run release:wechat -- <CLIENT_VERSION> "<发布说明>"`。版本号必须与客户端 `CLIENT_VERSION` 完全相同。该入口必须依次完成流程回归、干净构建、GM 隔离、`scripts/verify-wechat-release.js` 实际产物校验和上传前二次校验。
+- **正式发布前的强制检查：** `npm run check:production-release -- <CLIENT_VERSION> --approved-by-user`。只重新执行审核通过的冻结产物。退出码 0 才能在微信后台发布该版本；退出码 2 表示产物正确但正式后端未对齐，必须先晋升同一 Staging 镜像并重新检查。用户未明确授权时不得添加 `--approved-by-user`。
+- `scripts/verify-wechat-release.js` 是不可绕过的硬门禁：必须直接执行编译包并覆盖 `develop/trial/release/unknown/missing/missingMethod/throws`。门禁失败就停止发布，只能修正实现后重建；不得删除、跳过或弱化断言，不得直接调用 miniprogram-ci、手工修改产物后上传或用开发者工具绕过。
+- 提审准备只更新 Staging，不代表授权修改 Production。审核通过且用户明确正式上线后，先部署并验收兼容的 Production 后端，再在微信后台发布**同一审核通过版本及产物**；不得重新打包或更改路由。
+- 线上事故优先停止发布或回退到已知正常的正式版本，再修复和重新验收；不得用重新上传一个提审包代替线上止血。
+- 历史文档中“固定 Staging 提审包”“无审核标记的单独正式包”等说法均为已废止记录，不得作为操作依据。唯一现行标准为本节与 `docs/release-policy.md`。
 
 ## 视觉方向（用户于 2026-11-14 明确修订）
 
@@ -9,6 +20,17 @@
 - 当前暖黄色开心豆和近期偏 3D 的 UI 是用户指出的反例，不能因为已接入工程就视为已认可的风格样板。
 - `formal-ui-implementation-v2.md` 等旧资料中的“软陶般半 3D”、椭圆反光、右下厚边等历史要求，不得覆盖本次用户修订。初版历史图只作视觉参考，不恢复已退役玩法。
 - 后续设计需同时检查首页、局内、图标、角色、按钮、弹窗和动效的一致性，并在实际显示尺寸验收。
+
+## 城市场景拆件与合成验收
+
+- 2026-12-10 起，新城五稿优先表现今天的城市生活。主角年龄、关系、穿搭、交通工具和场所随故事变化，避免反复用老人、祖孙和泛黄怀旧街巷。历史地标可以承载当代活动。保留二维手绘纸感。
+- 五稿构图时每稿预留至少 20 个小屏可辨、可单独点亮的主体或活动。拆件后至少 20 组，按实际解锁 ID 数量的 30% 向上取整选视频点，原价全额分摊，沿用整城预算。武汉采用 30 组、9 个视频点。
+
+- 足迹新城市的设计、拆件、接入和验收从项目技能 [footprints-city-production](.agents/skills/footprints-city-production/SKILL.md) 开始。流程和案例见 [足迹城市制作手册](docs/footprints-city-playbook.md)。
+- 新城第一步一次展示五版全景原稿，每版用不同的视点、动线或生活主线表现全城风貌。用户筛选后做一轮精修，确认母图再标注、分组与拆件。[首轮五稿与定稿](docs/footprints-city-playbook.md#首轮五稿与定稿)
+- 从设计阶段起，将选用的高清原稿按主体命名并关联稳定元素 ID。定稿时按[城市素材库约定](city/README.md)归集母图、无损拆件、配置、讲解、素材出处和延展故事，按城市与版本打 ZIP，上传项目 OSS 的 `cocos-zyx/city/` 并读回校验 SHA-256。正式游戏资源与定价确认后追加新版本，游戏上线沿用原发布流程。
+- 新增或修改城市场景、美术拆件或合成渲染时，按 [足迹城市图制作规范](docs/footprints-production-guide.md#拆件合成验收) 验收。用定稿母图逐像素核对拆件复原，再运行 `npm run verify:footprints-compositing`，检查实际 Cocos 的空景、部分解锁和全解锁。
+- 交付前在手机显示尺寸复查高反差轮廓、缩放过场、解锁淡入和首页掠影的不同位置与明暗帧。画面出现暗缝、亮边或错位时，修复素材或合成参数后重验。
 
 ## 导航与信息层级（2026-11-14补充）
 

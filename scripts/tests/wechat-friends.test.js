@@ -5,7 +5,7 @@ const os = require('node:os');
 const path = require('node:path');
 const vm = require('node:vm');
 const { execFileSync } = require('node:child_process');
-const { readScore, readOwner, rankFriends } = require('../../wechat-open-data/ranking');
+const { readScore, readOwner, readStars, rankFriends } = require('../../wechat-open-data/ranking');
 let modulePath, homePath;
 const key = 'zyx_best_score_v1';
 const user = (id, value) => ({ openid: id, nickname: id, KVDataList: [{ key, value }] });
@@ -16,7 +16,8 @@ test.before(() => {
         execFileSync('npx', ['--yes', '-p', 'typescript@4.9.5', 'tsc', 'assets/script/manager/WeChatFriends.ts',
             '--outDir', out, '--module', 'commonjs', '--target', 'es2017', '--skipLibCheck'], { stdio: 'pipe' });
     } catch (_) { /* 独立编译缺少 Cocos 声明，生成代码仍可执行。 */ }
-    modulePath = path.join(out, 'WeChatFriends.js');
+    modulePath = [path.join(out, 'WeChatFriends.js'), path.join(out, 'manager', 'WeChatFriends.js')]
+        .find(candidate => fs.existsSync(candidate));
     const homeOut = path.join(out, 'home');
     try {
         execFileSync('npx', ['--yes', '-p', 'typescript@4.9.5', 'tsc', 'assets/script/zyxGame/HomeFriendRanking.ts',
@@ -25,8 +26,8 @@ test.before(() => {
     } catch (_) { /* 依赖在下面注入，测试编译后的实际组件。 */ }
     homePath = path.join(homeOut, 'HomeFriendRanking.js');
 });
-test.afterEach(() => { delete global.wx; });
-function fresh() { delete require.cache[modulePath]; return require(modulePath); }
+test.afterEach(() => { delete global.wx; delete global.window; });
+function fresh() { delete require.cache[require.resolve(modulePath)]; return require(modulePath); }
 
 test('分数按数值降序、并列同名次；排除无成绩与损坏记录，自己只出现一次', () => {
     const result = rankFriends([user('a', '90'), user('b', '1000'), user('c', '1000'), user('d', '0'),
@@ -41,7 +42,7 @@ test('分数按数值降序、并列同名次；排除无成绩与损坏记录�
 
 test('开发/体验云分数使用独立 key；零分新玩家也写入，拒绝无效分数', () => {
     const calls = [];
-    global.wx = { getAccountInfoSync: () => ({ miniProgram: { envVersion: 'trial' } }),
+    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion: 'trial' } }),
         setUserCloudStorage: opts => calls.push(opts) };
     const friends = fresh();
     friends.syncConfirmedFriendScore('p', 0);
@@ -51,9 +52,20 @@ test('开发/体验云分数使用独立 key；零分新玩家也写入，拒绝
     assert.equal(calls.length, 1);
 });
 
+test('同一包 release 写正式好友成绩，残留审核标记不能改写运行环境', () => {
+    const calls = [];
+    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }),
+        setUserCloudStorage: opts => calls.push(opts) };
+    global.window = { __ZYX_WECHAT_REVIEW_BUILD__: true };
+    const friends = fresh();
+    friends.syncConfirmedFriendScore('release-player', 36018);
+    assert.deepEqual(calls[0].KVDataList, [{ key: 'zyx_best_score_v1', value: '36018' },
+        { key: 'zyx_best_score_v1_owner', value: 'release-player' }]);
+});
+
 test('成绩写入串行合并；失败可重试；成功后不重复写入低分', () => {
     const calls = [], callbacks = [];
-    global.wx = { getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }),
+    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }),
         setUserCloudStorage: opts => calls.push(opts) };
     const friends = fresh();
     friends.syncConfirmedFriendScore('p', 50, () => callbacks.push('done'));
@@ -73,7 +85,7 @@ test('成绩写入串行合并；失败可重试；成功后不重复写入低�
 
 test('主域只发送指令与 key，平台不可用可降级', () => {
     const messages = [];
-    global.wx = { getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }),
+    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }),
         getOpenDataContext: () => ({ postMessage: message => messages.push(message) }) };
     const friends = fresh();
     assert.equal(friends.postFriendMessage('friends:show'), true);
@@ -102,7 +114,7 @@ function openData(options = {}) {
         getUserInfo: opts => calls.push(['self', opts]), getUserCloudStorage: opts => calls.push(['score', opts]),
         createImage: () => { const image = { width: 128, height: 96 }; images.push(image); return image; } };
     vm.runInNewContext(fs.readFileSync(path.resolve(__dirname, '../../wechat-open-data/index.js'), 'utf8'),
-        { wx, require: () => ({ readScore, readOwner, rankFriends }), Map, Promise,
+        { wx, require: () => ({ readScore, readOwner, readStars, rankFriends }), Map, Promise,
             console: { warn: (...args) => warnings.push(args) } });
     return { send: message => listener(message), calls, painted, images, draws, warnings, depth: () => depth };
 }
@@ -264,4 +276,51 @@ test('微信返回selfOpenId别名时以账号托管标记识别自身，不能�
     assert.equal(pending.entries.length, 1);
     assert.equal(pending.self.rank, 0, '未匹配时只显示已有分数，名次等待同步');
     assert.ok(!pending.entries.some(entry => entry.id === 'selfOpenId'));
+});
+
+test('好友收集星数按环境和账号归属读取，缺失与零星分开', () => {
+    const owner = 'server-player';
+    const values = [{ key, value: '48' }, {key: key + '_owner', value: owner}];
+    const starKey = 'zyx_footprint_stars_v1';
+    assert.equal(readStars(values, key, owner), null);
+    values.push({key: starKey, value: '0'}, {key: starKey + '_owner', value: owner});
+    assert.equal(readStars(values, key, owner), 0);
+    assert.equal(readStars(values, key, 'other'), null);
+    assert.equal(readStars(values, 'zyx_best_score_staging_v1', owner), null);
+    assert.equal(rankFriends([{openid:'friend', KVDataList:values}], key, null, null, '').entries[0].stars, 0);
+});
+
+test('同一微信托管键换游戏账号后串行重写星数和归属，切回原账号仍可恢复', () => {
+    const calls = [];
+    global.wx = {request() {}, getAccountInfoSync: () => ({miniProgram: {envVersion: 'trial'}}),
+        setUserCloudStorage: options => calls.push(options)};
+    const {syncConfirmedFootprintStars} = fresh();
+    syncConfirmedFootprintStars('first', 27);
+    syncConfirmedFootprintStars('second', 0);
+    assert.equal(calls.length, 1);
+    calls[0].success();
+    assert.deepEqual(calls[1].KVDataList, [
+        {key:'zyx_footprint_stars_staging_v1', value:'0'}, {key:'zyx_footprint_stars_staging_v1_owner', value:'second'}]);
+    calls[1].success();
+    syncConfirmedFootprintStars('first', 27);
+    assert.equal(calls[2].KVDataList[1].value, 'first');
+});
+
+test('开启收集展示时开放域加载手绘星，好友未同步显示横线，本人零星照实展示', async () => {
+    const env = openData();
+    env.send({type:'friends:show', key, showsStars:true});
+    assert.deepEqual(Array.from(env.calls[0][1].keyList), [key, key + '_owner', 'zyx_footprint_stars_v1', 'zyx_footprint_stars_v1_owner']);
+    env.calls[0][1].success({data:[user('friend','72')]});
+    env.calls[1][1].success({data:[{openId:'me',nickName:'我'}]});
+    env.calls[2][1].success({KVDataList:[{key,value:'12'}, {key:key+'_owner',value:'owner'},
+        {key:'zyx_footprint_stars_v1',value:'0'}, {key:'zyx_footprint_stars_v1_owner',value:'owner'}]});
+    await tick();
+    assert.ok(env.painted.includes('—') && env.painted.includes('0'));
+    const frame = env.images.find(image => image.src === 'openDataContext/travel_portrait.png');
+    const star = env.images.find(image => image.src === 'openDataContext/footprint_star.png');
+    assert.ok(frame && star);
+    frame.onload(); star.onload();
+    assert.ok(env.draws.some(args => args[0] === frame && args[3] === 60 && args[4] === 64));
+    assert.ok(env.draws.some(args => args[0] === star));
+    assert.equal(env.depth(), 0);
 });

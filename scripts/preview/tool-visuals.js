@@ -34,6 +34,25 @@
         board.roundToolClaims = {hammer:0, magicWand:0};
         game.renderAll();
     }
+    // 独立验收页直接进入顶排失败，保留真实的复活演出和结算弹窗，不播放广告或写入成绩。
+    if (new URLSearchParams(location.search).get('reviveDemo') === '1') {
+        board.resetBoard(532, false);
+        for (let i = 0; i < 20 && !board.isGameOver(); i++) {
+            board.beginPlayerAction();
+            board.appendNextRow(false);
+            board.resolveBoard();
+            board.finishPlayerAction();
+        }
+        if (!board.isGameOver()) throw Error('演示棋盘尚未触顶');
+        board.score = board.bestScore = 532;
+        board.roundSettled = true;
+        game.showRewardOffer = (done, placement) => done(placement === 'revive');
+        game.renderAll();
+        game.beanCollectionHud.complete(board.roundCollectedMoodBeans);
+        game.updateBoardDangerState();
+        game.handleChallengeFailed('复活演示');
+        return;
+    }
     reset();
     // 仅演示图标的点击/目标选择；不走领奖或消费接口，不触发真实广告和分享。
     game.confirmToolUse = async item => {
@@ -90,13 +109,6 @@
         board.roundStartedAt = Date.now() - 3000; game.renderAll(); game.showWarmHeartBalloon();
         game.applyRoundRescue();
     } });
-    button('追赶示例', () => {
-        if (game.locked) return;
-        const original = game.rankChaseEntries;
-        game.rankChaseEntries = [{playerId:'preview_only_rival',nickname:'示例小熊',avatarUrl:'',rank:1,value:board.score+179}];
-        game.showReviveModal('仅展示追赶文案的示例对手');
-        game.rankChaseEntries = original;
-    });
     button('复活卡', () => { if (!game.locked) { board.reviveCardCount = 1; game.showReviveCardModal('效果体验'); } });
     button('炸弹音效', () => __require('AudioManager').audioManager.playSound('bomb'));
     button('闪电音效', () => __require('AudioManager').audioManager.playSound('lightning'));

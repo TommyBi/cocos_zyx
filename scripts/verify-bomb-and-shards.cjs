@@ -95,9 +95,9 @@ fs.mkdirSync(output, { recursive: true });
         await page.screenshot({ path: path.join(output, 'collection-100pct.png') });
         await page.waitForFunction(() => window.__fxGame.beanCollectionHud.percent.string === '1%');
         collection.after101 = await page.evaluate(() => ({ percent: window.__fxGame.beanCollectionHud.percent.string, count: window.__fxGame.beanCollectionHud.count.string }));
-        assert.equal(collection.after101.count, '本局 +1');
+        assert.equal(collection.after101.count, '本局 ×1');
         await page.evaluate(() => window.__fxGame.beanCollectionHud.collectTo(201));
-        await page.waitForFunction(() => window.__fxGame.beanCollectionHud.count.string === '本局 +2'
+        await page.waitForFunction(() => window.__fxGame.beanCollectionHud.count.string === '本局 ×2'
             && window.__fxGame.beanCollectionHud.percent.string === '1%');
         collection.after201 = await page.evaluate(() => ({ percent: window.__fxGame.beanCollectionHud.percent.string, count: window.__fxGame.beanCollectionHud.count.string }));
         await page.evaluate(() => window.__fxGame.beanCollectionHud.complete(3));

@@ -40,7 +40,10 @@ export function showHeartLetter(days: number, onAccept: () => void): cc.Node {
     });
     const heart = createHeartToken(bubble, 24); heart.setPosition(135, -109); heart.opacity = 0;
     let accepted = false;
-    const button = uimanager.createButton(bubble, '收下祝福', 18, -276, 380, 76, BUTTON_COLORS.green, () => {
+    const pulse = new cc.Node('heartBlessingPulse');
+    pulse.setPosition(18, -276);
+    bubble.addChild(pulse);
+    const button = uimanager.createButton(pulse, '收下祝福', 0, 0, 380, 76, BUTTON_COLORS.green, () => {
         if (accepted) return;
         accepted = true; uimanager.closeModal(); onAccept();
     }, 28);
@@ -61,7 +64,7 @@ export function showHeartLetter(days: number, onAccept: () => void): cc.Node {
     cc.tween(button).delay(time + 0.2).to(0.8, { opacity: 255 }, { easing: 'sineInOut' })
         .call(() => {
             control.interactable = true;
-            cc.tween(button).repeatForever(cc.tween().to(1.1, { scale: 1.035 }, { easing: 'sineInOut' })
+            cc.tween(pulse).repeatForever(cc.tween().to(1.1, { scale: 1.035 }, { easing: 'sineInOut' })
                 .to(1.1, { scale: 1 }, { easing: 'sineInOut' })).start();
         }).start();
     return root;

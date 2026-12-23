@@ -9,10 +9,12 @@ export const REWARDED_VIDEO_ENABLED = false;
 
 /** 微信激励视频广告位 ID；仅供历史入口；局内正式点位使用 REWARD_AD_UNITS。 */
 export const REWARDED_VIDEO_AD_UNIT_ID = '';
-export type RewardPlacement = 'legacy' | 'hammer' | 'tool' | 'rescue' | 'revive';
+export type RewardPlacement = 'legacy' | 'hammer' | 'tool' | 'lightning' | 'rescue' | 'revive' | 'footprints';
 export const REWARD_AD_UNITS = {
     tool: 'adunit-3251cf42a96b9395',
+    lightning: 'adunit-3251cf42a96b9395',
     hammer: 'adunit-3251cf42a96b9395',
+    footprints: 'adunit-3251cf42a96b9395',
     rescue: 'adunit-285b01479c4638f5',
     revive: 'adunit-cb541c6faf1e1889',
 };
@@ -68,6 +70,22 @@ function prepareShareMessage(message: { title: string; imageUrl: string; query: 
 function createShareMessage(from: 'system_share' | 'share_reward' | 'friend_invite'): { title: string; imageUrl: string; query: string } {
     const card = SHARE_CARDS[Math.floor(Math.random() * SHARE_CARDS.length)];
     return { title: card.title, imageUrl: shareImageFiles[card.imageUrl] || card.imageUrl, query: `from=${from}` };
+}
+
+const FOOTPRINTS_SHARE_SOURCE = 'footprints_share';
+const footprintsCityId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+/** 展示本次城市卡片。返回值仅表示原生分享调用已发起。 */
+export function shareFootprintsCity(title: string, imageUrl: string, cityId: string): boolean {
+    const wxApi = getWxApi();
+    if (typeof wxApi?.shareAppMessage !== 'function' || !title || !imageUrl
+        || typeof cityId !== 'string' || !footprintsCityId.test(cityId)) return false;
+    try {
+        wxApi.shareAppMessage({ title, imageUrl, query: `from=${FOOTPRINTS_SHARE_SOURCE}&city=${cityId}` });
+        return true;
+    } catch (_) {
+        return false;
+    }
 }
 
 /** 首页邀请仅唤起转发，不进入奖励、计时或邀请成功判定。 */
@@ -179,11 +197,13 @@ export async function playVerifiedRewardVideo(
     prepare: () => Promise<RewardIntent>,
     complete: (intent: RewardIntent) => Promise<void>,
     rulesVersion = 0,
+    onWatched?: () => void,
 ): Promise<boolean> {
     const playback = new Promise<boolean>(resolve => requestRewardOffer(resolve, rewardName, placement, rulesVersion));
     const verification = Promise.resolve().then(prepare).then(intent => ({ intent, error: null }),
         error => ({ intent: null, error }));
     if (!(await playback)) return false;
+    onWatched?.();
     const { intent, error } = await verification;
     if (!intent) throw error;
     await complete(intent);

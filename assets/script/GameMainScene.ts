@@ -1,5 +1,5 @@
 import { BUTTON_COLORS, BUTTON_TEXT_COLOR, formatDisplayNickname, uimanager } from './manager/UIManager';
-import { getWxApi, requestWeChatUserProfile, hasWeChatProfileAuthorization, rememberWeChatProfileAuthorization } from './manager/PlatformAdapter';
+import { getWxApi, installWeChatForcedUpdate, requestWeChatUserProfile, hasWeChatProfileAuthorization, rememberWeChatProfileAuthorization } from './manager/PlatformAdapter';
 import { cloudService, CloudProfile, RoundSettlementResult, StaminaState, ActiveRound, ResumeRoundResult, getApiBase } from './manager/CloudService';
 import { roundProgress } from './manager/RoundProgress';
 import { settingsPanel } from './manager/SettingsPanel';
@@ -9,8 +9,7 @@ import ZyxGame, { SettlementExitRequest } from './zyxGame/ZyxGame';
 import {
     createMoodBean,
     createMoodBeanMascot,
-    createAvatarFrame,
-    applyRoundedAvatarMask,
+    createAvatarFrame, updateAvatarFrame,
     createStaminaBolt,
     createMoodCanvasBackground,
     createGameRoomBackground,
@@ -21,14 +20,12 @@ import {
     MOOD_COLORS,
 } from './zyxGame/MoodArt';
 import { showLeaderboardPanel } from './zyxGame/LeaderboardPanel';
-import HomeFriendRanking from './zyxGame/HomeFriendRanking';
-import { postFriendMessage, syncConfirmedFriendScore } from './manager/WeChatFriends';
+import { syncConfirmedFriendScore, syncConfirmedFootprintStars } from './manager/WeChatFriends';
 import { showShopPanel, drawShopBag, refreshShopPanel } from './zyxGame/ShopPanel';
 import {
     ASSET_PATHS,
     getSpriteFrame,
     isFeatureReady,
-    loadRemoteTexture,
     prepareFeature,
     prepareMoodBeanArt,
     prepareTypography,
@@ -58,7 +55,7 @@ import {
 const { ccclass } = cc._decorator;
 const PENDING_START_ROUND_ID_KEY = 'zyx_pending_start_round_id';
 const PENDING_STAMINA_SHARE_ID_KEY = 'zyx_pending_stamina_share_id';
-const CLIENT_VERSION = '2026.11.19.05';
+const CLIENT_VERSION = '2026.12.17.02';
 
 // GM 模块只在「Web 平台 + Debug 构建」存在：微信构建前 scripts/strip-gm-code.js 会把 assets/script/gm/
 // 整体剥离，因此这里必须用动态 require（守卫内），不能用静态 import，否则微信包仍会携带 GM 代码。
@@ -70,8 +67,7 @@ export default class GameMainScene extends cc.Component {
     private screen: cc.Node = null;
     private backdrop: cc.Node = null;
     private profileNameLabel: cc.Label = null;
-    private profileAvatarContent: cc.Node = null;
-    private profileAvatarUrl: string = '';
+    private profileAvatarFrame: cc.Node = null;
     private currentCloudProfile: CloudProfile = null;
     private profileAuthorizationInFlight: boolean = false;
     private profileLevelLabel: cc.Label = null;
@@ -86,7 +82,6 @@ export default class GameMainScene extends cc.Component {
     private homeDemoClock: cc.Node = null;
     private homeDemoPlaying: boolean = false;
     private startHomeDemoLoop: () => void = null;
-    private homeFriendRanking: HomeFriendRanking = null;
     private startButton: cc.Node = null;
     private startStaminaRecoveryLabel: cc.Label = null;
     private startStaminaTimer: cc.Label = null;
@@ -113,6 +108,15 @@ export default class GameMainScene extends cc.Component {
     private networkOnlineHandler: (() => void) = null;
     private viewportResizeHandler: () => void = null;
     private viewportRefreshPending: boolean = false;
+    private footprints: {
+        updateProfile(profile: CloudProfile): boolean;
+        close(): void;
+        getReplayCity(): { id: string; name: string } | null;
+        replayCity<T extends { activeCityId: string; profile: CloudProfile }>(id: string, reset: () => Promise<T>): Promise<T>;
+    } = null;
+    private tasks: { refresh(): void; dispose(): void } = null;
+    private homeLayoutPending = false;
+    private activities: { refreshLayout(): void; close(): void } = null;
 
     public onLoad(): void {
         audioManager.enterScene('silent');
@@ -120,6 +124,18 @@ export default class GameMainScene extends cc.Component {
             && /(?:^|[?&])balloonDemo=1(?:&|$)/.test(window.location.search);
         audioManager.setPreviewMuted(balloonPreview);
         uimanager.init(this.node);
+        cloudService.onBeginnerCompleted = task => {
+            // 从续玩直接进局时首页分包可能尚未加载，提示不阻塞当前玩法的结算。
+            void prepareFeature('home').then(() => {
+                if (cc.isValid(this, true)) require('../bundles/home/TaskPanel').showBeginnerComplete(task);
+            }).catch(() => {
+                if (cc.isValid(this, true)) uimanager.showToast('新手任务完成 · ' + task.title + '\n首页可领奖', 2.1);
+            });
+        };
+        installWeChatForcedUpdate({
+            showReady: onConfirm => this.showForcedUpdatePrompt(onConfirm),
+            showFailure: onConfirm => this.showForcedUpdateFailure(onConfirm),
+        });
         registerSystemShare();
         cc.debug.setDisplayStats(false);
         const canvas = this.node.getComponent(cc.Canvas);
@@ -128,10 +144,15 @@ export default class GameMainScene extends cc.Component {
         // gm 目录在微信构建产物中不存在，守卫外绝不执行 require。
         if (isGmEnvironmentAvailable()) {
             const gm = require('./gm/GmBubble');
-            gm.attachGmBubble(this.node, {
+            gm.attachGmBubble({
                 refreshInventoryDisplays: () => this.refreshGmInventoryDisplays(),
                 applyServerProfile: (profile: any) => this.applyCloudProfile(profile),
                 ensureCloudProfileReady: () => this.ensureCloudProfileReadyForGm(),
+                previewUpdatePrompt: () => this.showForcedUpdatePrompt(() => undefined),
+                getReplayCity: () => this.footprints?.getReplayCity() || null,
+                replayCity: (id: string, reset: () => Promise<{ activeCityId: string; profile: CloudProfile; refundedBeans: number }>) => (
+                    this.footprints?.replayCity(id, reset) || Promise.reject(new Error('请先进入城市场景'))
+                ),
             });
         }
         // R2：回到前台与网络恢复都是队列补传触发时机。
@@ -160,6 +181,7 @@ export default class GameMainScene extends cc.Component {
         }
         cc.game.on(cc.game.EVENT_HIDE, this.saveBeforeHide, this);
         cc.game.on(cc.game.EVENT_SHOW, this.restoreAfterShow, this);
+        cc.game.on('zyx:reward-video', this.onRewardVideo, this);
         roundProgress.onStorageFailure = () => uimanager.showToast('本机存储空间不足，请保持联网保存进度');
         roundProgress.onConflict = () => {
             this.enterHome(() => uimanager.showModal('进度已更新', '这局已在别处更新或结束。\n回到首页确认最新进度后，再接着玩吧。',
@@ -167,6 +189,18 @@ export default class GameMainScene extends cc.Component {
             this.activeRoundId = '';
         };
         this.schedule(this.updateStaminaStatus, 1);
+    }
+
+    private showForcedUpdatePrompt(onConfirm: () => void): void {
+        uimanager.showModal('版本更新', '有新版本发布啦，快来体验吧', [
+            { text: '更新', color: BUTTON_COLORS.green, onClick: onConfirm },
+        ]);
+    }
+
+    private showForcedUpdateFailure(onConfirm: () => void): void {
+        uimanager.showModal('更新未完成', '请重新启动游戏完成更新。', [
+            { text: '重新启动', color: BUTTON_COLORS.green, onClick: onConfirm },
+        ]);
     }
 
     public start(): void {
@@ -242,8 +276,19 @@ export default class GameMainScene extends cc.Component {
         }
     }
 
+    private onRewardVideo(active: boolean): void {
+        const game = this.screen && this.screen.getComponent(ZyxGame);
+        if (!game) return;
+        if (active) game.beginRewardVideo();
+        else {
+            game.endRewardVideo();
+            this.gameHiddenAt = 0;
+        }
+    }
+
     private restoreAfterShow(): void {
         const game = this.screen && this.screen.getComponent(ZyxGame);
+        if (game && game.isRewardVideoOpen()) return;
         if (game && this.gameHiddenAt) {
             game.resumeAfterBackground(Math.max(0, Date.now() - this.gameHiddenAt));
             game.captureProgress(true);
@@ -262,6 +307,7 @@ export default class GameMainScene extends cc.Component {
             if (!cc.isValid(this.node)) return;
             await this.flushPendingRoundSettlements();
             if (cc.isValid(this.node)) await this.restoreUnsettledRound();
+            this.tasks?.refresh();
         }).catch(error => cc.warn('[云同步] 恢复失败', error)).finally(() => { this.foregroundRefresh = null; });
     }
 
@@ -341,8 +387,11 @@ export default class GameMainScene extends cc.Component {
     }
 
     public onDestroy(): void {
+        cloudService.onBeginnerCompleted = null;
+        this.tasks?.dispose();
         cc.game.off(cc.game.EVENT_HIDE, this.saveBeforeHide, this);
         cc.game.off(cc.game.EVENT_SHOW, this.restoreAfterShow, this);
+        cc.game.off('zyx:reward-video', this.onRewardVideo, this);
         roundProgress.onConflict = null;
         roundProgress.onStorageFailure = null;
         audioManager.dispose();
@@ -387,7 +436,14 @@ export default class GameMainScene extends cc.Component {
             this.scheduleOnce(() => {
                 if (!this.screen || !cc.isValid(this.screen)) return;
                 if (this.screen.name === 'home') {
-                    this.showHome();
+                    if (this.footprints || this.activities) {
+                        this.homeLayoutPending = true;
+                        this.renderBackdrop('home');
+                        this.applyStageLayout(this.screen);
+                        this.activities?.refreshLayout();
+                    } else {
+                        this.showHome();
+                    }
                 } else if (this.screen.name === 'launchLoading') {
                     this.showLaunchLoading();
                 } else {
@@ -402,9 +458,9 @@ export default class GameMainScene extends cc.Component {
         if (typeof window === 'undefined') return [];
         try {
             const source: any = window as any;
-            const reported = (source.viewport && source.viewport.segments)
-                || (source.visualViewport && source.visualViewport.segments)
-                || (typeof source.getWindowSegments === 'function' ? source.getWindowSegments() : null);
+            let reported = source.viewport && source.viewport.segments;
+            if (!reported || reported.length < 2) reported = source.visualViewport && source.visualViewport.segments;
+            if ((!reported || reported.length < 2) && typeof source.getWindowSegments === 'function') reported = source.getWindowSegments();
             if (!reported || reported.length < 2) return [];
             return Array.prototype.map.call(reported, (rect: any) => ({
                 x: Number(rect.left !== undefined ? rect.left : rect.x),
@@ -487,9 +543,7 @@ export default class GameMainScene extends cc.Component {
         const height = this.screen.height;
         const safeArea = uimanager.getSafeAreaMetrics();
         const heightDelta = height - 1334;
-        // 首页以“标题—整理演示—开始操作”自上而下收束，避免标题过高、底部按钮过轻。
         const titleY = 380 + Math.max(0, Math.min(80, heightDelta * 0.25));
-        const friendY = -104 + Math.max(0, Math.min(28, heightDelta * 0.08));
         const tipY = -height / 2 + safeArea.bottom + 68;
         const startY = -475 - Math.max(-14, Math.min(32, heightDelta * 0.09));
         const profileY = height / 2 - Math.max(32, safeArea.top) - 64;
@@ -502,15 +556,51 @@ export default class GameMainScene extends cc.Component {
 
         this.createHomeTitleLogo(titleY);
         const title = this.screen.getChildByName('homeTitleLogo');
-        // 演示组合的视觉中心比原点高42px，按标题下沿与好友卡上沿的中点放置。
-        const demoCenterY = (title.y - title.height / 2 + friendY + 230) / 2;
-        this.createHomeMoodScene(demoCenterY - 42);
-        const friendModule = new cc.Node('homeFriendRanking');
-        friendModule.setPosition(0, friendY);
-        friendModule.zIndex = 90;
-        this.screen.addChild(friendModule);
-        this.homeFriendRanking = friendModule.addComponent(HomeFriendRanking);
-        this.createHomeFeatureEntries();
+        const footprints = require('../bundles/home/FootprintsPanel');
+        const entry = require('../bundles/home/FootprintsEntry');
+        const actionWidth = 462;
+        const startHeight = 136;
+        const countdownOffset = startHeight / 2 + 25;
+        const countdownTop = startY + countdownOffset + 17;
+        const titleBottom = title.y - title.height / 2;
+        const demoHeight = 150; // 手势、棋盘与说明文字的可见高度
+        const entryHeight = entry.FOOTPRINTS_ENTRY_HEIGHT;
+        // 在掠影和体力倒计时之间留出横条的高度，短屏只压缩上下两处留白。
+        const tasks = require('../bundles/home/TaskPanel');
+        const free = titleBottom - countdownTop - demoHeight - entryHeight;
+        const stripSpace = Math.max(tasks.STRIP_SPACE, free / 3);
+        const gap = Math.max(0, (free - stripSpace) / 2);
+        const entryY = countdownTop + stripSpace + entryHeight / 2;
+        const demoCenterY = entryY + entryHeight / 2 + gap + demoHeight / 2;
+        this.createHomeMoodScene(demoCenterY - 36);
+        const ready = () => this.bootstrapCloudProfile();
+        const home = this.screen;
+        const openCity = (cityId?: string) => {
+            if (this.footprints || this.activities || this.gameAssetsLoading) return;
+            home.active = false;
+            this.footprints = footprints.showFootprints(() => this.getStageRegion(), ready,
+                (state: CloudProfile) => this.applyCloudProfile(state), (changed: boolean) => {
+                    this.footprints = null;
+                    if (!cc.isValid(home, true)) return;
+                    if (this.homeLayoutPending) {
+                        this.showHome();
+                        return;
+                    }
+                    home.active = true;
+                    audioManager.enterScene('home');
+                    if (changed) refresh();
+                    this.tasks?.refresh();
+                }, news, cityId);
+            audioManager.enterScene('footprints', footprints.pickFootprintsMusic());
+        };
+        const { news, refresh } = entry.createFootprintsEntry(home, entryY, actionWidth, ready, () => openCity());
+        const leftRail = this.createHomeFeatureEntries();
+        this.tasks = tasks.createTasks(home, leftRail, countdownTop + stripSpace / 2, ready, (profile: CloudProfile) => {
+            // 回首页的查询与结算回流可能并发。相同资产版本无需再把计数跳到终值。
+            if (profile.playerId !== this.currentCloudProfile?.playerId
+                || profile.assetRevision !== this.currentCloudProfile.assetRevision) this.applyCloudProfile(profile);
+        },
+            () => this.startGame(), openCity, () => this.openHomeActivities('nightButtons'));
         this.createHomeSettingsEntry();
         this.createHomeRotatingTip(tipY);
         const version = uimanager.createLabel(this.screen, `v${CLIENT_VERSION}`,
@@ -526,8 +616,8 @@ export default class GameMainScene extends cc.Component {
             '开 始',
             0,
             startY,
-            462,
-            136,
+            actionWidth,
+            startHeight,
             BUTTON_COLORS.green,
             () => this.startGame(),
             24,
@@ -535,7 +625,7 @@ export default class GameMainScene extends cc.Component {
         this.decorateStartButton();
         const countdown = new cc.Node('startStaminaCountdown');
         this.startButton.addChild(countdown);
-        countdown.setPosition(0, this.startButton.height / 2 + 25);
+        countdown.setPosition(0, countdownOffset);
         const countdownLayout = countdown.addComponent(cc.Layout);
         countdownLayout.type = cc.Layout.Type.HORIZONTAL;
         countdownLayout.resizeMode = cc.Layout.ResizeMode.CONTAINER;
@@ -716,7 +806,7 @@ export default class GameMainScene extends cc.Component {
             storage.removeItem(PENDING_STAMINA_SHARE_ID_KEY);
             this.applyStaminaState(result.stamina);
             uimanager.showToast(result.previousDay ? '此前奖励已确认，今天仍可领取'
-                : result.duplicate ? '体力已到账' : `体力 +${result.awarded}`);
+                : result.duplicate ? '体力已到账' : `体力 ×${result.awarded}`);
         } catch (error) {
             if (error && (error as any).stamina) this.applyStaminaState((error as any).stamina);
             const code = error && (error as any).businessCode;
@@ -840,7 +930,7 @@ export default class GameMainScene extends cc.Component {
         uimanager.applyTypography(this.staminaLabel);
         this.staminaRecoveryLabel = uimanager.createLabel(staminaCard, '', 0, -52, 18, new cc.Color(48, 132, 70), 148, 28);
         uimanager.applyTypography(this.staminaRecoveryLabel);
-        staminaCard.addComponent(cc.Button);
+        uimanager.addPressButton(staminaCard);
         staminaCard.on(cc.Node.EventType.TOUCH_END, () => this.showStaminaInfo(), this);
 
         const card = this.createHomeResourceCapsule(
@@ -898,7 +988,7 @@ export default class GameMainScene extends cc.Component {
                 );
                 this.launchActiveRound = session.activeRound;
                 this.cloudProfileReady = true;
-                this.applyCloudProfile(session.profile);
+                this.applyCloudProfile(session.profile, true);
                 this.flushPendingRoundSettlements(false);
             } catch (error) {
                 // 网络短暂不可用时继续使用本地缓存，不打断玩家进入游戏。
@@ -924,32 +1014,37 @@ export default class GameMainScene extends cc.Component {
         if (!this.cloudProfileReady) return this.bootstrapCloudProfile();
         try {
             const profile = await cloudService.bootstrap(this.profileNameLabel ? this.profileNameLabel.string : '', '');
-            this.applyCloudProfile(profile);
+            this.applyCloudProfile(profile, true);
         } catch (error) {
             // 留在已有页面，下一次开局仍会由服务端校验体力。
         }
     }
 
-    private applyCloudProfile(profile: CloudProfile): void {
+    private applyCloudProfile(profile: CloudProfile, freshSession = false): void {
         if (!profile) return;
         if (!zyxGameModule.applyCloudProfile(profile)) return;
+        if (!freshSession && profile.footprintStars === undefined && this.currentCloudProfile?.playerId === profile.playerId
+            && this.currentCloudProfile.footprintStars !== undefined) {
+            profile = { ...profile, footprintStars: this.currentCloudProfile.footprintStars };
+        }
         this.currentCloudProfile = profile;
         try {
             cc.sys.localStorage.setItem('zyx_confirmed_profile_' + getApiBase(), JSON.stringify({ profile, token: cc.sys.localStorage.getItem('zyx_cloud_token') }));
         } catch (_) { /* 资产仍以云端确认值为准；缓存不影响在线流程。 */ }
         roundProgress.bind(profile.playerId);
         syncConfirmedFriendScore(profile.playerId, profile.highestSingleGameScore);
+        syncConfirmedFootprintStars(profile.playerId, profile.footprintStars);
+        if (this.profileAvatarFrame && cc.isValid(this.profileAvatarFrame, true)) {
+            updateAvatarFrame(this.profileAvatarFrame, profile.avatarUrl || '', profile.footprintStars);
+        }
         if (this.profileNameLabel) {
             this.profileNameLabel.string = formatDisplayNickname(profile.nickname);
             uimanager.applyTypography(this.profileNameLabel);
         }
-        if (this.profileAvatarContent && cc.isValid(this.profileAvatarContent)
-            && this.profileAvatarUrl !== (profile.avatarUrl || '')) {
-            this.renderProfileAvatar(this.profileAvatarContent, profile.avatarUrl || '');
-        }
         this.applyStaminaState(profile.stamina);
         this.updateStaminaStatus();
         this.updateMoodBeanCount();
+        this.footprints?.updateProfile(profile);
         const game = this.screen && this.screen.getComponent(ZyxGame);
         if (game && game.node && cc.isValid(game.node)) game.refreshInventoryHud();
         refreshShopPanel();
@@ -1021,6 +1116,7 @@ export default class GameMainScene extends cc.Component {
                 },
             },
         );
+        if (outcome.submitted > 0) this.tasks?.refresh();
         if (outcome.deadLettered > 0) {
             // 坏记录被永久隔离后，重新拉取服务端档案校正本地展示，不伪装成功。
             try {
@@ -1035,26 +1131,43 @@ export default class GameMainScene extends cc.Component {
         }
     }
 
-    /** 首页功能入口：右侧统一工具架，入口距屏幕边缘保留安全留白。 */
-    private createHomeFeatureEntries(): void {
-        const safeArea = uimanager.getSafeAreaMetrics();
-        const cardWidth = 118;
-        // 排行在上、商城在下，沿用同一工具架和点击热区。
-        const entryHeight = 126;
-        const railPadY = 18;
-        const railHeight = railPadY * 2 + entryHeight * 2 + 18;
-        const contentRight = Math.min(this.screen.width / 2 - safeArea.right, DESIGN_WIDTH / 2);
-        const entryX = contentRight - 15 - cardWidth / 2;
-        const rail = uimanager.createRect(this.screen, 'homeFeatureRail', cardWidth, railHeight, new cc.Color(239, 220, 178), 230, 26, entryX, 0);
-        rail.zIndex = 125;
-        const railBorder = new cc.Node('homeFeatureRailBorder');
-        railBorder.zIndex = 2;
-        rail.addChild(railBorder);
-        const railGraphics = railBorder.addComponent(cc.Graphics);
-        railGraphics.strokeColor = new cc.Color(144, 108, 76, 142);
-        railGraphics.lineWidth = 1.8;
-        railGraphics.roundRect(-cardWidth / 2 + 2, -railHeight / 2 + 2, cardWidth - 4, railHeight - 4, 24);
-        railGraphics.stroke();
+    private openHomeActivities(direct?: string): void {
+        const activities = require('../bundles/home/ActivityDrawer');
+        const home = this.screen;
+        if (this.activities || this.footprints || this.gameAssetsLoading) return;
+        // 连续闯关逐局入账，收起抽屉看见首页后统一播放一次回流。
+        let earned = 0;
+        this.activities = activities.openActivities(() => this.getStageRegion(), home, () => {
+            this.activities = null;
+            if (this.homeLayoutPending && cc.isValid(home, true)) this.showHome();
+            else this.tasks?.refresh();
+            if (earned > 0 && this.screen?.name === 'home') this.playSettlementRewardReturn(earned, 0);
+        }, (profile: CloudProfile, beans = 0) => {
+            this.applyCloudProfile(profile);
+            earned += beans;
+            if (earned) this.layoutMoodBeanCountBadge(zyxGameModule.getDisplayMoodBeanBalance() - earned);
+        }, direct);
+    }
+
+    /** 两侧共用同一块哑光底板，避免在深浅不同的背景上出现色差。 */
+    private createHomeFeatureEntries(): cc.Node {
+        const safe = uimanager.getSafeAreaMetrics();
+        const width = 118, height = 306;
+        const createRail = (name: string, side: number, inset: number) => {
+            const edge = Math.min(this.screen.width / 2 - inset, DESIGN_WIDTH / 2);
+            const x = side * (edge - 15 - width / 2);
+            const node = uimanager.createRect(this.screen, name, width, height, new cc.Color(248, 229, 191), 255, 26, x, 0);
+            node.zIndex = 125;
+            const g = node.getComponent(cc.Graphics);
+            g.strokeColor = new cc.Color(164, 120, 76, 152);
+            g.lineWidth = 2;
+            g.roundRect(-width / 2 + 1, -height / 2 + 1, width - 2, height - 2, 25);
+            g.stroke();
+            return node;
+        };
+        const rail = createRail('homeFeatureRail', 1, safe.right);
+        const activities = require('../bundles/home/ActivityDrawer');
+        activities.createActivityEntry(this.screen, rail.x, height / 2 + 80, () => this.openHomeActivities());
         this.createHomeFeatureIcon(
             rail,
             'rankEntry',
@@ -1065,6 +1178,7 @@ export default class GameMainScene extends cc.Component {
             () => showLeaderboardPanel(
                 () => this.bootstrapCloudProfile(),
                 () => this.authorizeWeChatProfile(false),
+                () => this.currentCloudProfile?.footprintStars !== undefined,
             ),
         );
         this.createHomeFeatureIcon(rail, 'shopEntry', '商城', -72, MOOD_COLORS.honey, null,
@@ -1073,6 +1187,7 @@ export default class GameMainScene extends cc.Component {
                 staminaAmount: () => this.stamina ? `当前体力 ${this.getStaminaPreview().current}/${this.stamina.max}` : '体力同步中…',
                 start: () => this.startGame(),
             }));
+        return createRail('taskRail', -1, safe.left);
     }
 
     /** 右下角独立设置入口：用高对比度的软糖按钮承接全局设置。 */
@@ -1089,24 +1204,18 @@ export default class GameMainScene extends cc.Component {
         const gear = this.drawSettingsGear(entry);
         const title = uimanager.createLabel(entry, '设置', 0, -24, 28, BUTTON_TEXT_COLOR, 90, 38);
         uimanager.applyTypography(title);
-        entry.addComponent(cc.Button);
+        uimanager.addPressButton(entry);
         entry.on(cc.Node.EventType.TOUCH_START, () => {
-            cc.Tween.stopAllByTarget(entry);
             cc.Tween.stopAllByTarget(gear);
-            cc.tween(entry).to(0.07, { scale: 0.93 }).start();
             cc.tween(gear).to(0.07, { angle: 12 }).start();
         }, this);
         entry.on(cc.Node.EventType.TOUCH_END, () => {
-            cc.Tween.stopAllByTarget(entry);
             cc.Tween.stopAllByTarget(gear);
-            cc.tween(entry).to(0.12, { scale: 1 }, { easing: 'backOut' }).start();
             cc.tween(gear).to(0.16, { angle: 0 }, { easing: 'backOut' }).start();
             this.showSettings();
         }, this);
         entry.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.Tween.stopAllByTarget(entry);
             cc.Tween.stopAllByTarget(gear);
-            cc.tween(entry).to(0.1, { scale: 1 }).start();
             cc.tween(gear).to(0.1, { angle: 0 }).start();
         }, this);
     }
@@ -1182,6 +1291,7 @@ export default class GameMainScene extends cc.Component {
         color: cc.Color,
         resourcePath: string,
         onClick: () => void,
+        drawIcon: (parent: cc.Node) => void = drawShopBag,
     ): void {
         const entry = new cc.Node(name);
         entry.width = 110;
@@ -1193,23 +1303,11 @@ export default class GameMainScene extends cc.Component {
         const iconBase = uimanager.createRect(entry, 'featureIconBase', 86, 86, color, 255, 20, 0, 20);
         uimanager.drawButtonSurface(iconBase, 86, 86, color, 20);
         if (resourcePath) this.loadHomeFeatureIcon(iconBase, resourcePath, 70, 0, 2);
-        else drawShopBag(iconBase);
+        else drawIcon(iconBase);
         const titleLabel = uimanager.createLabel(entry, title, 0, -44, 24, MOOD_COLORS.cocoa, 108, 32);
         uimanager.applyTypography(titleLabel);
-        entry.addComponent(cc.Button);
-        entry.on(cc.Node.EventType.TOUCH_START, () => {
-            cc.tween(entry).stop();
-            cc.tween(entry).to(0.07, { scale: 0.94 }).start();
-        }, this);
-        entry.on(cc.Node.EventType.TOUCH_END, () => {
-            cc.tween(entry).stop();
-            cc.tween(entry).to(0.12, { scale: 1 }).start();
-            onClick();
-        }, this);
-        entry.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.tween(entry).stop();
-            cc.tween(entry).to(0.12, { scale: 1 }).start();
-        }, this);
+        uimanager.addPressButton(entry);
+        entry.on(cc.Node.EventType.TOUCH_END, () => onClick(), this);
     }
 
     private loadHomeFeatureIcon(parent: cc.Node, resourcePath: string, iconSize: number, x: number, y: number): void {
@@ -1610,40 +1708,14 @@ export default class GameMainScene extends cc.Component {
         const panel = uimanager.createRect(this.screen, 'profileCard', 666, 122, new cc.Color(255, 249, 232), 246, 26, panelX, panelY);
 
         const avatarX = -274;
-        const avatarFrame = createAvatarFrame(panel, 'avatarRoundedFrame', avatarX, 0, 92);
-        avatarFrame.zIndex = 10;
-
-        const avatarMask = new cc.Node('avatarMask');
-        avatarMask.width = 68;
-        avatarMask.height = 64;
-        avatarMask.setPosition(avatarX, 0);
-        avatarMask.zIndex = 20;
-        panel.addChild(avatarMask);
-        applyRoundedAvatarMask(avatarMask);
-
-        this.profileAvatarContent = new cc.Node('avatarContent');
-        this.profileAvatarContent.width = 68;
-        this.profileAvatarContent.height = 64;
-        avatarMask.addChild(this.profileAvatarContent);
-        this.drawDefaultAvatar();
-        this.profileAvatarUrl = '';
+        const avatar = createAvatarFrame(panel, 'profileAvatar', avatarX, 0, 92,
+            this.currentCloudProfile?.avatarUrl || '', this.currentCloudProfile?.footprintStars);
+        avatar.zIndex = 10;
+        this.profileAvatarFrame = avatar;
         const avatarTouch = uimanager.createRect(panel, 'avatarTouch', 104, 104, cc.Color.WHITE, 0, 22, avatarX, 0);
         avatarTouch.zIndex = 30;
-        avatarTouch.addComponent(cc.Button);
-        const avatarNodes = [avatarFrame, avatarMask];
-        const restoreAvatar = (): void => avatarNodes.forEach((node) => {
-            cc.Tween.stopAllByTarget(node);
-            cc.tween(node).to(0.1, { scale: 1 }).start();
-        });
-        avatarTouch.on(cc.Node.EventType.TOUCH_START, () => avatarNodes.forEach((node) => {
-            cc.Tween.stopAllByTarget(node);
-            cc.tween(node).to(0.07, { scale: 0.92 }).start();
-        }), this);
-        avatarTouch.on(cc.Node.EventType.TOUCH_END, () => {
-            restoreAvatar();
-            this.showUserProfileModal();
-        }, this);
-        avatarTouch.on(cc.Node.EventType.TOUCH_CANCEL, restoreAvatar, this);
+        uimanager.addPressButton(avatarTouch, avatar);
+        avatarTouch.on(cc.Node.EventType.TOUCH_END, () => this.showUserProfileModal(), this);
 
         this.profileNameLabel = uimanager.createLabel(panel, '解忧玩家', -210, 22, 28, MOOD_COLORS.cocoa, 200, 36);
         this.profileNameLabel.node.name = 'profileNickname';
@@ -1690,34 +1762,8 @@ export default class GameMainScene extends cc.Component {
         if (this.currentCloudProfile) {
             this.profileNameLabel.string = formatDisplayNickname(this.currentCloudProfile.nickname);
             uimanager.applyTypography(this.profileNameLabel);
-            this.renderProfileAvatar(this.profileAvatarContent, this.currentCloudProfile.avatarUrl || '');
         }
         return panel;
-    }
-
-    private drawDefaultAvatar(content: cc.Node = this.profileAvatarContent, width: number = 68, height: number = 64): void {
-        if (!content || !cc.isValid(content)) return;
-        content.removeAllChildren();
-        const avatar = createMoodBeanMascot(content, 0, -2, Math.min(width, height) * 0.92);
-        avatar.name = 'defaultAvatar';
-    }
-
-    private renderProfileAvatar(content: cc.Node, avatarUrl: string, width: number = 68, height: number = 64): void {
-        if (!content || !cc.isValid(content)) return;
-        if (content === this.profileAvatarContent) this.profileAvatarUrl = avatarUrl;
-        this.drawDefaultAvatar(content, width, height);
-        if (!avatarUrl) return;
-        loadRemoteTexture(avatarUrl).then((texture) => {
-            if (!cc.isValid(content)) return;
-            if (content === this.profileAvatarContent && this.profileAvatarUrl !== avatarUrl) return;
-            content.removeAllChildren();
-            const spriteNode = new cc.Node('wechatAvatar');
-            content.addChild(spriteNode);
-            const sprite = spriteNode.addComponent(cc.Sprite);
-            sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
-            sprite.spriteFrame = new cc.SpriteFrame(texture);
-            uimanager.fitSpriteFrameInside(spriteNode, sprite.spriteFrame, width, height);
-        }).catch(() => undefined);
     }
 
     /** 授权必须由按钮点击直接进入；成功写回服务端后才替换游戏内资料。 */
@@ -1780,18 +1826,7 @@ export default class GameMainScene extends cc.Component {
                 { text: '关闭', color: BUTTON_COLORS.green, onClick: () => undefined },
             ],
             (panel, centerY) => {
-                createAvatarFrame(panel, 'profileModalAvatarFrame', 0, centerY + 40, 136);
-                const maskNode = new cc.Node('profileModalAvatarMask');
-                maskNode.width = 112;
-                maskNode.height = 112;
-                maskNode.setPosition(0, centerY + 40);
-                panel.addChild(maskNode);
-                applyRoundedAvatarMask(maskNode);
-                const content = new cc.Node('profileModalAvatar');
-                content.width = 112;
-                content.height = 112;
-                maskNode.addChild(content);
-                this.renderProfileAvatar(content, avatarUrl || '', 112, 112);
+                createAvatarFrame(panel, 'profileModalAvatarFrame', 0, centerY + 42, 128, avatarUrl || '', profile?.footprintStars);
                 const name = uimanager.createLabel(panel, nickname, 0, centerY - 48, 28, MOOD_COLORS.cocoa, 420, 48);
                 uimanager.applyTypography(name);
             },
@@ -1982,31 +2017,12 @@ export default class GameMainScene extends cc.Component {
         delete this.settlementReceipts[pending.roundId];
         this.pendingSettlementPresentation = null;
         const remote = receipt.settlement;
-        const profile = this.currentCloudProfile || remote.profile;
-        const confirmedRequest: SettlementExitRequest = {
-            restart: false,
-            settlement: {
-                ...pending.request.settlement,
-                roundEarnedMoodBeans: remote.awardedMoodBeans,
-                gainedExperience: remote.gainedExperience,
-                moodBeanBalanceBefore: Math.max(0, profile.moodBeanBalance - remote.awardedMoodBeans),
-                moodBeanBalanceAfter: profile.moodBeanBalance,
-                levelAfter: profile.level,
-                experienceAfter: profile.experience,
-                experienceTargetAfter: zyxGameModule.getExperienceTargetForLevel(profile.level),
-            },
-        };
-        this.playSettlementRewardReturn(confirmedRequest, () => {
-            // 服务端确认后，展示真正到账的本局收集奖励。
-        });
+        this.playSettlementRewardReturn(remote.awardedMoodBeans, pending.request.settlement.roundScore);
     }
 
     /** 服务端确认后，仅演出开心豆回流；等级经验保持当前权威档案值。 */
-    private playSettlementRewardReturn(request: SettlementExitRequest, onComplete: () => void): void {
-        const settlement = request.settlement;
-        if (!this.screen || !cc.isValid(this.screen)) { onComplete(); return; }
-        const earned = settlement.roundEarnedMoodBeans;
-        if (earned <= 0) { onComplete(); return; }
+    private playSettlementRewardReturn(earned: number, score: number): void {
+        if (!this.screen || !cc.isValid(this.screen) || earned <= 0) return;
         this.setHomeDemoActive(false);
         const balanceEnd = zyxGameModule.getDisplayMoodBeanBalance();
         const balanceStart = Math.max(0, balanceEnd - earned);
@@ -2022,7 +2038,7 @@ export default class GameMainScene extends cc.Component {
         const target = this.getNodePositionInScreen(this.homeMoodBeanIcon);
         const count = Math.min(16, Math.max(4, 3 + Math.ceil(Math.sqrt(earned) * 1.6)));
         let arrivals = 0;
-        let seed = Math.max(1, settlement.roundScore * 31 + earned * 17);
+        let seed = Math.max(1, score * 31 + earned * 17);
         const random = (): number => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
         for (let index = 0; index < count; index++) {
             const token = createMoodBean(rewardLayer, 1 + index % 6, -235 + random() * 470, -70 + random() * 330, 38 + random() * 11, 0);
@@ -2038,7 +2054,6 @@ export default class GameMainScene extends cc.Component {
                     // 动画过程中可能收到补传/兑换回执，结束时重新读取当前余额。
                     this.updateMoodBeanCount();
                     this.setHomeDemoActive(true);
-                    onComplete();
                 }
             });
         }
@@ -2203,7 +2218,8 @@ export default class GameMainScene extends cc.Component {
             zyxGameModule.cloudRoundId = roundId;
             if (started.profile) this.applyCloudProfile(started.profile);
             // 开局配置必须在 resetRound 前登记，由 resetRound 在生成棋盘前一次性消费。
-            if (started.seed) zyxGameModule.setRoundSeed(started.seed, started.isTutorial === true, started.heartRescueEligible === true);
+            if (started.seed) zyxGameModule.setRoundSeed(started.seed, started.isTutorial === true,
+                started.heartRescueEligible === true, started.difficultyProfile);
             await this.playStartStaminaFlight();
             if (this.pendingSettlementPresentation) {
                 delete this.settlementReceipts[this.pendingSettlementPresentation.roundId];
@@ -2254,15 +2270,18 @@ export default class GameMainScene extends cc.Component {
     }
 
     private replaceScreen(name: string): void {
-        if (this.homeFriendRanking) postFriendMessage('friends:hide');
-        this.homeFriendRanking = null;
+        this.tasks?.dispose();
+        this.tasks = null;
+        this.homeLayoutPending = false;
+        this.activities?.close();
+        this.footprints?.close();
         audioManager.enterScene(name === 'home' ? 'home' : name === 'game' ? 'game' : 'silent');
         if (this.screen && this.screen.isValid) {
             this.stopScreenTweens(this.screen);
             this.screen.destroy();
         }
         this.profileNameLabel = null;
-        this.profileAvatarContent = null;
+        this.profileAvatarFrame = null;
         this.profileLevelLabel = null;
         this.profileExperienceFill = null;
         this.profileExperienceLabel = null;
@@ -2281,9 +2300,9 @@ export default class GameMainScene extends cc.Component {
         this.screen = new cc.Node(name);
         this.screen.setAnchorPoint(0.5, 0.5);
         this.node.addChild(this.screen);
+        uimanager.init(this.screen);
         this.applyStageLayout(this.screen);
         this.renderBackdrop(name);
-        uimanager.init(this.screen);
 
     }
 }

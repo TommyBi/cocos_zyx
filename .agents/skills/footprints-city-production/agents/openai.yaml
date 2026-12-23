@@ -1,0 +1,4 @@
+interface:
+  display_name: "足迹城市制作"
+  short_description: "从全景五稿比选到拆件、接入和验收《烦恼排排消》的新城市"
+  default_prompt: "用 $footprints-city-production 按城市制作手册制作或验收一座足迹城市。"

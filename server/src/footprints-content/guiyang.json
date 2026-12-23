@@ -1,0 +1,71 @@
+{
+  "id": "guiyang",
+  "name": "贵阳",
+  "region": "西南",
+  "caption": "不要走太快，不然会错过太多美好",
+  "completionQuote": "饿时馒头贵，饱时玫瑰香，人生无常，珍惜碗中汤\n来贵阳吧，尝尝贵阳的酸汤鱼吧~",
+  "shareFocus": 0.5,
+  "order": [
+    "pencil-roll",
+    "blue-bus",
+    "persimmon-fruit",
+    "sketch-thermos",
+    "hill-walkers",
+    "lane-lanterns",
+    "overlook-friends",
+    "balcony-laundry",
+    "lakeside-blossoms",
+    "jiaxiu-pavilion",
+    "river-willows",
+    "arts-center",
+    "lake-twin-towers",
+    "hillside-plumes",
+    "distant-viaduct",
+    "canyon-arch",
+    "yachi-bridge",
+    "family-sketch"
+  ],
+  "pricing": {
+    "tier": "second",
+    "elementPrices": {
+      "pencil-roll": 4,
+      "blue-bus": 5,
+      "persimmon-fruit": 3,
+      "sketch-thermos": 5,
+      "hill-walkers": 6,
+      "lane-lanterns": 3,
+      "overlook-friends": 7,
+      "balcony-laundry": 3,
+      "lakeside-blossoms": 6,
+      "jiaxiu-pavilion": 11,
+      "river-willows": 6,
+      "arts-center": 11,
+      "lake-twin-towers": 10,
+      "hillside-plumes": 3,
+      "distant-viaduct": 8,
+      "canyon-arch": 10,
+      "yachi-bridge": 13,
+      "family-sketch": 16
+    },
+    "videoElements": [
+      "persimmon-fruit",
+      "lane-lanterns",
+      "balcony-laundry",
+      "hillside-plumes"
+    ],
+    "beanIncreases": {
+      "blue-bus": 1,
+      "sketch-thermos": 1,
+      "hill-walkers": 1,
+      "overlook-friends": 1,
+      "lakeside-blossoms": 1,
+      "jiaxiu-pavilion": 1,
+      "river-willows": 1,
+      "arts-center": 1,
+      "lake-twin-towers": 1,
+      "distant-viaduct": 1,
+      "canyon-arch": 1,
+      "yachi-bridge": 1
+    }
+  }
+}

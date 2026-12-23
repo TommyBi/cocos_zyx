@@ -1,9 +1,13 @@
 import { BUTTON_COLORS, BUTTON_TEXT_COLOR, formatDisplayNickname, uimanager } from '../manager/UIManager';
 import { cloudService, LeaderboardEntry, LeaderboardResult, LeaderboardType } from '../manager/CloudService';
-import { applyRoundedAvatarMask, createAvatarFrame, createMoodBeanMascot } from './MoodArt';
-import { ASSET_PATHS, getSpriteFrame, loadRemoteTexture, prepareFeature } from '../manager/AssetLoader';
+import { footprintStar, createAvatarFrame, createMoodBeanMascot } from './MoodArt';
+import HomeFriendRanking from './HomeFriendRanking';
+import { ASSET_PATHS, getSpriteFrame, prepareFeature } from '../manager/AssetLoader';
 
 const LIST_WIDTH = 584;
+const MEDAL_HEIGHT = 74;
+// 为放大的奖章预留纵向空间，同时保留榜单可见行数。
+const PODIUM_BOTTOM = 458;
 const ROW_HEIGHT = 82;
 const ROW_GAP = 10;
 // 四条完整记录与半条下一记录，明确提示列表可以继续滑动。
@@ -13,15 +17,15 @@ const LEAF = new cc.Color(190, 218, 139);
 const CREAM = new cc.Color(255, 248, 228);
 let leaderboardOpening = false;
 
-/** 最高分与当前开心豆余额双榜；每次打开、切换都读取服务端当前值。 */
-export async function showLeaderboardPanel(ensureProfile: () => Promise<void>, authorizeProfile: () => Promise<any>): Promise<void> {
+/** 全服积分与微信好友最高分。好友资料留在开放数据域。 */
+export async function showLeaderboardPanel(ensureProfile: () => Promise<void>, authorizeProfile: () => Promise<any>, showsStars: () => boolean): Promise<void> {
     if (leaderboardOpening) return;
     leaderboardOpening = true;
     try {
         await ensureProfile();
         await authorizeProfile();
         await prepareFeature('leaderboard');
-        await renderLeaderboard();
+        await renderLeaderboard(showsStars());
     } catch (error) {
         uimanager.showToast('排行榜连接中，请稍后重试');
     } finally {
@@ -29,28 +33,40 @@ export async function showLeaderboardPanel(ensureProfile: () => Promise<void>, a
     }
 }
 
-async function renderLeaderboard(): Promise<void> {
+async function renderLeaderboard(showsStars: boolean): Promise<void> {
     let root: cc.Node = null;
     let body: cc.Node = null;
-    let selected: LeaderboardType = null;
+    type Tab = 'power' | 'friends' | 'stars';
+    const types: Tab[] = showsStars ? ['power', 'friends', 'stars'] : ['power', 'friends'];
+    const pitch = LIST_WIDTH / types.length, tabWidth = pitch - 7;
+    let selected: Tab = null;
     let requestId = 0;
     let top = 0;
-    const tabs: { type: LeaderboardType; node: cc.Node }[] = [];
+    const tabs: { type: Tab; node: cc.Node }[] = [];
     const clearBody = (): void => {
         body.children.slice().forEach(child => child.destroy());
         body.removeAllChildren();
     };
-    const select = async (type: LeaderboardType, retry: boolean = false): Promise<void> => {
+    const select = async (type: Tab, retry: boolean = false): Promise<void> => {
         if (selected === type && !retry) return;
         selected = type;
         const id = ++requestId;
         tabs.forEach(tab => {
             const active = tab.type === type;
-            const fill = active ? (type === 'beans' ? LEAF : GOLD) : new cc.Color(255, 239, 206);
-            uimanager.drawRect(tab.node, 286, 70, fill, 18);
-            if (active) uimanager.drawButtonSurface(tab.node, 286, 70, fill, 18);
+            const fill = active ? (type === 'friends' ? LEAF : GOLD) : new cc.Color(255, 239, 206);
+            uimanager.drawRect(tab.node, tabWidth, 70, fill, 18);
+            if (active) uimanager.drawButtonSurface(tab.node, tabWidth, 70, fill, 18);
         });
         clearBody();
+        if (type === 'friends') {
+            body.name = 'leaderboardBody_friends';
+            const friends = new cc.Node('friendLeaderboard');
+            friends.setContentSize(LIST_WIDTH, Math.max(410, top * 2 - 192));
+            friends.y = -65;
+            friends.addComponent(HomeFriendRanking).showsStars = showsStars;
+            body.addChild(friends);
+            return;
+        }
         text(body, '正在查看排行榜…', 0, top - 380, 24, 480, 42).node.name = 'leaderboardLoading';
         try {
             const result = await cloudService.getLeaderboard(type);
@@ -59,11 +75,11 @@ async function renderLeaderboard(): Promise<void> {
             clearBody();
             body.name = 'leaderboardBody_' + type;
             if (result.entries.length) {
-                createPodium(body, result.entries.slice(0, 3), top, type);
-                createEntryList(body, result, top - 466 - LIST_HEIGHT / 2, type);
+                createPodium(body, root, result.entries.slice(0, 3), top, type);
+                createEntryList(body, result, top - PODIUM_BOTTOM - 48 - LIST_HEIGHT / 2, type);
             } else {
                 createMoodBeanMascot(body, 0, top - 320, 110);
-                text(body, type === 'beans' ? '收集开心豆，点亮你的名次' : '暂无排行，快来挑战', 0, top - 425, 24, 480, 42);
+                text(body, type === 'stars' ? '点亮第一件城市场景元素，就能登上足迹榜' : '暂无排行，快来挑战', 0, top - 425, 24, 480, 42);
             }
             createSelfItem(body, result, -top + 76, type);
         } catch (error) {
@@ -87,25 +103,26 @@ async function renderLeaderboard(): Promise<void> {
         const track = uimanager.createRect(panel, 'leaderboardTabs', LIST_WIDTH, 80,
             new cc.Color(228, 193, 137), 255, 22, 0, top - 100);
         track.addComponent(cc.BlockInputEvents);
-        for (const type of ['power', 'beans'] as LeaderboardType[]) {
-            const tab = uimanager.createRect(track, 'leaderboardTab_' + type, 286, 70,
-                CREAM, 255, 18, type === 'power' ? -145 : 145, 2);
-            tab.addComponent(cc.Button);
-            const caption = text(tab, type === 'power' ? '积分榜' : '开心榜', 0, 0, 25, 160, 46);
+        for (const type of types) {
+            const tab = uimanager.createRect(track, 'leaderboardTab_' + type, tabWidth, 70,
+                CREAM, 255, 18, (types.indexOf(type) + .5) * pitch - LIST_WIDTH / 2, 2);
+            uimanager.addPressButton(tab);
+            const caption = text(tab, type === 'power' ? '积分榜' : type === 'stars' ? '足迹榜' : '开心榜', 0, 0, 25, 160, 46);
             caption.overflow = cc.Label.Overflow.NONE;
             uimanager.applyTypography(caption);
             (caption as any)._forceUpdateRenderData();
             const iconSize = 46, gap = 10;
             const iconX = -(caption.node.width + gap) / 2;
             caption.node.x = (iconSize + gap) / 2;
-            if (type === 'beans') createMoodBeanMascot(tab, iconX, 0, iconSize);
+            if (type === 'friends') createMoodBeanMascot(tab, iconX, 0, iconSize);
+            else if (type === 'stars') footprintStar(tab, iconX, 0, iconSize);
             else createTrophy(tab, iconX, 0, iconSize);
             tab.on(cc.Node.EventType.TOUCH_END, () => { void select(type); });
             tabs.push({ type, node: tab });
         }
         body = new cc.Node('leaderboardBody');
         panel.addChild(body);
-    }, 740, false, true, 640, {
+    }, 780, false, true, 640, {
         closeOnBlank: true,
         onDismiss: () => { ++requestId; selected = null; },
     });
@@ -145,39 +162,9 @@ function createTrophy(parent: cc.Node, x: number, y: number, size: number): void
     uimanager.fitSpriteFrameInside(node, frame, size, size);
 }
 
-function createAvatar(parent: cc.Node, entry: { avatarUrl?: string }, x: number, y: number,
-    size: number, withFrame: boolean = true): void {
-    if (withFrame) createAvatarFrame(parent, 'leaderAvatarFrame', x, y, size);
-    const mask = new cc.Node('leaderAvatarMask');
-    const inner = withFrame ? size - 12 : size;
-    mask.setContentSize(inner, inner);
-    mask.setPosition(x, y);
-    parent.addChild(mask);
-    applyRoundedAvatarMask(mask, withFrame ? 15 / 64 : 0.16);
-    if (!withFrame) uimanager.createRect(mask, 'avatarFill', inner, inner, CREAM);
-    createMoodBeanMascot(mask, 0, -2, inner - 4);
-    if (entry.avatarUrl) loadRemoteTexture(entry.avatarUrl).then(texture => {
-        if (!cc.isValid(mask, true)) return;
-        mask.children.slice().forEach(child => {
-            if (child.name === 'avatarFill') return;
-            child.removeFromParent();
-            child.destroy();
-        });
-        const node = new cc.Node('leaderAvatar');
-        mask.addChild(node);
-        const sprite = node.addComponent(cc.Sprite);
-        sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
-        sprite.spriteFrame = new cc.SpriteFrame(texture);
-        // 等比铺满裁切区，横图和竖图均不留下空边。
-        const rect = sprite.spriteFrame.getRect();
-        const scale = Math.max(inner / Math.max(1, rect.width), inner / Math.max(1, rect.height));
-        node.setContentSize(rect.width * scale, rect.height * scale);
-    }).catch(() => undefined);
-}
-
 /** 图标与数字按实际文字宽度排在一起，短数字也不会留下空列。 */
 function createValue(parent: cc.Node, value: number, type: LeaderboardType, x: number, y: number,
-    size: number, maxWidth: number, rightAligned: boolean = false): cc.Node {
+    size: number, maxWidth: number, rightAligned: boolean = false, maxHeight: number = Infinity): cc.Node {
     const group = new cc.Node('leaderboardValue');
     parent.addChild(group);
     group.setContentSize(1, size + 12);
@@ -187,6 +174,7 @@ function createValue(parent: cc.Node, value: number, type: LeaderboardType, x: n
     layout.type = cc.Layout.Type.HORIZONTAL;
     layout.resizeMode = cc.Layout.ResizeMode.CONTAINER;
     layout.spacingX = 6;
+    if (type === 'stars') footprintStar(group, 0, 0, size * .91);
     if (type === 'beans') {
         const icon = new cc.Node('valueBean');
         icon.setContentSize(size * 0.85, size + 8);
@@ -200,74 +188,52 @@ function createValue(parent: cc.Node, value: number, type: LeaderboardType, x: n
     const fit = (): void => {
         if (!cc.isValid(group, true)) return;
         layout.updateLayout();
-        group.scale = Math.min(1, maxWidth / Math.max(1, group.width));
+        group.scale = Math.min(1, maxWidth / Math.max(1, group.width), maxHeight / Math.max(1, group.height));
     };
     label.node.on(cc.Node.EventType.SIZE_CHANGED, fit);
     fit();
     return group;
 }
 
-let podiumAvatarOpening: cc.SpriteFrame = null;
-
-/** 头像开口保留底部圆章的遮挡；三档美术共用同一坐标和一张运行时蒙版。 */
-function getPodiumAvatarOpening(): cc.SpriteFrame {
-    if (podiumAvatarOpening) return podiumAvatarOpening;
-    const size = 128, width = 252, height = 244, radius = 44;
-    const data = new Uint8Array(size * size * 4);
-    for (let y = 0; y < size; y++) {
-        for (let x = 0; x < size; x++) {
-            const px = (x + 0.5) / size * width - width / 2;
-            const py = (y + 0.5) / size * height - height / 2;
-            const qx = Math.abs(px) - (width / 2 - radius);
-            const qy = Math.abs(py) - (height / 2 - radius);
-            const rounded = Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) <= radius;
-            const behindMedal = Math.hypot(px, py - (378 - 232)) <= 50;
-            const offset = (y * size + x) * 4;
-            data[offset] = data[offset + 1] = data[offset + 2] = 255;
-            data[offset + 3] = rounded && !behindMedal ? 255 : 0;
-        }
-    }
-    const texture = new cc.Texture2D();
-    texture.initWithData(data, cc.Texture2D.PixelFormat.RGBA8888, size, size);
-    podiumAvatarOpening = new cc.SpriteFrame(texture);
-    return podiumAvatarOpening;
-}
-
-function createPodium(parent: cc.Node, entries: LeaderboardEntry[], top: number, type: LeaderboardType): void {
-    const slots = [
-        { index: 1, x: -192, width: 184, path: ASSET_PATHS.home.leaderboardSilver },
-        { index: 2, x: 192, width: 184, path: ASSET_PATHS.home.leaderboardBronze },
-        { index: 0, x: 0, width: 202, path: ASSET_PATHS.home.leaderboardGold },
-    ];
-    for (const slot of slots) {
-        const entry = entries[slot.index];
-        if (!entry) continue;
-        const height = slot.width * 704 / 512;
-        const podium = new cc.Node('leaderPodium_' + slot.index);
-        parent.addChild(podium);
-        podium.setContentSize(slot.width, height);
-        podium.setPosition(slot.x, top - 418 + height / 2);
-        podium.addComponent(cc.BlockInputEvents);
-        const py = (pixel: number): number => height / 2 - pixel / 704 * height;
-        const avatarX = -3 / 512 * slot.width, avatarY = py(232);
-        // 照片比可见开口多铺一圈，由前景框体压边，避免缩放后的接缝。
-        createAvatar(podium, entry, avatarX, avatarY, slot.width * 264 / 512, false);
-        const foreground = new cc.Node('leaderAvatarFrameOverlay');
-        podium.addChild(foreground);
-        foreground.zIndex = 1;
-        foreground.setPosition(avatarX, avatarY);
-        foreground.setContentSize(slot.width * 252 / 512, height * 244 / 704);
-        const frameMask = foreground.addComponent(cc.Mask);
-        frameMask.type = cc.Mask.Type.IMAGE_STENCIL;
-        frameMask.spriteFrame = getPodiumAvatarOpening();
-        frameMask.alphaThreshold = 0.5;
-        frameMask.inverted = true;
-        art(foreground, 'leaderPodiumArt', slot.path, slot.width, height, -avatarX, -avatarY);
-        text(podium, String(entry.rank), 0, py(378), 24, 36, 36);
-        createValue(podium, entry.value, type, 0, py(484), slot.index === 0 ? 32 : 28, slot.width * 0.75).zIndex = 2;
-        text(podium, formatDisplayNickname(entry.nickname), 0, py(594),
-            slot.index === 0 ? 21 : 20, slot.width * 0.83, 32, true);
-    }
+/** 每座领奖台从上到下分别留出名次、相纸、成绩和昵称的位置。 */
+function createPodium(parent: cc.Node, modal: cc.Node, entries: LeaderboardEntry[], top: number, type: LeaderboardType): void {
+    const stages = [ASSET_PATHS.home.leaderboardGold, ASSET_PATHS.home.leaderboardSilver, ASSET_PATHS.home.leaderboardBronze];
+    const medals = [ASSET_PATHS.home.medalGold, ASSET_PATHS.home.medalSilver, ASSET_PATHS.home.medalBronze];
+    entries.forEach((entry, index) => {
+        const width = index === 0 ? 208 : 184;
+        const height = width * 233 / 384;
+        const tier = entry.rank - 1;
+        const podium = art(parent, 'leaderPodium_' + index, stages[tier] || stages[index],
+            width, height, [0, -190, 190][index], top - PODIUM_BOTTOM + height / 2);
+        const py = (pixel: number) => height * (.5 - pixel / 233);
+        // 绶带两端压进椭圆台面，中心的接触影补足纸边的弧度。
+        const size = width * .56;
+        const seat = py(69);
+        const shadow = new cc.Node('portraitContact');
+        podium.addChild(shadow);
+        shadow.y = seat + 1;
+        const pen = shadow.addComponent(cc.Graphics);
+        pen.fillColor = new cc.Color(107, 72, 45, 57);
+        pen.ellipse(0, 0, size * .43, 3);
+        pen.fill();
+        const frame = createAvatarFrame(podium, 'leaderAvatarFrame', 0, seat + (size + 6) / 2,
+            size, entry.avatarUrl, entry.footprintStars);
+        const badge = art(podium, 'rankRibbon', medals[tier] || medals[index], 64, MEDAL_HEIGHT, 0, 0);
+        text(badge, String(entry.rank), 0, 6, 34, 40, 42);
+        const positionBadge = () => {
+            const unitsPerPixel = cc.winSize.height / cc.view.getFrameSize().height / modal.scaleY;
+            badge.y = frame.y + frame.height / 2 + 10 * unitsPerPixel + badge.height / 2;
+        };
+        positionBadge();
+        modal.on(cc.Node.EventType.SIZE_CHANGED, positionBadge, badge);
+        modal.on(cc.Node.EventType.SCALE_CHANGED, positionBadge, badge);
+        createValue(podium, entry.value, type, 0, py(109), index === 0 ? 25 : 22, width * .60, false, width * .16);
+        const name = text(podium, formatDisplayNickname(entry.nickname), 0, py(175), 19, width * .56, 30, true);
+        name.fontSize = Math.round(width * .10);
+        name.lineHeight = name.fontSize + 4;
+        name.node.setContentSize(width * .56, width * .14);
+        uimanager.applyTypography(name);
+    });
 }
 
 function createEntryList(parent: cc.Node, result: LeaderboardResult, y: number, type: LeaderboardType): void {
@@ -276,11 +242,11 @@ function createEntryList(parent: cc.Node, result: LeaderboardResult, y: number, 
         type === 'beans' ? LEAF : GOLD, 255, 10, 0, y + LIST_HEIGHT / 2 + 20);
     const headerColor = new cc.Color(125, 91, 63);
     text(header, '排名', -263, 0, 20, 54, 28).node.color = headerColor;
-    const userHeading = text(header, '用户', -163, 0, 20, 214, 28);
+    const userHeading = text(header, '用户', -134, 0, 20, 192, 28);
     userHeading.node.setAnchorPoint(0, 0.5);
     userHeading.horizontalAlign = cc.Label.HorizontalAlign.LEFT;
     userHeading.node.color = headerColor;
-    const valueHeading = text(header, type === 'beans' ? '开心豆' : '积分', 270, 0, 20, 158, 28);
+    const valueHeading = text(header, type === 'stars' ? '收集星数' : type === 'beans' ? '开心豆' : '积分', 270, 0, 20, 158, 28);
     valueHeading.node.setAnchorPoint(1, 0.5);
     valueHeading.horizontalAlign = cc.Label.HorizontalAlign.RIGHT;
     valueHeading.node.color = headerColor;
@@ -299,9 +265,9 @@ function createEntryList(parent: cc.Node, result: LeaderboardResult, y: number, 
         const g = row.getComponent(cc.Graphics);
         g.strokeColor = isSelf ? new cc.Color(159, 186, 111) : new cc.Color(216, 177, 120);
         g.lineWidth = 2; g.roundRect(-291, -40, 582, 80, 15); g.stroke();
-        text(row, String(entry.rank), -263, 0, 25, 42, 38);
-        createAvatar(row, entry, -207, 0, 60);
-        const nickname = text(row, formatDisplayNickname(entry.nickname), -163, 0, 24, 214, 38, true);
+        text(row, String(entry.rank), -265, 0, 24, 48, 38);
+        createAvatarFrame(row, 'leaderAvatarFrame', -178, 0, 72, entry.avatarUrl, entry.footprintStars);
+        const nickname = text(row, formatDisplayNickname(entry.nickname), -134, 0, 24, 192, 38, true);
         nickname.node.setAnchorPoint(0, 0.5); nickname.horizontalAlign = cc.Label.HorizontalAlign.LEFT;
         if (isSelf) {
             const me = uimanager.createRect(row, 'leaderboardMe', 29, 27, LEAF, 255, 11, 76, 0);
@@ -320,14 +286,14 @@ function createSelfItem(parent: cc.Node, result: LeaderboardResult, y: number, t
     const g = card.getComponent(cc.Graphics);
     g.strokeColor = type === 'beans' ? new cc.Color(163, 185, 122) : new cc.Color(216, 169, 88);
     g.lineWidth = 2; g.roundRect(-291, -51, 582, 102, 19); g.stroke();
-    createAvatar(card, self, -246, 0, 70);
+    createAvatarFrame(card, 'leaderAvatarFrame', -246, 0, 74, self.avatarUrl, self.footprintStars);
     const caption = text(card, '我的排名', -192, 20, 19, 200, 28);
     caption.node.setAnchorPoint(0, 0.5); caption.horizontalAlign = cc.Label.HorizontalAlign.LEFT;
-    const ranking = text(card, self.onBoard && self.rank ? `第 ${self.rank} 名` : '未上榜', -192, -16, 29, 200, 40);
+    const ranking = text(card, self.rank ? `第 ${self.rank} 名` : '尚未上榜', -192, -16, 29, 200, 40);
     ranking.node.setAnchorPoint(0, 0.5); ranking.horizontalAlign = cc.Label.HorizontalAlign.LEFT;
     g.strokeColor = type === 'beans' ? new cc.Color(184, 203, 143) : new cc.Color(232, 189, 113);
     g.lineWidth = 1; g.moveTo(50, -31); g.lineTo(50, 31); g.stroke();
-    text(card, type === 'beans' ? '当前拥有' : '最高分', 163, 22, 19, 202, 28);
-    const value = type === 'beans' ? (self.moodBeanBalance === undefined ? self.value : self.moodBeanBalance) : self.bestScore;
+    text(card, type === 'stars' ? '累计点亮' : type === 'beans' ? '当前拥有' : '最高分', 163, 22, 19, 202, 28);
+    const value = type === 'stars' ? self.value : type === 'beans' ? (self.moodBeanBalance === undefined ? self.value : self.moodBeanBalance) : self.bestScore;
     createValue(card, value, type, 163, -17, 32, 202);
 }

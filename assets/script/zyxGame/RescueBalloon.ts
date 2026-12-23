@@ -1,3 +1,5 @@
+import { uimanager } from '../manager/UIManager';
+
 export const BALLOON_FLIGHT_SECONDS = 15;
 export const BALLOON_FRAME_RATE = 12;
 export const BALLOON_FRAME_COUNT = 24;
@@ -17,6 +19,7 @@ export class RescueBalloon {
         this.root.zIndex = 160;
         parent.addChild(this.root);
         this.graphics = this.root.addComponent(cc.Graphics);
+        uimanager.addPressButton(this.root);
         this.root.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
             event.stopPropagation();
             onTap();

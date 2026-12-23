@@ -1,13 +1,13 @@
 import { CloudProfile, LeaderboardEntry } from '../manager/CloudService';
 import { uimanager } from '../manager/UIManager';
-import { loadRemoteTexture } from '../manager/AssetLoader';
 import { audioManager } from '../manager/AudioManager';
 import { getOvertakenRivals, getRankChaseState } from '../dataModule/RankChase';
 import { GAME_RANK_PANEL_WIDTH } from '../manager/ResponsiveLayout';
-import { applyRoundedAvatarMask, createAvatarFrame, createMoodBeanMascot, MOOD_COLORS } from './MoodArt';
+import { createAvatarFrame, MOOD_COLORS } from './MoodArt';
 
 const STEP = 112;
 const ROW_OFFSET = 16;
+const ABOVE_Y = ROW_OFFSET + STEP + 22;
 const PANEL_HEIGHT = 420;
 const TOGGLE_Y = -181;
 const BOOKMARK_TRAVEL = 64;
@@ -70,7 +70,7 @@ export default class RankChaseView {
             new cc.Color(224, 237, 198), 0, 1);
         panel.zIndex = -1;
         const collapse = this.createPlate(this.root, 'chaseCollapse', 52, 44, new cc.Color(202, 220, 171), 0, TOGGLE_Y);
-        collapse.addComponent(cc.Button).transition = cc.Button.Transition.NONE;
+        uimanager.addPressButton(collapse);
         collapse.on(cc.Node.EventType.TOUCH_END, onToggle);
         uimanager.createLabel(collapse, '‹', 0, 1, 34, MOOD_COLORS.cocoa, 44, 42);
         this.bookmark = new cc.Node('rankChaseBookmark');
@@ -78,30 +78,20 @@ export default class RankChaseView {
         this.bookmark.zIndex = 160;
         this.bookmark.active = false;
         parent.addChild(this.bookmark);
-        this.bookmark.addComponent(cc.Button).transition = cc.Button.Transition.NONE;
+        uimanager.addPressButton(this.bookmark);
         uimanager.drawButtonSurface(this.bookmark, 64, 44, new cc.Color(194, 217, 151), 12);
-        this.bookmark.on(cc.Node.EventType.TOUCH_START, () => {
-            cc.Tween.stopAllByTarget(this.bookmark);
-            cc.tween(this.bookmark).to(0.07, { scale: 0.94 }).start();
-        });
         this.bookmark.on(cc.Node.EventType.TOUCH_END, () => {
-            cc.Tween.stopAllByTarget(this.bookmark);
-            cc.tween(this.bookmark).to(0.1, { scale: 1 }).start();
             if (this.bookmarkReveal.progress === 1) onToggle();
         });
-        this.bookmark.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.Tween.stopAllByTarget(this.bookmark);
-            cc.tween(this.bookmark).to(0.1, { scale: 1 }).start();
-        });
         uimanager.createLabel(this.bookmark, '›', 0, 1, 32, MOOD_COLORS.cocoa, 40, 40);
-        this.above = this.createSlot('chaseAbove', STEP + ROW_OFFSET);
+        this.above = this.createSlot('chaseAbove', ABOVE_Y);
         this.self = this.createSlot('chaseSelf', ROW_OFFSET);
         this.below = this.createSlot('chaseBelow', -STEP + ROW_OFFSET);
         this.above.opacity = 220;
         this.below.opacity = 170;
-        this.selfAvatar = this.setAvatar(this.self, profile ? profile.avatarUrl : '', 64);
-        const badge = uimanager.createRect(this.self, 'chaseSelfBadge', 28, 26,
-            MOOD_COLORS.honey, 255, 12, 26, 27);
+        this.selfAvatar = createAvatarFrame(this.self, 'chaseAvatar', 0, 1, 64, profile?.avatarUrl, profile?.footprintStars);
+        const badge = uimanager.createRect(this.selfAvatar, 'chaseSelfBadge', 32, 23,
+            MOOD_COLORS.honey, 255, 11, 0, 49);
         badge.zIndex = 90;
         const me = uimanager.createLabel(badge, '我', 0, 0, 18, MOOD_COLORS.cocoa, 26, 26);
         uimanager.applyTypography(me);
@@ -204,28 +194,6 @@ export default class RankChaseView {
         return slot;
     }
 
-    private setAvatar(slot: cc.Node, url: string, size: number): cc.Node {
-        const frame = createAvatarFrame(slot, 'chaseAvatar', 0, 0, size);
-        const mask = new cc.Node('chaseAvatarMask');
-        mask.setContentSize(size - 10, size - 10);
-        frame.addChild(mask);
-        applyRoundedAvatarMask(mask);
-        createMoodBeanMascot(mask, 0, -1, size - 12);
-        if (!url) return frame;
-        loadRemoteTexture(url).then((texture) => {
-            if (this.disposed || !cc.isValid(mask)) return;
-            for (const child of mask.children.slice()) child.destroy();
-            mask.removeAllChildren();
-            const node = new cc.Node('chaseRemoteAvatar');
-            mask.addChild(node);
-            const sprite = node.addComponent(cc.Sprite);
-            sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
-            sprite.spriteFrame = new cc.SpriteFrame(texture);
-            uimanager.fitSpriteFrameInside(node, sprite.spriteFrame, size - 10, size - 10);
-        }).catch(() => undefined);
-        return frame;
-    }
-
     private renderRival(slot: cc.Node, entry: LeaderboardEntry, size: number): void {
         const key = entry ? entry.playerId : '';
         if ((slot as any).entryKey === key) return;
@@ -234,7 +202,7 @@ export default class RankChaseView {
         slot.removeAllChildren();
         slot.active = !!entry;
         if (entry) {
-            this.setAvatar(slot, entry.avatarUrl, size);
+            createAvatarFrame(slot, 'chaseAvatar', 0, 1, size, entry.avatarUrl, entry.footprintStars);
             this.createScore(slot, entry.value, -size / 2 - 19);
         }
     }
@@ -252,7 +220,7 @@ export default class RankChaseView {
         cc.Tween.stopAllByTarget(this.below);
         this.animating = true;
         this.self.zIndex = 80;
-        cc.tween(this.above).to(0.2, { y: STEP + ROW_OFFSET - 20, opacity: 0 }, { easing: 'sineInOut' }).start();
+        cc.tween(this.above).to(0.2, { y: ABOVE_Y - 20, opacity: 0 }, { easing: 'sineInOut' }).start();
         cc.tween(this.below).to(0.2, { y: -STEP + ROW_OFFSET - 16, opacity: 0 }, { easing: 'sineInOut' }).start();
         cc.tween(this.selfAvatar)
             .to(0.12, { scale: 1.12, y: 14 }, { easing: 'sineOut' })
@@ -262,9 +230,9 @@ export default class RankChaseView {
                 if (this.disposed || !cc.isValid(this.root)) return;
                 this.animating = false;
                 this.render();
-                this.above.setPosition(0, STEP + ROW_OFFSET + 8);
+                this.above.setPosition(0, ABOVE_Y + 8);
                 this.below.setPosition(0, -STEP + ROW_OFFSET + 8);
-                cc.tween(this.above).to(0.18, { y: STEP + ROW_OFFSET, opacity: 220 }, { easing: 'sineOut' }).start();
+                cc.tween(this.above).to(0.18, { y: ABOVE_Y, opacity: 220 }, { easing: 'sineOut' }).start();
                 cc.tween(this.below).to(0.18, { y: -STEP + ROW_OFFSET, opacity: 170 }, { easing: 'sineOut' }).start();
             })
             .start();

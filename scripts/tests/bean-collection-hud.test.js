@@ -80,13 +80,14 @@ test('极大分数使用万/亿保持可读，不四舍五入夸大分数', () =
 
 test('收集动画合并连续到达，满格短暂停留，多颗奖励不丢失且余量结转', () => {
     const { hud, advance } = harness();
+    assert.equal(hud.count.string, '本局 ×0');
     hud.complete(99);
     hud.collectTo(100);
     hud.collectTo(201);
     const first = advance();
     first.step(); first.step();
     assert.equal(hud.percent.string, '100%');
-    assert.equal(hud.count.string, '本局 +1');
+    assert.equal(hud.count.string, '本局 ×1');
     assert.equal(hud.goal.node.opacity, 0);
     assert.ok(hud.reward.y + hud.reward.height / 2 <= hud.root.height / 2);
     assert.ok(hud.reward.y - hud.reward.height / 2 >= -hud.root.height / 2);
@@ -94,11 +95,11 @@ test('收集动画合并连续到达，满格短暂停留，多颗奖励不丢�
     const second = advance();
     second.step(); second.step();
     assert.equal(hud.percent.string, '100%');
-    assert.equal(hud.count.string, '本局 +2');
+    assert.equal(hud.count.string, '本局 ×2');
     second.finish();
     advance().finish();
     assert.equal(hud.percent.string, '1%');
-    assert.equal(hud.count.string, '本局 +2');
+    assert.equal(hud.count.string, '本局 ×2');
 });
 
 test('结束或离场中断展示动画，不得回跳计数或继续改 UI', () => {
@@ -109,10 +110,10 @@ test('结束或离场中断展示动画，不得回跳计数或继续改 UI', ()
     assert.equal(hud.goal.node.opacity, 255);
     old.finish();
     assert.equal(hud.percent.string, '1%');
-    assert.equal(hud.count.string, '本局 +2');
+    assert.equal(hud.count.string, '本局 ×2');
     hud.dispose();
     hud.collectTo(30000);
-    assert.equal(hud.count.string, '本局 +2');
+    assert.equal(hud.count.string, '本局 ×2');
 });
 
 test('父组件销毁时子节点与Label.node已释放，dispose仍安全且不继续渲染', () => {
@@ -147,6 +148,8 @@ test('大数字固定边界且不换行；手机、平板和折叠分区缩放�
     for (const width of [450, 498, 546]) {
         hud.resize(width);
         assert.equal(hud.root.width, width);
+        assert.equal(hud.icon.x, hud.ringNode.x);
+        assert.equal(hud.icon.y, hud.ringNode.y);
         assert.ok(hud.percent.node.x + hud.percent.node.width / 2 <= width / 2 - 24);
         assert.ok(hud.badge.x - hud.badge.width / 2 >= -width / 2 + 20);
     }

@@ -76,8 +76,11 @@ test('累计按行在20/40行生成，出生保持静止棋盘，不参加自己
     assert.deepEqual(b.finishPlayerAction(), []);
 });
 
-test('V15每10行一个闪电，V14保持20行且不重复发放', () => {
-    for (const [version,before,rows,expected] of [[15,8,1,0],[15,9,1,1],[15,19,2,1],[15,9,10,1],[14,9,1,0],[14,19,1,1]]) {
+test('V23每15行一个闪电，V15–V22保持10行，V14保持20行且不重复发放', () => {
+    for (const [version,before,rows,expected] of [
+        [23,9,1,0],[23,13,1,0],[23,14,1,1],[23,14,2,1],[23,28,2,1],[23,44,2,1],
+        [22,9,1,1],[15,8,1,0],[15,9,1,1],[15,19,2,1],[15,9,10,1],[14,9,1,0],[14,19,1,1],
+    ]) {
         const b=board(Array.from({length:rows},(_,n)=>piece(n+1,9-n,0,8)));
         b.rulesVersion=version;b.roundClearedRows=before;
         const nextCells=b.nextPieces.reduce((total,p)=>total+p.size,0);
@@ -109,6 +112,21 @@ test('V19点击闪电消耗宿主并立即放电，V18及普通色块不能使�
     b.finishPlayerAction();
     assert.equal(b.combo, 3);
     assertCells(b);
+});
+
+test('V25自然闪电在15行、40行、65行和90行发放，V24仍每15行发放', () => {
+    for (const [version, before, rows, expected] of [
+        [25, 13, 1, 0], [25, 14, 2, 1], [25, 29, 1, 0], [25, 38, 1, 0],
+        [25, 39, 2, 1], [25, 64, 1, 1], [25, 89, 1, 1], [24, 29, 1, 1],
+    ]) {
+        const b = new BoardEngine();
+        b.resetBoard(742, false, version);
+        b.roundClearedRows = before;
+        b.pieces = Array.from({ length: rows }, (_, n) => piece(n + 100, 9 - n, 0, 8));
+        b.eliminateFullRows();
+        b.finishPlayerAction();
+        assert.equal(b.nextPieces.filter(p => p.lightning).length, expected, `V${version} ${before}+${rows}`);
+    }
 });
 
 test('V19点击真实生成的闪电可重放，保留消行、补排和得分结果', () => {

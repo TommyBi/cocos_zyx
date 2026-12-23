@@ -19,7 +19,7 @@ test.before(async () => {
 });
 test.after(async () => { Date.now = realNow; await new Promise(resolve => server.close(resolve)); });
 async function api(route, token, body) {
-  const response = await fetch(base + route, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token || ''}` }, body: JSON.stringify(body) });
+  const response = await fetch(base + route, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Footprints-Video': '1', Authorization: `Bearer ${token || ''}` }, body: JSON.stringify(body) });
   return { status: response.status, ...(await response.json()) };
 }
 async function player(balance = 40) {
@@ -32,18 +32,91 @@ async function player(balance = 40) {
 function exchange(token, actionId, item = 'stamina', extra = {}) {
   return api('/shop/exchanges', token, { actionId, item, ...extra });
 }
-test('商城仅保留3豆体力与25豆复活卡，原子扣款、并发幂等及持久化正确', async () => {
-  const { token, deviceId } = await player(28);
+test('足迹静态资源与目录对应，解锁拒绝透支，断线重试只扣一次并从磁盘恢复', async () => {
+  const { token, deviceId } = await player(2);
+  const city = '/footprints/cities/chongqing';
+  const unlock = (elementId, auth = token) => api(city + '/unlocks', auth, { elementId, price: 0 });
+  const read = async (auth = token) => {
+    const response = await fetch(base + city, { headers: { 'X-Footprints-Video': '1', Authorization: 'Bearer ' + auth } });
+    return { status: response.status, ...(await response.json()) };
+  };
+  assert.equal((await read('')).status, 401);
+  const initial = await read();
+  assert.deepEqual(initial.data.scene.canvas, { width: 1882, height: 3344 });
+  assert.equal(initial.data.scene.bases.length, 4);
+  assert.equal(initial.data.scene.unlocks.length, 48);
+  assert.ok(initial.data.scene.unlocks.every(item => !Object.hasOwn(item, 'beanCost')));
+  assert.deepEqual(initial.data.prices, { 'restaurant-sign': 1, 'teal-car': 1, 'bench-cat': 0 });
+  const stopSign = initial.data.scene.unlocks.find(item => item.id === 'bus-stop-sign');
+  const art = await fetch(base + initial.data.scene.artRoot + '/' + stopSign.layer.file);
+  assert.equal(art.status, 200);
+  assert.equal(art.headers.get('content-type'), 'image/png');
+  assert.deepEqual(initial.data.unlocked, []);
+  assert.equal((await unlock('__proto__')).errorCode, 'FOOTPRINT_ELEMENT_UNKNOWN');
+  assert.deepEqual(initial.data.available, ['restaurant-sign', 'teal-car', 'bench-cat']);
+  assert.equal((await unlock('bus-stop-sign')).errorCode, 'FOOTPRINT_ELEMENT_NOT_AVAILABLE');
+  const oldQuote = { elementId: 'restaurant-sign', expectedBeanCost: 10 };
+  assert.equal((await api(city + '/unlocks', token, oldQuote)).errorCode, 'FOOTPRINT_PRICE_CHANGED');
+  assert.equal((await read()).data.profile.moodBeanBalance, 2);
+  const attempts = await Promise.all([unlock('restaurant-sign'), unlock('restaurant-sign')]);
+  assert.ok(attempts.every(result => result.data.profile.moodBeanBalance === 1));
+  assert.equal(attempts.filter(result => result.data.duplicate).length, 1);
+  assert.deepEqual(attempts[0].data.available, ['teal-car', 'bench-cat', 'gondola']);
+  assert.deepEqual(attempts[0].data.prices, { 'teal-car': 1, 'bench-cat': 0, gondola: 4 });
+  assert.equal((await api(city + '/unlocks', token, oldQuote)).data.duplicate, true);
+  assert.equal((await unlock('bench-cat')).errorCode, 'FOOTPRINT_VIDEO_REQUIRED');
+  const final = await unlock('teal-car');
+  assert.equal(final.data.profile.moodBeanBalance, 0);
+  assert.equal(final.data.profile.totalMoodBeans, 2);
+  assert.equal((await unlock('gondola')).errorCode, 'BEANS_INSUFFICIENT');
+  const boot = await api('/players/bootstrap', '', { deviceId });
+  assert.deepEqual((await read(boot.data.token)).data.unlocked.sort(), ['restaurant-sign', 'teal-car']);
+  const other = await player(20);
+  assert.deepEqual((await read(other.token)).data.unlocked, []);
+  const SQL = await initSqlJs();
+  const disk = new SQL.Database(fs.readFileSync(dbPath));
+  const rows = disk.exec('SELECT element_id, paid_beans FROM footprint_unlocks ORDER BY element_id')[0].values;
+  assert.deepEqual(rows, [['restaurant-sign', 1], ['teal-car', 1]]);
+  disk.close();
+  const retiredArt = await fetch(base + '/footprints/art/chongqing-v1/base.jpg');
+  assert.equal(retiredArt.status, 404);
+  const open = fs.openSync;
+  fs.openSync = (file, ...options) => {
+    if (String(file) === `${dbPath}.tmp`) throw new Error('footprints persist fault');
+    return open(file, ...options);
+  };
+  try { assert.equal((await unlock('teal-car', other.token)).status, 500); }
+  finally { fs.openSync = open; }
+  const retry = await unlock('teal-car', other.token);
+  assert.equal(retry.data.duplicate, true);
+  assert.equal(retry.data.profile.moodBeanBalance, 19);
+});
+
+test('余额只够点亮一件时，多个装饰的并发购买不能透支', async () => {
+  const { token } = await player(1);
+  const route = '/footprints/cities/chongqing/unlocks';
+  const results = await Promise.all(['restaurant-sign', 'teal-car', 'bench-cat'].map(elementId =>
+    api(route, token, { elementId, expectedBeanCost: 1 })));
+  const accepted = results.filter(result => result.status === 200);
+  assert.equal(accepted.length, 1);
+  assert.equal(results.filter(result => result.errorCode === 'BEANS_INSUFFICIENT').length, 1);
+  assert.equal(results.filter(result => result.errorCode === 'FOOTPRINT_PRICE_CHANGED').length, 1);
+  assert.equal(accepted[0].data.unlocked.length, 1);
+  assert.equal(accepted[0].data.profile.moodBeanBalance, 0);
+});
+
+test('商城仅保留3豆体力与5豆复活卡，原子扣款、并发幂等及持久化正确', async () => {
+  const { token, deviceId } = await player(8);
   const pair = await Promise.all([exchange(token, 'shop_duplicate'), exchange(token, 'shop_duplicate')]);
   assert.ok(pair.every(result => result.status === 200));
   assert.equal(pair.filter(result => result.data.duplicate === true).length, 1);
-  assert.equal(pair[1].data.profile.moodBeanBalance, 25);
+  assert.equal(pair[1].data.profile.moodBeanBalance, 5);
   assert.equal(pair[1].data.profile.stamina.current, 11);
   const card = await exchange(token, 'shop_card_1', 'reviveCard', { price: 0, quantity: 999999 });
-  assert.equal(card.data.price, 25);
+  assert.equal(card.data.price, 5);
   assert.deepEqual(card.data.profile.inventory, { hammer: 0, magicWand: 0, reviveCard: 1 });
   assert.equal(card.data.profile.moodBeanBalance, 0);
-  assert.equal(card.data.profile.totalMoodBeans, 28);
+  assert.equal(card.data.profile.totalMoodBeans, 8);
   assert.equal((await exchange(token, 'shop_duplicate')).data.profile.moodBeanBalance, 0);
   for (const item of ['hammer', 'magicWand']) assert.equal((await exchange(token, 'removed_' + item, item)).errorCode, 'TOOL_REQUEST_INVALID');
   const boot = await api('/players/bootstrap', '', { deviceId });
@@ -129,8 +202,8 @@ test('新开局不再支持旧免重放奖励协议；补给有幂等和每局�
   assert.equal(limit.errorCode, 'TOOL_REWARD_LIMIT');
 });
 
-test('V5至V21客户端可并行幂等开局、重放结算，旧协议仍不能新开局', async () => {
-  for (const rulesVersion of [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, BOARD_RULES_VERSION]) {
+test('V5至V34客户端可并行幂等开局、重放结算，旧协议仍不能新开局', async () => {
+  for (const rulesVersion of [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, BOARD_RULES_VERSION]) {
     const { token } = await player(0);
     const roundId = `rolling_release_v${rulesVersion}`;
     const startBody = { roundId, rulesVersion, collectionRule: 'progress_v2', ...(rulesVersion >= 13 ? { securityProtocol: 1 } : {}) };
@@ -223,27 +296,27 @@ test('体力兑换不重置未满时的自然恢复倒计时；余额不足与�
   assert.equal(results.find(r=>r.status===409).errorCode,'BEANS_INSUFFICIENT');
 });
 
-test('所有商城商品2豆不足、3豆恰好成功，客户端伪造价格数量不能改变扣款或发货', async () => {
-  for (const item of ['stamina']) {
-    const poor = await player(2);
+test('商城商品少1豆不足、恰好够价成功，客户端伪造价格数量不能改变扣款或发货', async () => {
+  for (const [item, price] of [['stamina', 3], ['reviveCard', 5]]) {
+    const poor = await player(price - 1);
     const refused = await exchange(poor.token, `boundary_poor_${item}`, item);
     assert.equal(refused.status, 409);
     assert.equal(refused.errorCode, 'BEANS_INSUFFICIENT');
-    assert.match(refused.message, /3/);
-    const { token, deviceId } = await player(3);
+    assert.equal(refused.message, `开心豆不足，需要 ${price} 颗`);
+    const { token, deviceId } = await player(price);
     const purchased = await exchange(token, `boundary_exact_${item}`, item, { price: 0, quantity: 999 });
     assert.equal(purchased.status, 200);
-    assert.equal(purchased.data.price, 3);
+    assert.equal(purchased.data.price, price);
     assert.equal(purchased.data.profile.moodBeanBalance, 0);
     assert.deepEqual(purchased.data.profile.inventory,
-      { hammer: item === 'hammer' ? 1 : 0, magicWand: item === 'magicWand' ? 1 : 0, reviveCard: 0 });
+      { hammer: 0, magicWand: 0, reviveCard: item === 'reviveCard' ? 1 : 0 });
     assert.equal(purchased.data.profile.stamina.current, item === 'stamina' ? 11 : 10);
     const retry = await exchange(token, `boundary_exact_${item}`, item);
     assert.equal(retry.data.duplicate, true);
     assert.equal(retry.data.profile.assetRevision, purchased.data.profile.assetRevision);
     const boot = await api('/players/bootstrap', '', { deviceId });
     assert.equal(boot.data.profile.moodBeanBalance, 0);
-    assert.equal(boot.data.profile.totalMoodBeans, 3);
+    assert.equal(boot.data.profile.totalMoodBeans, price);
   }
 });
 

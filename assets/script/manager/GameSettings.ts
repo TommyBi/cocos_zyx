@@ -7,6 +7,7 @@ export type GameSettingsSnapshot = {
 };
 
 const STORAGE_KEY = 'zyx_game_settings_v1';
+const DEFAULT_SOUND_VOLUME = 0.5;
 
 /**
  * 跨首页与局内共享的偏好设置。
@@ -26,7 +27,7 @@ export default class GameSettings {
     private audioListeners = new Set<() => void>();
     private state: GameSettingsSnapshot = {
         soundEnabled: true,
-        soundVolume: 0.7,
+        soundVolume: DEFAULT_SOUND_VOLUME,
         vibrationEnabled: true,
     };
 
@@ -89,8 +90,9 @@ export default class GameSettings {
             if (raw) {
                 const stored = JSON.parse(raw) as Partial<GameSettingsSnapshot>;
                 this.state.soundEnabled = stored.soundEnabled !== false;
-                this.state.soundVolume = Math.max(0, Math.min(1, Number(stored.soundVolume)));
-                if (!Number.isFinite(this.state.soundVolume)) this.state.soundVolume = 0.7;
+                const storedVolume = Number(stored.soundVolume ?? DEFAULT_SOUND_VOLUME);
+                this.state.soundVolume = Number.isFinite(storedVolume)
+                    ? Math.max(0, Math.min(1, storedVolume)) : DEFAULT_SOUND_VOLUME;
                 this.state.vibrationEnabled = stored.vibrationEnabled !== false;
             }
         } catch (error) {

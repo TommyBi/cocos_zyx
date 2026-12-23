@@ -7,7 +7,7 @@ const { execFileSync } = require('node:child_process');
 let cloud;
 let platform;
 let store;
-const waveCapabilities = ['bean-collection-progress', 'adaptive-combo-v2', 'bean-collection-1pct', 'bean-tool-shop', 'difficulty-ramp-2x', 'difficulty-pressure-v4', 'rising-rows-v5', 'balloon-rescue-v6', 'balloon-blast-v7', 'random-rescue-v8', 'rescue-scoring-v9', 'heart-rescue-v10', 'round-checkpoints-v1', 'revive-card-v11', 'round-tools-lightning-v12', 'rising-specials-lightning-v13', 'lightning-ten-rows-v15', 'round-tool-three-video-v14', 'reward-intents-v1', 'security-audit-v1', 'auto-rescue-v16', 'difficulty-waves-v17', 'scoring-waves-v18', 'tap-lightning-v19', 'round-tool-share-v20', 'short-opening-v21'];
+const waveCapabilities = ['bean-collection-progress', 'adaptive-combo-v2', 'bean-collection-1pct', 'bean-tool-shop', 'difficulty-ramp-2x', 'difficulty-pressure-v4', 'rising-rows-v5', 'balloon-rescue-v6', 'balloon-blast-v7', 'random-rescue-v8', 'rescue-scoring-v9', 'heart-rescue-v10', 'round-checkpoints-v1', 'revive-card-v11', 'round-tools-lightning-v12', 'rising-specials-lightning-v13', 'lightning-ten-rows-v15', 'round-tool-three-video-v14', 'reward-intents-v1', 'security-audit-v1', 'auto-rescue-v16', 'difficulty-waves-v17', 'scoring-waves-v18', 'tap-lightning-v19', 'round-tool-share-v20', 'short-opening-v21', 'remote-difficulty-v22', 'lightning-fifteen-rows-v23', 'progressive-ad-relief-v24', 'lightning-tool-v25', 'eight-row-rescue-v26', 'peak-wide-block-v27', 'delayed-wide-block-v28', 'action-opening-v29', 'score-wide-block-v30', 'score-assistance-v31', 'peak-row-width-v32', 'score-tier-rise-v33', 'top-space-rise-v34'];
 test.before(() => {
     const out = fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-cloud-'));
     try {
@@ -28,6 +28,85 @@ test('排行榜复用已保存授权，重启后仍生效，换账号不误用�
     assert.equal(platform.hasWeChatProfileAuthorization('p2', 'https://avatar.example/a.png'), true);
     store.set('zyx_wechat_profile', 'corrupt');
     assert.equal(platform.hasWeChatProfileAuthorization('p1', ''), false);
+});
+
+function createUpdatePresenter() {
+    const callbacks = { ready: [], failure: [] };
+    return {
+        callbacks,
+        presenter: {
+            showReady: callback => callbacks.ready.push(callback),
+            showFailure: callback => callbacks.failure.push(callback),
+        },
+    };
+}
+
+test('Web 预览或不支持更新管理器时不影响启动', () => {
+    const { presenter } = createUpdatePresenter();
+    assert.doesNotThrow(() => platform.installWeChatForcedUpdate(presenter));
+    global.wx = {};
+    assert.doesNotThrow(() => platform.installWeChatForcedUpdate(presenter));
+});
+
+test('微信新版本就绪后通过游戏内弹窗确认更新，不依赖原生弹窗', () => {
+    const handlers = {};
+    const { callbacks, presenter } = createUpdatePresenter();
+    let applyCount = 0;
+    global.wx = {
+        getUpdateManager: () => ({
+            onUpdateReady: callback => { handlers.ready = callback; },
+            onUpdateFailed: callback => { handlers.failed = callback; },
+            applyUpdate: () => { applyCount += 1; },
+        }),
+    };
+    platform.installWeChatForcedUpdate(presenter);
+    assert.equal(typeof handlers.ready, 'function');
+    assert.equal(typeof handlers.failed, 'function');
+    handlers.ready();
+    assert.equal(callbacks.ready.length, 1);
+    assert.equal(applyCount, 0);
+    callbacks.ready[0]();
+    assert.equal(applyCount, 1);
+});
+
+test('微信更新失败后只能重新启动，重启失败会继续阻断', () => {
+    const handlers = {};
+    const { callbacks, presenter } = createUpdatePresenter();
+    let restartCount = 0;
+    global.wx = {
+        getUpdateManager: () => ({
+            onUpdateReady: callback => { handlers.ready = callback; },
+            onUpdateFailed: callback => { handlers.failed = callback; },
+        }),
+        restartMiniProgram: options => {
+            restartCount += 1;
+            if (restartCount === 1) options.fail(new Error('restart failed'));
+        },
+    };
+    platform.installWeChatForcedUpdate(presenter);
+    handlers.failed();
+    assert.equal(callbacks.failure.length, 1);
+    callbacks.failure[0]();
+    assert.equal(restartCount, 1);
+    assert.equal(callbacks.failure.length, 2);
+    callbacks.failure[1]();
+    assert.equal(restartCount, 2);
+});
+
+test('应用新版本异常时改展示游戏内失败重试弹窗', () => {
+    const handlers = {};
+    const { callbacks, presenter } = createUpdatePresenter();
+    global.wx = {
+        getUpdateManager: () => ({
+            onUpdateReady: callback => { handlers.ready = callback; },
+            onUpdateFailed: () => undefined,
+            applyUpdate: () => { throw new Error('apply failed'); },
+        }),
+    };
+    platform.installWeChatForcedUpdate(presenter);
+    handlers.ready();
+    callbacks.ready[0]();
+    assert.equal(callbacks.failure.length, 1);
 });
 
 test('Web 请求超时会取消，允许商城用原ID继续确认而非永久卡在确认中', async () => {
@@ -91,7 +170,7 @@ test('同次登录已确认开局协议时少一次探测，切环境或账号�
         getAccountInfoSync: () => ({ miniProgram: { envVersion } }),
         request(options) {
             requests.push(new URL(options.url).pathname.split('/').pop());
-            const rule = { rulesVersion: 21, collectionRule: 'progress_v2' };
+            const rule = { rulesVersion: 34, collectionRule: 'progress_v2' };
             const result = options.url.endsWith('/players/bootstrap')
                 ? { token: 'confirmed-token', profile: { playerId: 'p1' }, roundStart: { ...rule, resumeProtocol: 1, securityProtocol: 1 } }
                 : options.url.endsWith('/health') ? { capabilities: [] } : { ...rule, sessionToken: 'session', roundId: 'round_x' };
@@ -108,6 +187,45 @@ test('同次登录已确认开局协议时少一次探测，切环境或账号�
     store.set('zyx_cloud_token', 'different-token');
     await assert.rejects(client.startRound('round_z'), /游戏服务更新中/);
     assert.deepEqual(requests, ['bootstrap', 'start', 'health', 'health']);
+});
+
+test('新手完成提示只消费当前账号首次达标的写入回执，刷新、重复和切换账号不触发', async () => {
+    const client = new cloud.default();
+    const done = { id: 'beginner-checkin-1', title: '每日签到', reward: 1, progress: 1, target: 1 };
+    const seen = [];
+    client.onBeginnerCompleted = task => seen.push(task);
+    store.set('zyx_cloud_token', 'original');
+    let response = { beginnerCompleted: done };
+    global.wx = { request(options) {
+        options.success({ statusCode: 200, data: { code: 0, data: response } });
+    } };
+    const sign = () => client.claimTask('checkin', '2026-12-16');
+    await client.getTasks();
+    await sign();
+    assert.deepEqual(seen, [done]);
+    response = { ...response, duplicate: true };
+    await sign();
+    response = { beginner: done };
+    await sign();
+    response = { beginnerCompleted: done };
+    const pending = sign();
+    store.set('zyx_cloud_token', 'another');
+    await assert.rejects(pending, err => err.businessCode === 'ACCOUNT_CHANGED');
+    assert.deepEqual(seen, [done]);
+});
+
+test('任务提示展示异常不改变签到到账结果', async () => {
+    const client = new cloud.default();
+    const result = { awardedBeans: 1, beginnerCompleted: { id: 'beginner-checkin-1' } };
+    global.wx = { request(options) {
+        options.success({ statusCode: 200, data: { code: 0, data: result } });
+    } };
+    const savedWarn = cc.warn;
+    try {
+        cc.warn = () => {};
+        client.onBeginnerCompleted = () => { throw new Error('scene destroyed'); };
+        assert.deepEqual(await client.claimTask('checkin', '2026-12-16'), result);
+    } finally { cc.warn = savedWarn; }
 });
 
 test('401 自动登录返回另一账号时不重放写请求', async () => {
@@ -169,8 +287,8 @@ test('微信正式版（release）使用 Production API', async () => {
             if (options.url.endsWith('/health')) { options.success({ statusCode: 200, data: { code: 0, data: { capabilities: waveCapabilities } } }); return; }
             assert.equal(options.url, 'https://api.tcjstory.cn/v1/cocos-zyx/games/start');
             assert.equal(options.header.Authorization, 'Bearer test-token');
-            assert.equal(options.data.rulesVersion, 21);
-            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 21, stamina: { current: 29 } } } });
+            assert.equal(options.data.rulesVersion, 34);
+            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 34, stamina: { current: 29 } } } });
         },
     };
     assert.equal(cloud.getEnvName(), 'production');
@@ -178,12 +296,17 @@ test('微信正式版（release）使用 Production API', async () => {
     assert.equal((await cloud.cloudService.startRound('test')).stamina.current, 29);
 });
 
-test('固定提审包即使被微信标记为 release 也只能连 Staging', () => {
-    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion: 'release' } }) };
+test('同一提审正式包只按微信环境分流，残留审核全局标记不能固定 Staging', () => {
+    let envVersion = 'release';
+    global.wx = { request() {}, getAccountInfoSync: () => ({ miniProgram: { envVersion } }) };
     global.window = { __ZYX_WECHAT_REVIEW_BUILD__: true };
-    try { assert.equal(cloud.getApiBase(), 'https://staging-api.tcjstory.cn/v1/cocos-zyx'); }
-    finally { delete global.window; }
-    assert.equal(cloud.getApiBase(), 'https://api.tcjstory.cn/v1/cocos-zyx');
+    try {
+        assert.equal(cloud.getApiBase(), 'https://api.tcjstory.cn/v1/cocos-zyx');
+        envVersion = 'trial';
+        assert.equal(cloud.getApiBase(), 'https://staging-api.tcjstory.cn/v1/cocos-zyx');
+        envVersion = 'develop';
+        assert.equal(cloud.getApiBase(), 'https://staging-api.tcjstory.cn/v1/cocos-zyx');
+    } finally { delete global.window; }
 });
 
 test('微信体验版（trial）使用 Staging API', async () => {
@@ -193,7 +316,7 @@ test('微信体验版（trial）使用 Staging API', async () => {
         request: (options) => {
             if (options.url.endsWith('/health')) { options.success({ statusCode: 200, data: { code: 0, data: { capabilities: waveCapabilities } } }); return; }
             assert.equal(options.url, 'https://staging-api.tcjstory.cn/v1/cocos-zyx/games/start');
-            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 21, stamina: { current: 29 } } } });
+            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 34, stamina: { current: 29 } } } });
         },
     };
     assert.equal(cloud.getEnvName(), 'staging');
@@ -208,30 +331,34 @@ test('微信开发版（develop）使用 Staging API', async () => {
         request: (options) => {
             if (options.url.endsWith('/health')) { options.success({ statusCode: 200, data: { code: 0, data: { capabilities: waveCapabilities } } }); return; }
             assert.equal(options.url, 'https://staging-api.tcjstory.cn/v1/cocos-zyx/games/start');
-            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 21, stamina: { current: 29 } } } });
+            options.success({ statusCode: 200, data: { code: 0, data: { roundId: 'test', sessionToken: 'test-session-token', collectionRule: 'progress_v2', rulesVersion: 34, stamina: { current: 29 } } } });
         },
     };
     assert.equal(cloud.getEnvName(), 'staging');
     assert.equal((await cloud.cloudService.startRound('test')).stamina.current, 29);
 });
 
-test('微信 getAccountInfoSync 不可用时安全兜底到 Production', () => {
+test('微信 getAccountInfoSync 不可用或环境未知时安全兜底到 Production', () => {
     global.wx = { request: () => {} };
     assert.equal(cloud.getApiBase(), 'https://api.tcjstory.cn/v1/cocos-zyx');
     assert.equal(cloud.getEnvName(), 'production');
+    global.wx.getAccountInfoSync = () => ({ miniProgram: { envVersion: 'unexpected' } });
+    assert.equal(cloud.getApiBase(), 'https://api.tcjstory.cn/v1/cocos-zyx');
+    global.wx.getAccountInfoSync = () => { throw new Error('environment unavailable'); };
+    assert.equal(cloud.getApiBase(), 'https://api.tcjstory.cn/v1/cocos-zyx');
 });
 
-test('V21客户端遇到只支持V20的服务不扣体力开局', async () => {
+test('V34客户端遇到只支持V33的服务不扣体力开局', async () => {
     store.set('zyx_cloud_token', 'test-token');
     const requests = [];
     global.wx = {
         getAccountInfoSync: () => ({ miniProgram: { envVersion: 'trial' } }),
         request: options => {
             requests.push(options.url);
-            options.success({ statusCode: 200, data: { code: 0, data: { capabilities: waveCapabilities.filter(capability => capability !== 'short-opening-v21') } } });
+            options.success({ statusCode: 200, data: { code: 0, data: { capabilities: waveCapabilities.filter(capability => capability !== 'top-space-rise-v34') } } });
         },
     };
-    await assert.rejects(cloud.cloudService.startRound('needs_v21'), /游戏服务更新中/);
+    await assert.rejects(cloud.cloudService.startRound('needs_v34'), /游戏服务更新中/);
     assert.equal(requests.length, 1);
     assert.ok(requests[0].endsWith('/health'));
 });

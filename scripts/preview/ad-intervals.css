@@ -1,0 +1,97 @@
+#preview-ad-intervals {
+    position: fixed;
+    z-index: 20;
+    color: #604638;
+    font: 11px/1.15 system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+#preview-ad-intervals[hidden],
+#preview-ad-intervals [hidden] {
+    display: none;
+}
+
+#preview-ad-intervals .ad-interval-card,
+#preview-ad-intervals .ad-interval-history {
+    box-sizing: border-box;
+    border: 1px solid #b99a74;
+    border-radius: 9px;
+    background: #fff8e4;
+    box-shadow: 0 2px 4px #6a4e3829;
+}
+
+#preview-ad-intervals .ad-interval-card {
+    padding: 3px 1px 0;
+}
+
+#preview-ad-intervals [data-rows] {
+    color: #375c3c;
+    font-size: 19px;
+    line-height: 21px;
+}
+
+#preview-ad-intervals button {
+    display: block;
+    width: 100%;
+    padding: 5px 0;
+    border: 0;
+    border-radius: 0 0 8px 8px;
+    color: #4d613d;
+    background: #e8efcf;
+    font: inherit;
+    cursor: pointer;
+}
+
+#preview-ad-intervals .ad-interval-history {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 5px);
+    width: min(238px, 68vw);
+    padding: 12px;
+    overflow: auto;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+#preview-ad-intervals h2 {
+    margin: 0;
+    font-size: 14px;
+}
+
+#preview-ad-intervals ol,
+#preview-ad-intervals p {
+    margin: 6px 0 0;
+    padding: 0;
+}
+
+#preview-ad-intervals li {
+    list-style: none;
+    padding: 7px 0 0;
+    margin: 7px 0 0;
+    border-top: 1px solid #e3d4b6;
+}
+
+#preview-ad-intervals.ad-interval-compact .ad-interval-card {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 0 0 5px;
+}
+
+#preview-ad-intervals.ad-interval-compact [data-rows] {
+    font-size: 13px;
+    line-height: 18px;
+}
+
+#preview-ad-intervals.ad-interval-compact button {
+    width: auto;
+    padding: 3px 5px;
+    border-radius: 0 8px 8px 0;
+}
+
+#preview-ad-intervals.ad-interval-compact .ad-interval-history {
+    top: calc(100% + 5px);
+    left: 0;
+}

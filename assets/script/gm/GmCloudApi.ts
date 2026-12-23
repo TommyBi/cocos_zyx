@@ -5,7 +5,7 @@
  * 微信产物中不包含任何调试接口路径与相关文案。
  * 仅在指向本地开发服务（zyx_api_base_override 生效）时允许调用，生产地址一律不同步。
  */
-import { cloudService, getApiBase, isLocalApiOverrideActive } from '../manager/CloudService';
+import { CloudProfile, cloudService, getApiBase, isLocalApiOverrideActive } from '../manager/CloudService';
 import { zyxGameModule } from '../dataModule/ZyxGameModule';
 import { uimanager } from '../manager/UIManager';
 
@@ -15,6 +15,17 @@ export type GmCloudHooks = {
     /** 确保已完成云端建档（拿到 token）。 */
     ensureCloudProfileReady: () => Promise<void>;
 };
+
+export type GmCityReplayResult = { activeCityId: string; profile: CloudProfile; refundedBeans: number };
+
+/** 重置指定试玩城市并退还由服务端记账的实付开心豆。 */
+export async function resetCloudCity(cityId: string, ready: () => Promise<void>): Promise<GmCityReplayResult> {
+    if (!/^http:\/\/(localhost|127\.0\.0\.1):\d+\//.test(getApiBase())) {
+        throw new Error('请在本地预览中重置城市');
+    }
+    await ready();
+    return cloudService.postAuthenticated('/debug/footprints/cities/' + encodeURIComponent(cityId) + '/reset', {});
+}
 
 /** GM 发放后把开心豆/等级绝对值写回云端，避免下次 bootstrap/结算覆盖本地发放。 */
 export async function pushDebugProfileToCloud(hooks: GmCloudHooks): Promise<void> {
@@ -52,7 +63,8 @@ export async function resetCloudAccount(
         const data = await cloudService.postAuthenticated('/debug/reset', {});
         // 云端成功后再清除本地；失败时保留原存档与待同步记录。
         zyxGameModule.resetLocalAccount();
-        ['zyx_pending_start_round_id', 'zyx_pending_stamina_share_id', 'zyx_pending_tool_exchange',
+        ['night_melt_hint_' + data.profile.playerId, 'zyx_pending_start_round_id',
+            'zyx_pending_stamina_share_id', 'zyx_pending_tool_exchange',
             'zyx_tool_reward_hammer', 'zyx_tool_reward_magicWand'].forEach(key => cc.sys.localStorage.removeItem(key));
         hooks.applyServerProfile(data.profile);
         hooks.refreshInventoryDisplays();

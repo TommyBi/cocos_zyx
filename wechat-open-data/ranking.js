@@ -12,14 +12,19 @@ function readOwner(list, key) {
     return item && typeof item.value === 'string' ? item.value : '';
 }
 
-function rankFriends(data, key, self, selfScore, selfOwner) {
+function readStars(list, key, owner) {
+    const starKey = key.replace('best_score', 'footprint_stars');
+    return owner && readOwner(list, starKey) === owner ? readScore(list, starKey) : null;
+}
+
+function rankFriends(data, key, self, selfScore, selfOwner, selfStars = null) {
     const unique = new Map();
     (Array.isArray(data) ? data : []).forEach(user => {
         const id = user && (user.openid || user.openId);
         const score = user && readScore(user.KVDataList, key);
         if (!id || score === null) return;
         unique.set(id, { id, nickname: user.nickname || user.nickName || '微信好友', avatarUrl: user.avatarUrl || '',
-            score, owner: readOwner(user.KVDataList, key) });
+            stars: readStars(user.KVDataList, key, readOwner(user.KVDataList, key)), score, owner: readOwner(user.KVDataList, key) });
     });
     const own = selfOwner && Array.from(unique.values()).find(entry => entry.owner === selfOwner);
     const reportedId = self && (self.openId || self.openid);
@@ -27,7 +32,7 @@ function rankFriends(data, key, self, selfScore, selfOwner) {
     const selfId = own ? own.id : reportedId === 'selfOpenId' ? '' : reportedId;
     if (selfId && selfScore !== null) {
         unique.set(selfId, { id: selfId, nickname: self.nickName || self.nickname || '我',
-            avatarUrl: self.avatarUrl || '', score: selfScore });
+            avatarUrl: self.avatarUrl || '', score: selfScore, stars: selfStars });
     }
     const entries = Array.from(unique.values()).sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
     entries.forEach((entry, index) => {
@@ -35,8 +40,8 @@ function rankFriends(data, key, self, selfScore, selfOwner) {
         entry.isSelf = entry.id === selfId;
     });
     return { entries, self: entries.find(entry => entry.isSelf) || (self && selfScore !== null
-        ? { nickname: self.nickName || self.nickname || '我', avatarUrl: self.avatarUrl || '', score: selfScore, rank: 0, isSelf: true }
+        ? { nickname: self.nickName || self.nickname || '我', avatarUrl: self.avatarUrl || '', score: selfScore, stars: selfStars, rank: 0, isSelf: true }
         : null) };
 }
 
-module.exports = { readScore, readOwner, rankFriends };
+module.exports = { readScore, readOwner, readStars, rankFriends };

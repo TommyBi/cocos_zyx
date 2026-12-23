@@ -25,6 +25,8 @@ test('发布重置清空资产和对局，排行榜最高分与名次依据保�
       player_id, action_id, kind, item, created_at
     ) VALUES ('p1', 'exchange_old', 'exchange', 'hammer', 200)`);
 
+  db.run("INSERT INTO task_clears VALUES ('p1', '2026-12-15', 3)");
+  db.run("INSERT INTO task_claims VALUES ('p1', '2026-12-15', 'checkin', 1, 123)");
   const first = resetProgress(db, DATA_GENERATION, 999);
   assert.equal(first.reset, true);
   assert.equal(first.playerCount, 2);
@@ -35,7 +37,7 @@ test('发布重置清空资产和对局，排行榜最高分与名次依据保�
     ['p1', '榜首', 'https://cdn.example/a.png', 1, 0, 0, 0, 9000, 10, 0, 0, 500],
     ['p2', '第二', '', 1, 0, 0, 0, 1000, 10, 0, 0, 400],
   ]);
-  for (const table of ['game_rounds', 'round_settlements', 'tool_transactions', 'stamina_share_claims']) {
+  for (const table of ['game_rounds', 'round_settlements', 'tool_transactions', 'stamina_share_claims', 'task_claims', 'task_clears']) {
     assert.equal(db.exec(`SELECT COUNT(*) FROM ${table}`)[0].values[0][0], 0);
   }
   const board = db.exec(`SELECT nickname, highest_single_game_score FROM players

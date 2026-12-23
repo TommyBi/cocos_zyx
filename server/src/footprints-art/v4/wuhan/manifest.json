@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "title": "龟山把风筝托起来",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.f9c78594d358df93.jpg",
+    "sourceCrop": {
+      "x": 0,
+      "y": 289,
+      "width": 941,
+      "height": 603
+    }
+  },
+  "blur": "glass.690f8b283b732dcb.jpg",
+  "bases": [
+    {
+      "file": "base-1.c9a799709df3e545.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-top.f757145988b69aa1.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 124
+    },
+    {
+      "file": "base-2.5a1c0dce2f0b7f46.jpg",
+      "x": 0,
+      "y": 836,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-bottom.d5fa4a4f82d59b65.png",
+      "x": 0,
+      "y": 1548,
+      "width": 941,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "river-ferry",
+      "label": "沿岸客船",
+      "order": 1,
+      "paintOrder": 54,
+      "marker": {
+        "x": 249,
+        "y": 933
+      },
+      "layer": {
+        "file": "river-ferry.3f2f726b38101cdd.png",
+        "x": 63,
+        "y": 894,
+        "width": 262,
+        "height": 126
+      }
+    },
+    {
+      "id": "evening-cloud",
+      "label": "天边的晚霞",
+      "order": 2,
+      "paintOrder": 2,
+      "marker": {
+        "x": 818,
+        "y": 219
+      },
+      "layer": {
+        "file": "evening-cloud.069d0cbc08210a25.png",
+        "x": 571,
+        "y": 30,
+        "width": 370,
+        "height": 316
+      },
+      "glimpse": {
+        "file": "window-evening-cloud.28b7f5d00811b9d9.png",
+        "x": 263,
+        "y": 0,
+        "width": 177,
+        "height": 30
+      }
+    },
+    {
+      "id": "flower-border",
+      "label": "台阶边的花丛",
+      "order": 3,
+      "paintOrder": 18,
+      "marker": {
+        "x": 536,
+        "y": 1217
+      },
+      "layer": {
+        "file": "flower-border.a5213299da832195.png",
+        "x": 433,
+        "y": 1135,
+        "width": 508,
+        "height": 227
+      }
+    },
+    {
+      "id": "west-towers",
+      "label": "江边的高楼",
+      "order": 4,
+      "paintOrder": 3,
+      "marker": {
+        "x": 57,
+        "y": 388
+      },
+      "layer": {
+        "file": "west-towers.493981759ce65144.png",
+        "x": 0,
+        "y": 341,
+        "width": 146,
+        "height": 99
+      },
+      "glimpse": {
+        "file": "window-west-towers.3b079446be432c98.png",
+        "x": 0,
+        "y": 21,
+        "width": 72,
+        "height": 53
+      }
+    },
+    {
+      "id": "grass-leaves",
+      "label": "落在草坡上的叶子",
+      "order": 5,
+      "paintOrder": 17,
+      "marker": {
+        "x": 297,
+        "y": 1608
+      },
+      "layer": {
+        "file": "grass-leaves.984026f1b5557677.png",
+        "x": 0,
+        "y": 1270,
+        "width": 472,
+        "height": 402
+      }
+    },
+    {
+      "id": "mother-daughter-puddle",
+      "label": "陪你踩一下水",
+      "order": 6,
+      "paintOrder": 115,
+      "marker": {
+        "x": 775,
+        "y": 1405
+      },
+      "layer": {
+        "file": "mother-daughter-puddle.8be7edd5f738c9df.png",
+        "x": 499,
+        "y": 1197,
+        "width": 442,
+        "height": 336
+      }
+    },
+    {
+      "id": "river-light",
+      "label": "一江碎金",
+      "order": 7,
+      "paintOrder": 8,
+      "marker": {
+        "x": 864,
+        "y": 631
+      },
+      "layer": {
+        "file": "river-light.2f0bd81eb0ea3185.png",
+        "x": 768,
+        "y": 594,
+        "width": 173,
+        "height": 165
+      },
+      "glimpse": {
+        "file": "window-river-light.4913e98c2ca0a555.png",
+        "x": 356,
+        "y": 139,
+        "width": 84,
+        "height": 84
+      }
+    },
+    {
+      "id": "west-cloud",
+      "label": "江面上方的云朵",
+      "order": 8,
+      "paintOrder": 1,
+      "marker": {
+        "x": 200,
+        "y": 291
+      },
+      "layer": {
+        "file": "west-cloud.9f95b991f1029afd.png",
+        "x": 0,
+        "y": 216,
+        "width": 448,
+        "height": 134
+      },
+      "glimpse": {
+        "file": "window-west-cloud.110ce0abd0b18996.png",
+        "x": 0,
+        "y": 0,
+        "width": 213,
+        "height": 32
+      }
+    },
+    {
+      "id": "island-street",
+      "label": "洲头小街",
+      "order": 9,
+      "paintOrder": 10,
+      "marker": {
+        "x": 211,
+        "y": 618
+      },
+      "layer": {
+        "file": "island-street.460822dfecd2b413.png",
+        "x": 0,
+        "y": 531,
+        "width": 404,
+        "height": 149
+      },
+      "glimpse": {
+        "file": "window-island-street.d5d7db34dec44e89.png",
+        "x": 0,
+        "y": 110,
+        "width": 192,
+        "height": 76
+      }
+    },
+    {
+      "id": "slope-homes",
+      "label": "半山楼院",
+      "order": 10,
+      "paintOrder": 12,
+      "marker": {
+        "x": 804,
+        "y": 817
+      },
+      "layer": {
+        "file": "slope-homes.81971d04c3d1fcb0.png",
+        "x": 607,
+        "y": 743,
+        "width": 334,
+        "height": 198
+      },
+      "glimpse": {
+        "file": "window-slope-homes.6c7d85044dc92c04.png",
+        "x": 280,
+        "y": 209,
+        "width": 160,
+        "height": 73
+      }
+    },
+    {
+      "id": "autumn-canopy",
+      "label": "探进画框的秋枝",
+      "order": 11,
+      "paintOrder": 65,
+      "marker": {
+        "x": 159,
+        "y": 98
+      },
+      "layer": {
+        "file": "autumn-canopy.be83d4a853bf1664.png",
+        "x": 0,
+        "y": 0,
+        "width": 519,
+        "height": 330
+      },
+      "glimpse": {
+        "file": "window-autumn-canopy.bafa342bddd7ea49.png",
+        "x": 0,
+        "y": 0,
+        "width": 246,
+        "height": 23
+      }
+    },
+    {
+      "id": "left-bush",
+      "label": "坡边的红叶",
+      "order": 12,
+      "paintOrder": 15,
+      "marker": {
+        "x": 89,
+        "y": 1130
+      },
+      "layer": {
+        "file": "left-bush.0d2bdf3a1b008a79.png",
+        "x": 0,
+        "y": 974,
+        "width": 399,
+        "height": 295
+      }
+    },
+    {
+      "id": "hill-homes",
+      "label": "山脚下的人家",
+      "order": 13,
+      "paintOrder": 7,
+      "marker": {
+        "x": 755,
+        "y": 452
+      },
+      "layer": {
+        "file": "hill-homes.0b8b360624501a38.png",
+        "x": 539,
+        "y": 343,
+        "width": 402,
+        "height": 147
+      },
+      "glimpse": {
+        "file": "window-hill-homes.05e28ba10a6090ba.png",
+        "x": 249,
+        "y": 22,
+        "width": 191,
+        "height": 75
+      }
+    },
+    {
+      "id": "bund-clock",
+      "label": "江岸钟楼",
+      "order": 14,
+      "paintOrder": 6,
+      "marker": {
+        "x": 165,
+        "y": 446
+      },
+      "layer": {
+        "file": "bund-clock.c61983e39f18ca2d.png",
+        "x": 139,
+        "y": 392,
+        "width": 168,
+        "height": 107
+      },
+      "glimpse": {
+        "file": "window-bund-clock.d14a21a6a3da6019.png",
+        "x": 61,
+        "y": 45,
+        "width": 86,
+        "height": 57
+      }
+    },
+    {
+      "id": "gold-tree",
+      "label": "石阶旁的银杏色秋树",
+      "order": 15,
+      "paintOrder": 14,
+      "marker": {
+        "x": 549,
+        "y": 953
+      },
+      "layer": {
+        "file": "gold-tree.6a6ce0eedb13d411.png",
+        "x": 280,
+        "y": 805,
+        "width": 456,
+        "height": 342
+      },
+      "glimpse": {
+        "file": "window-gold-tree.55eea1f4f17aa88e.png",
+        "x": 127,
+        "y": 238,
+        "width": 221,
+        "height": 44
+      }
+    },
+    {
+      "id": "bank-skyline",
+      "label": "汉口沿岸楼群",
+      "order": 16,
+      "paintOrder": 4,
+      "marker": {
+        "x": 277,
+        "y": 382
+      },
+      "layer": {
+        "file": "bank-skyline.46a7aadcfbaa8b7c.png",
+        "x": 120,
+        "y": 324,
+        "width": 466,
+        "height": 135
+      },
+      "glimpse": {
+        "file": "window-bank-skyline.95937cadde519aa3.png",
+        "x": 53,
+        "y": 13,
+        "width": 225,
+        "height": 70
+      }
+    },
+    {
+      "id": "river-foam",
+      "label": "江心白浪",
+      "order": 17,
+      "paintOrder": 9,
+      "marker": {
+        "x": 572,
+        "y": 754
+      },
+      "layer": {
+        "file": "river-foam.b092b9060af5ecb9.png",
+        "x": 412,
+        "y": 671,
+        "width": 342,
+        "height": 148
+      },
+      "glimpse": {
+        "file": "window-river-foam.fdeda2e18bad1d41.png",
+        "x": 189,
+        "y": 175,
+        "width": 167,
+        "height": 76
+      }
+    },
+    {
+      "id": "terrace-awning",
+      "label": "坡上凉棚",
+      "order": 18,
+      "paintOrder": 13,
+      "marker": {
+        "x": 867,
+        "y": 1008
+      },
+      "layer": {
+        "file": "terrace-awning.f9cf0247d6d43d84.png",
+        "x": 707,
+        "y": 848,
+        "width": 234,
+        "height": 364
+      },
+      "glimpse": {
+        "file": "window-terrace-awning.02a25cd3312dab79.png",
+        "x": 327,
+        "y": 258,
+        "width": 113,
+        "height": 24
+      }
+    },
+    {
+      "id": "red-roofs",
+      "label": "近岸的红瓦屋",
+      "order": 19,
+      "paintOrder": 11,
+      "marker": {
+        "x": 100,
+        "y": 749
+      },
+      "layer": {
+        "file": "red-roofs.2b4cada3d461a4d0.png",
+        "x": 0,
+        "y": 690,
+        "width": 233,
+        "height": 139
+      },
+      "glimpse": {
+        "file": "window-red-roofs.9eaad72979b92b5a.png",
+        "x": 0,
+        "y": 184,
+        "width": 112,
+        "height": 72
+      }
+    },
+    {
+      "id": "stair-walker",
+      "label": "石阶上的行人",
+      "order": 20,
+      "paintOrder": 95,
+      "marker": {
+        "x": 392,
+        "y": 1192
+      },
+      "layer": {
+        "file": "stair-walker.d0e6cf944e068ff1.png",
+        "x": 360,
+        "y": 1139,
+        "width": 65,
+        "height": 140
+      }
+    },
+    {
+      "id": "wildflowers",
+      "label": "石阶下的小花",
+      "order": 21,
+      "paintOrder": 16,
+      "marker": {
+        "x": 635,
+        "y": 1556
+      },
+      "layer": {
+        "file": "wildflowers.5c64442901bd9145.png",
+        "x": 604,
+        "y": 1512,
+        "width": 337,
+        "height": 160
+      }
+    },
+    {
+      "id": "plane-trail",
+      "label": "越过江城的客机",
+      "order": 22,
+      "paintOrder": 66,
+      "marker": {
+        "x": 442,
+        "y": 125
+      },
+      "layer": {
+        "file": "plane-trail.f22e6810f7e45352.png",
+        "x": 159,
+        "y": 111,
+        "width": 315,
+        "height": 82
+      }
+    },
+    {
+      "id": "yellow-crane-tower",
+      "label": "远望黄鹤楼",
+      "order": 23,
+      "paintOrder": 38,
+      "marker": {
+        "x": 850,
+        "y": 369
+      },
+      "layer": {
+        "file": "yellow-crane-tower.72a1028f04941321.png",
+        "x": 815,
+        "y": 328,
+        "width": 69,
+        "height": 77
+      },
+      "glimpse": {
+        "file": "window-yellow-crane-tower.255d90823a9fe964.png",
+        "x": 378,
+        "y": 15,
+        "width": 39,
+        "height": 43
+      }
+    },
+    {
+      "id": "bund-houses",
+      "label": "沿江的街坊",
+      "order": 24,
+      "paintOrder": 5,
+      "marker": {
+        "x": 66,
+        "y": 475
+      },
+      "layer": {
+        "file": "bund-houses.e06c7d0f7ef45e27.png",
+        "x": 0,
+        "y": 411,
+        "width": 152,
+        "height": 120
+      },
+      "glimpse": {
+        "file": "window-bund-houses.ea29d152784cb7be.png",
+        "x": 0,
+        "y": 54,
+        "width": 75,
+        "height": 63
+      }
+    },
+    {
+      "id": "hill-pavilion",
+      "label": "临水的楼阁",
+      "order": 25,
+      "paintOrder": 47,
+      "marker": {
+        "x": 260,
+        "y": 745
+      },
+      "layer": {
+        "file": "hill-pavilion.ba93418a7014e901.png",
+        "x": 189,
+        "y": 679,
+        "width": 142,
+        "height": 133
+      },
+      "glimpse": {
+        "file": "window-hill-pavilion.2d2fe1d11d763f9d.png",
+        "x": 85,
+        "y": 179,
+        "width": 73,
+        "height": 69
+      }
+    },
+    {
+      "id": "river-barge",
+      "label": "横过桥下的长船",
+      "order": 26,
+      "paintOrder": 51,
+      "marker": {
+        "x": 700,
+        "y": 631
+      },
+      "layer": {
+        "file": "river-barge.4fb44f2e15cea1aa.png",
+        "x": 556,
+        "y": 546,
+        "width": 385,
+        "height": 135
+      },
+      "glimpse": {
+        "file": "window-river-barge.e08c4f6cda7e7ed8.png",
+        "x": 256,
+        "y": 117,
+        "width": 184,
+        "height": 70
+      }
+    },
+    {
+      "id": "umbrella-table",
+      "label": "小阳伞下歇脚",
+      "order": 27,
+      "paintOrder": 80,
+      "marker": {
+        "x": 489,
+        "y": 1124
+      },
+      "layer": {
+        "file": "umbrella-table.28fb73f012ded74f.png",
+        "x": 408,
+        "y": 1047,
+        "width": 145,
+        "height": 150
+      }
+    },
+    {
+      "id": "hillside-tea-table",
+      "label": "坡上吃小龙虾",
+      "order": 28,
+      "paintOrder": 90,
+      "marker": {
+        "x": 837,
+        "y": 1208
+      },
+      "layer": {
+        "file": "hillside-tea-table.0a66ff92a8c6fa01.png",
+        "x": 517,
+        "y": 1011,
+        "width": 424,
+        "height": 540
+      }
+    },
+    {
+      "id": "yangtze-bridge",
+      "label": "武汉长江大桥",
+      "order": 29,
+      "paintOrder": 45,
+      "marker": {
+        "x": 514,
+        "y": 524
+      },
+      "layer": {
+        "file": "yangtze-bridge.09b1b4edba562883.png",
+        "x": 0,
+        "y": 474,
+        "width": 941,
+        "height": 161
+      },
+      "glimpse": {
+        "file": "window-yangtze-bridge.03336913dbda62bc.png",
+        "x": 0,
+        "y": 83,
+        "width": 440,
+        "height": 82
+      }
+    },
+    {
+      "id": "father-son-kite",
+      "label": "一起放飞红燕子",
+      "order": 30,
+      "paintOrder": 120,
+      "marker": {
+        "x": 397,
+        "y": 1317
+      },
+      "layer": {
+        "file": "father-son-kite.97a682f5bf8efba0.png",
+        "x": 0,
+        "y": 45,
+        "width": 784,
+        "height": 1606
+      },
+      "glimpse": {
+        "file": "window-father-son-kite.b569e475f8617b64.png",
+        "x": 0,
+        "y": 0,
+        "width": 370,
+        "height": 282
+      }
+    }
+  ],
+  "files": {
+    "window.f9c78594d358df93.jpg": {
+      "sha256": "f9c78594d358df93690997d70067b10e6cdc5d85c29ab08384cb57ee3c746d3f",
+      "bytes": 57159
+    },
+    "glass.690f8b283b732dcb.jpg": {
+      "sha256": "690f8b283b732dcb32debbd4602ac7284626188a36f9c494cc276b2943d6cc91",
+      "bytes": 4878
+    },
+    "river-ferry.3f2f726b38101cdd.png": {
+      "sha256": "3f2f726b38101cdd1e8c673031035313d641232932a315110aac854f9c1779de",
+      "bytes": 34801
+    },
+    "evening-cloud.069d0cbc08210a25.png": {
+      "sha256": "069d0cbc08210a258b2a838c826b071507d860cd6a93f6c3d8833152a8b3539e",
+      "bytes": 128954
+    },
+    "window-evening-cloud.28b7f5d00811b9d9.png": {
+      "sha256": "28b7f5d00811b9d92ffc808374ff8c25f7032f135b50d59cba7e43cc51c2bfdf",
+      "bytes": 8641
+    },
+    "flower-border.a5213299da832195.png": {
+      "sha256": "a5213299da8321954b6f2ab40de9484c3ea72590de8631ec610989d6038c7317",
+      "bytes": 181918
+    },
+    "west-towers.493981759ce65144.png": {
+      "sha256": "493981759ce651447ccb5a2cd832762936fd427ed3932fa3000145fd4fdeab72",
+      "bytes": 23904
+    },
+    "window-west-towers.3b079446be432c98.png": {
+      "sha256": "3b079446be432c98aa76bf68261c6890964ee661233fb588b95276b8589cb6e7",
+      "bytes": 8445
+    },
+    "grass-leaves.984026f1b5557677.png": {
+      "sha256": "984026f1b5557677d97ca9038ee69c67e5bdae0075d6434e6eaa83b17c0b5e6f",
+      "bytes": 213195
+    },
+    "mother-daughter-puddle.8be7edd5f738c9df.png": {
+      "sha256": "8be7edd5f738c9df5d38771fea378b69c25bcf29e8e5c6b10a357df17be960b9",
+      "bytes": 288312
+    },
+    "river-light.2f0bd81eb0ea3185.png": {
+      "sha256": "2f0bd81eb0ea3185a479fe667f048c90f6a00bb0bc76cc4633f2c11828e6d7e5",
+      "bytes": 40369
+    },
+    "window-river-light.4913e98c2ca0a555.png": {
+      "sha256": "4913e98c2ca0a55545bebd7835c9274d3aea63d8004e387098aac61023bcd225",
+      "bytes": 13646
+    },
+    "west-cloud.9f95b991f1029afd.png": {
+      "sha256": "9f95b991f1029afddad3b0d0ccf5d6174e2b9fb8dc95e77a61c1f81a3590901c",
+      "bytes": 73626
+    },
+    "window-west-cloud.110ce0abd0b18996.png": {
+      "sha256": "110ce0abd0b189963f93034860884d7dc91d1831e8d55c4d9e6a48afdd5ae6c8",
+      "bytes": 10977
+    },
+    "island-street.460822dfecd2b413.png": {
+      "sha256": "460822dfecd2b4132ccf57f12dda962132c16c432e33ffe71f3bc2d5bd2b1abb",
+      "bytes": 97721
+    },
+    "window-island-street.d5d7db34dec44e89.png": {
+      "sha256": "d5d7db34dec44e895e753e9d761cc6628d2917c26eff03a1d7e21ad20127a336",
+      "bytes": 30461
+    },
+    "slope-homes.81971d04c3d1fcb0.png": {
+      "sha256": "81971d04c3d1fcb0c1caa34ff0222c3df45593c0c2c29f12bae7c246787e1256",
+      "bytes": 90415
+    },
+    "window-slope-homes.6c7d85044dc92c04.png": {
+      "sha256": "6c7d85044dc92c04a96ca4902f83daf969dc6f3249f6d4f921a8348422642178",
+      "bytes": 24658
+    },
+    "autumn-canopy.be83d4a853bf1664.png": {
+      "sha256": "be83d4a853bf1664ae6089d3345d821b618ab678c275210bdbb38d40e61d00df",
+      "bytes": 228212
+    },
+    "window-autumn-canopy.bafa342bddd7ea49.png": {
+      "sha256": "bafa342bddd7ea490ea8c430b0e08222727bee6a3f262bdc47a798db53a661db",
+      "bytes": 3185
+    },
+    "left-bush.0d2bdf3a1b008a79.png": {
+      "sha256": "0d2bdf3a1b008a79a43141b3349abe24b231217a6a01235ffcc70250c0562cd1",
+      "bytes": 205151
+    },
+    "hill-homes.0b8b360624501a38.png": {
+      "sha256": "0b8b360624501a38f8ce071b70b718f54e29e4b3fb4762f872f48a4581bb790f",
+      "bytes": 93287
+    },
+    "window-hill-homes.05e28ba10a6090ba.png": {
+      "sha256": "05e28ba10a6090baeee38959cc5eb185029cea16078173241645bd81ef8af5be",
+      "bytes": 29446
+    },
+    "bund-clock.c61983e39f18ca2d.png": {
+      "sha256": "c61983e39f18ca2df0e70465bd19b9a8d0076d0335b30af1df14e62a39597781",
+      "bytes": 19215
+    },
+    "window-bund-clock.d14a21a6a3da6019.png": {
+      "sha256": "d14a21a6a3da60198c85cdd5c724fcb0c7c53124e0f834256241d3fdc22d19f5",
+      "bytes": 7898
+    },
+    "gold-tree.6a6ce0eedb13d411.png": {
+      "sha256": "6a6ce0eedb13d411cf00208aa348b0f85ab8e61bea336a5d1c5ee39a8586cf5a",
+      "bytes": 246363
+    },
+    "window-gold-tree.55eea1f4f17aa88e.png": {
+      "sha256": "55eea1f4f17aa88e1a7195f08378ffec3e49fbc2387840118dc95475e859a40e",
+      "bytes": 12213
+    },
+    "bank-skyline.46a7aadcfbaa8b7c.png": {
+      "sha256": "46a7aadcfbaa8b7c2f22fbf2ada90c89f1e672dfd19a6ba0e7eecaad53491f9e",
+      "bytes": 74656
+    },
+    "window-bank-skyline.95937cadde519aa3.png": {
+      "sha256": "95937cadde519aa35e1d2e729f47a2ef8a4e6612e266adcb932980e527a1c888",
+      "bytes": 25975
+    },
+    "river-foam.b092b9060af5ecb9.png": {
+      "sha256": "b092b9060af5ecb9aa278b1802b5f658237689ce368df6b230e34eb4338559c5",
+      "bytes": 56283
+    },
+    "window-river-foam.fdeda2e18bad1d41.png": {
+      "sha256": "fdeda2e18bad1d413bdc4c896e66ba10ce92b050871462b7cd3916858915a4e6",
+      "bytes": 20125
+    },
+    "terrace-awning.f9cf0247d6d43d84.png": {
+      "sha256": "f9cf0247d6d43d846172998aa1e2f106aa250ca28ed29a39af06592eb8192445",
+      "bytes": 167364
+    },
+    "window-terrace-awning.02a25cd3312dab79.png": {
+      "sha256": "02a25cd3312dab7992c2836450defaf645643e2bd9ceb31ce602c145a507f1b0",
+      "bytes": 3476
+    },
+    "red-roofs.2b4cada3d461a4d0.png": {
+      "sha256": "2b4cada3d461a4d0b230d2cde1c6540a09393177f4bfc212fe84c37a835251dc",
+      "bytes": 52840
+    },
+    "window-red-roofs.9eaad72979b92b5a.png": {
+      "sha256": "9eaad72979b92b5a157a65d398186bfe439d13bf12dd5577216b577cf51cd096",
+      "bytes": 17200
+    },
+    "stair-walker.d0e6cf944e068ff1.png": {
+      "sha256": "d0e6cf944e068ff139404bee46e4e87d574db5c9ffe9f21ff4acee974ec4e943",
+      "bytes": 17574
+    },
+    "wildflowers.5c64442901bd9145.png": {
+      "sha256": "5c64442901bd91452c99a7913e14555046c006036794ff6b695159318bbb379c",
+      "bytes": 104880
+    },
+    "plane-trail.f22e6810f7e45352.png": {
+      "sha256": "f22e6810f7e45352054133f603befefc6a21fa006b4c2c6f1c8bd3286e61c8e6",
+      "bytes": 13556
+    },
+    "yellow-crane-tower.72a1028f04941321.png": {
+      "sha256": "72a1028f049413218891041dc453c61bd3cbcb7ea947c626cf9f2263ecaa6b76",
+      "bytes": 10080
+    },
+    "window-yellow-crane-tower.255d90823a9fe964.png": {
+      "sha256": "255d90823a9fe964193f882824094f500719dd678dbb9967986d26bb00901911",
+      "bytes": 4371
+    },
+    "bund-houses.e06c7d0f7ef45e27.png": {
+      "sha256": "e06c7d0f7ef45e2738a21b9deb931d26f2512a1ce2609e618622177e83965c1c",
+      "bytes": 31786
+    },
+    "window-bund-houses.ea29d152784cb7be.png": {
+      "sha256": "ea29d152784cb7becf019c4b277aba3124b187ee97d62597e83293a19c434b20",
+      "bytes": 10558
+    },
+    "hill-pavilion.ba93418a7014e901.png": {
+      "sha256": "ba93418a7014e9012f3ec1e3e7b765304c9676dec5cd9002d4f0ab1f13f4bac7",
+      "bytes": 34564
+    },
+    "window-hill-pavilion.2d2fe1d11d763f9d.png": {
+      "sha256": "2d2fe1d11d763f9dbd99c179a276de3282f40129e739be510479fe9b1e9585ed",
+      "bytes": 11732
+    },
+    "river-barge.4fb44f2e15cea1aa.png": {
+      "sha256": "4fb44f2e15cea1aa6d1577bdacbb7c551e3915f5fdeb2d0f5267d1d294c7aa20",
+      "bytes": 36229
+    },
+    "window-river-barge.e08c4f6cda7e7ed8.png": {
+      "sha256": "e08c4f6cda7e7ed8834df62fa15d0a0c464cbc4d423c204ea578365e7839ad47",
+      "bytes": 15025
+    },
+    "umbrella-table.28fb73f012ded74f.png": {
+      "sha256": "28fb73f012ded74f94677145e33c507b3a71aa57d7684557ef2b375dc5d63e39",
+      "bytes": 43054
+    },
+    "hillside-tea-table.0a66ff92a8c6fa01.png": {
+      "sha256": "0a66ff92a8c6fa01703328f1282ebbb237b88cf1b5d9672d7c9d15f59650a869",
+      "bytes": 496282
+    },
+    "yangtze-bridge.09b1b4edba562883.png": {
+      "sha256": "09b1b4edba562883cc92c29b1df72292e564a8a367068d6b2e6841e59bae8090",
+      "bytes": 202325
+    },
+    "window-yangtze-bridge.03336913dbda62bc.png": {
+      "sha256": "03336913dbda62bc964effb669438983a3b161db3e631525b373571e0f26cc46",
+      "bytes": 61621
+    },
+    "father-son-kite.97a682f5bf8efba0.png": {
+      "sha256": "97a682f5bf8efba0057f5eb127839c8723eed021118108c6889f04f3e753d14a",
+      "bytes": 723685
+    },
+    "window-father-son-kite.b569e475f8617b64.png": {
+      "sha256": "b569e475f8617b640ac0c7e070833b166b62647bbd41bd2575d631612db82c22",
+      "bytes": 15107
+    },
+    "base-1.c9a799709df3e545.jpg": {
+      "sha256": "c9a799709df3e5452a805e3e061d9b7bf19444eb04a68762fc8d4d8cc3210e74",
+      "bytes": 148959
+    },
+    "rim-top.f757145988b69aa1.png": {
+      "sha256": "f757145988b69aa150faae0f90889abfd0f605ad03a454c1b5b41b0b8b368406",
+      "bytes": 41443
+    },
+    "base-2.5a1c0dce2f0b7f46.jpg": {
+      "sha256": "5a1c0dce2f0b7f46bfeba9eee9f5fbe89bbb2b7a23883ff6f68fa57ea2ebea78",
+      "bytes": 239153
+    },
+    "rim-bottom.d5fa4a4f82d59b65.png": {
+      "sha256": "d5fa4a4f82d59b658875cbec0c5ff8604b9365a0c9ce3422473fc35d1ae54baf",
+      "bytes": 76041
+    }
+  }
+}

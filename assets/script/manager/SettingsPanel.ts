@@ -157,7 +157,7 @@ export default class SettingsPanel {
         const switchHeight = 48;
         const thumbTravel = 20;
         const node = uimanager.createRect(parent, 'settingSwitch', switchWidth, switchHeight, initial ? SAGE : MUTED, 255, 24, x, y);
-        node.addComponent(cc.Button);
+        uimanager.addPressButton(node);
 
         const trackOutline = new cc.Node('switchTrackOutline');
         trackOutline.zIndex = 1;
@@ -197,20 +197,10 @@ export default class SettingsPanel {
                 .to(0.14, { x: enabled ? thumbTravel : -thumbTravel }, { easing: 'sineOut' })
                 .start();
         };
-        node.on(cc.Node.EventType.TOUCH_START, () => {
-            cc.Tween.stopAllByTarget(node);
-            cc.tween(node).to(0.06, { scale: 0.96 }).start();
-        });
         node.on(cc.Node.EventType.TOUCH_END, () => {
             enabled = !enabled;
             paint();
-            cc.Tween.stopAllByTarget(node);
-            cc.tween(node).to(0.12, { scale: 1 }, { easing: 'backOut' }).start();
             onChange(enabled);
-        });
-        node.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.Tween.stopAllByTarget(node);
-            cc.tween(node).to(0.1, { scale: 1 }).start();
         });
     }
 

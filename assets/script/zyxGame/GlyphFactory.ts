@@ -120,8 +120,9 @@ function layoutActionButton(button: cc.Node, glyphWidth: number, fontSize?: numb
     return { x: (leading ? -1 : 1) * (node.width + gap) / 2 * fit, scale: iconScale * fit };
 }
 
-export function decorateActionButton(button: cc.Node, icon: 'video' | 'share' | 'back' | 'restart' | 'reviveCard', fontSize?: number): void {
-    const layout = layoutActionButton(button, icon === 'video' || icon === 'share' || icon === 'reviveCard' ? 64 : 44, fontSize, icon === 'video' || icon === 'reviveCard');
+export function decorateActionButton(button: cc.Node, icon: 'video' | 'share' | 'back' | 'restart' | 'reviveCard',
+    fontSize?: number, position: 'left' | 'right' = icon === 'video' || icon === 'reviveCard' ? 'left' : 'right'): void {
+    const layout = layoutActionButton(button, icon === 'video' || icon === 'share' || icon === 'reviveCard' ? 64 : 44, fontSize, position === 'left');
     if (icon === 'reviveCard') {
         const art = new cc.Node('reviveCardGlyph'); button.addChild(art); art.zIndex = 60;
         art.setPosition(layout.x, 2);
@@ -230,7 +231,7 @@ export function createShareGlyph(parent: cc.Node, x: number, y: number, scale: n
 }
 
 /** 导航动作统一使用暖棕细线与圆滑曲线，不附加小底板。 */
-function createNavigationGlyph(parent: cc.Node, icon: 'back' | 'restart' | 'play' | 'exit' | 'done', x: number, y: number, scale: number): cc.Node {
+export function createNavigationGlyph(parent: cc.Node, icon: 'back' | 'restart' | 'play' | 'exit' | 'done', x: number, y: number, scale: number): cc.Node {
     const node = new cc.Node(`${icon}Glyph`);
     node.setPosition(x, y); node.scale = scale; node.zIndex = 60; parent.addChild(node);
     const g = node.addComponent(cc.Graphics);

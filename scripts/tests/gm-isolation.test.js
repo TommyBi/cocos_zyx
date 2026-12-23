@@ -153,6 +153,25 @@ test('微信构建脚本串联 GM 剥离与产物字符串检查', () => {
   assert.ok(orchestrator.includes('check-wechat-gm.js'), '构建后必须执行产物 GM 字符串检查');
 });
 
+test('微信提审与正式发布共用硬门禁，构建和上传均不能绕过', () => {
+  const pkg = JSON.parse(fs.readFileSync(packageJsonPath, 'utf8'));
+  assert.ok(pkg.scripts['check:wechat-release'].includes('verify-wechat-release.js'));
+  assert.ok(pkg.scripts['release:wechat'].includes('build:wechat'));
+  assert.ok(pkg.scripts['release:wechat'].includes('upload-wechat.js'));
+  const orchestrator = fs.readFileSync(path.join(repoRoot, 'scripts', 'build-wechat.js'), 'utf8');
+  assert.ok(orchestrator.includes('verify-release-procedure.js'), '构建前必须执行发布流程回归');
+  assert.ok(orchestrator.includes('verify-wechat-release.js'), '构建完成前必须执行同包路由硬门禁');
+  const upload = fs.readFileSync(path.join(repoRoot, 'scripts', 'upload-wechat.js'), 'utf8');
+  assert.ok(upload.includes('verify-release-procedure.js'), '上传前必须执行发布流程回归');
+  assert.ok(upload.includes('verify-wechat-release.js'), '上传前必须重新执行同包路由硬门禁');
+  assert.ok(upload.includes('process.argv[2]'), '上传版本必须显式指定并与客户端版本核对');
+  const gate = fs.readFileSync(path.join(repoRoot, 'scripts', 'verify-wechat-release.js'), 'utf8');
+  for (const required of ['develop', 'trial', 'release', 'unknown', 'missingMethod', 'throws',
+    'PRODUCTION_API_BASE', 'STAGING_API_BASE', 'friendScoreKey', '__ZYX_WECHAT_REVIEW_BUILD__']) {
+    assert.ok(gate.includes(required), `发布硬门禁缺少 ${required} 检查`);
+  }
+});
+
 test('strip-gm-code：hide 移出 gm 目录并清理缓存，restore 完整恢复', () => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-gm-strip-'));
   const gmFixtureDir = path.join(fixture, 'assets', 'script', 'gm');

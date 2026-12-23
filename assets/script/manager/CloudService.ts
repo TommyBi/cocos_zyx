@@ -1,5 +1,7 @@
+import type { NightAction, NightUpdate, Reward } from './NightProtocol';
+import type { Task, TaskSnapshot } from './TaskProtocol';
 import { getWxApi } from './PlatformAdapter';
-import { BOARD_RULES_VERSION, RoundToolState } from '../dataModule/BoardEngine';
+import { BOARD_RULES_VERSION, DifficultyProfile, isDifficultyProfile, RoundToolState } from '../dataModule/BoardEngine';
 import { MOOD_COLLECTION_RULE } from '../dataModule/MoodBeanConfig';
 
 const PRODUCTION_API_BASE = 'https://api.tcjstory.cn/v1/cocos-zyx';
@@ -13,7 +15,10 @@ const ROUND_START_CAPABILITIES = [
     'round-checkpoints-v1', 'revive-card-v11', 'round-tools-lightning-v12', 'rising-specials-lightning-v13',
     'reward-intents-v1', 'security-audit-v1', 'round-tool-three-video-v14', 'lightning-ten-rows-v15',
     'auto-rescue-v16', 'difficulty-waves-v17', 'scoring-waves-v18', 'tap-lightning-v19',
-    'round-tool-share-v20', 'short-opening-v21',
+    'round-tool-share-v20', 'short-opening-v21', 'remote-difficulty-v22', 'lightning-fifteen-rows-v23',
+    'progressive-ad-relief-v24', 'lightning-tool-v25', 'eight-row-rescue-v26', 'peak-wide-block-v27',
+    'delayed-wide-block-v28', 'action-opening-v29', 'score-wide-block-v30', 'score-assistance-v31', 'peak-row-width-v32',
+    'score-tier-rise-v33', 'top-space-rise-v34',
 ];
 
 function cloudError(message: string, businessCode: string): Error {
@@ -29,9 +34,9 @@ function readCloudResponse(status: number, payload: any): any {
 }
 
 /**
- * 两环境自动切换：
- * - 微信正式版（release） → Production
+ * 同一提审／正式包按微信运行环境自动切换，不使用任何编译期审核标记：
  * - 微信开发版/体验版（develop/trial） → Staging
+ * - 微信正式版（release）、未知环境或环境读取失败 → Production
  * - 浏览器 Web 预览 → Staging
  *
  * 所有测试统一走 Staging，服务端修改部署到测试服后生效。
@@ -39,13 +44,12 @@ function readCloudResponse(status: number, payload: any): any {
 export function getApiBase(): string {
     const wxApi = getWxApi();
     if (wxApi && typeof wxApi.request === 'function') {
-        if (typeof window !== 'undefined' && (window as any).__ZYX_WECHAT_REVIEW_BUILD__ === true) return STAGING_API_BASE;
         try {
             const accountInfo = wxApi.getAccountInfoSync && wxApi.getAccountInfoSync();
             const envVersion = accountInfo && accountInfo.miniProgram
                 ? accountInfo.miniProgram.envVersion : 'release';
-            if (envVersion === 'release') return PRODUCTION_API_BASE;
-            return STAGING_API_BASE;
+            if (envVersion === 'develop' || envVersion === 'trial') return STAGING_API_BASE;
+            return PRODUCTION_API_BASE;
         } catch (error) {
             return PRODUCTION_API_BASE;
         }
@@ -78,6 +82,7 @@ export type CloudProfile = {
     experience: number;
     moodBeanBalance: number;
     assetRevision?: number;
+    footprintStars?: number;
     inventory?: { hammer: number; magicWand: number; reviveCard?: number };
     totalMoodBeans: number;
     highestSingleGameScore: number;
@@ -92,6 +97,39 @@ export type StaminaState = {
     nextRecoveryAt: string | null;
     serverTime: string;
     shareAvailableToday?: boolean;
+};
+
+export type FootprintsSlice = { file: string; x: number; y: number; width: number; height: number };
+export type FootprintsOffer = {
+    id: string;
+    unlockMethod?: 'video' | 'beans';
+    label: string;
+    marker: { x: number; y: number };
+    layer: FootprintsSlice;
+    paintOrder: number;
+};
+export type FootprintsCity = {
+    id: string; name: string; region: string; caption?: string; entryCost?: number;
+    completionQuote?: string; shareFocus?: number; trialOnly?: boolean;
+    available: boolean; owned: boolean; count: number; total: number;
+};
+export type FootprintsRoute = { region: string; unlocked: boolean; completed: boolean; ready: boolean; blockedBy?: string };
+export type FootprintsScene = {
+    id: string; name: string; title: string; artRoot: string; blur: string;
+    canvas: { width: number; height: number };
+    bases: FootprintsSlice[];
+    unlocks: FootprintsOffer[];
+};
+export type FootprintsProgress = {
+    footprintStars?: number; starsAdded?: number;
+    unlocked: string[]; available: string[]; prices: Record<string, number>; profile: CloudProfile; routes?: FootprintsRoute[];
+    videoReceipts?: Record<string, string>;
+    duplicate?: boolean;
+};
+export type FootprintsCityState = FootprintsProgress & { owned: boolean; entryCost?: number; scene: FootprintsScene };
+export type FootprintsDirectory = { legacyBenefits?: { stars: number; beans: number }; visitedCityId?: string | null; activeCityId: string; profile: CloudProfile; cities: FootprintsCity[]; routes?: FootprintsRoute[] };
+export type FootprintsGlimpse = {
+    cityId: string; name: string; artRoot: string; file: string; width: number; height: number; overlays: FootprintsSlice[];
 };
 
 export type StaminaShareResult = {
@@ -116,6 +154,7 @@ export type StartRoundResult = {
     isTutorial: boolean;
     collectionRule?: string;
     rulesVersion?: number;
+    difficultyProfile?: DifficultyProfile;
     profile?: CloudProfile;
 };
 
@@ -130,16 +169,26 @@ export type ActiveRound = StartRoundResult & {
 };
 export type ResumeRoundResult = ActiveRound & { actions: any[]; sessionToken: string };
 
+export type NightRank = {
+    rank: number;
+    level: number;
+    nickname: string;
+    avatarUrl: string;
+    footprintStars: number;
+    isSelf: boolean;
+};
+
 export type LeaderboardEntry = {
     rank: number;
     playerId: string;
     nickname: string;
     avatarUrl: string;
     value: number;
+    footprintStars?: number;
     rewardTier: 'gold' | 'silver' | 'bronze' | 'normal';
 };
 
-export type LeaderboardType = 'power' | 'beans';
+export type LeaderboardType = 'power' | 'beans' | 'stars';
 
 /** 两种永久榜单：最高分 / 当前余额，均返回前 200 名及自己的记录。 */
 export type LeaderboardResult = {
@@ -152,6 +201,7 @@ export type LeaderboardResult = {
         rank: number | null;
         /** 自己单局最高分。 */
         bestScore: number;
+        footprintStars?: number;
         /** 所选榜单的当前数值；旧最高分响应可用 bestScore 回退。 */
         value?: number;
         moodBeanBalance?: number;
@@ -183,6 +233,7 @@ export default class CloudService {
 
     private token: string = '';
     private deviceId: string = '';
+    public onBeginnerCompleted: (task: Task) => void = null;
     private startProtocol: { base: string; token: string; expiresAt: number } = null;
 
     /**
@@ -234,6 +285,7 @@ export default class CloudService {
         }
         const result = await this.request('/games/start', 'POST', { roundId, ...ROUND_START_PROTOCOL, ...replacement }, true) as StartRoundResult;
         if (result.collectionRule !== MOOD_COLLECTION_RULE || result.rulesVersion !== BOARD_RULES_VERSION
+            || (result.difficultyProfile !== undefined && !isDifficultyProfile(result.difficultyProfile))
             || typeof result.sessionToken !== 'string' || !result.sessionToken) {
             this.startProtocol = null;
             throw unavailable();
@@ -294,6 +346,63 @@ export default class CloudService {
         return await this.request('/shop/exchanges', 'POST', { actionId, item }, true);
     }
 
+    public getTasks(): Promise<TaskSnapshot> {
+        return this.request('/tasks', 'GET', null, true);
+    }
+
+    public claimTask(id: string, day: string): Promise<TaskSnapshot> {
+        return this.request('/tasks/claim', 'POST', { id, day }, true);
+    }
+
+    public async acknowledgeFootprintBenefits(): Promise<void> {
+        await this.request('/footprints/legacy-benefits/seen', 'POST', {}, true);
+    }
+
+    public startNight(): Promise<(NightUpdate | { finished: true }) & { profile: CloudProfile }> {
+        return this.request('/night/start', 'POST', {}, true);
+    }
+
+    public getNightLeaderboard(): Promise<{ list: NightRank[]; self: NightRank }> {
+        return this.request('/night/leaderboard', 'GET', null, true);
+    }
+
+    public nightStep(roundId: string, version: number, action: NightAction): Promise<NightUpdate & { profile?: CloudProfile }> {
+        return this.request('/night/step', 'POST', { roundId, version, action }, true);
+    }
+
+    public prepareNightVideo(roundId: string, version: number, reward: Reward): Promise<RewardIntent> {
+        return this.request('/night/video', 'POST', { roundId, version, reward }, true);
+    }
+
+    public getFootprintsDirectory(): Promise<FootprintsDirectory> {
+        return this.request('/footprints', 'GET', null, true);
+    }
+
+    public async getFootprintsGlimpse(): Promise<FootprintsGlimpse> {
+        const result = await this.request('/footprints/home', 'GET', null, true);
+        return result.glimpse;
+    }
+
+    public getFootprintsCity(id: string): Promise<FootprintsCityState> {
+        return this.request('/footprints/cities/' + encodeURIComponent(id), 'GET', null, true);
+    }
+
+    public unlockFootprintsCity(id: string, expectedBeanCost: number): Promise<FootprintsProgress & { owned: boolean }> {
+        return this.request('/footprints/cities/' + encodeURIComponent(id) + '/pass', 'POST', { expectedBeanCost }, true);
+    }
+
+    public async visitFootprintsCity(id: string): Promise<void> {
+        await this.request('/footprints/cities/' + encodeURIComponent(id) + '/visits', 'POST', {}, true);
+    }
+
+    public prepareFootprintsVideo(id: string, elementId: string): Promise<RewardIntent> {
+        return this.request('/footprints/cities/' + encodeURIComponent(id) + '/video-intents', 'POST', { elementId }, true);
+    }
+
+    public unlockFootprintsElement(id: string, elementId: string, expectedBeanCost: number, intentId?: string): Promise<FootprintsProgress> {
+        return this.request('/footprints/cities/' + encodeURIComponent(id) + '/unlocks', 'POST', { elementId, expectedBeanCost, intentId }, true);
+    }
+
     public async useTool(roundId: string, item: 'hammer' | 'magicWand', actionIndex: number, target: number, sessionToken?: string, proof?: { actions: any[]; elapsedMs: number }): Promise<{ profile: CloudProfile; roundTools?: RoundToolState }> {
         const actionId = `${roundId}:use:${actionIndex}`;
         return await this.request('/games/tools/use', 'POST', { roundId, item, actionIndex, target, actionId, sessionToken, ...proof }, true);
@@ -320,11 +429,12 @@ export default class CloudService {
     public rememberRewardIntent(placement: string, intentId: string): void {
         cc.sys.localStorage.setItem(this.rewardKey(placement), intentId);
     }
-    public async completeRewardIntent(intent: RewardIntent, sessionToken?: string): Promise<void> {
-        if (intent.completed) return;
+    public async completeRewardIntent(intent: RewardIntent, sessionToken?: string, readResult = false): Promise<{ pieceId?: number }> {
+        if (intent.completed && !readResult) return {};
         const wait = Math.max(0, Math.min(20000, intent.minClaimAt - Date.now()));
-        if (wait) await new Promise(resolve => setTimeout(resolve, wait));
-        await this.request('/games/reward-intents/complete', 'POST', { intentId: intent.intentId, sessionToken }, true);
+        // 浏览器定时器可能略早唤醒，给未到期的凭证留出余量，最终仍以服务端校验为准。
+        if (wait) await new Promise(resolve => setTimeout(resolve, wait + 60));
+        return await this.request('/games/reward-intents/complete', 'POST', { intentId: intent.intentId, sessionToken }, true);
     }
 
     /**
@@ -362,6 +472,8 @@ export default class CloudService {
         this.ensureDeviceId();
         const headers: { [key: string]: string } = { 'Content-Type': 'application/json' };
         if ((authenticated || path === '/players/bootstrap') && this.token) headers.Authorization = `Bearer ${this.token}`;
+        if (path.startsWith('/footprints/')) headers['X-Footprints-Video'] = '1';
+        if (path === '/tasks' || path === '/tasks/claim') headers['X-Daily-Tasks'] = '2';
         const sentToken = this.token;
         const checkAccount = (): void => {
             if (authenticated && (cc.sys.localStorage.getItem('zyx_cloud_token') || '') !== sentToken) {
@@ -387,6 +499,15 @@ export default class CloudService {
             throw error;
         }
         checkAccount();
+        // 只消费服务端在本次操作跨过目标时给出的通知，查询、重放和切换任务不推断完成。
+        if (authenticated && method === 'POST' && result?.beginnerCompleted && !result.duplicate) {
+            try {
+                this.onBeginnerCompleted?.(result.beginnerCompleted);
+            } catch (error) {
+                // 展示失败不应让已经结算的操作被当成网络失败再次提交。
+                cc.warn('[任务] 完成提示未能展示', error);
+            }
+        }
         return result;
     }
 

@@ -181,6 +181,35 @@ export function requestWeChatUserProfile(presentAuthorizationSheet?: () => (() =
     });
 }
 
+let forcedUpdateWxApi: any = null;
+
+export type ForcedUpdatePresenter = {
+    showReady: (onConfirm: () => void) => void;
+    showFailure: (onConfirm: () => void) => void;
+};
+
+/** 更新事件与界面解耦，真实更新和 Web GM 预览共用游戏内弹窗。 */
+export function installWeChatForcedUpdate(presenter: ForcedUpdatePresenter): void {
+    const wxApi = getWxApi();
+    if (!wxApi || forcedUpdateWxApi === wxApi || typeof wxApi.getUpdateManager !== 'function') return;
+    let updateManager: any;
+    try { updateManager = wxApi.getUpdateManager(); } catch (_) { return; }
+    if (!updateManager) return;
+    forcedUpdateWxApi = wxApi;
+
+    const showFailure = (): void => presenter.showFailure(() => {
+        if (typeof wxApi.restartMiniProgram !== 'function') { showFailure(); return; }
+        try { wxApi.restartMiniProgram({ fail: showFailure }); } catch (_) { showFailure(); }
+    });
+    const applyUpdate = (): void => {
+        try { updateManager.applyUpdate(); } catch (_) { showFailure(); }
+    };
+    const showReady = (): void => presenter.showReady(applyUpdate);
+
+    if (typeof updateManager.onUpdateReady === 'function') updateManager.onUpdateReady(showReady);
+    if (typeof updateManager.onUpdateFailed === 'function') updateManager.onUpdateFailed(showFailure);
+}
+
 /**
  * 微信短震动（light）。
  * 只负责平台调用与降级；是否允许震动由 GameSettings 的开关决定。

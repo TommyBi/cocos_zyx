@@ -1,0 +1,515 @@
+{
+  "version": 1,
+  "title": "把贵阳画进本子里",
+  "canvas": {
+    "width": 941,
+    "height": 1672
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.0f21a5d6e18fc78d.jpg",
+    "sourceCrop": {
+      "x": 46,
+      "y": 347,
+      "width": 848,
+      "height": 544
+    }
+  },
+  "blur": "glass.7b66a2e224a5bad9.jpg",
+  "bases": [
+    {
+      "file": "base-1.51b0f42d94b877c4.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-top.a1833d6deebb0d90.png",
+      "x": 0,
+      "y": 0,
+      "width": 941,
+      "height": 124
+    },
+    {
+      "file": "base-2.5db7b09cef740d62.jpg",
+      "x": 0,
+      "y": 836,
+      "width": 941,
+      "height": 712
+    },
+    {
+      "file": "rim-bottom.09aab38faa4794a0.png",
+      "x": 0,
+      "y": 1548,
+      "width": 941,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "pencil-roll",
+      "label": "摊开的彩铅卷",
+      "marker": {
+        "x": 818,
+        "y": 1552
+      },
+      "paintOrder": 80,
+      "layer": {
+        "file": "pencil-roll.cffbdfd9728a21fe.png",
+        "x": 630,
+        "y": 1468,
+        "width": 273,
+        "height": 162
+      }
+    },
+    {
+      "id": "blue-bus",
+      "label": "弯道上的蓝公交",
+      "marker": {
+        "x": 588,
+        "y": 1054
+      },
+      "paintOrder": 43,
+      "layer": {
+        "file": "blue-bus.847ca9982d9fe2fb.png",
+        "x": 529,
+        "y": 1019,
+        "width": 111,
+        "height": 83
+      }
+    },
+    {
+      "id": "persimmon-fruit",
+      "label": "枝头的秋柿",
+      "marker": {
+        "x": 754,
+        "y": 155
+      },
+      "paintOrder": 60,
+      "layer": {
+        "file": "persimmon-fruit.10f924b3d929a5ec.png",
+        "x": 505,
+        "y": 0,
+        "width": 436,
+        "height": 192
+      }
+    },
+    {
+      "id": "sketch-thermos",
+      "label": "山台上的保温壶",
+      "marker": {
+        "x": 822,
+        "y": 1394
+      },
+      "paintOrder": 72,
+      "layer": {
+        "file": "sketch-thermos.95436937bd6212d4.png",
+        "x": 765,
+        "y": 1301,
+        "width": 124,
+        "height": 210
+      }
+    },
+    {
+      "id": "hill-walkers",
+      "label": "沿栏杆上山的人",
+      "marker": {
+        "x": 53,
+        "y": 1008
+      },
+      "paintOrder": 50,
+      "layer": {
+        "file": "hill-walkers.efc2f146dbf071f1.png",
+        "x": 0,
+        "y": 935,
+        "width": 118,
+        "height": 149
+      }
+    },
+    {
+      "id": "lane-lanterns",
+      "label": "屋檐下的红灯笼",
+      "marker": {
+        "x": 187,
+        "y": 942
+      },
+      "paintOrder": 37,
+      "layer": {
+        "file": "lane-lanterns.7cf87e2780dfc241.png",
+        "x": 40,
+        "y": 850,
+        "width": 415,
+        "height": 125
+      },
+      "glimpse": {
+        "file": "window-lane-lanterns.f6d295153a381636.png",
+        "x": 0,
+        "y": 257,
+        "width": 216,
+        "height": 25
+      }
+    },
+    {
+      "id": "overlook-friends",
+      "label": "步道上的三个朋友",
+      "marker": {
+        "x": 247,
+        "y": 1016
+      },
+      "paintOrder": 51,
+      "layer": {
+        "file": "overlook-friends.2ef14a96b31bda7e.png",
+        "x": 181,
+        "y": 973,
+        "width": 118,
+        "height": 175
+      }
+    },
+    {
+      "id": "balcony-laundry",
+      "label": "晾在阳台的衣服",
+      "marker": {
+        "x": 753,
+        "y": 1045
+      },
+      "paintOrder": 44,
+      "layer": {
+        "file": "balcony-laundry.22eff11808010892.png",
+        "x": 708,
+        "y": 1014,
+        "width": 207,
+        "height": 81
+      }
+    },
+    {
+      "id": "lakeside-blossoms",
+      "label": "湖畔的一片花树",
+      "marker": {
+        "x": 385,
+        "y": 700
+      },
+      "paintOrder": 29,
+      "layer": {
+        "file": "lakeside-blossoms.aadad57e823a3bb6.png",
+        "x": 316,
+        "y": 673,
+        "width": 161,
+        "height": 78
+      },
+      "glimpse": {
+        "file": "window-lakeside-blossoms.04bbe6e49f642a75.png",
+        "x": 137,
+        "y": 165,
+        "width": 90,
+        "height": 48
+      }
+    },
+    {
+      "id": "jiaxiu-pavilion",
+      "label": "甲秀楼",
+      "marker": {
+        "x": 679,
+        "y": 830
+      },
+      "paintOrder": 36,
+      "layer": {
+        "file": "jiaxiu-pavilion.0c5f87dde192c743.png",
+        "x": 609,
+        "y": 743,
+        "width": 149,
+        "height": 235
+      },
+      "glimpse": {
+        "file": "window-jiaxiu-pavilion.3f4c3c042daaa44c.png",
+        "x": 289,
+        "y": 202,
+        "width": 84,
+        "height": 80
+      }
+    },
+    {
+      "id": "river-willows",
+      "label": "红楼旁的垂柳",
+      "marker": {
+        "x": 782,
+        "y": 857
+      },
+      "paintOrder": 38,
+      "layer": {
+        "file": "river-willows.8fecf3ecc3adbb79.png",
+        "x": 715,
+        "y": 809,
+        "width": 123,
+        "height": 147
+      },
+      "glimpse": {
+        "file": "window-river-willows.2c3c9fc9585eebad.png",
+        "x": 344,
+        "y": 236,
+        "width": 70,
+        "height": 46
+      }
+    },
+    {
+      "id": "arts-center",
+      "label": "湖边的花果园艺术中心",
+      "marker": {
+        "x": 659,
+        "y": 649
+      },
+      "paintOrder": 27,
+      "layer": {
+        "file": "arts-center.ef0e64c621f31129.png",
+        "x": 434,
+        "y": 520,
+        "width": 433,
+        "height": 278
+      },
+      "glimpse": {
+        "file": "window-arts-center.a374d1d1a23ecca1.png",
+        "x": 198,
+        "y": 86,
+        "width": 231,
+        "height": 151
+      }
+    },
+    {
+      "id": "lake-twin-towers",
+      "label": "花果园双子塔",
+      "marker": {
+        "x": 836,
+        "y": 515
+      },
+      "paintOrder": 23,
+      "layer": {
+        "file": "lake-twin-towers.f76e9a48800cee31.png",
+        "x": 709,
+        "y": 388,
+        "width": 221,
+        "height": 296
+      },
+      "glimpse": {
+        "file": "window-lake-twin-towers.2c9e0ad99d401569.png",
+        "x": 341,
+        "y": 18,
+        "width": 99,
+        "height": 160
+      }
+    },
+    {
+      "id": "hillside-plumes",
+      "label": "山风里的芒穗",
+      "marker": {
+        "x": 855,
+        "y": 1229
+      },
+      "paintOrder": 68,
+      "layer": {
+        "file": "hillside-plumes.b154d7328f66c622.png",
+        "x": 615,
+        "y": 1126,
+        "width": 326,
+        "height": 277
+      }
+    },
+    {
+      "id": "distant-viaduct",
+      "label": "雾中的高架桥",
+      "marker": {
+        "x": 160,
+        "y": 172
+      },
+      "paintOrder": 10,
+      "layer": {
+        "file": "distant-viaduct.610d1e678b457922.png",
+        "x": 41,
+        "y": 141,
+        "width": 253,
+        "height": 83
+      }
+    },
+    {
+      "id": "canyon-arch",
+      "label": "峡谷中的拱桥",
+      "marker": {
+        "x": 448,
+        "y": 224
+      },
+      "paintOrder": 11,
+      "layer": {
+        "file": "canyon-arch.21b6935000c735a6.png",
+        "x": 287,
+        "y": 148,
+        "width": 365,
+        "height": 127
+      }
+    },
+    {
+      "id": "yachi-bridge",
+      "label": "红色鸭池河大桥",
+      "marker": {
+        "x": 584,
+        "y": 324
+      },
+      "paintOrder": 13,
+      "layer": {
+        "file": "yachi-bridge.3e211dfea67b279e.png",
+        "x": 0,
+        "y": 174,
+        "width": 941,
+        "height": 294
+      },
+      "glimpse": {
+        "file": "window-yachi-bridge.1e535d096f10e4fc.png",
+        "x": 0,
+        "y": 0,
+        "width": 440,
+        "height": 66
+      }
+    },
+    {
+      "id": "family-sketch",
+      "label": "祖孙山台写生",
+      "marker": {
+        "x": 359,
+        "y": 1419
+      },
+      "paintOrder": 75,
+      "layer": {
+        "file": "family-sketch.0ce92fc12430b141.png",
+        "x": 0,
+        "y": 999,
+        "width": 798,
+        "height": 673
+      }
+    }
+  ],
+  "files": {
+    "window.0f21a5d6e18fc78d.jpg": {
+      "sha256": "0f21a5d6e18fc78debb5e3c838df48035e57dce1516729a4680a72b0adb28dba",
+      "bytes": 85325
+    },
+    "glass.7b66a2e224a5bad9.jpg": {
+      "sha256": "7b66a2e224a5bad94adbf74912873a342ffafa9a55a176bd7debdaaced660f88",
+      "bytes": 6010
+    },
+    "pencil-roll.cffbdfd9728a21fe.png": {
+      "sha256": "cffbdfd9728a21fe572c1aa820a6a99644fed29bb1722191a9a4d12bb695bdde",
+      "bytes": 105625
+    },
+    "blue-bus.847ca9982d9fe2fb.png": {
+      "sha256": "847ca9982d9fe2fb002daa6fb0282683719589d5cc51b53d7a65655bdfb99f16",
+      "bytes": 20132
+    },
+    "persimmon-fruit.10f924b3d929a5ec.png": {
+      "sha256": "10f924b3d929a5ec44f6c072563786ca3081ac2568171e59a8bdc920fa1119db",
+      "bytes": 64855
+    },
+    "sketch-thermos.95436937bd6212d4.png": {
+      "sha256": "95436937bd6212d421e257fd6b2482d731cb703802d154e0363ba537ee74a6ab",
+      "bytes": 62373
+    },
+    "hill-walkers.efc2f146dbf071f1.png": {
+      "sha256": "efc2f146dbf071f1817b6f9a4a2d87dd023002f5a82861bcfa6fcf7f3b2fa848",
+      "bytes": 43832
+    },
+    "lane-lanterns.7cf87e2780dfc241.png": {
+      "sha256": "7cf87e2780dfc241c5e4cf2c1fca3edf16af6d3bf30780f6d05d0579b48f19fc",
+      "bytes": 14586
+    },
+    "window-lane-lanterns.f6d295153a381636.png": {
+      "sha256": "f6d295153a3816363735948f12ea7cf26b4a5e1ef3ddca2e44c5db337b0b6e3b",
+      "bytes": 1379
+    },
+    "overlook-friends.2ef14a96b31bda7e.png": {
+      "sha256": "2ef14a96b31bda7e9c5bbfb2c77008bae5fd3bd18592d2d7e0db08bcbf3c37b3",
+      "bytes": 51403
+    },
+    "balcony-laundry.22eff11808010892.png": {
+      "sha256": "22eff118080108923d26d3b8cfbd16525346dfa47d748095da36948506851b62",
+      "bytes": 12102
+    },
+    "lakeside-blossoms.aadad57e823a3bb6.png": {
+      "sha256": "aadad57e823a3bb608c97ccf0445aeb32e7f10b46f8cfce3f0dc5262b2c0eff3",
+      "bytes": 27348
+    },
+    "window-lakeside-blossoms.04bbe6e49f642a75.png": {
+      "sha256": "04bbe6e49f642a75a4eb1a1d2ee770e67788ab9e83e3ed5077144c96a05897da",
+      "bytes": 9944
+    },
+    "jiaxiu-pavilion.0c5f87dde192c743.png": {
+      "sha256": "0c5f87dde192c7434085b5f44f6093af62d36097ba8a9794e2eef6c342914abe",
+      "bytes": 74294
+    },
+    "window-jiaxiu-pavilion.3f4c3c042daaa44c.png": {
+      "sha256": "3f4c3c042daaa44c723289fb93f4de606e47264a5596acb146c1cb96ee5082bf",
+      "bytes": 16085
+    },
+    "river-willows.8fecf3ecc3adbb79.png": {
+      "sha256": "8fecf3ecc3adbb79a8e617d542b38bacd5a91c5152c03bc161b095cf1a18697c",
+      "bytes": 42527
+    },
+    "window-river-willows.2c3c9fc9585eebad.png": {
+      "sha256": "2c3c9fc9585eebad41c308032c34566f6ad19e021e9a865ef0d36b1b10ffab46",
+      "bytes": 8099
+    },
+    "arts-center.ef0e64c621f31129.png": {
+      "sha256": "ef0e64c621f31129cdbb883f707b5d48fd28298200c852bc5ccfa2b8a387eadd",
+      "bytes": 267094
+    },
+    "window-arts-center.a374d1d1a23ecca1.png": {
+      "sha256": "a374d1d1a23ecca1c45bc2f2c8249c59b87e3e989757af334c6123c4fb0536bf",
+      "bytes": 83122
+    },
+    "lake-twin-towers.f76e9a48800cee31.png": {
+      "sha256": "f76e9a48800cee3169c3c4f7768a7c960c2e2368e2b9c6ed49e6135b4993ca4b",
+      "bytes": 155080
+    },
+    "window-lake-twin-towers.2c9e0ad99d401569.png": {
+      "sha256": "2c9e0ad99d401569dfe835e89452271b3c49ce4d1bb81ad26fa248c135f19081",
+      "bytes": 39644
+    },
+    "hillside-plumes.b154d7328f66c622.png": {
+      "sha256": "b154d7328f66c6226af1478be287ac6eadf31591bbcc588df77c11cc1d61e68d",
+      "bytes": 149233
+    },
+    "distant-viaduct.610d1e678b457922.png": {
+      "sha256": "610d1e678b457922edefec4a6717c553d3dfeb28817100003c2b143d52780367",
+      "bytes": 25616
+    },
+    "canyon-arch.21b6935000c735a6.png": {
+      "sha256": "21b6935000c735a6ddb5d13818416ca5801be3b72ce22e675f79eb3091d38f81",
+      "bytes": 30807
+    },
+    "yachi-bridge.3e211dfea67b279e.png": {
+      "sha256": "3e211dfea67b279eb91b4ebd95f5b101939dcd19bfe724f995f9b38b410cf12e",
+      "bytes": 453098
+    },
+    "window-yachi-bridge.1e535d096f10e4fc.png": {
+      "sha256": "1e535d096f10e4fc5afdbc5b742878912c537ec6f52d0b683ef243831a075964",
+      "bytes": 55576
+    },
+    "family-sketch.0ce92fc12430b141.png": {
+      "sha256": "0ce92fc12430b14164fd48b3a0e3facf42b6f6dfd0b7546b5fc80b6d27d99062",
+      "bytes": 1275335
+    },
+    "base-1.51b0f42d94b877c4.jpg": {
+      "sha256": "51b0f42d94b877c4764141505d9a8fac446d3572212d8bce5cbfa1911294eaca",
+      "bytes": 260844
+    },
+    "rim-top.a1833d6deebb0d90.png": {
+      "sha256": "a1833d6deebb0d90562ed39766cc1a3b2313fbe420b220aa20bfacacb94ec509",
+      "bytes": 69446
+    },
+    "base-2.5db7b09cef740d62.jpg": {
+      "sha256": "5db7b09cef740d62f6d0e8a8e1010847f49b2b33cff9662deda0a294909effd4",
+      "bytes": 363543
+    },
+    "rim-bottom.09aab38faa4794a0.png": {
+      "sha256": "09aab38faa4794a08797ad1234155616c93c25ae5ccd06efafd0d7e450f41813",
+      "bytes": 77911
+    }
+  }
+}

@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { minify } = require('terser');
 const { CDN_ROOT, assertCdnRoot } = require('./wechat-remote');
 
 assertCdnRoot(CDN_ROOT);
@@ -22,13 +23,12 @@ if (!fs.existsSync(projectConfigPath)
     throw new Error('微信小游戏构建产物不完整');
 }
 
-if (process.env.WECHAT_REVIEW_BUILD === '1') {
-    const entry = fs.readFileSync(gameEntryPath, 'utf8');
-    const bootMarker = "require('./ccRequire');";
-    if (!entry.includes(bootMarker)) throw new Error('无法在游戏模块加载前固定提审后端');
-    fs.writeFileSync(gameEntryPath, entry.replace(bootMarker, "window.__ZYX_WECHAT_REVIEW_BUILD__ = true;\n" + bootMarker));
+// 提审与正式发布共用同一产物，只允许客户端在运行时按微信环境选择后端。
+// 旧审核标记会把 release 也固定到 Staging，任何情况下都禁止进入上传包。
+const gameEntry = fs.readFileSync(gameEntryPath, 'utf8');
+if (gameEntry.includes('__ZYX_WECHAT_REVIEW_BUILD__')) {
+    throw new Error('微信包携带固定 Staging 的旧审核标记，禁止构建；请清理后重新构建同包环境路由版本');
 }
-
 function dirSizeBytes(target) {
     if (!fs.existsSync(target)) return 0;
     return fs.readdirSync(target, { withFileTypes: true }).reduce((total, entry) => {
@@ -48,6 +48,7 @@ projectConfig.libVersion = LIB_VERSION;
 projectConfig.projectname = '烦恼排排消';
 projectConfig.setting = Object.assign({}, projectConfig.setting, {
     es6: true,
+    disableSWC: false,
     minified: true,
     urlCheck: true,
 });
@@ -55,13 +56,15 @@ const packOptions = projectConfig.packOptions && typeof projectConfig.packOption
     ? projectConfig.packOptions
     : {};
 const ignoreRemote = (Array.isArray(packOptions.ignore) ? packOptions.ignore : [])
-    .filter((item) => !(item && item.type === 'folder' && item.value === 'remote'));
-ignoreRemote.push({ type: 'folder', value: 'remote' });
+    .filter((item) => !(item && ((item.type === 'folder' && item.value === 'remote')
+        || (item.type === 'file' && item.value === 'code.fortify.config.json'))));
+ignoreRemote.push({ type: 'folder', value: 'remote' }, { type: 'file', value: 'code.fortify.config.json' });
 projectConfig.packOptions = Object.assign({}, packOptions, {
     ignore: ignoreRemote,
     include: Array.isArray(packOptions.include) ? packOptions.include : [],
 });
-fs.writeFileSync(projectConfigPath, `${JSON.stringify(projectConfig, null, 4)}\n`);
+fs.writeFileSync(projectConfigPath, JSON.stringify(projectConfig));
+fs.copyFileSync(path.join(__dirname, '../settings/code.fortify.config.json'), path.join(buildRoot, 'code.fortify.config.json'));
 
 const subpackagesRoot = path.join(buildRoot, 'subpackages');
 const subpackageNames = fs.readdirSync(subpackagesRoot, { withFileTypes: true })
@@ -80,8 +83,11 @@ gameConfig.openDataContext = 'openDataContext';
 const openDataTarget = path.join(buildRoot, gameConfig.openDataContext);
 fs.rmSync(openDataTarget, { recursive: true, force: true });
 fs.cpSync(path.resolve(__dirname, '..', 'wechat-open-data'), openDataTarget, { recursive: true });
+for (const file of ['footprint_star.png', 'travel_portrait.png']) {
+    fs.copyFileSync(path.resolve(__dirname, '../assets/bundles/game/images/formal', file), path.join(openDataTarget, file));
+}
 gameConfig.subpackages = expectedSubpackages.map((name) => ({ name, root: `subpackages/${name}/` }));
-fs.writeFileSync(gameConfigPath, `${JSON.stringify(gameConfig, null, 4)}\n`);
+fs.writeFileSync(gameConfigPath, JSON.stringify(gameConfig));
 
 const settingsSource = fs.readFileSync(settingsPath, 'utf8');
 const sandbox = { window: {} };
@@ -131,6 +137,14 @@ if (mainEntryWithoutImageCleanup === mainEntrySource) {
     throw new Error('微信模板缺少 onStart 入口，无法在场景加载前关闭 PNG 回收');
 }
 fs.writeFileSync(mainEntryPath, mainEntryWithoutImageCleanup);
+
+// Cocos 的入口与开放域源码默认不压缩；压缩局部变量、空白和注释，保留对外属性和函数名。
+for (const relative of ['main.js', 'openDataContext/index.js', 'openDataContext/ranking.js']) {
+    const file = path.join(buildRoot, relative);
+    const result = minify(fs.readFileSync(file, 'utf8'), { compress: false, mangle: true, keep_fnames: true, output: { comments: false } });
+    if (result.error) throw result.error;
+    fs.writeFileSync(file, result.code + '\n');
+}
 
 if (!fs.existsSync(path.join(buildRoot, 'assets', 'game'))) {
     throw new Error('局内 game Bundle 没有进入主包');

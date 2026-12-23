@@ -1,0 +1,28 @@
+{
+  "openingActions": 15,
+  "advancedAction": 20,
+  "hardAction": 28,
+  "peakPressure": 1,
+  "openingDoubleEvery": 4,
+  "doubleEvery": 2,
+  "peakWideBlockChance": 0.6,
+  "wideBlockUnlockScore": 5000,
+  "adRelief": {
+    "rows": 6,
+    "rampRows": 3,
+    "assistanceBoostPoints": 20
+  },
+  "scoreAssistance": {
+    "startScore": 5000,
+    "stepScore": 1000,
+    "stepPoints": 5,
+    "minPoints": 5
+  },
+  "assistSwitches": {
+    "heightBonus": true,
+    "missBonus": true,
+    "missRow": true,
+    "dangerRows": true
+  },
+  "peakThreeBlockChance": 0.35
+}

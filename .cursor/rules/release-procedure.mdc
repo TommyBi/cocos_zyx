@@ -1,0 +1,12 @@
+---
+description: 提审与正式发布必须走唯一入口和对应检查，禁止换包或把接口写死
+alwaysApply: true
+---
+
+# 提审与正式发布
+
+执行提审、上传或正式发布时，以 `docs/release-policy.md` 的「提审」「正式发布」两节为唯一步骤。历史发布记录不能当作操作依据。
+
+- 提审只更新 Staging，并只使用 `npm run release:wechat -- <CLIENT_VERSION> "<说明>"`。构建和上传会先跑流程回归，再执行七环境产物门禁。
+- 正式发布前必须执行 `npm run check:production-release -- <CLIENT_VERSION> --approved-by-user`。退出码 0 才能在微信后台发布该版本；退出码 2 表示要先晋升同一 Staging 镜像。用户没有明确授权时，不添加 `--approved-by-user`。
+- 禁止把 Staging 或 Production 地址写死，禁止审核标记，禁止提审一套产物、正式发布再换另一套。门禁失败只修正实现后重跑，不削弱检查。

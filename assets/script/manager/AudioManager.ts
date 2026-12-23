@@ -1,13 +1,13 @@
 import { gameSettings } from './GameSettings';
-import { ASSET_PATHS, BundleName, getAudioClip, loadMusicClip } from './AssetLoader';
+import { ASSET_PATHS, BundleName, getAudioClip, getNightClip, loadMusicClip, MusicName, NightSound, RemoteMusic } from './AssetLoader';
 import { getWxApi } from './PlatformAdapter';
 
-export type MusicName = 'main' | 'game';
-export type SoundName = 'break' | 'move' | 'hammer' | 'magicWand' | 'bomb' | 'lightning' | 'overtake' | 'emergencyLightning' | 'comboWow' | 'comboGood' | 'comboGreat' | 'comboPerfect';
+export type SoundName = 'break' | 'move' | 'hammer' | 'magicWand' | 'bomb' | 'lightning' | 'overtake' | 'emergencyLightning' | 'comboWow' | 'comboGood' | 'comboGreat' | 'comboPerfect' | 'footprintsUnlock';
 
 type AudioResource = { bundle: BundleName; path: string };
 
 const SOUND_RESOURCES: { [key in SoundName]: AudioResource } = {
+    footprintsUnlock: { bundle: 'home', path: ASSET_PATHS.home.footprintsUnlockSound },
     overtake: { bundle: 'effects', path: ASSET_PATHS.effects.overtakeSound },
     emergencyLightning: { bundle: 'effects', path: ASSET_PATHS.effects.emergencyLightningSound },
     comboWow: { bundle: 'effects', path: ASSET_PATHS.effects.comboWowSound },
@@ -22,7 +22,7 @@ const SOUND_RESOURCES: { [key in SoundName]: AudioResource } = {
     magicWand: { bundle: 'game', path: ASSET_PATHS.game.magicWandSound },
 };
 
-export type MusicScene = 'silent' | 'home' | 'game';
+export type MusicScene = 'silent' | 'home' | 'game' | 'footprints' | 'moodShop';
 
 /** 音乐与音效的唯一控制者。页面声明场景，暂停/前后台/声音偏好共同决定是否播放。 */
 export default class AudioManager {
@@ -114,21 +114,21 @@ export default class AudioManager {
         this.applySettings();
     }
 
-    /** 加载/结算使用silent；只有真正进入首页或对局才切换到对应曲目。 */
-    public enterScene(scene: MusicScene): void {
+    /** 加载和结算使用 silent，足迹由入口传入这一趟选中的曲目。 */
+    public enterScene(scene: MusicScene, track?: RemoteMusic): void {
         this.initialize();
         if (scene !== this.scene || scene === 'silent') this.clearRecoveryTimers();
         this.scene = scene;
         this.gamePaused = false;
         if (scene !== 'game') cc.audioEngine.stopAllEffects();
-        const name: MusicName = scene === 'home' ? 'main' : scene === 'game' ? 'game' : null;
+        const name: MusicName = scene === 'home' ? 'main' : scene === 'game' ? 'game'
+            : scene === 'moodShop' ? 'moodShop' : scene === 'footprints' ? track || null : null;
         if (name !== this.currentMusic) {
             this.nativeRestartPending = false;
             this.musicRequestId++;
             this.musicLoadName = null;
-            this.musicClip = null;
+            this.clearMusicClip();
             this.currentMusic = name;
-            this.stopCurrentMusic();
         }
         this.syncMusic();
     }
@@ -159,7 +159,7 @@ export default class AudioManager {
 
     private canPlayMusic(): boolean {
         return !!this.currentMusic && this.foreground() && !this.previewMuted && !this.audioInterrupted && !this.rewardVideoActive
-            && !(this.scene === 'game' && this.gamePaused)
+            && !((this.scene === 'game' || this.scene === 'moodShop') && this.gamePaused)
             && gameSettings.soundEnabled && gameSettings.soundVolume > 0;
     }
 
@@ -172,8 +172,13 @@ export default class AudioManager {
             }
             return;
         }
+        let resumeAt = 0;
         if (this.nativeRestartPending) {
             this.nativeRestartPending = false;
+            // 活动里每个道具都会打断音乐。微信保留原生重建兜底，同时带回中断前的播放位置。
+            if (this.scene === 'moodShop' && this.musicAudioId >= 0) {
+                resumeAt = cc.audioEngine.getCurrentTime(this.musicAudioId);
+            }
             this.stopCurrentMusic();
         }
         if (this.musicAudioId >= 0) {
@@ -184,6 +189,9 @@ export default class AudioManager {
         }
         if (this.musicClip) {
             this.musicAudioId = cc.audioEngine.playMusic(this.musicClip, true);
+            if (this.musicAudioId >= 0 && resumeAt > 0 && resumeAt < this.musicClip.duration) {
+                cc.audioEngine.setCurrentTime(this.musicAudioId, resumeAt);
+            }
             return;
         }
         if (this.musicLoadName) return;
@@ -191,7 +199,10 @@ export default class AudioManager {
         const requestId = ++this.musicRequestId;
         this.musicLoadName = name;
         loadMusicClip(name).then(clip => {
-            if (!this.initialized || requestId !== this.musicRequestId || this.currentMusic !== name) return;
+            if (!this.initialized || requestId !== this.musicRequestId || this.currentMusic !== name) {
+                if (name.startsWith('http')) clip.decRef();
+                return;
+            }
             this.musicLoadName = null;
             this.musicClip = clip;
             // 加载期间可能已经暂停、静音或切到后台，统一重新判断，不能直接play。
@@ -211,6 +222,12 @@ export default class AudioManager {
         cc.audioEngine.stop(id);
     }
 
+    private clearMusicClip(): void {
+        this.stopCurrentMusic();
+        if (this.currentMusic?.startsWith('http')) this.musicClip?.decRef();
+        this.musicClip = null;
+    }
+
     /** 广告关闭可能晚于onShow；先按当前状态恢复，再重建一次可能已失效的原生音轨。 */
     private recoverMusic(): void {
         this.clearRecoveryTimers();
@@ -218,7 +235,7 @@ export default class AudioManager {
         for (const delay of [150, 500, 1200]) {
             this.recoveryTimers.push(setTimeout(() => {
                 if (!this.initialized) return;
-                if (delay === 150) this.nativeRestartPending = true;
+                if (delay === 150 && !(this.scene === 'moodShop' && cc.sys.isBrowser)) this.nativeRestartPending = true;
                 this.syncMusic();
             }, delay));
         }
@@ -237,8 +254,28 @@ export default class AudioManager {
         cc.audioEngine.playEffect(getAudioClip('effects', ASSET_PATHS.effects.gameOverSound), false);
     }
 
+    public playNightSound(name: NightSound): void {
+        if (this.scene !== 'moodShop' || this.gamePaused) return;
+        const result = name === 'win' || name === 'loss';
+        if (result) {
+            // 暂停音乐但保留最后一滴入篮的尾音。复活后从暂停点继续。
+            this.gamePaused = true;
+            this.syncMusic();
+        }
+        if (!this.foreground() || this.previewMuted || this.audioInterrupted || this.rewardVideoActive
+            || !gameSettings.soundEnabled || gameSettings.soundVolume <= 0) return;
+        const clip = getNightClip(name);
+        if (!clip) return;
+        // 动作文件已按选定比例混音。结算共用主玩法文件，仅调整本次播放的音量。
+        if (result) cc.audioEngine.play(clip, false, gameSettings.soundVolume * .75);
+        else cc.audioEngine.playEffect(clip, false);
+    }
+
     public playSound(name: SoundName): void {
-        if (this.scene !== 'game' || this.gamePaused || this.audioInterrupted || this.rewardVideoActive || !this.foreground()
+        const sceneAllowsEffect = name === 'footprintsUnlock'
+            ? this.scene === 'footprints' && !this.previewMuted
+            : this.scene === 'game' && !this.gamePaused;
+        if (!sceneAllowsEffect || this.audioInterrupted || this.rewardVideoActive || !this.foreground()
             || !gameSettings.soundEnabled || gameSettings.soundVolume <= 0) return;
         const combo = name.indexOf('combo') === 0;
         if (combo && this.comboAudioId >= 0) cc.audioEngine.stop(this.comboAudioId);
@@ -277,11 +314,10 @@ export default class AudioManager {
     public dispose(): void {
         this.clearRecoveryTimers();
         this.scene = 'silent';
+        this.clearMusicClip();
         this.currentMusic = this.musicLoadName = null;
-        this.musicClip = null;
         this.musicRequestId++;
         this.gamePaused = this.previewMuted = false;
-        this.stopCurrentMusic();
         cc.audioEngine.stopAllEffects();
         if (!this.initialized) return;
         this.initialized = false;

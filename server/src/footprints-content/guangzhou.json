@@ -1,0 +1,67 @@
+{
+  "id": "guangzhou",
+  "name": "广州",
+  "region": "华南",
+  "caption": "嗰晚，我望住戏台，阿妈望住我。",
+  "completionQuote": "人一世，讲到尾，都系一个情字。\n慢慢嚟，听我讲落去。",
+  "shareFocus": 0.65,
+  "order": [
+    "tea-service",
+    "lantern-boat",
+    "peony-lantern",
+    "pastry-plates",
+    "lane-bicycle",
+    "flowers-quay",
+    "dessert-counter",
+    "umbrella-walk",
+    "tea-cups",
+    "bridge-company",
+    "round-tower-lights",
+    "sesame-and-pudding",
+    "stained-glass-light",
+    "opera-case",
+    "lit-windows",
+    "canton-tower",
+    "bridge-photographer",
+    "tea-and-opera"
+  ],
+  "pricing": {
+    "tier": "first",
+    "elementPrices": {
+      "tea-service": 3,
+      "lantern-boat": 7,
+      "peony-lantern": 2,
+      "pastry-plates": 5,
+      "lane-bicycle": 6,
+      "flowers-quay": 6,
+      "dessert-counter": 8,
+      "umbrella-walk": 2,
+      "tea-cups": 5,
+      "bridge-company": 5,
+      "round-tower-lights": 4,
+      "sesame-and-pudding": 5,
+      "stained-glass-light": 7,
+      "opera-case": 2,
+      "lit-windows": 5,
+      "canton-tower": 8,
+      "bridge-photographer": 2,
+      "tea-and-opera": 8
+    },
+    "videoElements": [
+      "peony-lantern",
+      "umbrella-walk",
+      "opera-case",
+      "bridge-photographer"
+    ],
+    "beanIncreases": {
+      "lantern-boat": 1,
+      "flowers-quay": 1,
+      "dessert-counter": 1,
+      "bridge-company": 1,
+      "sesame-and-pudding": 1,
+      "stained-glass-light": 1,
+      "canton-tower": 1,
+      "tea-and-opera": 1
+    }
+  }
+}

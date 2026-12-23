@@ -2,13 +2,13 @@
  * 微信小游戏 CI 上传：使用项目根目录的上传私钥（private.{appid}.key），
  * 走 miniprogram-ci 通道，不依赖开发者工具登录态。
  *
- * 用法：
- *   node scripts/upload-wechat.js [version] [desc]
- * 默认版本号 1.3.0-yyyyMMddHHmm，默认备注为最近一轮改动摘要。
+ * 唯一标准入口：npm run release:wechat -- <version> <desc>
+ * 单独重传：node scripts/upload-wechat.js <version> <desc>
+ * version 必须显式指定并与 CLIENT_VERSION 一致；上传前强制执行同包路由硬门禁。
  */
 const path = require('path');
 const fs = require('fs');
-const ci = require('miniprogram-ci');
+const { execFileSync } = require('child_process');
 
 const APP_ID = 'wxdc39c78bfd045896';
 const repoRoot = path.resolve(__dirname, '..');
@@ -18,15 +18,26 @@ const privateKeyPath = path.join(repoRoot, `private.${APP_ID}.key`);
 if (!fs.existsSync(buildRoot)) {
     throw new Error('构建产物不存在，请先执行 npm run build:wechat');
 }
+const version = process.argv[2];
+if (!version) {
+    throw new Error('必须显式传入与 CLIENT_VERSION 一致的版本号；标准入口：npm run release:wechat -- <version> <desc>');
+}
+const desc = process.argv[3] || `烦恼排排消 ${version}`;
+
+// 上传前先确认流程没有被换模型改掉，再重新执行实际产物。
+execFileSync(process.execPath, [path.join(__dirname, 'verify-release-procedure.js')], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+});
+execFileSync(process.execPath, [path.join(__dirname, 'verify-wechat-release.js'), version], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+});
+require('./fortify-wechat').verifyProtection(buildRoot);
 if (!fs.existsSync(privateKeyPath)) {
     throw new Error(`上传私钥不存在：${privateKeyPath}`);
 }
-
-const pad = (value) => String(value).padStart(2, '0');
-const now = new Date();
-const version = process.argv[2]
-    || `1.3.0-${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}${pad(now.getHours())}${pad(now.getMinutes())}`;
-const desc = process.argv[3] || '首发 MVP：左右消除与本周单局最高分排行榜';
+const ci = require('miniprogram-ci');
 
 (async () => {
     const project = new ci.Project({
@@ -40,7 +51,7 @@ const desc = process.argv[3] || '首发 MVP：左右消除与本周单局最高�
         project,
         version,
         desc,
-        setting: { es6: true, minified: true },
+        setting: { es6: true, minifyJS: true },
         onProgressUpdate: () => undefined,
     });
     console.log(`上传成功：${APP_ID} v${version}`);

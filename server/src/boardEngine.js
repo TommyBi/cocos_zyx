@@ -1,12 +1,38 @@
 // Generated from assets/script/dataModule/BoardEngine.ts; run npm run sync:engine.
 "use strict";
+var __rest = (this && this.__rest) || function (s, e) {
+    var t = {};
+    for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
+        t[p] = s[p];
+    if (s != null && typeof Object.getOwnPropertySymbols === "function")
+        for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
+            if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
+                t[p[i]] = s[p[i]];
+        }
+    return t;
+};
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.MAX_ACTION_APPENDS = exports.MAX_BOARD_BOMBS = exports.ROUND_RESCUE_COOLDOWN_MS = exports.WAND_SCORE_V18 = exports.HAMMER_SCORE_V18 = exports.SCORING_RULES_VERSION = exports.AUTO_RESCUE_RULES_VERSION = exports.TAP_LIGHTNING_RULES_VERSION = exports.getRoundToolLimit = exports.TOOL_SHARE_RULES_VERSION = exports.BOARD_RULES_VERSION = exports.BOARD_COLS = exports.BOARD_ROWS = void 0;
+exports.MAX_ACTION_APPENDS = exports.MAX_BOARD_BOMBS = exports.ROUND_RESCUE_COOLDOWN_MS = exports.isDifficultyProfile = exports.resolveDifficultyProfile = exports.DEFAULT_V22_DIFFICULTY_PROFILE = exports.DEFAULT_DIFFICULTY_PROFILE = exports.LEGACY_RELIEF_RAMP_ROWS = exports.LEGACY_RELIEF_CLEAR_ROWS = exports.WAND_SCORE_V18 = exports.HAMMER_SCORE_V18 = exports.SCORING_RULES_VERSION = exports.AUTO_RESCUE_RULES_VERSION = exports.TAP_LIGHTNING_RULES_VERSION = exports.getRoundToolLimit = exports.LIGHTNING_TOOL_LIMIT = exports.LIGHTNING_TOOL_RULES_VERSION = exports.WIDE_BLOCK_RULES_VERSION = exports.EIGHT_ROW_RESCUE_RULES_VERSION = exports.TOOL_SHARE_RULES_VERSION = exports.REMOTE_DIFFICULTY_RULES_VERSION = exports.BOARD_RULES_VERSION = exports.BOARD_COLS = exports.BOARD_ROWS = void 0;
 /** 纯棋盘规则。客户端直接导入；服务端使用脚本生成的同源 CommonJS 产物。 */
 exports.BOARD_ROWS = 10;
 exports.BOARD_COLS = 8;
-exports.BOARD_RULES_VERSION = 21;
+exports.BOARD_RULES_VERSION = 34;
+exports.REMOTE_DIFFICULTY_RULES_VERSION = 22;
 exports.TOOL_SHARE_RULES_VERSION = 20;
+exports.EIGHT_ROW_RESCUE_RULES_VERSION = 26;
+exports.WIDE_BLOCK_RULES_VERSION = 27;
+const DELAYED_WIDE_BLOCK_RULES_VERSION = 28;
+const ACTION_OPENING_RULES_VERSION = 29;
+const SCORE_WIDE_BLOCK_RULES_VERSION = 30;
+const SCORE_ASSISTANCE_RULES_VERSION = 31;
+const PEAK_ROW_WIDTH_RULES_VERSION = 32;
+const SCORE_TIER_RISE_RULES_VERSION = 33;
+const TOP_SPACE_RISE_RULES_VERSION = 34;
+const SCORE_ALTERNATING_RISE_START = 10000;
+const SCORE_ALWAYS_DOUBLE_RISE_START = 15000;
+const WIDE_BLOCK_RELIEF_CYCLES = 2;
+exports.LIGHTNING_TOOL_RULES_VERSION = 25;
+exports.LIGHTNING_TOOL_LIMIT = 5;
 function getRoundToolLimit(item, rulesVersion) {
     if (rulesVersion >= exports.TOOL_SHARE_RULES_VERSION)
         return 5;
@@ -23,6 +49,10 @@ const HEART_SCORE_V18 = 66;
 exports.HAMMER_SCORE_V18 = 50;
 exports.WAND_SCORE_V18 = 200;
 const LIGHTNING_CELL_SCORE_V18 = 8;
+const FIFTEEN_ROW_LIGHTNING_RULES_VERSION = 23;
+const PROGRESSIVE_AD_RELIEF_RULES_VERSION = 24;
+const MIN_AD_RELIEF_ROWS = 2;
+const RESCUE_AD_LIMIT_FOR_RELIEF = 20;
 const CLEAR_CELL_SCORE_V18 = 10;
 const DIFFICULTY_WAVE_RULES_VERSION = 17;
 const SHORT_OPENING_RULES_VERSION = 21;
@@ -31,8 +61,87 @@ const SHORT_DIFFICULTY_TIMING = { opening: 15, advanced: 20, master: 35, hard: 2
 const HARD_DIFFICULTY_PROGRESS = (ORIGINAL_DIFFICULTY_TIMING.hard - ORIGINAL_DIFFICULTY_TIMING.opening)
     / (ORIGINAL_DIFFICULTY_TIMING.master - ORIGINAL_DIFFICULTY_TIMING.opening);
 const RELIEF_DIFFICULTY_PROGRESS = 0.3;
-const RELIEF_CLEAR_ROWS = 12;
-const RELIEF_RAMP_ROWS = 3;
+exports.LEGACY_RELIEF_CLEAR_ROWS = 12;
+exports.LEGACY_RELIEF_RAMP_ROWS = 3;
+const ASSISTANCE_PRESSURE_FACTOR = 0.85;
+exports.DEFAULT_DIFFICULTY_PROFILE = Object.freeze({
+    openingActions: SHORT_DIFFICULTY_TIMING.opening,
+    advancedAction: SHORT_DIFFICULTY_TIMING.advanced,
+    hardAction: SHORT_DIFFICULTY_TIMING.hard,
+    peakPressure: HARD_DIFFICULTY_PROGRESS,
+    openingDoubleEvery: 4,
+    doubleEvery: 2,
+});
+exports.DEFAULT_V22_DIFFICULTY_PROFILE = Object.freeze(Object.assign(Object.assign({}, exports.DEFAULT_DIFFICULTY_PROFILE), { adRelief: Object.freeze({ rows: 6, rampRows: 3, assistanceBoostPoints: 20 }) }));
+function resolveDifficultyProfile(rulesVersion, profile) {
+    if (rulesVersion < SCORE_TIER_RISE_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.assistSwitches) !== undefined) {
+        const { assistSwitches } = profile, legacy = __rest(profile, ["assistSwitches"]);
+        profile = legacy;
+    }
+    if (rulesVersion < PEAK_ROW_WIDTH_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.peakThreeBlockChance) !== undefined) {
+        const { peakThreeBlockChance } = profile, legacy = __rest(profile, ["peakThreeBlockChance"]);
+        profile = legacy;
+    }
+    if (rulesVersion < SCORE_ASSISTANCE_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.scoreAssistance) !== undefined) {
+        const { scoreAssistance } = profile, legacy = __rest(profile, ["scoreAssistance"]);
+        profile = legacy;
+    }
+    if (rulesVersion < SCORE_WIDE_BLOCK_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.wideBlockUnlockScore) !== undefined) {
+        const { wideBlockUnlockScore } = profile, legacy = __rest(profile, ["wideBlockUnlockScore"]);
+        profile = legacy;
+    }
+    if (rulesVersion < exports.WIDE_BLOCK_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.peakWideBlockChance) !== undefined) {
+        const { peakWideBlockChance } = profile, legacy = __rest(profile, ["peakWideBlockChance"]);
+        profile = legacy;
+    }
+    if (rulesVersion >= ACTION_OPENING_RULES_VERSION)
+        return Object.assign(Object.assign({}, exports.DEFAULT_V22_DIFFICULTY_PROFILE), profile);
+    if (rulesVersion >= exports.LIGHTNING_TOOL_RULES_VERSION)
+        return Object.assign(Object.assign(Object.assign({}, exports.DEFAULT_V22_DIFFICULTY_PROFILE), { openingClearRows: 5 }), profile);
+    if ((profile === null || profile === void 0 ? void 0 : profile.openingClearRows) !== undefined) {
+        const { openingClearRows } = profile, legacy = __rest(profile, ["openingClearRows"]);
+        profile = legacy;
+    }
+    if (rulesVersion < PROGRESSIVE_AD_RELIEF_RULES_VERSION || (profile === null || profile === void 0 ? void 0 : profile.adRelief))
+        return profile;
+    return Object.assign(Object.assign({}, exports.DEFAULT_V22_DIFFICULTY_PROFILE), profile);
+}
+exports.resolveDifficultyProfile = resolveDifficultyProfile;
+function isDifficultyProfile(value) {
+    if (!value || typeof value !== 'object')
+        return false;
+    const { openingActions, advancedAction, hardAction, peakPressure, openingDoubleEvery, doubleEvery, openingClearRows, peakWideBlockChance, peakThreeBlockChance, wideBlockUnlockScore, scoreAssistance, assistSwitches, adRelief } = value;
+    const expectedKeys = Object.keys(exports.DEFAULT_DIFFICULTY_PROFILE).length + Number(adRelief !== undefined)
+        + Number(openingClearRows !== undefined) + Number(peakWideBlockChance !== undefined)
+        + Number(wideBlockUnlockScore !== undefined) + Number(scoreAssistance !== undefined)
+        + Number(peakThreeBlockChance !== undefined) + Number(assistSwitches !== undefined);
+    return Object.keys(value).length === expectedKeys
+        && [openingActions, advancedAction, hardAction, openingDoubleEvery, doubleEvery].every(Number.isSafeInteger)
+        && openingActions >= 0 && openingActions < advancedAction && advancedAction < hardAction && hardAction <= 120
+        && Number.isFinite(peakPressure) && peakPressure >= 0.5 && peakPressure <= 1
+        && openingDoubleEvery >= 0 && openingDoubleEvery <= 12 && doubleEvery >= 0 && doubleEvery <= 12
+        && (openingClearRows === undefined || (Number.isSafeInteger(openingClearRows) && openingClearRows >= 1 && openingClearRows <= 120))
+        && (peakWideBlockChance === undefined || (Number.isFinite(peakWideBlockChance) && peakWideBlockChance >= 0 && peakWideBlockChance <= 1))
+        && (peakThreeBlockChance === undefined || (Number.isFinite(peakThreeBlockChance) && peakThreeBlockChance >= 0
+            && (peakWideBlockChance !== null && peakWideBlockChance !== void 0 ? peakWideBlockChance : 0) + peakThreeBlockChance <= 1))
+        && (wideBlockUnlockScore === undefined || (Number.isSafeInteger(wideBlockUnlockScore) && wideBlockUnlockScore >= 0))
+        && (scoreAssistance === undefined || (!!scoreAssistance && typeof scoreAssistance === 'object'
+            && Object.keys(scoreAssistance).length === 4
+            && [scoreAssistance.startScore, scoreAssistance.stepScore, scoreAssistance.stepPoints, scoreAssistance.minPoints]
+                .every(Number.isSafeInteger)
+            && scoreAssistance.startScore >= 0 && scoreAssistance.stepScore >= 1
+            && scoreAssistance.stepPoints >= 1 && scoreAssistance.stepPoints <= 100
+            && scoreAssistance.minPoints >= 0 && scoreAssistance.minPoints <= 100))
+        && (assistSwitches === undefined || (!!assistSwitches && typeof assistSwitches === 'object'
+            && Object.keys(assistSwitches).length === 4
+            && [assistSwitches.heightBonus, assistSwitches.missBonus, assistSwitches.missRow, assistSwitches.dangerRows]
+                .every(flag => typeof flag === 'boolean')))
+        && (adRelief === undefined || (!!adRelief && typeof adRelief === 'object' && Object.keys(adRelief).length === 3
+            && [adRelief.rows, adRelief.rampRows, adRelief.assistanceBoostPoints].every(Number.isSafeInteger)
+            && adRelief.rows >= 1 && adRelief.rows <= 24 && adRelief.rampRows >= 1 && adRelief.rampRows <= adRelief.rows
+            && adRelief.assistanceBoostPoints >= 0 && adRelief.assistanceBoostPoints <= 40));
+}
+exports.isDifficultyProfile = isDifficultyProfile;
 exports.ROUND_RESCUE_COOLDOWN_MS = 20 * 1000;
 exports.MAX_BOARD_BOMBS = 3;
 exports.MAX_ACTION_APPENDS = 5;
@@ -49,10 +158,14 @@ class BoardEngine {
         this.turn = 0;
         this.moveCount = 0;
         this.difficultyActionCount = 0;
+        /** V33仅统计实际完成的常规高分涨行，最低排数补充与救场补排不打乱交替。 */
+        this.scoreTierRiseCount = 0;
         this.roundClearedRows = 0;
+        this.roundDetonatedBombs = 0;
         this.roundCollectedMoodBeans = 0;
         this.roundSeed = 1;
         this.rulesVersion = exports.BOARD_RULES_VERSION;
+        this.difficultyProfile = null;
         this.roundActions = [];
         this.generationDebugLog = [];
         this.actionAppends = 0;
@@ -68,7 +181,12 @@ class BoardEngine {
         this.actionBlast = false;
         this.actionRows = 0;
         this.actionSource = 'system';
+        this.generationAdAction = false;
         this.reliefRowsRemaining = 0;
+        this.generationReliefRowsRemaining = 0;
+        this.progressiveReliefAds = 0;
+        this.progressiveReliefCycles = 0;
+        this.progressiveReliefRampRows = 0;
         this.hardMisses = 0;
         this.hardDanger = false;
         this.assistedRowsRemaining = 0;
@@ -85,6 +203,7 @@ class BoardEngine {
         this.wandUses = 0;
         this.rescueOfferCounts = { balloon: 0, clear: 0 };
         this.pendingLightningCount = 0;
+        this.lightningToolUses = 0;
         this.pendingBombCount = 0;
         this.lastSpecialCol = -1;
         this.lightningEffects = [];
@@ -95,9 +214,15 @@ class BoardEngine {
         return effects;
     }
     saveToolInventory() { }
-    resetBoard(seed, tutorial, rulesVersion = exports.BOARD_RULES_VERSION, heartEligible = false) {
+    resetBoard(seed, tutorial, rulesVersion = exports.BOARD_RULES_VERSION, heartEligible = false, difficultyProfile) {
+        if (difficultyProfile && !isDifficultyProfile(difficultyProfile))
+            throw new Error('出排配置异常');
         this.rulesVersion = rulesVersion;
+        const profile = resolveDifficultyProfile(rulesVersion, difficultyProfile);
+        this.difficultyProfile = rulesVersion >= exports.REMOTE_DIFFICULTY_RULES_VERSION && profile
+            ? Object.freeze(Object.assign(Object.assign(Object.assign(Object.assign({}, profile), (profile.adRelief ? { adRelief: Object.freeze(Object.assign({}, profile.adRelief)) } : {})), (profile.scoreAssistance ? { scoreAssistance: Object.freeze(Object.assign({}, profile.scoreAssistance)) } : {})), (profile.assistSwitches ? { assistSwitches: Object.freeze(Object.assign({}, profile.assistSwitches)) } : {}))) : null;
         this.hammerUses = this.wandUses = this.pendingLightningCount = 0;
+        this.lightningToolUses = 0;
         this.rescueOfferCounts = { balloon: 0, clear: 0 };
         this.lightningEffects = [];
         this.pendingBombCount = 0;
@@ -106,18 +231,20 @@ class BoardEngine {
             this.hammerCount = this.colorPurifierCount = 0;
         this.heartRescueEligible = heartEligible;
         this.score = this.combo = this.turn = this.moveCount = 0;
-        this.difficultyActionCount = 0;
-        this.roundClearedRows = this.roundCollectedMoodBeans = 0;
+        this.difficultyActionCount = this.scoreTierRiseCount = 0;
+        this.roundClearedRows = this.roundDetonatedBombs = this.roundCollectedMoodBeans = 0;
         this.actionAppends = this.actionCascade = this.recentMisses = 0;
         this.comboActionCleared = this.pendingComboBomb = this.actionOpen = this.actionBlast = false;
         this.actionRows = 0;
         this.actionSource = 'system';
-        this.reliefRowsRemaining = this.hardMisses = this.assistedRowsRemaining = 0;
+        this.generationAdAction = false;
+        this.reliefRowsRemaining = this.generationReliefRowsRemaining = this.hardMisses = this.assistedRowsRemaining = 0;
+        this.progressiveReliefAds = this.progressiveReliefCycles = this.progressiveReliefRampRows = 0;
         this.hardDanger = false;
         this.balloonAvailable = false;
         this.rescueKind = null;
         this.rescueLastOfferedAt = -(rulesVersion >= 14 ? 30000 : 60000);
-        this.rescueNextOfferAt = exports.ROUND_RESCUE_COOLDOWN_MS;
+        this.rescueNextOfferAt = rulesVersion >= exports.EIGHT_ROW_RESCUE_RULES_VERSION ? 0 : exports.ROUND_RESCUE_COOLDOWN_MS;
         this.lastRescueKind = null;
         this.rescueRiseRows = 0;
         this.heartAvailable = this.heartOffered = false;
@@ -229,7 +356,7 @@ class BoardEngine {
             .map((piece) => piece.id);
         if (removedPieceIds.length === 0)
             return [];
-        this.beginPlayerAction();
+        this.beginPlayerAction('player', true);
         this.wandUses++;
         this.colorPurifierCount--;
         this.saveToolInventory();
@@ -269,8 +396,9 @@ class BoardEngine {
     }
     canOfferRoundRescue(elapsedMs) {
         const automatic = this.rulesVersion >= exports.AUTO_RESCUE_RULES_VERSION;
+        const minimumHeight = this.rulesVersion >= exports.EIGHT_ROW_RESCUE_RULES_VERSION ? 8 : 7;
         return this.rulesVersion >= 8 && !this.rescueKind && !this.heartAvailable
-            && (automatic ? !this.actionOpen : this.score > 500) && this.getBoardHeight() > 6
+            && (automatic ? !this.actionOpen : this.score > 500) && this.getBoardHeight() >= minimumHeight
             && (this.rulesVersion < 12 || this.rescueOfferCounts.balloon < 4 || this.rescueOfferCounts.clear < 4)
             && !this.isGameOver() && Number.isSafeInteger(elapsedMs) && elapsedMs >= 0
             && (automatic ? elapsedMs >= this.rescueNextOfferAt
@@ -477,9 +605,12 @@ class BoardEngine {
         }
         return null;
     }
-    beginPlayerAction(source = 'player') {
+    beginPlayerAction(source = 'player', generationAd = source === 'video') {
         if (this.actionOpen)
             this.finishPlayerAction();
+        this.generationAdAction = this.rulesVersion >= SCORE_ASSISTANCE_RULES_VERSION && generationAd;
+        if (this.generationAdAction)
+            this.applyGenerationAdRelief();
         this.difficultyActionCount++;
         this.prepareSecondRow(this.difficultyActionCount);
         this.actionOpen = true;
@@ -533,18 +664,27 @@ class BoardEngine {
         return rewards;
     }
     finishDifficultyWave() {
-        if (this.rulesVersion < DIFFICULTY_WAVE_RULES_VERSION || this.difficultyActionCount < this.getDifficultyTiming().hard)
+        var _a;
+        if (this.rulesVersion < DIFFICULTY_WAVE_RULES_VERSION)
             return;
+        const wasInGenerationRelief = this.getGenerationReliefRows() > 0;
+        const profile = this.difficultyProfile;
+        if (this.rulesVersion >= PROGRESSIVE_AD_RELIEF_RULES_VERSION && (profile === null || profile === void 0 ? void 0 : profile.adRelief)) {
+            this.finishProgressiveAdRelief();
+        }
+        else if ((profile === null || profile === void 0 ? void 0 : profile.adRelief) && this.difficultyActionCount >= profile.hardAction) {
+            this.generationReliefRowsRemaining = this.advanceReliefRows(this.generationReliefRowsRemaining, profile.adRelief.rows);
+        }
+        if (this.difficultyActionCount < this.getDifficultyTiming().hard)
+            return;
+        // 提示等待继续按旧减压节奏计算，出排减压配置单独推进。
+        this.reliefRowsRemaining = this.advanceReliefRows(this.reliefRowsRemaining, exports.LEGACY_RELIEF_CLEAR_ROWS);
         const dangerous = this.getBoardHeight() >= 8;
         const enteredDanger = dangerous && !this.hardDanger;
         this.hardDanger = dangerous;
-        if (this.reliefRowsRemaining > 0) {
-            if (this.actionSource === 'player')
-                this.reliefRowsRemaining = Math.max(0, this.reliefRowsRemaining - this.actionRows);
+        if (wasInGenerationRelief || this.progressiveReliefAds >= RESCUE_AD_LIMIT_FOR_RELIEF)
             return;
-        }
-        if (this.actionSource === 'video') {
-            this.reliefRowsRemaining = RELIEF_CLEAR_ROWS;
+        if (this.getGenerationReliefRows() > 0) {
             this.assistedRowsRemaining = this.hardMisses = 0;
             return;
         }
@@ -553,10 +693,72 @@ class BoardEngine {
             return;
         }
         this.hardMisses = this.actionRows ? 0 : this.hardMisses + 1;
-        if (enteredDanger || this.hardMisses >= 3) {
-            this.assistedRowsRemaining = Math.max(this.assistedRowsRemaining, enteredDanger ? 2 : 1);
+        const switches = (_a = this.difficultyProfile) === null || _a === void 0 ? void 0 : _a.assistSwitches;
+        const dangerRows = enteredDanger && (switches === null || switches === void 0 ? void 0 : switches.dangerRows) !== false ? 2 : 0;
+        const missRow = this.hardMisses >= 3 && (switches === null || switches === void 0 ? void 0 : switches.missRow) !== false ? 1 : 0;
+        if (dangerRows || missRow) {
+            this.assistedRowsRemaining = Math.max(this.assistedRowsRemaining, dangerRows, missRow);
             this.hardMisses = 0;
         }
+    }
+    finishProgressiveAdRelief() {
+        if (this.rulesVersion >= SCORE_ASSISTANCE_RULES_VERSION) {
+            if (!this.generationAdAction && this.actionSource === 'player') {
+                this.generationReliefRowsRemaining = Math.max(0, this.generationReliefRowsRemaining - this.actionRows);
+            }
+            return;
+        }
+        if (this.actionSource === 'video')
+            this.progressiveReliefAds++;
+        if (this.progressiveReliefAds >= RESCUE_AD_LIMIT_FOR_RELIEF) {
+            this.generationReliefRowsRemaining = this.assistedRowsRemaining = this.hardMisses = 0;
+            return;
+        }
+        if (this.generationReliefRowsRemaining > 0) {
+            this.generationReliefRowsRemaining = this.advanceReliefRows(this.generationReliefRowsRemaining, 0);
+            return;
+        }
+        const { hardAction, openingClearRows, adRelief } = this.difficultyProfile;
+        const atPeakBeforeRescue = openingClearRows === undefined ? this.difficultyActionCount - 1 >= hardAction
+            : this.roundClearedRows - this.actionRows >= openingClearRows;
+        if (this.actionSource !== 'video' || !atPeakBeforeRescue)
+            return;
+        const rows = Math.max(MIN_AD_RELIEF_ROWS, adRelief.rows - this.progressiveReliefCycles);
+        this.progressiveReliefCycles++;
+        this.generationReliefRowsRemaining = rows;
+        this.progressiveReliefRampRows = Math.min(rows, adRelief.rampRows);
+    }
+    applyGenerationAdRelief() {
+        var _a;
+        const adRelief = (_a = this.difficultyProfile) === null || _a === void 0 ? void 0 : _a.adRelief;
+        if (!adRelief)
+            return;
+        this.progressiveReliefAds++;
+        if (this.progressiveReliefAds >= RESCUE_AD_LIMIT_FOR_RELIEF) {
+            this.generationReliefRowsRemaining = this.assistedRowsRemaining = this.hardMisses = 0;
+            return;
+        }
+        if (!this.hasReachedOpeningPeak())
+            return;
+        if (this.generationReliefRowsRemaining === 0)
+            this.progressiveReliefCycles++;
+        const rows = Math.max(MIN_AD_RELIEF_ROWS, adRelief.rows - (this.progressiveReliefCycles - 1));
+        this.generationReliefRowsRemaining = rows;
+        this.progressiveReliefRampRows = Math.min(rows, adRelief.rampRows);
+        this.assistedRowsRemaining = this.hardMisses = 0;
+    }
+    hasReachedOpeningPeak() {
+        const { openingClearRows, hardAction } = this.difficultyProfile;
+        return openingClearRows === undefined ? this.difficultyActionCount >= hardAction : this.roundClearedRows >= openingClearRows;
+    }
+    advanceReliefRows(remaining, total) {
+        if (remaining === 0)
+            return this.actionSource === 'video' ? total : 0;
+        return this.actionSource === 'player' ? Math.max(0, remaining - this.actionRows) : remaining;
+    }
+    getGenerationReliefRows() {
+        var _a;
+        return ((_a = this.difficultyProfile) === null || _a === void 0 ? void 0 : _a.adRelief) ? this.generationReliefRowsRemaining : this.reliefRowsRemaining;
     }
     resolveBoard() {
         let clearedRows = 0;
@@ -621,6 +823,30 @@ class BoardEngine {
         this.roundActions.push({ type: 'bomb', id });
         return this.removeWithBombs([bomb], []);
     }
+    canGrantLightningTool() {
+        return this.rulesVersion >= exports.LIGHTNING_TOOL_RULES_VERSION && this.lightningToolUses < exports.LIGHTNING_TOOL_LIMIT
+            && !this.isGameOver() && this.canCheckpoint()
+            && !(this.currentRoundIsTutorial && this.moveCount < this.tutorialMoves.length)
+            && this.pieces.some(piece => !piece.bomb && !piece.lightning);
+    }
+    grantLightningTool(expectedId) {
+        if (!this.canGrantLightningTool())
+            return null;
+        const candidates = this.pieces.filter(piece => !piece.bomb && !piece.lightning);
+        // 复用对局种子选中同一色块，确认失败时保留原随机进度。
+        const state = this.randomState;
+        const piece = candidates[Math.floor(this.random() * candidates.length)];
+        if (expectedId !== undefined && piece.id !== expectedId) {
+            this.randomState = state;
+            return null;
+        }
+        piece.lightning = true;
+        this.lightningToolUses++;
+        if (this.rulesVersion >= SCORE_ASSISTANCE_RULES_VERSION)
+            this.applyGenerationAdRelief();
+        this.roundActions.push({ type: 'lightningTool', id: piece.id });
+        return piece.id;
+    }
     activateLightning(id) {
         const piece = this.getPiece(id);
         if (this.rulesVersion < exports.TAP_LIGHTNING_RULES_VERSION || !piece || !piece.lightning || this.isGameOver())
@@ -658,6 +884,10 @@ class BoardEngine {
             detonations.push(Object.assign({ id: bomb.id, row: bomb.row, col: bomb.col, size: bomb.size, affectedPieceIds }, (waveScoring ? { score } : {})));
         }
         const removedPieces = this.pieces.filter((piece) => removed.has(piece.id));
+        // 救场会把普通落点临时视为炸弹，只累计棋盘上真正引爆的炸弹。闪电连锁在各自的移除步骤计数。
+        for (const piece of removedPieces)
+            if (piece.bomb)
+                this.roundDetonatedBombs++;
         const moods = removedPieces.filter((piece) => piece.stampMood > 0).map((piece) => piece.stampMood);
         this.pieces = this.pieces.filter((piece) => !removed.has(piece.id));
         this.dischargeLightning(removedPieces);
@@ -726,9 +956,12 @@ class BoardEngine {
         this.score += baseScore;
         this.roundClearedRows += fullRows.length;
         if (this.rulesVersion >= 12) {
-            const lightningInterval = this.rulesVersion >= 15 ? 10 : 20;
-            this.pendingLightningCount += Math.floor(this.roundClearedRows / lightningInterval)
-                - Math.floor((this.roundClearedRows - fullRows.length) / lightningInterval);
+            const lightningInterval = this.rulesVersion >= FIFTEEN_ROW_LIGHTNING_RULES_VERSION ? 15
+                : this.rulesVersion >= 15 ? 10 : 20;
+            const rewards = this.rulesVersion >= exports.LIGHTNING_TOOL_RULES_VERSION
+                ? (rows) => rows < 15 ? 0 : 1 + Math.floor((rows - 15) / 25)
+                : (rows) => Math.floor(rows / lightningInterval);
+            this.pendingLightningCount += rewards(this.roundClearedRows) - rewards(this.roundClearedRows - fullRows.length);
         }
         this.bestScore = Math.max(this.bestScore, this.score);
         return result;
@@ -771,12 +1004,36 @@ class BoardEngine {
         this.roundActions.push({ type: 'rise', rows });
         for (let index = 0; index < rows; index++)
             this.appendNextRow(false);
+        if (this.rulesVersion >= SCORE_TIER_RISE_RULES_VERSION && !this.rescueRiseRows
+            && this.score >= SCORE_ALTERNATING_RISE_START)
+            this.scoreTierRiseCount++;
         return true;
     }
     getRiseRowCount(actions = this.difficultyActionCount) {
         if (this.rescueRiseRows)
             return this.rescueRiseRows;
+        if (this.rulesVersion >= TOP_SPACE_RISE_RULES_VERSION && this.getBoardHeight() >= exports.BOARD_ROWS - 2)
+            return 1;
+        if (this.rulesVersion >= SCORE_TIER_RISE_RULES_VERSION && this.score >= SCORE_ALWAYS_DOUBLE_RISE_START)
+            return 2;
+        if (this.rulesVersion >= SCORE_TIER_RISE_RULES_VERSION && this.score >= SCORE_ALTERNATING_RISE_START)
+            return this.scoreTierRiseCount % 2 === 0 ? 1 : 2;
         const timing = this.getDifficultyTiming();
+        if (this.difficultyProfile) {
+            const { openingActions, advancedAction, openingDoubleEvery, doubleEvery, openingClearRows } = this.difficultyProfile;
+            if (openingClearRows !== undefined) {
+                if (this.roundClearedRows === 0 || this.getBoardHeight() > 4 || this.getGenerationReliefRows() > 0)
+                    return 1;
+                const interval = this.roundClearedRows * 2 < openingClearRows ? openingDoubleEvery : doubleEvery;
+                return interval > 0 && actions % interval === 0 ? 2 : 1;
+            }
+            if (actions <= openingActions || this.getBoardHeight() > 4 || this.getGenerationReliefRows() > 0)
+                return 1;
+            const early = actions < advancedAction;
+            const interval = early ? openingDoubleEvery : doubleEvery;
+            const firstDouble = early ? openingActions + 1 : advancedAction;
+            return interval > 0 && (actions - firstDouble) % interval === 0 ? 2 : 1;
+        }
         if (this.rulesVersion < 5 || actions <= timing.opening)
             return 1;
         if (this.rulesVersion >= 6 && this.getBoardHeight() > 4)
@@ -913,7 +1170,7 @@ class BoardEngine {
             if (this.rulesVersion >= DIFFICULTY_WAVE_RULES_VERSION) {
                 progress = Math.min(progress, HARD_DIFFICULTY_PROGRESS);
                 if (this.reliefRowsRemaining > 0) {
-                    const relief = Math.min(this.reliefRowsRemaining, RELIEF_RAMP_ROWS) / RELIEF_RAMP_ROWS;
+                    const relief = Math.min(this.reliefRowsRemaining, exports.LEGACY_RELIEF_RAMP_ROWS) / exports.LEGACY_RELIEF_RAMP_ROWS;
                     progress += (RELIEF_DIFFICULTY_PROGRESS - progress) * relief;
                 }
             }
@@ -929,13 +1186,49 @@ class BoardEngine {
     getHintDelay() {
         return this.rulesVersion >= 4 ? 2 + this.getDifficulty().progress * 6 : 2;
     }
+    /** 出排曲线独立于消除提示与普通救场检查。 */
+    getGenerationPressure() {
+        if (!this.difficultyProfile)
+            return this.getDifficulty().progress;
+        const actions = this.difficultyActionCount;
+        const { openingActions, advancedAction, hardAction, peakPressure, adRelief, openingClearRows } = this.difficultyProfile;
+        if (this.progressiveReliefAds >= RESCUE_AD_LIMIT_FOR_RELIEF)
+            return peakPressure;
+        const progress = openingClearRows !== undefined ? Math.min(1, this.roundClearedRows / openingClearRows) * peakPressure
+            : actions < advancedAction
+                ? Math.max(0, (actions - openingActions) / (advancedAction - openingActions)) * 0.5
+                : 0.5 + Math.min(1, (actions - advancedAction) / (hardAction - advancedAction)) * (peakPressure - 0.5);
+        if (adRelief) {
+            const rampRows = this.progressiveReliefRampRows || adRelief.rampRows;
+            const relief = Math.min(this.generationReliefRowsRemaining, rampRows) / rampRows;
+            return progress - relief * adRelief.assistanceBoostPoints / (100 * ASSISTANCE_PRESSURE_FACTOR);
+        }
+        const relief = Math.min(this.reliefRowsRemaining, exports.LEGACY_RELIEF_RAMP_ROWS) / exports.LEGACY_RELIEF_RAMP_ROWS;
+        return progress * (1 - relief) + Math.min(RELIEF_DIFFICULTY_PROGRESS, progress) * relief;
+    }
+    getBaseAssistanceChance() {
+        var _a;
+        const base = 1 - this.getGenerationPressure() * (this.rulesVersion >= 4 ? ASSISTANCE_PRESSURE_FACTOR : 0.65);
+        const settings = (_a = this.difficultyProfile) === null || _a === void 0 ? void 0 : _a.scoreAssistance;
+        if (!settings || this.score < settings.startScore || !this.hasReachedOpeningPeak())
+            return base;
+        const { startScore, stepScore, stepPoints, minPoints } = settings;
+        const peakBase = 1 - this.difficultyProfile.peakPressure * ASSISTANCE_PRESSURE_FACTOR;
+        const steps = Math.floor((this.score - startScore) / stepScore);
+        const reduction = Math.min(Math.max(0, peakBase - minPoints / 100), steps * stepPoints / 100);
+        return base - reduction;
+    }
     getAssistanceChance(height, bombs) {
+        var _a;
         if (this.assistedRowsRemaining > 0)
             return 1;
         const current = this.rulesVersion >= 4;
-        const base = 1 - this.getDifficulty().progress * (current ? 0.85 : 0.65);
-        return Math.min(1, base + (height >= 7 && !bombs ? (current ? 0.08 : 0.15) : 0)
-            + Math.min(current ? 0.06 : 0.12, this.recentMisses * (current ? 0.02 : 0.04)));
+        const base = this.getBaseAssistanceChance();
+        if (this.progressiveReliefAds >= RESCUE_AD_LIMIT_FOR_RELIEF)
+            return base;
+        const switches = (_a = this.difficultyProfile) === null || _a === void 0 ? void 0 : _a.assistSwitches;
+        return Math.min(1, base + ((switches === null || switches === void 0 ? void 0 : switches.heightBonus) !== false && height >= 7 && !bombs ? (current ? 0.08 : 0.15) : 0)
+            + ((switches === null || switches === void 0 ? void 0 : switches.missBonus) !== false ? Math.min(current ? 0.06 : 0.12, this.recentMisses * (current ? 0.02 : 0.04)) : 0));
     }
     preview(pieces) {
         const simulation = new BoardEngine();
@@ -1002,8 +1295,26 @@ class BoardEngine {
             this.assistedRowsRemaining--;
         const candidates = [];
         const targetCells = this.pickTargetCells();
+        const { peakWideBlockChance = 0, peakThreeBlockChance, peakPressure, wideBlockUnlockScore } = this.difficultyProfile || {};
+        const eligible = !help && (peakWideBlockChance > 0 || peakThreeBlockChance !== undefined)
+            && this.getGenerationPressure() >= peakPressure
+            && this.getGenerationReliefRows() === 0
+            && (this.rulesVersion < DELAYED_WIDE_BLOCK_RULES_VERSION || this.progressiveReliefCycles >= WIDE_BLOCK_RELIEF_CYCLES
+                || (wideBlockUnlockScore !== undefined && this.score > wideBlockUnlockScore));
+        let longSize = 0;
+        let fillMax = 3;
+        if (eligible) {
+            const roll = this.random();
+            if (roll < peakWideBlockChance)
+                longSize = 4;
+            if (peakThreeBlockChance !== undefined) {
+                fillMax = 2;
+                if (longSize === 0 && roll < peakWideBlockChance + peakThreeBlockChance)
+                    longSize = 3;
+            }
+        }
         for (let index = 0; index < 6; index++)
-            candidates.push(this.createNextRowCandidate(targetCells));
+            candidates.push(this.createNextRowCandidate(targetCells, longSize, fillMax));
         if (help) {
             for (let gap = 1; gap <= 3; gap++) {
                 for (let col = 0; col <= exports.BOARD_COLS - gap; col++)
@@ -1096,11 +1407,11 @@ class BoardEngine {
         ];
     }
     pickTargetCells() {
-        const progress = this.getDifficulty().progress;
+        const progress = this.getGenerationPressure();
         return this.random() < progress ? 6 : 5;
     }
     pickBlockSize(maxSize) {
-        const progress = this.getDifficulty().progress;
+        const progress = this.getGenerationPressure();
         return 1 + this.pickWeightedIndex([1 - progress * 0.8, 1 + progress * 0.2, 1 + progress * 1.6].slice(0, maxSize));
     }
     prepareSecondRow(actions) {
@@ -1121,12 +1432,12 @@ class BoardEngine {
             this.pieces = original;
         }
     }
-    createNextRowCandidate(targetCells) {
+    createNextRowCandidate(targetCells, longSize = 0, fillMax = 3) {
         const emptyCells = exports.BOARD_COLS - targetCells;
-        const sizes = [];
-        let cellsLeft = targetCells;
+        const sizes = longSize ? [longSize] : [];
+        let cellsLeft = targetCells - longSize;
         while (cellsLeft > 0) {
-            const maxSize = Math.min(3, cellsLeft);
+            const maxSize = Math.min(fillMax, cellsLeft);
             const size = this.rulesVersion >= 5 ? this.pickBlockSize(maxSize) : 1 + Math.floor(this.random() * maxSize);
             sizes.push(size);
             cellsLeft -= size;

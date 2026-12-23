@@ -5,8 +5,7 @@
         fetch('/__preview/friends-ranking.js').then(r => r.text()),
     ]);
     function findScene(node) {
-        const scene = (node._components || []).find(c => c.homeFriendRanking);
-        if (scene) return scene;
+        if (node.name === 'rankEntry') return node;
         for (const child of node.children || []) { const found = findScene(child); if (found) return found; }
     }
     let scene;
@@ -42,9 +41,8 @@
         getAccountInfoSync: () => ({ miniProgram: { envVersion: 'trial' } }),
         getSetting: opts => opts.success({ authSetting: { 'scope.WxFriendInteraction': true } }),
         shareAppMessage: () => alert('浏览器仅预览邀请入口，实际分享请在微信中体验。') };
-    scene.homeFriendRanking.refresh();
     const note = document.createElement('div');
-    note.textContent = '好友榜为示例数据 · 按住列表上下拖动';
+    note.textContent = '打开排行榜 → 开心榜，预览好友列表';
     note.style.cssText = 'position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:99999;padding:2px 6px;border-radius:8px;background:#fff6e0ed;color:#775649;font:10px sans-serif;white-space:nowrap;pointer-events:none';
     document.body.appendChild(note);
 })().catch(console.error);

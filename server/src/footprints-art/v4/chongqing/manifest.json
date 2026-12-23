@@ -1,0 +1,1181 @@
+{
+  "version": 1,
+  "title": "朝天门的傍晚",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.b1a8b41b1860354d.jpg",
+    "sourceCrop": {
+      "x": 515,
+      "y": 655,
+      "width": 1350,
+      "height": 865
+    }
+  },
+  "blur": "glass.67a1d0abb36c7d87.jpg",
+  "bases": [
+    {
+      "file": "base-1.7987600abc9191ce.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 1882,
+      "height": 1548
+    },
+    {
+      "file": "rim-top.1dfe2bb16d84f025.png",
+      "x": 0,
+      "y": 0,
+      "width": 1882,
+      "height": 124
+    },
+    {
+      "file": "base-2.1cf39ef972db68cc.jpg",
+      "x": 0,
+      "y": 1672,
+      "width": 1882,
+      "height": 1548
+    },
+    {
+      "file": "rim-bottom.adb209aacbfc7f89.png",
+      "x": 0,
+      "y": 3220,
+      "width": 1882,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "upper-branches",
+      "label": "上方的秋叶树冠",
+      "marker": {
+        "x": 1558,
+        "y": 236
+      },
+      "layer": {
+        "file": "upper-branches.daf00fa15796d4b5.png",
+        "x": 652,
+        "y": 0,
+        "width": 1230,
+        "height": 740
+      },
+      "paintOrder": 0,
+      "glimpse": {
+        "file": "window-upper-branches.da2489c0875316ae.png",
+        "x": 41,
+        "y": 0,
+        "width": 399,
+        "height": 31
+      }
+    },
+    {
+      "id": "airplane",
+      "label": "暮色里的飞机",
+      "marker": {
+        "x": 1206,
+        "y": 654
+      },
+      "layer": {
+        "file": "airplane.9d9267c092377fe4.png",
+        "x": 1114,
+        "y": 612,
+        "width": 198,
+        "height": 92
+      },
+      "paintOrder": 1,
+      "glimpse": {
+        "file": "window-airplane.e518c2d41c5fc81c.png",
+        "x": 192,
+        "y": 0,
+        "width": 71,
+        "height": 19
+      }
+    },
+    {
+      "id": "gondola",
+      "label": "长江索道车厢",
+      "marker": {
+        "x": 1482,
+        "y": 832
+      },
+      "layer": {
+        "file": "gondola.0fde9a9d6ca30b72.png",
+        "x": 1382,
+        "y": 688,
+        "width": 188,
+        "height": 210
+      },
+      "paintOrder": 2,
+      "glimpse": {
+        "file": "window-gondola.897f6a78137d4db5.png",
+        "x": 279,
+        "y": 7,
+        "width": 68,
+        "height": 76
+      }
+    },
+    {
+      "id": "raffles",
+      "label": "来福士与水晶连廊",
+      "marker": {
+        "x": 1180,
+        "y": 1058
+      },
+      "layer": {
+        "file": "raffles.9fed3c6c209270d2.png",
+        "x": 968,
+        "y": 840,
+        "width": 416,
+        "height": 376
+      },
+      "paintOrder": 3,
+      "glimpse": {
+        "file": "window-raffles.0d88b7d65942f226.png",
+        "x": 144,
+        "y": 57,
+        "width": 143,
+        "height": 129
+      }
+    },
+    {
+      "id": "bridge",
+      "label": "东水门长江大桥",
+      "marker": {
+        "x": 1622,
+        "y": 1156
+      },
+      "layer": {
+        "file": "bridge.753c834122c376c9.png",
+        "x": 1350,
+        "y": 1026,
+        "width": 472,
+        "height": 354
+      },
+      "paintOrder": 4,
+      "glimpse": {
+        "file": "window-bridge.dc2dd4c459af81b1.png",
+        "x": 269,
+        "y": 117,
+        "width": 160,
+        "height": 123
+      }
+    },
+    {
+      "id": "ferry",
+      "label": "江上游轮",
+      "marker": {
+        "x": 1212,
+        "y": 1458
+      },
+      "layer": {
+        "file": "ferry.56e5520f4542698d.png",
+        "x": 1026,
+        "y": 1340,
+        "width": 326,
+        "height": 260
+      },
+      "paintOrder": 5,
+      "glimpse": {
+        "file": "window-ferry.b62c9621684b3a75.png",
+        "x": 163,
+        "y": 220,
+        "width": 113,
+        "height": 62
+      }
+    },
+    {
+      "id": "cargo-boat",
+      "label": "江上的货船",
+      "marker": {
+        "x": 1504,
+        "y": 1414
+      },
+      "layer": {
+        "file": "cargo-boat.8ab201e221380d6b.png",
+        "x": 1364,
+        "y": 1350,
+        "width": 284,
+        "height": 190
+      },
+      "paintOrder": 6,
+      "glimpse": {
+        "file": "window-cargo-boat.4dc673f2aef510cd.png",
+        "x": 273,
+        "y": 223,
+        "width": 100,
+        "height": 59
+      }
+    },
+    {
+      "id": "dock",
+      "label": "码头和靠岸小船",
+      "marker": {
+        "x": 1180,
+        "y": 1672
+      },
+      "layer": {
+        "file": "dock.b4ace8584fcc4a38.png",
+        "x": 972,
+        "y": 1578,
+        "width": 394,
+        "height": 254
+      },
+      "paintOrder": 7
+    },
+    {
+      "id": "balcony-laundry",
+      "label": "阳台上的晾衣",
+      "marker": {
+        "x": 460,
+        "y": 886
+      },
+      "layer": {
+        "file": "balcony-laundry.a236ea46564d8b69.png",
+        "x": 376,
+        "y": 806,
+        "width": 164,
+        "height": 174
+      },
+      "paintOrder": 8,
+      "glimpse": {
+        "file": "window-balcony-laundry.c6ba5dc1f4c66ff7.png",
+        "x": 0,
+        "y": 46,
+        "width": 12,
+        "height": 63
+      }
+    },
+    {
+      "id": "pink-wall-vines",
+      "label": "石墙上的粉色花藤",
+      "marker": {
+        "x": 494,
+        "y": 1124
+      },
+      "layer": {
+        "file": "pink-wall-vines.5ebbaa8b8ad416aa.png",
+        "x": 338,
+        "y": 936,
+        "width": 268,
+        "height": 450
+      },
+      "paintOrder": 9,
+      "glimpse": {
+        "file": "window-pink-wall-vines.830567903843e014.png",
+        "x": 0,
+        "y": 88,
+        "width": 33,
+        "height": 154
+      }
+    },
+    {
+      "id": "steps-neighbours",
+      "label": "高阶上的行人",
+      "marker": {
+        "x": 643,
+        "y": 1194
+      },
+      "layer": {
+        "file": "steps-neighbours.7776f02a6349e571.png",
+        "x": 607,
+        "y": 1114,
+        "width": 90,
+        "height": 176
+      },
+      "paintOrder": 10,
+      "glimpse": {
+        "file": "window-steps-neighbours.87d2c932ea8b2375.png",
+        "x": 26,
+        "y": 146,
+        "width": 37,
+        "height": 65
+      }
+    },
+    {
+      "id": "stairs-black-pants",
+      "label": "橙色背包的青年",
+      "marker": {
+        "x": 751,
+        "y": 1330
+      },
+      "layer": {
+        "file": "stairs-black-pants.45ea990838a6b25e.png",
+        "x": 707,
+        "y": 1236,
+        "width": 88,
+        "height": 178
+      },
+      "paintOrder": 11,
+      "glimpse": {
+        "file": "window-stairs-black-pants.23138e70ccfe6b2a.png",
+        "x": 59,
+        "y": 186,
+        "width": 36,
+        "height": 65
+      }
+    },
+    {
+      "id": "livestreamer",
+      "label": "直播女孩与补光灯",
+      "marker": {
+        "x": 647,
+        "y": 1430
+      },
+      "layer": {
+        "file": "livestreamer.0f5a846bb9cb94e7.png",
+        "x": 563,
+        "y": 1342,
+        "width": 172,
+        "height": 166
+      },
+      "paintOrder": 12,
+      "glimpse": {
+        "file": "window-livestreamer.d2fe188b280008ab.png",
+        "x": 12,
+        "y": 220,
+        "width": 63,
+        "height": 62
+      }
+    },
+    {
+      "id": "stairs-blue-backpack",
+      "label": "蓝背包的登阶人",
+      "marker": {
+        "x": 829,
+        "y": 1516
+      },
+      "layer": {
+        "file": "stairs-blue-backpack.7e558fa6d653daf3.png",
+        "x": 769,
+        "y": 1416,
+        "width": 106,
+        "height": 202
+      },
+      "paintOrder": 13,
+      "glimpse": {
+        "file": "window-stairs-blue-backpack.a163563cd2b1c50f.png",
+        "x": 79,
+        "y": 245,
+        "width": 42,
+        "height": 37
+      }
+    },
+    {
+      "id": "metro-wayfinding",
+      "label": "重庆轨道交通指引牌",
+      "marker": {
+        "x": 957,
+        "y": 1784
+      },
+      "layer": {
+        "file": "metro-wayfinding.745f090be6606774.png",
+        "x": 899,
+        "y": 1746,
+        "width": 128,
+        "height": 108
+      },
+      "paintOrder": 14
+    },
+    {
+      "id": "roof-cats",
+      "label": "瓦顶的两只猫",
+      "marker": {
+        "x": 341,
+        "y": 1436
+      },
+      "layer": {
+        "file": "roof-cats.b673b363104f334b.png",
+        "x": 261,
+        "y": 1366,
+        "width": 158,
+        "height": 106
+      },
+      "paintOrder": 15
+    },
+    {
+      "id": "shop-lantern-left",
+      "label": "楼上左灯笼",
+      "marker": {
+        "x": 211,
+        "y": 1556
+      },
+      "layer": {
+        "file": "shop-lantern-left.33c536e520f8ce98.png",
+        "x": 181,
+        "y": 1516,
+        "width": 66,
+        "height": 106
+      },
+      "paintOrder": 16
+    },
+    {
+      "id": "lantern-upper-middle",
+      "label": "楼上中间灯笼",
+      "marker": {
+        "x": 433,
+        "y": 1582
+      },
+      "layer": {
+        "file": "lantern-upper-middle.6e6861dc7d29242d.png",
+        "x": 403,
+        "y": 1542,
+        "width": 70,
+        "height": 96
+      },
+      "paintOrder": 17
+    },
+    {
+      "id": "lantern-upper-right",
+      "label": "楼上右灯笼",
+      "marker": {
+        "x": 651,
+        "y": 1606
+      },
+      "layer": {
+        "file": "lantern-upper-right.2754eef2d26ae8f2.png",
+        "x": 615,
+        "y": 1568,
+        "width": 70,
+        "height": 76
+      },
+      "paintOrder": 18
+    },
+    {
+      "id": "upper-table-left",
+      "label": "二楼左桌食客",
+      "marker": {
+        "x": 279,
+        "y": 1688
+      },
+      "layer": {
+        "file": "upper-table-left.f6c98d4730b39937.png",
+        "x": 199,
+        "y": 1602,
+        "width": 176,
+        "height": 154
+      },
+      "paintOrder": 19
+    },
+    {
+      "id": "upper-table-middle",
+      "label": "二楼中桌食客",
+      "marker": {
+        "x": 513,
+        "y": 1698
+      },
+      "layer": {
+        "file": "upper-table-middle.6621d4947cb1c49d.png",
+        "x": 417,
+        "y": 1624,
+        "width": 196,
+        "height": 142
+      },
+      "paintOrder": 20
+    },
+    {
+      "id": "upper-table-right",
+      "label": "二楼右桌食客",
+      "marker": {
+        "x": 707,
+        "y": 1708
+      },
+      "layer": {
+        "file": "upper-table-right.8b4aac3eb2325003.png",
+        "x": 631,
+        "y": 1630,
+        "width": 156,
+        "height": 160
+      },
+      "paintOrder": 21
+    },
+    {
+      "id": "restaurant-sign",
+      "label": "重庆火锅招牌",
+      "marker": {
+        "x": 505,
+        "y": 1876
+      },
+      "layer": {
+        "file": "restaurant-sign.7fab2f8390d3397f.png",
+        "x": 325,
+        "y": 1822,
+        "width": 352,
+        "height": 116
+      },
+      "paintOrder": 22
+    },
+    {
+      "id": "restaurant-side-sign",
+      "label": "烤鱼和串串侧招牌",
+      "marker": {
+        "x": 893,
+        "y": 1908
+      },
+      "layer": {
+        "file": "restaurant-side-sign.08098f0dfd48f49c.png",
+        "x": 791,
+        "y": 1818,
+        "width": 166,
+        "height": 180
+      },
+      "paintOrder": 23
+    },
+    {
+      "id": "shop-lantern-right",
+      "label": "楼下左灯笼",
+      "marker": {
+        "x": 231,
+        "y": 1938
+      },
+      "layer": {
+        "file": "shop-lantern-right.20c31b4e64991384.png",
+        "x": 187,
+        "y": 1890,
+        "width": 92,
+        "height": 128
+      },
+      "paintOrder": 24
+    },
+    {
+      "id": "lantern-lower-middle",
+      "label": "楼下中间灯笼",
+      "marker": {
+        "x": 599,
+        "y": 1946
+      },
+      "layer": {
+        "file": "lantern-lower-middle.0ec4b5ccbd2a28e1.png",
+        "x": 557,
+        "y": 1912,
+        "width": 78,
+        "height": 110
+      },
+      "paintOrder": 25
+    },
+    {
+      "id": "lantern-lower-right",
+      "label": "楼下右灯笼",
+      "marker": {
+        "x": 777,
+        "y": 1940
+      },
+      "layer": {
+        "file": "lantern-lower-right.2b3111c094c49556.png",
+        "x": 739,
+        "y": 1888,
+        "width": 86,
+        "height": 134
+      },
+      "paintOrder": 26
+    },
+    {
+      "id": "hotpot-table",
+      "label": "一楼左桌火锅",
+      "marker": {
+        "x": 293,
+        "y": 2076
+      },
+      "layer": {
+        "file": "hotpot-table.e70a69cddb72808b.png",
+        "x": 187,
+        "y": 1962,
+        "width": 224,
+        "height": 268
+      },
+      "paintOrder": 27
+    },
+    {
+      "id": "ground-table-middle",
+      "label": "一楼中桌火锅",
+      "marker": {
+        "x": 493,
+        "y": 2086
+      },
+      "layer": {
+        "file": "ground-table-middle.62f23040fd973bd8.png",
+        "x": 411,
+        "y": 1976,
+        "width": 168,
+        "height": 248
+      },
+      "paintOrder": 28
+    },
+    {
+      "id": "skewer-table",
+      "label": "一楼右桌与食客",
+      "marker": {
+        "x": 677,
+        "y": 2094
+      },
+      "layer": {
+        "file": "skewer-table.16acc42a651ea84e.png",
+        "x": 585,
+        "y": 1950,
+        "width": 200,
+        "height": 254
+      },
+      "paintOrder": 29
+    },
+    {
+      "id": "restaurant-food-rack",
+      "label": "店门口的食材架",
+      "marker": {
+        "x": 817,
+        "y": 2146
+      },
+      "layer": {
+        "file": "restaurant-food-rack.fe86a38e54f01e9e.png",
+        "x": 761,
+        "y": 2060,
+        "width": 118,
+        "height": 138
+      },
+      "paintOrder": 30
+    },
+    {
+      "id": "flowers-shop",
+      "label": "石阶前的粉花盆栽",
+      "marker": {
+        "x": 625,
+        "y": 2218
+      },
+      "layer": {
+        "file": "flowers-shop.ee92e7d89308e349.png",
+        "x": 547,
+        "y": 2132,
+        "width": 150,
+        "height": 132
+      },
+      "paintOrder": 31
+    },
+    {
+      "id": "double-decker",
+      "label": "T888双层巴士",
+      "marker": {
+        "x": 1176,
+        "y": 1894
+      },
+      "layer": {
+        "file": "double-decker.d35ebaab9068b1ed.png",
+        "x": 1084,
+        "y": 1804,
+        "width": 182,
+        "height": 182
+      },
+      "paintOrder": 32
+    },
+    {
+      "id": "distant-walk",
+      "label": "弯道远处的两位行人",
+      "marker": {
+        "x": 1122,
+        "y": 2052
+      },
+      "layer": {
+        "file": "distant-walk.e3ed95229b1caca9.png",
+        "x": 1078,
+        "y": 1992,
+        "width": 94,
+        "height": 128
+      },
+      "paintOrder": 33
+    },
+    {
+      "id": "evening-neighbours",
+      "label": "阶下并肩的街坊",
+      "marker": {
+        "x": 994,
+        "y": 2154
+      },
+      "layer": {
+        "file": "evening-neighbours.2c891559cbd07be3.png",
+        "x": 934,
+        "y": 2086,
+        "width": 122,
+        "height": 160
+      },
+      "paintOrder": 34
+    },
+    {
+      "id": "teal-car",
+      "label": "青蓝小汽车",
+      "marker": {
+        "x": 1304,
+        "y": 2198
+      },
+      "layer": {
+        "file": "teal-car.58a8b248d3e30c01.png",
+        "x": 1208,
+        "y": 2112,
+        "width": 182,
+        "height": 172
+      },
+      "paintOrder": 35
+    },
+    {
+      "id": "left-couple",
+      "label": "左侧散步的情侣",
+      "marker": {
+        "x": 392,
+        "y": 2392
+      },
+      "layer": {
+        "file": "left-couple.c13826de885892c8.png",
+        "x": 290,
+        "y": 2256,
+        "width": 174,
+        "height": 272
+      },
+      "paintOrder": 36
+    },
+    {
+      "id": "office-walker",
+      "label": "提公文包的下班人",
+      "marker": {
+        "x": 170,
+        "y": 2570
+      },
+      "layer": {
+        "file": "office-walker.69c41e8b56a2ec39.png",
+        "x": 58,
+        "y": 2408,
+        "width": 216,
+        "height": 398
+      },
+      "paintOrder": 37
+    },
+    {
+      "id": "motor-scooter",
+      "label": "踏板摩托与骑手",
+      "marker": {
+        "x": 790,
+        "y": 2452
+      },
+      "layer": {
+        "file": "motor-scooter.28d4f82694f70862.png",
+        "x": 694,
+        "y": 2338,
+        "width": 182,
+        "height": 282
+      },
+      "paintOrder": 38
+    },
+    {
+      "id": "headphone-cyclist",
+      "label": "戴耳机的骑车女孩",
+      "marker": {
+        "x": 1150,
+        "y": 2478
+      },
+      "layer": {
+        "file": "headphone-cyclist.795fc2e2b8cf62b2.png",
+        "x": 1072,
+        "y": 2354,
+        "width": 148,
+        "height": 282
+      },
+      "paintOrder": 39
+    },
+    {
+      "id": "yellow-taxi",
+      "label": "重庆黄色出租车",
+      "marker": {
+        "x": 544,
+        "y": 2801
+      },
+      "layer": {
+        "file": "yellow-taxi.ae54ab8bcb2cb9c2.png",
+        "x": 312,
+        "y": 2559,
+        "width": 528,
+        "height": 476
+      },
+      "paintOrder": 40
+    },
+    {
+      "id": "bus-stop-sign",
+      "label": "公交站牌",
+      "marker": {
+        "x": 1515,
+        "y": 1871
+      },
+      "layer": {
+        "file": "bus-stop-sign.059fc8738706646a.png",
+        "x": 1475,
+        "y": 1825,
+        "width": 90,
+        "height": 184
+      },
+      "paintOrder": 41
+    },
+    {
+      "id": "bus-stop",
+      "label": "候车亭和三位等车人",
+      "marker": {
+        "x": 1669,
+        "y": 1945
+      },
+      "layer": {
+        "file": "bus-stop.80352011c9765d16.png",
+        "x": 1561,
+        "y": 1849,
+        "width": 238,
+        "height": 260
+      },
+      "paintOrder": 42
+    },
+    {
+      "id": "stroller-family",
+      "label": "推婴儿车的一家",
+      "marker": {
+        "x": 1507,
+        "y": 2059
+      },
+      "layer": {
+        "file": "stroller-family.264ac89421e4ef40.png",
+        "x": 1439,
+        "y": 1981,
+        "width": 130,
+        "height": 194
+      },
+      "paintOrder": 43
+    },
+    {
+      "id": "photographers",
+      "label": "拍照和拿冰淇淋的朋友",
+      "marker": {
+        "x": 1573,
+        "y": 2291
+      },
+      "layer": {
+        "file": "photographers.36adf63b62228981.png",
+        "x": 1489,
+        "y": 2171,
+        "width": 184,
+        "height": 252
+      },
+      "paintOrder": 44
+    },
+    {
+      "id": "bench-cat",
+      "label": "路边舔爪的小猫",
+      "marker": {
+        "x": 1757,
+        "y": 2239
+      },
+      "layer": {
+        "file": "bench-cat.d11e72d43ddf6c6a.png",
+        "x": 1703,
+        "y": 2193,
+        "width": 96,
+        "height": 90
+      },
+      "paintOrder": 45
+    },
+    {
+      "id": "flowers-right",
+      "label": "右侧大盆花",
+      "marker": {
+        "x": 1825,
+        "y": 2411
+      },
+      "layer": {
+        "file": "flowers-right.342d21eee8bb8a8b.png",
+        "x": 1697,
+        "y": 2245,
+        "width": 185,
+        "height": 454
+      },
+      "paintOrder": 46
+    },
+    {
+      "id": "school-friends",
+      "label": "背书包的两位学生",
+      "marker": {
+        "x": 1663,
+        "y": 2655
+      },
+      "layer": {
+        "file": "school-friends.5c68f19cc98e9339.png",
+        "x": 1515,
+        "y": 2477,
+        "width": 294,
+        "height": 420
+      },
+      "paintOrder": 47
+    }
+  ],
+  "files": {
+    "window.b1a8b41b1860354d.jpg": {
+      "sha256": "b1a8b41b1860354d92df29a49106ef38cdaf18fd0516e7dc6abd9ed4e7885967",
+      "bytes": 68450
+    },
+    "glass.67a1d0abb36c7d87.jpg": {
+      "sha256": "67a1d0abb36c7d87a47823da04a2d2f773dd37b168fb92b06f292efc1d376a1b",
+      "bytes": 4872
+    },
+    "upper-branches.daf00fa15796d4b5.png": {
+      "sha256": "daf00fa15796d4b5c931554ff08219d7f6b6aa04148e41d0a7e26b32dd293c01",
+      "bytes": 1277743
+    },
+    "window-upper-branches.da2489c0875316ae.png": {
+      "sha256": "da2489c0875316ae7b23da3be720ba95aebe81b6d5ab417ddd9b700fc255572e",
+      "bytes": 6793
+    },
+    "airplane.9d9267c092377fe4.png": {
+      "sha256": "9d9267c092377fe499cd8b8c1a7bd9ff2927d82aaf0e95bfc56f79246608b738",
+      "bytes": 20902
+    },
+    "window-airplane.e518c2d41c5fc81c.png": {
+      "sha256": "e518c2d41c5fc81c965a85d550c91553858471da067c827b5b6334f9b8444a61",
+      "bytes": 2876
+    },
+    "gondola.0fde9a9d6ca30b72.png": {
+      "sha256": "0fde9a9d6ca30b729851d218a33deffa7232ebe5421038dd72bc14d110821e1a",
+      "bytes": 59169
+    },
+    "window-gondola.897f6a78137d4db5.png": {
+      "sha256": "897f6a78137d4db5f46ba58ecf50051e092b8bf0c45219cc85e055983bed89ed",
+      "bytes": 11819
+    },
+    "raffles.9fed3c6c209270d2.png": {
+      "sha256": "9fed3c6c209270d23618c93665485a9cd590d7b55e4f1c2f7c221884fbd65b55",
+      "bytes": 227921
+    },
+    "window-raffles.0d88b7d65942f226.png": {
+      "sha256": "0d88b7d65942f2267787a8598996887c72fae95c0b3955b0143e534ad57d3ab6",
+      "bytes": 40690
+    },
+    "bridge.753c834122c376c9.png": {
+      "sha256": "753c834122c376c97193ad6e172c9e4d2bc9aefe04c42987b692322bf1639c9e",
+      "bytes": 169348
+    },
+    "window-bridge.dc2dd4c459af81b1.png": {
+      "sha256": "dc2dd4c459af81b16a8d6df476d797120fd41730e3df228a7dc89d98b93c2bf8",
+      "bytes": 31420
+    },
+    "ferry.56e5520f4542698d.png": {
+      "sha256": "56e5520f4542698da8f656e2b9071b221d914223da3f14b5df1a758fc2610b11",
+      "bytes": 87462
+    },
+    "window-ferry.b62c9621684b3a75.png": {
+      "sha256": "b62c9621684b3a75e698cf7d513b1fe029035489373a7b0fe520127c4765684f",
+      "bytes": 12740
+    },
+    "cargo-boat.8ab201e221380d6b.png": {
+      "sha256": "8ab201e221380d6b8e0c29aef95f118d612e8ffb2237afbb94e175714a00dc16",
+      "bytes": 58903
+    },
+    "window-cargo-boat.4dc673f2aef510cd.png": {
+      "sha256": "4dc673f2aef510cd1b8e31f3c164a736e5d74b881f8d9c2fa107bb142bfce82d",
+      "bytes": 12066
+    },
+    "dock.b4ace8584fcc4a38.png": {
+      "sha256": "b4ace8584fcc4a387edf0f3b0268cbc1ac1434e9066c2062aed0b941d9a3da91",
+      "bytes": 125738
+    },
+    "balcony-laundry.a236ea46564d8b69.png": {
+      "sha256": "a236ea46564d8b698f805422a0eea6718901eaba5a821387f9c40fe66267b084",
+      "bytes": 38095
+    },
+    "window-balcony-laundry.c6ba5dc1f4c66ff7.png": {
+      "sha256": "c6ba5dc1f4c66ff78c1e5b0aa8b061a8c5ddac300825fafbeec4d268354a25b9",
+      "bytes": 1676
+    },
+    "pink-wall-vines.5ebbaa8b8ad416aa.png": {
+      "sha256": "5ebbaa8b8ad416aaa81a5b4d3ae31c5a1bd8c227963da93b7bbbf3596d31e65c",
+      "bytes": 151519
+    },
+    "window-pink-wall-vines.830567903843e014.png": {
+      "sha256": "830567903843e014a54cc96adc33bbe5efe6914a2ab468ace2cdbabc2fa03910",
+      "bytes": 10720
+    },
+    "steps-neighbours.7776f02a6349e571.png": {
+      "sha256": "7776f02a6349e5712094be97ab4943b5b7f12ce16a10710873bcbd1d794da53b",
+      "bytes": 23244
+    },
+    "window-steps-neighbours.87d2c932ea8b2375.png": {
+      "sha256": "87d2c932ea8b237518cba78087768ff023722ea812eea129d8822af0c1d385d7",
+      "bytes": 5681
+    },
+    "stairs-black-pants.45ea990838a6b25e.png": {
+      "sha256": "45ea990838a6b25e136c61cca568619a5e0ca4c68680c42736489b6d450eb36f",
+      "bytes": 23146
+    },
+    "window-stairs-black-pants.23138e70ccfe6b2a.png": {
+      "sha256": "23138e70ccfe6b2a96209f92836455f8a48c4e43b9378dc3ff0b1c5d166a5fc2",
+      "bytes": 5542
+    },
+    "livestreamer.0f5a846bb9cb94e7.png": {
+      "sha256": "0f5a846bb9cb94e7169190151803f233f20253eee7c1aac804327dab1d03a3d4",
+      "bytes": 48903
+    },
+    "window-livestreamer.d2fe188b280008ab.png": {
+      "sha256": "d2fe188b280008ab926d7760f3ad39081ffd819c3d23db637e1c8f40f2ec3d19",
+      "bytes": 9108
+    },
+    "stairs-blue-backpack.7e558fa6d653daf3.png": {
+      "sha256": "7e558fa6d653daf3f366849390545c84e486d0674d447b084184437bbe5743f7",
+      "bytes": 31332
+    },
+    "window-stairs-blue-backpack.a163563cd2b1c50f.png": {
+      "sha256": "a163563cd2b1c50f9ce5664670c20c1019c6a957ecc0e4b47104c2930ee96fe4",
+      "bytes": 3867
+    },
+    "metro-wayfinding.745f090be6606774.png": {
+      "sha256": "745f090be6606774ebe3886db3963150205af9a3a0d370e1a0b89482142e3132",
+      "bytes": 19789
+    },
+    "roof-cats.b673b363104f334b.png": {
+      "sha256": "b673b363104f334bcb40b98422ff4bffec618b55c6538be24ac9bcb40c944f28",
+      "bytes": 24413
+    },
+    "shop-lantern-left.33c536e520f8ce98.png": {
+      "sha256": "33c536e520f8ce98fe6b49f7a950b4701972fbca6f938d0b8de35f12feb81625",
+      "bytes": 12060
+    },
+    "lantern-upper-middle.6e6861dc7d29242d.png": {
+      "sha256": "6e6861dc7d29242d928e4086d6a28c34761c2576d1b819ba713171049a616fee",
+      "bytes": 11901
+    },
+    "lantern-upper-right.2754eef2d26ae8f2.png": {
+      "sha256": "2754eef2d26ae8f27061de92fa6046665d123ba6398997a78e032fcf2c4f1c5e",
+      "bytes": 8625
+    },
+    "upper-table-left.f6c98d4730b39937.png": {
+      "sha256": "f6c98d4730b3993798b40a26f41f596720f54c61c4ce6938d0aac170df14e5e7",
+      "bytes": 41338
+    },
+    "upper-table-middle.6621d4947cb1c49d.png": {
+      "sha256": "6621d4947cb1c49d3fccc43bb32bc3cdd6f2e88f82dff1d254556b1ab82ea2ad",
+      "bytes": 43854
+    },
+    "upper-table-right.8b4aac3eb2325003.png": {
+      "sha256": "8b4aac3eb2325003a8681e621edeb76bd2d065436e886c1d6fc73298f1fd1021",
+      "bytes": 38941
+    },
+    "restaurant-sign.7fab2f8390d3397f.png": {
+      "sha256": "7fab2f8390d3397f1f72242e6e10e69159f5547e39b0f7413fbbd8f75dc32e6f",
+      "bytes": 68506
+    },
+    "restaurant-side-sign.08098f0dfd48f49c.png": {
+      "sha256": "08098f0dfd48f49cb627f1292d15c98da6e2fd967723fd8224bb756acefacdb4",
+      "bytes": 49744
+    },
+    "shop-lantern-right.20c31b4e64991384.png": {
+      "sha256": "20c31b4e649913843eaddc83f9d8acb4dd87c0f4a2f32f6d984ac1e3cac60df1",
+      "bytes": 17913
+    },
+    "lantern-lower-middle.0ec4b5ccbd2a28e1.png": {
+      "sha256": "0ec4b5ccbd2a28e15671c16e90c55f36acaa113a9571aa810c591a381c292006",
+      "bytes": 12195
+    },
+    "lantern-lower-right.2b3111c094c49556.png": {
+      "sha256": "2b3111c094c49556414e75666df5d837fe1b7508e3bb27eeae0a87b2bef7ae00",
+      "bytes": 14164
+    },
+    "hotpot-table.e70a69cddb72808b.png": {
+      "sha256": "e70a69cddb72808b6c2851b90d53d634bed3ba24a57da0140cd44c98aef5f602",
+      "bytes": 92616
+    },
+    "ground-table-middle.62f23040fd973bd8.png": {
+      "sha256": "62f23040fd973bd8452739c53b0ceff28766d5031dfd5b48b18b5228ac2a23b0",
+      "bytes": 61024
+    },
+    "skewer-table.16acc42a651ea84e.png": {
+      "sha256": "16acc42a651ea84ef0d232e075afcb0f0eb9efda64ed0624c9f2cf0db37cef9e",
+      "bytes": 72405
+    },
+    "restaurant-food-rack.fe86a38e54f01e9e.png": {
+      "sha256": "fe86a38e54f01e9ed92baf386843a9903fcda8c78cb9d1a5654b72a412bc8d0b",
+      "bytes": 28301
+    },
+    "flowers-shop.ee92e7d89308e349.png": {
+      "sha256": "ee92e7d89308e34979c31e810a3d73e568c8e4f9e4461696cf991ec7f2210b8f",
+      "bytes": 25890
+    },
+    "double-decker.d35ebaab9068b1ed.png": {
+      "sha256": "d35ebaab9068b1ede76ddeeb400eef5504dc10366dad07e83650acf1acc7b0c6",
+      "bytes": 55992
+    },
+    "distant-walk.e3ed95229b1caca9.png": {
+      "sha256": "e3ed95229b1caca9708904cc4139d43c1ecbe675b969ecb6f3fa43c07e976bf0",
+      "bytes": 20066
+    },
+    "evening-neighbours.2c891559cbd07be3.png": {
+      "sha256": "2c891559cbd07be3f9f5257e9413e5a6bc8140809ba83e89946590592cd0fb6d",
+      "bytes": 31013
+    },
+    "teal-car.58a8b248d3e30c01.png": {
+      "sha256": "58a8b248d3e30c0199a185980d4030782036298e79a22b6347dbbb3796fdb506",
+      "bytes": 47180
+    },
+    "left-couple.c13826de885892c8.png": {
+      "sha256": "c13826de885892c89ed2bc8631a1ee07796fe3bd3b95f7f099439b03835b5964",
+      "bytes": 71253
+    },
+    "office-walker.69c41e8b56a2ec39.png": {
+      "sha256": "69c41e8b56a2ec39aa7f23703608a67d2651ad7afb7dae4d3b8233ddc96e344c",
+      "bytes": 86973
+    },
+    "motor-scooter.28d4f82694f70862.png": {
+      "sha256": "28d4f82694f70862ba6a0fb06d6923f17eb1f355a8f88f19d250d41557f5f08a",
+      "bytes": 70583
+    },
+    "headphone-cyclist.795fc2e2b8cf62b2.png": {
+      "sha256": "795fc2e2b8cf62b2cb7af5f3a757d1646f37d35abcf9bc5230295833f8cdd320",
+      "bytes": 56533
+    },
+    "yellow-taxi.ae54ab8bcb2cb9c2.png": {
+      "sha256": "ae54ab8bcb2cb9c282db05983273dfe3ed8f2f65f203cc789000b9ad36bf0736",
+      "bytes": 321999
+    },
+    "bus-stop-sign.059fc8738706646a.png": {
+      "sha256": "059fc8738706646a75f97fba2bd9ae6bb5a0871ef32f1cef9c5c17b5e057a5f8",
+      "bytes": 21638
+    },
+    "bus-stop.80352011c9765d16.png": {
+      "sha256": "80352011c9765d16a4e17444b1bd78f0d071e15b90d106b17919e573877f2213",
+      "bytes": 105975
+    },
+    "stroller-family.264ac89421e4ef40.png": {
+      "sha256": "264ac89421e4ef40a4d2cb594184ec5e836287c0c1d9d71b9a880a0dae00a626",
+      "bytes": 45762
+    },
+    "photographers.36adf63b62228981.png": {
+      "sha256": "36adf63b62228981ba2b8dffcad102c5fc2a17d3f7fa21c9fa8199165c987f97",
+      "bytes": 68038
+    },
+    "bench-cat.d11e72d43ddf6c6a.png": {
+      "sha256": "d11e72d43ddf6c6a43d4ee111c64aeb93dc0caa502bf02cf3c7337a0ab264624",
+      "bytes": 14440
+    },
+    "flowers-right.342d21eee8bb8a8b.png": {
+      "sha256": "342d21eee8bb8a8bb43de0e6003e26b4d1975071b32ff70afdb29fa6e3db673f",
+      "bytes": 117092
+    },
+    "school-friends.5c68f19cc98e9339.png": {
+      "sha256": "5c68f19cc98e93390b63471bd80e7d95a11e6ff784cb82e3c61045cc46d2dd2c",
+      "bytes": 158158
+    },
+    "base-1.7987600abc9191ce.jpg": {
+      "sha256": "7987600abc9191cef68a195053c8820a9d75f268e76b99c39ceb05ad94c9aeba",
+      "bytes": 547346
+    },
+    "rim-top.1dfe2bb16d84f025.png": {
+      "sha256": "1dfe2bb16d84f02579aceb94e48bcf5697d31930098a7ed7f472a9546fe07904",
+      "bytes": 100888
+    },
+    "base-2.1cf39ef972db68cc.jpg": {
+      "sha256": "1cf39ef972db68ccc618e87f78cf905528da384ca72f7683bef2ec941a7bdf4b",
+      "bytes": 475821
+    },
+    "rim-bottom.adb209aacbfc7f89.png": {
+      "sha256": "adb209aacbfc7f89c204e95b263d23b58dd5850911bbe0bb57a21c992645b50c",
+      "bytes": 103384
+    }
+  }
+}

@@ -59,3 +59,30 @@ test('开心榜只按余额排名：消费后下降、累计获得量不参与�
     await new Promise(resolve => server.close(resolve));
   }
 });
+
+test('足迹榜按累计星数并列、按原达成时间稳定排序，榜外本人也有实际名次', async t => {
+  const SQL = await initSqlJs();
+  const db = new SQL.Database();
+  migrateSchema(db);
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-stars-board-'));
+  const file = path.join(tmp, 'test.sqlite');
+  for (let i = 0; i < 203; i++) {
+    const id = 'collector-' + i;
+    db.run('INSERT INTO players(player_id,device_id,token,created_at,updated_at,highest_single_game_score) VALUES(?,?,?,0,0,1)', [id,id,id]);
+    const count = i === 0 ? 4 : i < 3 ? 3 : i < 201 ? 2 : i === 201 ? 1 : 0;
+    for (let j = 0; j < count; j++) db.run('INSERT INTO footprint_unlocks VALUES(?,?,?,0,?)', [id, 'retired', 'item-' + j, 1000 - i]);
+  }
+  fs.writeFileSync(file, Buffer.from(db.export())); db.close();
+  const server = (await start(file)).listen(0, '127.0.0.1');
+  await new Promise(resolve => server.once('listening', resolve));
+  t.after(async () => { await new Promise(resolve => server.close(resolve)); fs.rmSync(tmp, {recursive:true, force:true}); });
+  const read = async (index, type) => (await (await fetch('http://127.0.0.1:' + server.address().port + '/v1/cocos-zyx/leaderboards?type=' + type,
+    {headers:{authorization:'Bearer collector-' + index}})).json()).data;
+  const stars = await read(201, 'stars');
+  assert.equal(stars.entries.length, 200);
+  assert.deepEqual(stars.entries.slice(0,4).map(e => [e.rank,e.footprintStars,e.rewardTier]), [[1,4,'gold'],[2,3,'silver'],[2,3,'silver'],[4,2,'normal']]);
+  assert.deepEqual(stars.entries.slice(1,3).map(e=>e.playerId), ['collector-2','collector-1']);
+  assert.equal(stars.self.rank, 202); assert.equal(stars.self.onBoard, false); assert.equal(stars.self.value, 1);
+  assert.equal((await read(202,'stars')).self.rank, null);
+  assert.equal((await read(1,'power')).self.footprintStars, 3);
+});

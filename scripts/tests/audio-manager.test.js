@@ -5,7 +5,7 @@ const os = require('node:os');
 const path = require('node:path');
 const vm = require('node:vm');
 const {execFileSync} = require('node:child_process');
-let audioSource, assetSource;
+let audioSource, assetSource, settingsSource;
 const flush = () => new Promise(setImmediate);
 test.before(() => {
     const out = fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-audio-'));
@@ -15,6 +15,7 @@ test.before(() => {
     } catch (_) { /* 独立编译不载入Cocos类型，测试生成产物。 */ }
     audioSource = fs.readFileSync(path.join(out, 'AudioManager.js'), 'utf8');
     assetSource = fs.readFileSync(path.join(out, 'AssetLoader.js'), 'utf8');
+    settingsSource = fs.readFileSync(path.join(out, 'GameSettings.js'), 'utf8');
 });
 
 function harness(browser = false, previewOwner = true, wxApi = null) {
@@ -25,10 +26,17 @@ function harness(browser = false, previewOwner = true, wxApi = null) {
     const engine = {
         AudioState: {PLAYING: 1, PAUSED: 2, STOPPED: 3},
         getState: id => active.get(id)?.state ?? -1,
+        getCurrentTime: id => active.get(id)?.time ?? 0,
+        setCurrentTime(id, time) { active.get(id).time = time; },
         stop(id) {stopped.push(id);active.delete(id);},
         playMusic(clip, loop) {
             active.delete(musicId); musicId = nextId++;
             active.set(musicId, {clip, loop, state: 1}); return musicId;
+        },
+        play(clip, loop, volume) {
+            const id = nextId++;
+            callbacks.set('lastEffect', { clip, loop, id, volume });
+            return id;
         },
         playEffect(clip, loop) { const id=nextId++; callbacks.set("lastEffect", {clip, loop,id});return id; },
         setFinishCallback(id, cb) {callbacks.set(id, cb);},
@@ -50,7 +58,8 @@ function harness(browser = false, previewOwner = true, wxApi = null) {
         require: name => name.endsWith('PlatformAdapter') ? {getWxApi: () => wxApi} : name.endsWith('GameSettings') ? {gameSettings: {...settings,
             get soundEnabled() {return settings.soundEnabled;}, get soundVolume() {return settings.soundVolume;},
             onAudioChange: cb => {settingsListener = cb; return () => settingsListener = null;}}} : {
-            ASSET_PATHS: {game: {}, effects: {lightningSound: 'sound/sound_sd', bombSound: 'sound/sound_bomb', gameOverSound: 'sound/sound_gameover',overtakeSound:'sound/sound_huanhu',emergencyLightningSound:'sound/sound_shandian',comboWowSound:'sound/combo_wow_v4',comboGoodSound:'sound/combo_good_v4',comboGreatSound:'sound/combo_great_v4',comboPerfectSound:'sound/combo_perfect_v4'}}, getAudioClip: (bundle, path) => ({bundle, path,duration:2.873469}), loadMusicClip: name => new Promise((resolve, reject) => pending.push({name, resolve, reject})),
+            getNightClip: name => name === 'sweep7' ? undefined : { name },
+            ASSET_PATHS: {home: {footprintsUnlockSound: 'sound/footprints_unlock_v1'}, game: {}, effects: {lightningSound: 'sound/sound_sd', bombSound: 'sound/sound_bomb', gameOverSound: 'sound/sound_gameover',overtakeSound:'sound/sound_huanhu',emergencyLightningSound:'sound/sound_shandian',comboWowSound:'sound/combo_wow_v4',comboGoodSound:'sound/combo_good_v4',comboGreatSound:'sound/combo_great_v4',comboPerfectSound:'sound/combo_perfect_v4'}}, getAudioClip: (bundle, path) => ({bundle, path,duration:2.873469}), loadMusicClip: name => new Promise((resolve, reject) => pending.push({name, resolve, reject})),
         },
     });
     return {audio: new exports.default(), pending, active, callbacks, listeners, appListeners, docListeners, doc,
@@ -196,6 +205,34 @@ test('背景音乐必须等native音频就绪后才能交给播放器，元数�
     clip.loaded = true; finishNative(null); assert.equal(await loading, clip); assert.equal(ready, true);
 });
 
+test('足迹只播放所选曲目，离开时释放音轨，迟到的足迹资源不会覆盖首页音乐', async () => {
+    const h = harness();
+    const first = 'https://cdn.tcjstory.cn/first.mp3';
+    const second = 'https://cdn.tcjstory.cn/second.mp3';
+    const remote = () => ({ released: 0, decRef() { this.released++; } });
+    const late = remote(), played = remote();
+    h.audio.enterScene('footprints', first);
+    h.audio.enterScene('home');
+    h.pending[1].resolve('main');
+    h.pending[0].resolve(late);
+    await flush();
+    assert.equal(late.released, 1);
+    assert.equal([...h.active.values()][0].clip, 'main');
+    h.audio.enterScene('footprints', second);
+    assert.equal(h.pending[2].name, second);
+    h.pending[2].resolve(played);
+    await flush();
+    assert.equal(h.active.size, 1);
+    assert.equal([...h.active.values()][0].clip, played);
+    assert.equal([...h.active.values()][0].loop, true);
+    h.settings.soundEnabled = false;
+    h.changed();
+    assert.equal([...h.active.values()][0].state, 2);
+    h.audio.enterScene('silent');
+    assert.equal(h.active.size, 0);
+    assert.equal(played.released, 1);
+});
+
 test('用户闪电声使用预载分包音频，静音/暂停/切后台不发声', async () => {
     const {audio,pending,callbacks,appListeners,settings,changed}=harness(false);
     audio.enterScene('game');pending[0].resolve('game');await flush();audio.playSound('lightning');
@@ -203,4 +240,135 @@ test('用户闪电声使用预载分包音频，静音/暂停/切后台不发声
     callbacks.delete('lastEffect');audio.setGamePaused(true);audio.playSound('lightning');assert.equal(callbacks.has('lastEffect'),false);
     audio.setGamePaused(false);settings.soundEnabled=false;changed();audio.playSound('lightning');assert.equal(callbacks.has('lastEffect'),false);
     settings.soundEnabled=true;changed();appListeners.hide();audio.playSound('lightning');assert.equal(callbacks.has('lastEffect'),false);
+});
+
+test('足迹开锁声使用首页分包，仅足迹前台且开启声音时播放', () => {
+    const { audio, callbacks, settings, appListeners } = harness();
+    audio.enterScene('home');
+    audio.playSound('footprintsUnlock');
+    assert.equal(callbacks.has('lastEffect'), false);
+
+    audio.enterScene('footprints');
+    audio.playSound('footprintsUnlock');
+    const effect = callbacks.get('lastEffect');
+    assert.equal(effect.clip.bundle, 'home');
+    assert.equal(effect.clip.path, 'sound/footprints_unlock_v1');
+    assert.equal(effect.loop, false);
+
+    callbacks.delete('lastEffect');
+    audio.setPreviewMuted(true);
+    audio.playSound('footprintsUnlock');
+    assert.equal(callbacks.has('lastEffect'), false);
+    audio.setPreviewMuted(false);
+    settings.soundEnabled = false;
+    audio.playSound('footprintsUnlock');
+    assert.equal(callbacks.has('lastEffect'), false);
+    settings.soundEnabled = true;
+    appListeners.hide();
+    audio.playSound('footprintsUnlock');
+    assert.equal(callbacks.has('lastEffect'), false);
+});
+
+test('声音默认 50%，已有音量和静音偏好继续生效', () => {
+    for (const [stored, expected] of [[null, .5], [{}, .5], [{soundVolume: .7}, .7], [{soundVolume: 0}, 0]]) {
+        const exports = {};
+        vm.runInNewContext(settingsSource, {
+            exports,
+            cc: {sys: {localStorage: {getItem: () => stored && JSON.stringify(stored)}}},
+            require: () => ({}),
+        });
+        assert.equal(exports.gameSettings.soundVolume, expected);
+    }
+});
+
+test('收纳铺只使用活动配乐，迟到的曲目和未就绪的音效不会打断首页', async () => {
+    const h = harness();
+    h.audio.enterScene('moodShop');
+    assert.equal(h.pending[0].name, 'moodShop');
+    h.audio.playNightSound('sweep7');
+    assert.equal(h.callbacks.has('lastEffect'), false);
+    h.audio.enterScene('home');
+    h.pending[0].resolve({}); h.pending[1].resolve('main'); await flush();
+    h.audio.playNightSound('win');
+    assert.equal(h.callbacks.has('lastEffect'), false);
+    assert.equal(h.active.size, 1);
+    assert.equal([...h.active.values()][0].clip, 'main');
+});
+
+test('收纳铺按场景播放，暂停、广告、静音和后台均抑制动作声及结算，复活从原位置继续', async () => {
+    const h = harness();
+    const music = () => [...h.active.values()][0];
+    h.audio.enterScene('moodShop');
+    h.pending[0].resolve({}); await flush();
+    assert.equal(music().loop, true);
+    h.audio.playSound('move');
+    assert.equal(h.callbacks.has('lastEffect'), false);
+    h.audio.playNightSound('pick');
+    assert.equal(h.callbacks.get('lastEffect').clip.name, 'pick');
+    const muted = () => {
+        h.callbacks.delete('lastEffect');
+        h.audio.playNightSound('drop2');
+        assert.equal(h.callbacks.has('lastEffect'), false);
+        assert.equal(music().state, 2);
+    };
+    h.audio.setGamePaused(true); muted(); h.audio.setGamePaused(false);
+    h.appListeners['zyx:reward-video'](true); muted(); h.appListeners['zyx:reward-video'](false);
+    h.settings.soundEnabled = false; h.changed(); muted();
+    h.settings.soundEnabled = true; h.changed();
+    h.appListeners.hide(); muted(); h.appListeners.show();
+    assert.equal(music().state, 1);
+    const clip = music();
+    h.audio.playNightSound('loss');
+    assert.equal(h.callbacks.get('lastEffect').clip.name, 'loss');
+    assert.equal(h.callbacks.get('lastEffect').volume, .75 * h.settings.soundVolume);
+    muted();
+    h.audio.setGamePaused(false);
+    assert.equal(music(), clip);
+    assert.equal(music().state, 1);
+    h.audio.playNightSound('win');
+    assert.equal(h.callbacks.get('lastEffect').clip.name, 'win');
+    assert.equal(h.callbacks.get('lastEffect').volume, .75 * h.settings.soundVolume);
+    h.advance(1200);
+    assert.equal(music().state, 2);
+    h.audio.enterScene('silent');
+    assert.equal(h.active.size, 0);
+});
+
+test('活动预载命中主玩法胜负原件，M8 从音乐包加载，点击只有一个样本', async () => {
+    class AudioClip {}
+    const exports = {}, paths = [];
+    vm.runInNewContext(assetSource, {exports, Promise, cc: {AudioClip, SpriteFrame: class {},
+        assetManager: { getBundle: bundle => ({get: path => {
+            paths.push(bundle + '/' + path);
+            return {bundle, path, loaded: true};
+        }}) }}});
+    exports.prepareNightSounds();
+    const track = await exports.loadMusicClip('moodShop');
+    await flush();
+    assert.equal(track.path, 'music_mood_shop');
+    assert.equal(track.bundle, 'music');
+    assert.equal(exports.getNightClip('win').path, 'sound/sound_huanhu');
+    assert.equal(exports.getNightClip('loss').path, 'sound/sound_gameover');
+    assert.equal(exports.getNightClip('win').bundle, 'effects');
+    assert.equal(exports.getNightClip('loss').bundle, 'effects');
+    assert.deepEqual(paths.filter(k => k.includes('pick')), ['home/sound/mood_pick']);
+    for (const n of [5, 6, 7]) assert.equal(exports.getNightClip('sweep' + n).path, 'sound/mood_sweep' + n);
+});
+
+test('收纳铺广告关闭后网页续播，微信重建音轨时保留原位置', async () => {
+    for (const browser of [true, false]) {
+        const h = harness(browser);
+        h.audio.enterScene('moodShop');
+        h.pending[0].resolve({duration: 62.61}); await flush();
+        const old = [...h.active.values()][0];
+        old.time = 28.83;
+        h.appListeners['zyx:reward-video'](true);
+        h.appListeners['zyx:reward-video'](false);
+        h.advance(1200);
+        const current = [...h.active.values()][0];
+        assert.equal(h.active.size, 1);
+        assert.equal(current === old, browser);
+        assert.equal(current.time, 28.83);
+        assert.equal(current.state, 1);
+    }
 });

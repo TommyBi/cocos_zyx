@@ -10,7 +10,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const GM_FORBIDDEN_KEYWORDS = ['gmFloatingBubble', 'GM 补给', 'debug/profile', 'debug/reset'];
+const GM_FORBIDDEN_KEYWORDS = ['gmFloatingBubble', 'GM 补给', 'debug/profile', 'debug/reset',
+    'debug/footprints/cities', 'resetFootprintsCity', 'confirmFootprintsCityReset',
+    'debug/night/start', 'gmNightAuto', 'GM 工具箱', '自动推关'];
 // 只扫描文本类产物；二进制资源（图片/音频）不参与字符串检查。
 const TEXT_EXTENSIONS = new Set(['.js', '.json', '.html', '.css', '.txt', '.plist', '.xml', '.md', '.ts']);
 

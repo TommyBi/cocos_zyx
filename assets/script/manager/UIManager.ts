@@ -7,6 +7,8 @@ export type ModalAction = {
     color: cc.Color;
     onClick: () => void;
     icon?: (button: cc.Node) => void;
+    /** 竖排操作可用宽主按钮或纯文字，纯文字的 color 为字色。 */
+    stackStyle?: 'primary' | 'text';
     /** 微信授权等依赖直接点击手势的操作，不能在调用前销毁弹窗。 */
     closeOnClick?: boolean;
 };
@@ -44,6 +46,18 @@ export const BUTTON_COLORS = {
     red: new cc.Color(226, 104, 95),
 };
 export const BUTTON_TEXT_COLOR = new cc.Color(88, 61, 55);
+const BUTTON_PRESS_SCALE = 0.94;
+const BUTTON_PRESS_SECONDS = 0.08;
+const TOAST_HOLD = 1.1;
+
+// 画布上的同级容器。页面内部的绘制顺序只在该页面内生效。
+const UI_LAYERS = {
+    pages: { name: 'uiPageLayer', order: 100 },
+    floating: { name: 'uiFloatingLayer', order: 200 },
+    modals: { name: 'uiModalLayer', order: 300 },
+    notices: { name: 'uiNoticeLayer', order: 400 },
+    inputShield: { name: 'uiInputShieldLayer', order: 500 },
+};
 
 /** 昵称只在展示层截断，服务端仍保存完整微信资料；按 Unicode 字符计数，避免拆散表情。 */
 export function formatDisplayNickname(nickname: string): string {
@@ -61,8 +75,10 @@ export default class UIManager {
     }
 
     private scene: cc.Node = null;
+    private canvas: cc.Node = null;
     private modal: cc.Node = null;
     private toast: cc.Node = null;
+    private centerNotice: cc.Node = null;
     private hapticRoot: cc.Node = null;
     private hapticTouchStart: cc.Vec2 = null;
     private hapticTouchMoved: boolean = false;
@@ -96,15 +112,37 @@ export default class UIManager {
     }
 
     public init(scene: cc.Node): void {
+        if (this.scene !== scene) {
+            this.dismissToast();
+            this.modal = null;
+            const modals = cc.isValid(this.canvas, true) ? this.canvas.getChildByName(UI_LAYERS.modals.name) : null;
+            modals?.children.slice().forEach(root => {
+                cc.Tween.stopAllByTarget(root);
+                root.children.forEach(node => cc.Tween.stopAllByTarget(node));
+                root.removeFromParent();
+                root.destroy();
+            });
+        }
         this.scene = scene;
-        if (this.hapticRoot === scene) return;
+        this.canvas = scene?.getComponent(cc.Canvas) ? scene : scene?.parent;
+        if (this.hapticRoot === this.canvas) return;
         this.unbindGlobalHaptics();
-        this.hapticRoot = scene;
+        this.hapticRoot = this.canvas;
         if (!this.hapticRoot) return;
         this.hapticRoot.on(cc.Node.EventType.TOUCH_START, this.handleHapticTouchStart, this, true);
         this.hapticRoot.on(cc.Node.EventType.TOUCH_MOVE, this.handleHapticTouchMove, this, true);
         this.hapticRoot.on(cc.Node.EventType.TOUCH_END, this.handleHapticTouchEnd, this, true);
         this.hapticRoot.on(cc.Node.EventType.TOUCH_CANCEL, this.handleHapticTouchCancel, this, true);
+    }
+
+    public getLayer(layer: keyof typeof UI_LAYERS): cc.Node {
+        const { name, order } = UI_LAYERS[layer];
+        const existing = this.canvas.getChildByName(name);
+        if (existing) return existing;
+        const node = new cc.Node(name);
+        node.zIndex = order;
+        this.canvas.addChild(node);
+        return node;
     }
 
     /** 非 cc.Button 的点击区域（例如轮播侧击、滑杆）也通过这个入口保持反馈一致。 */
@@ -289,8 +327,8 @@ export default class UIManager {
         node.width = width;
         node.height = height;
         let buttonAncestor = parent;
-        while (buttonAncestor && !buttonAncestor.getComponent(cc.Button)) buttonAncestor = buttonAncestor.parent;
-        node.color = buttonAncestor ? BUTTON_TEXT_COLOR : color;
+        while (buttonAncestor && buttonAncestor.parent && !buttonAncestor.getComponent(cc.Button)) buttonAncestor = buttonAncestor.parent;
+        node.color = buttonAncestor && buttonAncestor.parent ? BUTTON_TEXT_COLOR : color;
         node.zIndex = 50;
         node.setAnchorPoint(0.5, 0.5);
         node.setPosition(x, y);
@@ -315,6 +353,22 @@ export default class UIManager {
         return label;
     }
 
+    /** 使用引擎按钮状态统一处理按下、抬起、取消与禁用。 */
+    public addPressButton(node: cc.Node, target: cc.Node = node): cc.Button {
+        const button = node.getComponent(cc.Button) || node.addComponent(cc.Button);
+        if (button.target !== target) button.target = target;
+        button.zoomScale = BUTTON_PRESS_SCALE;
+        button.duration = BUTTON_PRESS_SECONDS;
+        button.transition = cc.Button.Transition.SCALE;
+        return button;
+    }
+
+    /** 拖拽控件自己管理触摸状态，只复用按压曲线。 */
+    public animateButtonPress(node: cc.Node, pressed: boolean): void {
+        cc.Tween.stopAllByTarget(node);
+        cc.tween(node).to(BUTTON_PRESS_SECONDS, { scale: pressed ? BUTTON_PRESS_SCALE : 1 }).start();
+    }
+
     public createButton(
         parent: cc.Node,
         text: string,
@@ -325,28 +379,22 @@ export default class UIManager {
         color: cc.Color,
         onClick: () => void,
         fontSize: number = 24,
+        style?: ModalAction['stackStyle'],
     ): cc.Node {
-        const button = this.createRect(parent, `button_${text}`, width, height, color, 255, 16, x, y);
-        button.addComponent(cc.Button);
-        this.drawButtonSurface(button, width, height, color, Math.min(20, height * 0.26));
-        const label = this.createLabel(button, text, 0, 2, fontSize, BUTTON_TEXT_COLOR, width - 24, height - 10);
+        const button = new cc.Node(`button_${text}`);
+        button.setContentSize(width, height);
+        button.setPosition(x, y);
+        parent.addChild(button);
+        const plain = style === 'text';
+        if (!plain) this.drawButtonSurface(button, width, height, color, Math.min(20, height * 0.26), style === 'primary');
+        // 纯文字触控区延伸到弹窗底边，字面往上靠近主按钮。
+        const label = this.createLabel(button, text, 0, plain ? 12 : 2, fontSize, plain ? color : BUTTON_TEXT_COLOR, width - 24, height - 10);
+        const control = this.addPressButton(button, plain ? label.node : button);
         this.applyTypography(label);
         label.enableWrapText = false;
 
-        button.on(cc.Node.EventType.TOUCH_START, () => {
-            if (!button.getComponent(cc.Button).interactable) return;
-            cc.tween(button).stop();
-            cc.tween(button).to(0.07, { scale: 0.95 }).start();
-        });
         button.on(cc.Node.EventType.TOUCH_END, () => {
-            if (!button.getComponent(cc.Button).interactable) return;
-            cc.tween(button).stop();
-            cc.tween(button).to(0.1, { scale: 1 }).start();
-            onClick();
-        });
-        button.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.tween(button).stop();
-            cc.tween(button).to(0.1, { scale: 1 }).start();
+            if (control.interactable) onClick();
         });
         return button;
     }
@@ -358,16 +406,19 @@ export default class UIManager {
         height: number,
         color: cc.Color,
         radius: number = 16,
+        matte = false,
     ): void {
         const graphics = node.getComponent(cc.Graphics) || node.addComponent(cc.Graphics);
+        const shade = matte ? 0.79 : 0.66;
+        const edge = matte ? 2 : 5;
         const dark = new cc.Color(
-            Math.round(color.r * 0.66),
-            Math.round(color.g * 0.66),
-            Math.round(color.b * 0.66),
+            Math.round(color.r * shade),
+            Math.round(color.g * shade),
+            Math.round(color.b * shade),
         );
         graphics.clear();
-        graphics.fillColor = new cc.Color(64, 42, 36, 38);
-        graphics.roundRect(-width / 2 + 2, -height / 2 - 5, width - 4, height, radius);
+        graphics.fillColor = new cc.Color(64, 42, 36, matte ? 24 : 38);
+        graphics.roundRect(-width / 2 + 2, -height / 2 - edge, width - 4, height, radius);
         graphics.fill();
         graphics.fillColor = dark;
         graphics.roundRect(-width / 2, -height / 2 - 1, width, height, radius);
@@ -375,12 +426,13 @@ export default class UIManager {
         graphics.fillColor = color;
         graphics.strokeColor = new cc.Color(dark.r, dark.g, dark.b, 225);
         graphics.lineWidth = 2.4;
-        graphics.roundRect(-width / 2, -height / 2 + 5, width, height - 7, radius);
+        graphics.roundRect(-width / 2, -height / 2 + edge, width, height - edge - 2, radius);
         graphics.fill();
         graphics.stroke();
-        graphics.fillColor = new cc.Color(255, 255, 255, 26);
+        graphics.fillColor = new cc.Color(255, 255, 255, matte ? 18 : 26);
         graphics.roundRect(-width / 2 + 5, -height / 2 + 13, width - 10, height - 22, Math.max(7, radius - 5));
         graphics.fill();
+        if (matte) return;
         graphics.fillColor = new cc.Color(255, 255, 255, 178);
         graphics.ellipse(-width / 2 + 20, height / 2 - 15, 9, 5);
         graphics.fill();
@@ -389,21 +441,70 @@ export default class UIManager {
         graphics.fill();
     }
 
-    public showToast(message: string, duration: number = 1.1): void {
-        if (!this.scene) return;
-        if (this.toast && this.toast.isValid) this.toast.destroy();
+    private dismissToast(): void {
+        const toast = this.toast;
+        this.toast = null;
+        if (!toast || !cc.isValid(toast, true)) return;
+        cc.Tween.stopAllByTarget(toast);
+        toast.removeFromParent();
+        toast.destroy();
+    }
 
-        const toast = this.createRect(this.scene, 'toast', 430, 70, new cc.Color(90, 64, 58), 238, 18, 0, 365);
-        toast.zIndex = 3000;
-        this.createLabel(toast, message, 0, 0, 24, cc.Color.WHITE, 390, 52);
+    private toastLane(): cc.Node {
+        const layer = this.getLayer('notices');
+        const lane = layer.getChildByName('toastLane');
+        if (lane) return lane;
+        const node = new cc.Node('toastLane');
+        layer.addChild(node);
+        return node;
+    }
+
+    /** 完成提示不拦截触摸。签到到账等普通提示可同时在下方显示。 */
+    public showCenterNotice(view: cc.Node): void {
+        if (cc.isValid(this.centerNotice, true)) {
+            cc.Tween.stopAllByTarget(this.centerNotice);
+            this.centerNotice.destroy();
+        }
+        this.centerNotice = view;
+        this.getLayer('notices').addChild(view);
+        const lane = this.toastLane();
+        lane.y = -view.height / 2 - 94;
+        const scale = view.scale;
+        view.opacity = 0;
+        view.scale = scale * .78;
+        cc.tween(view).to(.18, { opacity: 255, scale }, { easing: 'quadOut' })
+            .delay(TOAST_HOLD + 1)
+            .to(.23, { opacity: 0, scale: scale * .75, y: 15 }, { easing: 'quadIn' })
+            .call(() => {
+                this.centerNotice = null;
+                lane.y = 0;
+                view.destroy();
+            }).start();
+    }
+
+    /** 浮字与页面的显隐独立，且不拦截点击。 */
+    public showToast(message: string, duration: number = TOAST_HOLD): void {
+        if (!this.canvas || !cc.isValid(this.canvas, true)) return;
+        this.dismissToast();
+
+        const safe = this.getSafeAreaMetrics();
+        const available = Math.max(180, cc.winSize.width - safe.left - safe.right - 52);
+        const lines = message.split('\n').map(line => Array.from(line).length);
+        const width = Math.min(570, available, Math.max(228, Math.max(...lines) * 26 + 66));
+        const wrapped = lines.reduce((sum, length) => sum + Math.max(1, Math.ceil(length * 26 / (width - 50))), 0);
+        const height = Math.max(72, wrapped * 36 + 32);
+        const toast = this.createRect(this.toastLane(), 'toast', width, height, new cc.Color(54, 75, 65), 255, 24, 0, -12);
+        this.createLabel(toast, message, 0, 0, 23, new cc.Color(255, 246, 226), width - 48, height - 18);
         this.toast = toast;
         toast.opacity = 0;
-        toast.y -= 16;
         cc.tween(toast)
-            .to(0.18, { opacity: 255, y: toast.y + 16 })
+            .to(.18, { opacity: 255, y: 0 }, { easing: 'sineOut' })
             .delay(duration)
-            .to(0.18, { opacity: 0, y: toast.y + 28 })
-            .call(() => toast.destroy())
+            .to(.23, { opacity: 0, y: 13 }, { easing: 'sineIn' })
+            .call(() => {
+                if (this.toast === toast) this.toast = null;
+                if (cc.isValid(toast, true)) toast.destroy();
+            })
             .start();
     }
 
@@ -413,30 +514,15 @@ export default class UIManager {
      */
     public showWeChatAuthorizationSheet(): () => void {
         if (!this.scene || !this.scene.isValid) return () => undefined;
-        const root = new cc.Node('wechatAuthorizationSheet');
-        root.width = this.scene.width;
-        root.height = this.scene.height;
-        root.zIndex = 2200;
-        root.addComponent(cc.BlockInputEvents);
-        this.scene.addChild(root);
-        const mask = this.createRect(root, 'mask', root.width, root.height, new cc.Color(35, 35, 35), 150);
+        const root = this.createModalRoot('wechatAuthorizationSheet');
+        root.zIndex = 1;
+        const shade = new cc.Color(35, 35, 35);
+        const mask = this.createRect(root, 'mask', root.width, root.height, shade, 150);
         mask.addComponent(cc.BlockInputEvents);
+        this.fitModalMask(root, mask, shade, 150);
 
         const safeArea = this.getSafeAreaMetrics();
-        let panelBottom = -root.height / 2 + 24 + safeArea.bottom;
-        const canvas = this.scene.getComponent(cc.Canvas) ? this.scene : this.scene.parent;
-        if (canvas) {
-            const bottomLeft = root.convertToNodeSpaceAR(
-                canvas.convertToWorldSpaceAR(cc.v2(-cc.winSize.width / 2, -cc.winSize.height / 2)),
-            );
-            const topRight = root.convertToNodeSpaceAR(
-                canvas.convertToWorldSpaceAR(cc.v2(cc.winSize.width / 2, cc.winSize.height / 2)),
-            );
-            mask.setPosition((bottomLeft.x + topRight.x) / 2, (bottomLeft.y + topRight.y) / 2);
-            mask.setContentSize(Math.abs(topRight.x - bottomLeft.x), Math.abs(topRight.y - bottomLeft.y));
-            this.drawRect(mask, mask.width, mask.height, new cc.Color(35, 35, 35), 0, 150);
-            panelBottom = bottomLeft.y + 24 + safeArea.bottom;
-        }
+        const panelBottom = mask.y - mask.height / 2 + 24 + safeArea.bottom;
 
         const panelHeight = 290;
         const panelY = panelBottom + panelHeight / 2;
@@ -482,21 +568,11 @@ export default class UIManager {
         panelWidth: number = 560,
         dismissOptions: ModalDismissOptions = {},
     ): cc.Node {
-        if (!this.scene) return null;
-        if (this.toast && this.toast.isValid) {
-            cc.Tween.stopAllByTarget(this.toast);
-            this.toast.destroy();
-            this.toast = null;
-        }
+        if (!this.scene || !cc.isValid(this.scene, true)) return null;
+        this.dismissToast();
         this.closeModal();
 
-        const root = new cc.Node('modal');
-        root.width = this.scene.width;
-        root.height = this.scene.height;
-        root.setAnchorPoint(0.5, 0.5);
-        root.zIndex = 2000;
-        root.addComponent(cc.BlockInputEvents);
-        this.scene.addChild(root);
+        const root = this.createModalRoot('modal');
         this.modal = root;
 
         const mask = this.createRect(root, 'mask', root.width, root.height, new cc.Color(65, 46, 40), 190);
@@ -504,11 +580,14 @@ export default class UIManager {
         this.refreshModalLayout();
         mask.opacity = 0;
         cc.tween(mask).to(0.14, { opacity: 190 }).start();
-        const actionRows = actions.length === 0 ? 0 : (horizontalActions ? 1 : actions.length);
         const buttonHeight = dismissOptions.buttonHeight || 72;
         const buttonFontSize = dismissOptions.buttonFontSize || 24;
-        const actionPitch = buttonHeight + 20;
-        const panelHeight = 300 + actionRows * actionPitch + contentHeight;
+        const textFooter = !horizontalActions && actions[actions.length - 1]?.stackStyle === 'text';
+        const rowGap = textFooter ? 6 : 20;
+        const rowHeight = (action: ModalAction) => action.stackStyle === 'text' ? 88 : buttonHeight;
+        const actionsHeight = horizontalActions && actions.length ? buttonHeight + 20
+            : actions.reduce((sum, action) => sum + rowHeight(action) + rowGap, 0);
+        const panelHeight = 300 + actionsHeight + contentHeight;
         const panel = this.createRect(root, 'panel', panelWidth, panelHeight, new cc.Color(211, 164, 98), 255, 26, 0, 0);
         if (dismissible) {
             const dismiss = (): void => {
@@ -526,7 +605,7 @@ export default class UIManager {
             }
         }
         this.createRect(panel, 'panelInner', panelWidth - 20, panelHeight - 20, new cc.Color(255, 244, 220), 255, 22);
-        this.createModalTitlePlate(panel, title, panelHeight);
+        const titleBottom = this.createModalTitlePlate(panel, title, panelHeight);
         const body = this.createLabel(panel, message, 0, panelHeight / 2 - 150,
             dismissOptions.messageFontSize || 24, new cc.Color(124, 92, 76), panelWidth - 90, dismissOptions.messageHeight || 82);
         if (dismissOptions.messageLineHeight) {
@@ -569,14 +648,19 @@ export default class UIManager {
                 if (action.icon) action.icon(button);
             });
         } else {
-            actions.forEach((action, index) => {
-                let button: cc.Node = null;
-                button = this.createButton(panel, action.text, 0, startY - index * actionPitch, 420, buttonHeight, action.color, () => {
+            let top = textFooter ? -panelHeight / 2 + actionsHeight - rowGap : startY + buttonHeight / 2;
+            if (textFooter && !contentHeight) body.node.y = (titleBottom + top) / 2;
+            actions.forEach(action => {
+                const height = rowHeight(action);
+                const width = action.stackStyle === 'primary' ? panelWidth - 80 : action.stackStyle === 'text' ? 192 : 420;
+                const button = this.createButton(panel, action.text, 0, top - height / 2, width, height, action.color, () => {
+                    if (this.modal !== root) return;
                     cc.Tween.stopAllByTarget(button);
                     if (action.closeOnClick !== false) this.closeModal();
                     action.onClick();
-                }, buttonFontSize);
+                }, action.stackStyle === 'text' ? 23 : buttonFontSize, action.stackStyle);
                 if (action.icon) action.icon(button);
+                top -= height + rowGap;
             });
         }
 
@@ -622,23 +706,12 @@ export default class UIManager {
         graphics.moveTo(10, -10);
         graphics.lineTo(-10, 10);
         graphics.stroke();
-        button.addComponent(cc.Button);
-        button.on(cc.Node.EventType.TOUCH_START, () => {
-            cc.Tween.stopAllByTarget(button);
-            cc.tween(button).to(0.06, { scale: 0.9 }).start();
-        }, this);
-        button.on(cc.Node.EventType.TOUCH_END, () => {
-            cc.Tween.stopAllByTarget(button);
-            onClose();
-        }, this);
-        button.on(cc.Node.EventType.TOUCH_CANCEL, () => {
-            cc.Tween.stopAllByTarget(button);
-            cc.tween(button).to(0.1, { scale: 1 }).start();
-        }, this);
+        this.addPressButton(button);
+        button.on(cc.Node.EventType.TOUCH_END, () => onClose(), this);
     }
 
-    /** 所有业务弹窗共用的跨框标题牌；宽度随标题长度伸缩。 */
-    private createModalTitlePlate(panel: cc.Node, title: string, panelHeight: number): void {
+    /** 标题牌宽度随标题长度伸缩，返回含阴影的下边缘供正文定位。 */
+    private createModalTitlePlate(panel: cc.Node, title: string, panelHeight: number): number {
         const plateWidth = Math.max(220, Math.min(500, 96 + title.length * 44));
         const plateHeight = 76;
         const plateY = panelHeight / 2 - 4;
@@ -680,6 +753,12 @@ export default class UIManager {
         this.createCircle(plate, 'modalTitleRivetLeft', 3.2, new cc.Color(255, 244, 220), -plateWidth / 2 + 22, 2);
         this.createCircle(plate, 'modalTitleRivetRight', 3.2, new cc.Color(255, 244, 220), plateWidth / 2 - 22, 2);
         this.createLabel(inner, title, 0, 0, 36, new cc.Color(90, 64, 58), plateWidth - 54, 52);
+        return shadow.y - shadow.height / 2;
+    }
+
+    /** 正在交互的弹窗。已关闭但还在播放退场动画的节点不再占用操作。 */
+    public get currentModal(): cc.Node {
+        return cc.isValid(this.modal, true) ? this.modal : null;
     }
 
     public closeModal(): void {
@@ -693,7 +772,7 @@ export default class UIManager {
             return;
         }
         // 新弹窗可以立即创建；关闭中的旧层级退到其后，不拦截新面板。
-        root.zIndex = 1999;
+        root.zIndex = -1;
         cc.Tween.stopAllByTarget(panel);
         cc.tween(panel).to(0.14, { scale: 0.86, opacity: 0 }, { easing: 'quadIn' }).start();
         if (mask) {
@@ -707,20 +786,40 @@ export default class UIManager {
 
     /** 遮罩覆盖整个画布；面板仍使用安全区舞台的位置与缩放。 */
     public refreshModalLayout(): void {
-        if (!this.modal || !this.modal.isValid || !this.scene) return;
+        if (!this.modal || !this.modal.isValid || !this.scene || !this.canvas) return;
         const mask = this.modal.getChildByName('mask');
         if (!mask) return;
-        const canvas = this.scene.getComponent(cc.Canvas) ? this.scene : this.scene.parent;
-        if (!canvas) return;
-        const bottomLeft = this.modal.convertToNodeSpaceAR(
-            canvas.convertToWorldSpaceAR(cc.v2(-cc.winSize.width / 2, -cc.winSize.height / 2)),
+        this.alignModalRoot(this.modal);
+        this.fitModalMask(this.modal, mask, new cc.Color(65, 46, 40), 190);
+    }
+
+    private createModalRoot(name: string): cc.Node {
+        const root = new cc.Node(name);
+        this.getLayer('modals').addChild(root);
+        this.alignModalRoot(root);
+        root.addComponent(cc.BlockInputEvents);
+        return root;
+    }
+
+    private alignModalRoot(root: cc.Node): void {
+        const stage = this.scene;
+        const center = root.parent.convertToNodeSpaceAR(stage.convertToWorldSpaceAR(cc.v2(0, 0)));
+        const unit = root.parent.convertToNodeSpaceAR(stage.convertToWorldSpaceAR(cc.v2(1, 0)));
+        root.setPosition(center.x, center.y);
+        root.scale = unit.x - center.x;
+        root.setContentSize(stage.width, stage.height);
+    }
+
+    private fitModalMask(root: cc.Node, mask: cc.Node, color: cc.Color, opacity: number): void {
+        const bottomLeft = root.convertToNodeSpaceAR(
+            this.canvas.convertToWorldSpaceAR(cc.v2(-cc.winSize.width / 2, -cc.winSize.height / 2)),
         );
-        const topRight = this.modal.convertToNodeSpaceAR(
-            canvas.convertToWorldSpaceAR(cc.v2(cc.winSize.width / 2, cc.winSize.height / 2)),
+        const topRight = root.convertToNodeSpaceAR(
+            this.canvas.convertToWorldSpaceAR(cc.v2(cc.winSize.width / 2, cc.winSize.height / 2)),
         );
         mask.setPosition((bottomLeft.x + topRight.x) / 2, (bottomLeft.y + topRight.y) / 2);
         mask.setContentSize(Math.abs(topRight.x - bottomLeft.x), Math.abs(topRight.y - bottomLeft.y));
-        this.drawRect(mask, mask.width, mask.height, new cc.Color(65, 46, 40), 0, 190);
+        this.drawRect(mask, mask.width, mask.height, color, 0, opacity);
     }
 
     public drawRect(node: cc.Node, width: number, height: number, color: cc.Color, radius: number = 0, opacity: number = 255): void {

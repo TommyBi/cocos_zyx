@@ -11,7 +11,7 @@ type ShopChallengeHooks = {
     start: () => Promise<boolean>;
 };
 const PENDING_KEY = 'zyx_pending_tool_exchange';
-const PRICES: Record<ShopItem, number> = { stamina: 3, reviveCard: 25 };
+const PRICES: Record<ShopItem, number> = { stamina: 3, reviveCard: 5 };
 let exchanging = false;
 let refreshVisibleShop: () => void = null;
 
@@ -84,7 +84,7 @@ export function showShopPanel(ensureProfile: () => Promise<void>, applyProfile: 
         let prompt: cc.Node = null;
         let staminaLabel: cc.Label = null;
         let starting = false;
-        prompt = uimanager.showModal('开心豆不足', `兑换${item === 'stamina' ? '体力' : '道具'}需要${price}颗开心豆。\n是否快速开启挑战，继续收集？`, [
+        prompt = uimanager.showModal('开心豆不足', `兑换${item === 'stamina' ? '体力' : '复活卡'}需要${price}颗开心豆。\n是否快速开启挑战，继续收集？`, [
             { text: '返回商城', color: BUTTON_COLORS.yellow,
                 onClick: () => showShopPanel(ensureProfile, applyProfile, challenge) },
             { text: '开始挑战', color: BUTTON_COLORS.green,
@@ -144,7 +144,7 @@ export function showShopPanel(ensureProfile: () => Promise<void>, applyProfile: 
             const result = await cloudService.exchangeTool(request.actionId, request.item);
             applyProfile(result.profile);
             cc.sys.localStorage.removeItem(PENDING_KEY);
-            const message = item === 'stamina' ? '体力 +1，可以继续挑战' : '复活卡 +1，已放入道具背包';
+            const message = item === 'stamina' ? '体力 ×1，可以继续挑战' : '复活卡 ×1，已放入道具背包';
             if (root && cc.isValid(root, true) && root.activeInHierarchy) showSuccess(item);
             else uimanager.showToast(message);
         } catch (error) {

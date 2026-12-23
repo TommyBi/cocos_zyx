@@ -36,7 +36,7 @@ test('未显式启用 ENABLE_GM_ROUTES 时调试路由为 404', async () => {
   const bootPayload = await boot.json();
   const token = bootPayload.data.token;
 
-  for (const route of ['/debug/profile', '/debug/reset']) {
+  for (const route of ['/debug/night/start', '/debug/profile', '/debug/reset', '/debug/footprints/cities/chengdu/reset']) {
     const response = await fetch(`${baseUrl}/v1/cocos-zyx${route}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },

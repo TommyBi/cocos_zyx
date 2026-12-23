@@ -1,0 +1,131 @@
+mood_shop_cast.png
+size: 768,434
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+coral
+  rotate: false
+  xy: 3,3
+  size: 232,237
+  orig: 232,237
+  offset: 0,0
+  index: -1
+blue
+  rotate: false
+  xy: 241,3
+  size: 194,188
+  orig: 194,188
+  offset: 0,0
+  index: -1
+honey
+  rotate: false
+  xy: 441,3
+  size: 194,188
+  orig: 194,188
+  offset: 0,0
+  index: -1
+waving
+  rotate: false
+  xy: 641,3
+  size: 65,104
+  orig: 65,104
+  offset: 0,0
+  index: -1
+rim
+  rotate: false
+  xy: 3,246
+  size: 546,92
+  orig: 546,92
+  offset: 0,0
+  index: -1
+sprout
+  rotate: false
+  xy: 555,246
+  size: 134,76
+  orig: 134,76
+  offset: 0,0
+  index: -1
+rays
+  rotate: false
+  xy: 695,246
+  size: 58,60
+  orig: 58,60
+  offset: 0,0
+  index: -1
+twinkle
+  rotate: false
+  xy: 3,344
+  size: 46,56
+  orig: 46,56
+  offset: 0,0
+  index: -1
+coralPaw
+  rotate: false
+  xy: 55,344
+  size: 60,45
+  orig: 60,45
+  offset: 0,0
+  index: -1
+bluePaw
+  rotate: false
+  xy: 121,344
+  size: 60,45
+  orig: 60,45
+  offset: 0,0
+  index: -1
+honeyPaw
+  rotate: false
+  xy: 187,344
+  size: 60,45
+  orig: 60,45
+  offset: 0,0
+  index: -1
+coralSmile
+  rotate: false
+  xy: 253,344
+  size: 50,44
+  orig: 50,44
+  offset: 0,0
+  index: -1
+blueSmile
+  rotate: false
+  xy: 309,344
+  size: 50,44
+  orig: 50,44
+  offset: 0,0
+  index: -1
+honeySmile
+  rotate: false
+  xy: 365,344
+  size: 50,44
+  orig: 50,44
+  offset: 0,0
+  index: -1
+coralEyes
+  rotate: false
+  xy: 421,344
+  size: 108,26
+  orig: 108,26
+  offset: 0,0
+  index: -1
+blueEyes
+  rotate: false
+  xy: 535,344
+  size: 108,26
+  orig: 108,26
+  offset: 0,0
+  index: -1
+honeyEyes
+  rotate: false
+  xy: 649,344
+  size: 108,26
+  orig: 108,26
+  offset: 0,0
+  index: -1
+cheeks
+  rotate: false
+  xy: 3,406
+  size: 146,25
+  orig: 146,25
+  offset: 0,0
+  index: -1

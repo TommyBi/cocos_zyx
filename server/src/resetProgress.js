@@ -14,7 +14,7 @@ function resetProgress(db, generation, at = Date.now()) {
       total_mood_beans = 0, hammer_count = 0, wand_count = 0,
       stamina_current = ?, stamina_updated_at = ?, asset_revision = asset_revision + 1`,
     [STAMINA_MAX, at]);
-    for (const table of ['round_settlements', 'game_rounds', 'stamina_share_claims', 'tool_transactions']) {
+    for (const table of ['round_settlements', 'game_rounds', 'stamina_share_claims', 'tool_transactions', 'task_claims', 'task_clears', 'task_bombs']) {
       db.run(`DELETE FROM ${table}`);
     }
     db.run('INSERT INTO release_resets (generation, applied_at, player_count) VALUES (?, ?, ?)', [generation, at, playerCount]);

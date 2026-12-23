@@ -3,8 +3,9 @@ const crypto = require('crypto');
 const economy = require('./economyConfig');
 const { AUTO_RESCUE_RULES_VERSION, BOARD_RULES_VERSION, MAX_ACTION_APPENDS } = require('./boardEngine');
 const { verifyReplay } = require('./replayService');
+const { getRoundDifficultyProfile } = require('./difficultyConfig');
 const fields = { rules: ['version'], move: ['id', 'offset'], hammer: ['id'], purify: ['color'],
-  bomb: ['id'], lightning: ['id'], rise: ['rows'], revive: ['rowCount'], reviveCard: ['rowCount'], rescueOffer: ['elapsedMs', 'kind'],
+  bomb: ['id'], lightning: ['id'], lightningTool: ['id'], rise: ['rows'], revive: ['rowCount'], reviveCard: ['rowCount'], rescueOffer: ['elapsedMs', 'kind'],
   heartOffer: ['elapsedMs'], settle: [], finish: [], append: [], rescueDismiss: [], rescueClear: [],
   balloonOffer: [], balloonDismiss: [], balloon: [], heartDismiss: [], heart: [] };
 function invalid(message, code = 'PROGRESS_INVALID', status = 400) {
@@ -54,6 +55,7 @@ function createRoundProgress({ app, get, run, withTransaction, ensurePersisted, 
     const actions = full || saved.action_count === undefined ? JSON.parse(saved.actions_json) : null;
     return { mode: 'main', roundId: round.round_id, seed: round.seed, isTutorial: !!round.is_tutorial,
       rulesVersion: round.rules_version, collectionRule: round.collection_rule,
+      difficultyProfile: getRoundDifficultyProfile(round),
       heartRescueEligible: heartRescueEligible(round.player_id, round.round_id), startedAt: round.started_at,
       actionCount: actions ? actions.length : saved.action_count, operationCount: saved.operation_count,
       score: saved.score, collectedMoodBeanCount: saved.collected_blocks, elapsedMs: saved.elapsed_ms,
@@ -75,7 +77,7 @@ function createRoundProgress({ app, get, run, withTransaction, ensurePersisted, 
   }
   function assertElapsed(round, elapsedMs) {
     if (!Number.isSafeInteger(elapsedMs) || elapsedMs < 0 || elapsedMs > economy.MAX_ROUND_DURATION_MS
-      || elapsedMs > now() - round.started_at) throw invalid('保存时长异常');
+      || elapsedMs > now() - round.started_at + economy.MAX_FUTURE_SKEW_MS) throw invalid('保存时长异常');
   }
   function assertElapsedNotRewound(saved, elapsedMs) {
     if (elapsedMs < saved.elapsed_ms) throw invalid('保存时长不能倒退', 'PROGRESS_CONFLICT', 409);
@@ -101,7 +103,8 @@ function createRoundProgress({ app, get, run, withTransaction, ensurePersisted, 
     }
     validateRewards(round, actions);
     const replay = await verifyReplay({ seed: round.seed, tutorial: !!round.is_tutorial, actions,
-      version: round.rules_version, heartEligible: heartRescueEligible(round.player_id, round.round_id), checkpoint: true, includeBoard, strict: round.security_version === 1 });
+      version: round.rules_version, difficultyProfile: getRoundDifficultyProfile(round),
+      heartEligible: heartRescueEligible(round.player_id, round.round_id), checkpoint: true, includeBoard, strict: round.security_version === 1 });
     // 工作线程等待期间可能已续玩/保存/结算，提交前重新读取权威会话和前缀。
     assertLive(roundFor(round.player_id, round.round_id));
     const current = checkpoint(round.player_id, round.round_id);
@@ -198,7 +201,8 @@ function createRoundProgress({ app, get, run, withTransaction, ensurePersisted, 
       }
       board.finishPlayerAction();
       const verified = await verifyReplay({ seed: round.seed, tutorial: !!round.is_tutorial, actions: board.roundActions,
-        version: round.rules_version, heartEligible: heartRescueEligible(round.player_id, round.round_id), checkpoint: true, strict: round.security_version === 1 });
+        version: round.rules_version, difficultyProfile: getRoundDifficultyProfile(round),
+        heartEligible: heartRescueEligible(round.player_id, round.round_id), checkpoint: true, strict: round.security_version === 1 });
       assertLive(roundFor(user.player_id, round.round_id));
       assertSession(checkpoint(user.player_id, round.round_id), saved.session_token);
       if (get("SELECT 1 FROM tool_transactions WHERE player_id=? AND round_id=? AND item='reviveCard' AND kind='use'", [user.player_id, round.round_id])) {

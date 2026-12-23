@@ -4,12 +4,18 @@
   "scripts": {
     "test": "npm run check:engine && npm run test:module && npm --prefix server test",
     "test:module": "node --test scripts/tests/*.test.js",
-    "validate:assets": "node scripts/validate-assets.js",
+    "validate:assets": "node scripts/validate-assets.js && node scripts/publish-remote.js --footprints-check && node scripts/publish-remote.js --footprints-music-check",
+    "verify:footprints-compositing": "node scripts/verify-footprints-compositing.cjs",
     "build:web": "node scripts/clean-build.js web-mobile && npm run validate:assets && env -u ELECTRON_RUN_AS_NODE /Applications/Cocos/Creator/2.4.13/CocosCreator.app/Contents/MacOS/CocosCreator --path . --build \"platform=web-mobile;debug=true;md5Cache=false\" --nologin --force",
     "serve:web": "node scripts/preview/server.cjs",
     "build:wechat": "node scripts/clean-build.js wechatgame && npm run validate:assets && node scripts/build-wechat.js",
     "check:wechat-gm": "node scripts/check-wechat-gm.js",
+    "check:wechat-release": "node scripts/verify-wechat-release.js",
+    "check:release-procedure": "node scripts/verify-release-procedure.js",
+    "check:production-release": "node scripts/verify-production-release.js",
     "upload:wechat": "node scripts/upload-wechat.js",
+    "release:wechat": "npm run build:wechat && node scripts/upload-wechat.js",
+    "footprints:content": "node server/src/footprints-release.js",
     "publish:remote": "node scripts/publish-remote.js",
     "open:wechat": "/Applications/wechatwebdevtools.app/Contents/MacOS/cli open --project \"$PWD/build/wechatgame\" --lang zh",
     "check:cloud": "node scripts/check-cloud.js production",
@@ -19,6 +25,8 @@
     "simulate:feel": "node scripts/simulate-game-feel.js"
   },
   "devDependencies": {
-    "miniprogram-ci": "^2.1.31"
+    "minigame-code-fortify-cli": "0.1.8",
+    "miniprogram-ci": "^2.1.31",
+    "terser": "4.8.0"
   }
 }

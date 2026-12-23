@@ -128,7 +128,7 @@ fs.mkdirSync(output, { recursive: true });
             bombs: window.__feelGame.__qaBombs, generationTimes: window.__qaGenerationTimes }));
         const replay = replayRound(seed, true, snapshot.actions, 5);
         assert.equal(snapshot.collection.percent, String(snapshot.moods % 100) + '%');
-        assert.equal(snapshot.collection.count, '本局 +' + Math.floor(snapshot.moods / 100));
+        assert.equal(snapshot.collection.count, '本局 ×' + Math.floor(snapshot.moods / 100));
         assert.equal(replay.valid, true);
         assert.equal(replay.score, snapshot.score);
         assert.equal(replay.collectedMoodBeans, snapshot.moods);

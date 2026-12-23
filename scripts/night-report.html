@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>心情收纳铺 · 100 关难度与广告</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:36px 4vw;max-width:1250px;color:#363453;background:#faf6ec;font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:.02em}h2{font-size:19px}
+p,small{color:#66627b}small{font-size:13px}
+header,.filters,nav,.key,.chips,.qty{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header{justify-content:space-between;margin-bottom:16px}.filters{width:100%;justify-content:space-between}header b{color:#b06140}
+nav{gap:4px;background:#ede7dc;padding:5px;border-radius:14px;width:fit-content;margin-top:8px}
+button{color:inherit;cursor:pointer;font:inherit;border:none;background:none;font-variant-numeric:tabular-nums}
+nav button{border-radius:11px;padding:6px 13px}nav [aria-pressed=true]{color:#fff9e3;background:#423f73}
+table{border-collapse:collapse;width:100%;background:#fffcf5;border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:8px 16px;border-bottom:1px solid #eee8de}
+th:first-child,td:first-child{text-align:left}thead{color:#f9f2e4;background:#44416f}td:nth-child(3){font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:24px;margin-top:22px}
+.key{margin:10px 0;font-size:13px}.key span{padding:2px 10px;border-radius:12px}
+#grid{display:grid;gap:5px;grid-template-columns:repeat(10,1fr)}
+#grid button{position:relative;height:38px;padding:0;border-radius:9px;font-weight:550}
+#grid button[aria-pressed=true],#grid button:hover{outline:2px solid #373160;outline-offset:1px}
+#grid .gate:after{content:"";width:6px;height:6px;position:absolute;right:4px;top:4px;background:#993b42;border-radius:50%}
+.intro{background:#cfe1f6}.easy{background:#c9e8d9}.medium{background:#ffe1a7}.hard{background:#f6c4be}
+article{background:#fffcf5;border-radius:19px;border:1px solid #e5dbc7;padding:20px 24px}
+article h2{margin-bottom:5px}article strong{font-size:24px;color:#914634}
+article p{font-size:14px;margin:5px 0 12px}
+.chips,.qty{margin:6px 0 12px;gap:5px}.chips span,.qty span{background:var(--color);display:inline-grid;place-items:center;border-radius:6px;min-width:26px;height:26px;font-size:13px;font-weight:bold;color:#292848}
+.qty span{padding:1px 7px;font-weight:500}.muted{margin-top:14px;font-size:13px}.wide{overflow:auto}
+footer{border-top:1px solid #ddd4c5;margin-top:22px;padding:14px 0;color:#605d74;font-size:14px}
+@media(max-width:850px){body{padding:20px 4vw}main{grid-template-columns:1fr}td,th{white-space:nowrap;padding:7px 10px}table{font-size:13px}#grid{gap:4px}#grid button{font-size:13px;height:33px}article{padding:15px}nav button{font-size:14px;padding:6px 10px}}
+@media(max-width:450px){.filters{gap:2px}nav{width:100%;justify-content:space-around;gap:0;padding:4px}nav button{font-size:13px;padding:6px 4px}}
+@media(max-width:560px){
+ table{table-layout:fixed;font-size:12px}
+ th,td{padding:8px 2px;text-align:center}
+ th{white-space:normal;line-height:1.3;text-wrap:balance}
+ th:nth-child(4){width:18%}
+ th:first-child,td:first-child{text-align:center}
+ #detail h2{font-size:16px}
+ #total{font-size:13px}
+}
+</style>
+<header><div><h1>心情收纳铺 · 100 关</h1><p id="total"></p></div><div class="filters"><nav id="mode" aria-label="转盘方式"></nav><nav id="policy" aria-label="取块策略"></nav></div></header>
+<div class="wide"><table><thead><tr><th>难度</th><th>模拟局数</th><th>目标</th><th>场均广告</th><th>零广告通关</th><th>九成局不超过</th><th>最多</th></tr></thead><tbody></tbody></table></div>
+<main>
+<section><h2>关卡节奏</h2>
+<div class="key"><span class="intro">引导</span><span class="easy">简单</span><span class="medium">中等</span><span class="hard">困难</span>● 首段需暂存六块</div>
+<div id="grid"></div>
+<p class="muted">选择关号查看细节。第 3 关起按难、难、易、中循环。初始有 5 孔。第 5、6 单可先拿部分目标块。补齐前，标点的 34 关首段至少要暂存 6 块，其余非引导关至少 5 块。</p>
+</section>
+<article aria-live="polite" id="detail"></article>
+</main>
+<footer>每次使用一份视频权益计一次。频繁转盘会在每张板只剩一块时转 90°，遇阻转盘仅在目标被活动板挡住且没有可取目标时转动。四种策略均优先匹配当前订单，仅剩一格且没有匹配块时使用视频，满格即失败。优先开盒会先开两盒再清孔。邻层混点会跨层选择，开盒后先加孔再清孔。只清孔保留两盒。优先拆遮挡板会先松开挡住多个目标的板。模拟未计中途退出、视频中断和广告库存，实际播放量需要上线后验证。</footer>
+<script>
+const {sample,records,byMode,modes,tiers,targets,policies,colorNames,orders}=REPORT_DATA;
+const colors=['#ff8788','#86bbff','#ffda64','#64d7ad','#bf98f6','#ffac56','#6adbe2','#f794c8','#b3df69','#e2aa87','#fff1bb','#9293ec'];
+const el=s=>document.querySelector(s);
+let strategy='focus',mode='frequent',level=3;
+el('#total').textContent=records.length+' 局模拟 · 每关 '+byMode.frequent.match.all.rounds/sample.length+' 套布局 · 前两关各奖 2 颗，之后每关 5～7 颗开心豆';
+function controls(selector, labels, onSelect){
+ for(const [key,name] of Object.entries(labels)){
+  const b=document.createElement('button');b.textContent=name;b.value=key;
+  b.onclick=()=>{onSelect(key);render()};el(selector).appendChild(b);
+ }
+}
+controls('#mode',modes,key=>mode=key);
+controls('#policy',policies,key=>strategy=key);
+for(const r of sample){
+ const b=document.createElement('button');b.textContent=r.level;b.className=r.tier+(r.gate?' gate':'');
+ b.setAttribute('aria-label','第 '+r.level+' 关，'+tiers[r.tier]+(r.gate?'，首段需暂存六块':''));
+ b.onclick=()=>{level=r.level;render()};el('#grid').appendChild(b);
+}
+function render(){
+ const summary=byMode[mode][strategy];
+ document.querySelectorAll('#policy button').forEach(b=>b.setAttribute('aria-pressed',b.value===strategy));
+ document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',b.value===mode));
+ el('tbody').innerHTML=Object.entries({...tiers,all:'全部'}).map(([key,title])=>{
+  const a=summary[key];
+  return '<tr><td>'+[title,a.rounds,targets[key] ?? "—",a.mean.toFixed(2)+' 次',a.zero+' 局',a.p90+' 次',a.max+' 次'].join('</td><td>')+'</td></tr>';
+ }).join('');
+ document.querySelectorAll('#grid button').forEach(b=>b.setAttribute('aria-pressed',Number(b.textContent)===level));
+ const r=sample[level-1], rows=records.filter(v=>v.policy===strategy&&v.rotation===mode&&v.level===level);
+ const mean=rows.reduce((a,b)=>a+b.ads,0)/rows.length;
+ const chip=(i,text)=>'<span style="--color:'+colors[i]+'" title="'+colorNames[i]+'">'+text+'</span>';
+ el('#detail').innerHTML='<h2>第 '+level+' 关　'+tiers[r.tier]+(r.gate?' · 首段需暂存六块':'')+'</h2>'+
+ '<strong>'+mean.toFixed(2)+'</strong> 次广告 / 局　'+modes[mode]+' · '+policies[strategy]+
+ '<p>各布局分别为 '+rows.map(v=>v.ads+' 次').join('、')+'。'+(r.gate?'通过此关至少要使用一次广告权益。':'')+'</p>'+
+ '<h2>第一组布局</h2><p>'+r.layers+' 层 · '+r.segments+' 段难点 · '+r.colors+' 色 · '+r.orders+' 单 · '+r.picks+' 块 · '+r.beans+' 个开心豆</p>'+
+ '<b>每种颜色的块数</b><div class="qty">'+r.counts.map((n,i)=>n?chip(i,colorNames[i]+' '+n):'').join('')+'</div>'+
+ '<b>开局订单顺序</b><div class="chips">'+orders[level-1].map((c,i)=>chip(c,i+1)).join('')+'</div>'+
+ '<small>每单收集三个同色块。只剩一格时新解锁的盒子优先接走暂存块。</small>';
+}
+render();
+</script></html>

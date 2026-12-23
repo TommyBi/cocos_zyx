@@ -1,0 +1,746 @@
+{
+  "title": "朝天门的傍晚",
+  "canvas": {
+    "width": 1882,
+    "height": 3344
+  },
+  "poster": "poster.jpg",
+  "bases": [
+    {
+      "file": "base-1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1882,
+      "height": 1672
+    },
+    {
+      "file": "base-2.png",
+      "x": 0,
+      "y": 1672,
+      "width": 1882,
+      "height": 1672
+    }
+  ],
+  "unlocks": [
+    {
+      "id": "upper-branches",
+      "label": "上方的秋叶树冠",
+      "marker": {
+        "x": 1558,
+        "y": 236
+      },
+      "layer": {
+        "file": "upper-branches.png",
+        "x": 652,
+        "y": 0,
+        "width": 1230,
+        "height": 740
+      }
+    },
+    {
+      "id": "airplane",
+      "label": "暮色里的飞机",
+      "marker": {
+        "x": 1206,
+        "y": 654
+      },
+      "layer": {
+        "file": "airplane.png",
+        "x": 1114,
+        "y": 612,
+        "width": 198,
+        "height": 92
+      }
+    },
+    {
+      "id": "gondola",
+      "label": "长江索道车厢",
+      "marker": {
+        "x": 1482,
+        "y": 832
+      },
+      "layer": {
+        "file": "gondola.png",
+        "x": 1382,
+        "y": 688,
+        "width": 188,
+        "height": 210
+      }
+    },
+    {
+      "id": "raffles",
+      "label": "来福士与水晶连廊",
+      "marker": {
+        "x": 1180,
+        "y": 1058
+      },
+      "layer": {
+        "file": "raffles.png",
+        "x": 968,
+        "y": 840,
+        "width": 416,
+        "height": 376
+      }
+    },
+    {
+      "id": "bridge",
+      "label": "东水门长江大桥",
+      "marker": {
+        "x": 1622,
+        "y": 1156
+      },
+      "layer": {
+        "file": "bridge.png",
+        "x": 1350,
+        "y": 1026,
+        "width": 472,
+        "height": 354
+      }
+    },
+    {
+      "id": "ferry",
+      "label": "江上游轮",
+      "marker": {
+        "x": 1212,
+        "y": 1458
+      },
+      "layer": {
+        "file": "ferry.png",
+        "x": 1026,
+        "y": 1340,
+        "width": 326,
+        "height": 260
+      }
+    },
+    {
+      "id": "cargo-boat",
+      "label": "江上的货船",
+      "marker": {
+        "x": 1504,
+        "y": 1414
+      },
+      "layer": {
+        "file": "cargo-boat.png",
+        "x": 1364,
+        "y": 1350,
+        "width": 284,
+        "height": 190
+      }
+    },
+    {
+      "id": "dock",
+      "label": "码头和靠岸小船",
+      "marker": {
+        "x": 1180,
+        "y": 1672
+      },
+      "layer": {
+        "file": "dock.png",
+        "x": 972,
+        "y": 1578,
+        "width": 394,
+        "height": 254
+      }
+    },
+    {
+      "id": "balcony-laundry",
+      "label": "阳台上的晾衣",
+      "marker": {
+        "x": 460,
+        "y": 886
+      },
+      "layer": {
+        "file": "balcony-laundry.png",
+        "x": 376,
+        "y": 806,
+        "width": 164,
+        "height": 174
+      }
+    },
+    {
+      "id": "pink-wall-vines",
+      "label": "石墙上的粉色花藤",
+      "marker": {
+        "x": 494,
+        "y": 1124
+      },
+      "layer": {
+        "file": "pink-wall-vines.png",
+        "x": 338,
+        "y": 936,
+        "width": 268,
+        "height": 450
+      }
+    },
+    {
+      "id": "steps-neighbours",
+      "label": "高阶上的行人",
+      "marker": {
+        "x": 643,
+        "y": 1194
+      },
+      "layer": {
+        "file": "steps-neighbours.png",
+        "x": 607,
+        "y": 1114,
+        "width": 90,
+        "height": 176
+      }
+    },
+    {
+      "id": "stairs-black-pants",
+      "label": "橙色背包的青年",
+      "marker": {
+        "x": 751,
+        "y": 1330
+      },
+      "layer": {
+        "file": "stairs-black-pants.png",
+        "x": 707,
+        "y": 1236,
+        "width": 88,
+        "height": 178
+      }
+    },
+    {
+      "id": "livestreamer",
+      "label": "直播女孩与补光灯",
+      "marker": {
+        "x": 647,
+        "y": 1430
+      },
+      "layer": {
+        "file": "livestreamer.png",
+        "x": 563,
+        "y": 1342,
+        "width": 172,
+        "height": 166
+      }
+    },
+    {
+      "id": "stairs-blue-backpack",
+      "label": "蓝背包的登阶人",
+      "marker": {
+        "x": 829,
+        "y": 1516
+      },
+      "layer": {
+        "file": "stairs-blue-backpack.png",
+        "x": 769,
+        "y": 1416,
+        "width": 106,
+        "height": 202
+      }
+    },
+    {
+      "id": "metro-wayfinding",
+      "label": "重庆轨道交通指引牌",
+      "marker": {
+        "x": 957,
+        "y": 1784
+      },
+      "layer": {
+        "file": "metro-wayfinding.png",
+        "x": 899,
+        "y": 1746,
+        "width": 128,
+        "height": 108
+      }
+    },
+    {
+      "id": "roof-cats",
+      "label": "瓦顶的两只猫",
+      "marker": {
+        "x": 341,
+        "y": 1436
+      },
+      "layer": {
+        "file": "roof-cats.png",
+        "x": 261,
+        "y": 1366,
+        "width": 158,
+        "height": 106
+      }
+    },
+    {
+      "id": "shop-lantern-left",
+      "label": "楼上左灯笼",
+      "marker": {
+        "x": 211,
+        "y": 1556
+      },
+      "layer": {
+        "file": "shop-lantern-left.png",
+        "x": 181,
+        "y": 1516,
+        "width": 66,
+        "height": 106
+      }
+    },
+    {
+      "id": "lantern-upper-middle",
+      "label": "楼上中间灯笼",
+      "marker": {
+        "x": 433,
+        "y": 1582
+      },
+      "layer": {
+        "file": "lantern-upper-middle.png",
+        "x": 403,
+        "y": 1542,
+        "width": 70,
+        "height": 96
+      }
+    },
+    {
+      "id": "lantern-upper-right",
+      "label": "楼上右灯笼",
+      "marker": {
+        "x": 651,
+        "y": 1606
+      },
+      "layer": {
+        "file": "lantern-upper-right.png",
+        "x": 615,
+        "y": 1568,
+        "width": 70,
+        "height": 76
+      }
+    },
+    {
+      "id": "upper-table-left",
+      "label": "二楼左桌食客",
+      "marker": {
+        "x": 279,
+        "y": 1688
+      },
+      "layer": {
+        "file": "upper-table-left.png",
+        "x": 199,
+        "y": 1602,
+        "width": 176,
+        "height": 154
+      }
+    },
+    {
+      "id": "upper-table-middle",
+      "label": "二楼中桌食客",
+      "marker": {
+        "x": 513,
+        "y": 1698
+      },
+      "layer": {
+        "file": "upper-table-middle.png",
+        "x": 417,
+        "y": 1624,
+        "width": 196,
+        "height": 142
+      }
+    },
+    {
+      "id": "upper-table-right",
+      "label": "二楼右桌食客",
+      "marker": {
+        "x": 707,
+        "y": 1708
+      },
+      "layer": {
+        "file": "upper-table-right.png",
+        "x": 631,
+        "y": 1630,
+        "width": 156,
+        "height": 160
+      }
+    },
+    {
+      "id": "restaurant-sign",
+      "label": "重庆火锅招牌",
+      "marker": {
+        "x": 505,
+        "y": 1876
+      },
+      "layer": {
+        "file": "restaurant-sign.png",
+        "x": 325,
+        "y": 1822,
+        "width": 352,
+        "height": 116
+      }
+    },
+    {
+      "id": "restaurant-side-sign",
+      "label": "烤鱼和串串侧招牌",
+      "marker": {
+        "x": 893,
+        "y": 1908
+      },
+      "layer": {
+        "file": "restaurant-side-sign.png",
+        "x": 791,
+        "y": 1818,
+        "width": 166,
+        "height": 180
+      }
+    },
+    {
+      "id": "shop-lantern-right",
+      "label": "楼下左灯笼",
+      "marker": {
+        "x": 231,
+        "y": 1938
+      },
+      "layer": {
+        "file": "shop-lantern-right.png",
+        "x": 187,
+        "y": 1890,
+        "width": 92,
+        "height": 128
+      }
+    },
+    {
+      "id": "lantern-lower-middle",
+      "label": "楼下中间灯笼",
+      "marker": {
+        "x": 599,
+        "y": 1946
+      },
+      "layer": {
+        "file": "lantern-lower-middle.png",
+        "x": 557,
+        "y": 1912,
+        "width": 78,
+        "height": 110
+      }
+    },
+    {
+      "id": "lantern-lower-right",
+      "label": "楼下右灯笼",
+      "marker": {
+        "x": 777,
+        "y": 1940
+      },
+      "layer": {
+        "file": "lantern-lower-right.png",
+        "x": 739,
+        "y": 1888,
+        "width": 86,
+        "height": 134
+      }
+    },
+    {
+      "id": "hotpot-table",
+      "label": "一楼左桌火锅",
+      "marker": {
+        "x": 293,
+        "y": 2076
+      },
+      "layer": {
+        "file": "hotpot-table.png",
+        "x": 187,
+        "y": 1962,
+        "width": 224,
+        "height": 268
+      }
+    },
+    {
+      "id": "ground-table-middle",
+      "label": "一楼中桌火锅",
+      "marker": {
+        "x": 493,
+        "y": 2086
+      },
+      "layer": {
+        "file": "ground-table-middle.png",
+        "x": 411,
+        "y": 1976,
+        "width": 168,
+        "height": 248
+      }
+    },
+    {
+      "id": "skewer-table",
+      "label": "一楼右桌与食客",
+      "marker": {
+        "x": 677,
+        "y": 2094
+      },
+      "layer": {
+        "file": "skewer-table.png",
+        "x": 585,
+        "y": 1950,
+        "width": 200,
+        "height": 254
+      }
+    },
+    {
+      "id": "restaurant-food-rack",
+      "label": "店门口的食材架",
+      "marker": {
+        "x": 817,
+        "y": 2146
+      },
+      "layer": {
+        "file": "restaurant-food-rack.png",
+        "x": 761,
+        "y": 2060,
+        "width": 118,
+        "height": 138
+      }
+    },
+    {
+      "id": "flowers-shop",
+      "label": "石阶前的粉花盆栽",
+      "marker": {
+        "x": 625,
+        "y": 2218
+      },
+      "layer": {
+        "file": "flowers-shop.png",
+        "x": 547,
+        "y": 2132,
+        "width": 150,
+        "height": 132
+      }
+    },
+    {
+      "id": "double-decker",
+      "label": "T888双层巴士",
+      "marker": {
+        "x": 1176,
+        "y": 1894
+      },
+      "layer": {
+        "file": "double-decker.png",
+        "x": 1084,
+        "y": 1804,
+        "width": 182,
+        "height": 182
+      }
+    },
+    {
+      "id": "distant-walk",
+      "label": "弯道远处的两位行人",
+      "marker": {
+        "x": 1122,
+        "y": 2052
+      },
+      "layer": {
+        "file": "distant-walk.png",
+        "x": 1078,
+        "y": 1992,
+        "width": 94,
+        "height": 128
+      }
+    },
+    {
+      "id": "evening-neighbours",
+      "label": "阶下并肩的街坊",
+      "marker": {
+        "x": 994,
+        "y": 2154
+      },
+      "layer": {
+        "file": "evening-neighbours.png",
+        "x": 934,
+        "y": 2086,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "id": "teal-car",
+      "label": "青蓝小汽车",
+      "marker": {
+        "x": 1304,
+        "y": 2198
+      },
+      "layer": {
+        "file": "teal-car.png",
+        "x": 1208,
+        "y": 2112,
+        "width": 182,
+        "height": 172
+      }
+    },
+    {
+      "id": "left-couple",
+      "label": "左侧散步的情侣",
+      "marker": {
+        "x": 392,
+        "y": 2392
+      },
+      "layer": {
+        "file": "left-couple.png",
+        "x": 290,
+        "y": 2256,
+        "width": 174,
+        "height": 272
+      }
+    },
+    {
+      "id": "office-walker",
+      "label": "提公文包的下班人",
+      "marker": {
+        "x": 170,
+        "y": 2570
+      },
+      "layer": {
+        "file": "office-walker.png",
+        "x": 58,
+        "y": 2408,
+        "width": 216,
+        "height": 398
+      }
+    },
+    {
+      "id": "motor-scooter",
+      "label": "踏板摩托与骑手",
+      "marker": {
+        "x": 790,
+        "y": 2452
+      },
+      "layer": {
+        "file": "motor-scooter.png",
+        "x": 694,
+        "y": 2338,
+        "width": 182,
+        "height": 282
+      }
+    },
+    {
+      "id": "headphone-cyclist",
+      "label": "戴耳机的骑车女孩",
+      "marker": {
+        "x": 1150,
+        "y": 2478
+      },
+      "layer": {
+        "file": "headphone-cyclist.png",
+        "x": 1072,
+        "y": 2354,
+        "width": 148,
+        "height": 282
+      }
+    },
+    {
+      "id": "yellow-taxi",
+      "label": "重庆黄色出租车",
+      "marker": {
+        "x": 544,
+        "y": 2801
+      },
+      "layer": {
+        "file": "yellow-taxi.png",
+        "x": 312,
+        "y": 2559,
+        "width": 528,
+        "height": 476
+      }
+    },
+    {
+      "id": "bus-stop-sign",
+      "label": "公交站牌",
+      "marker": {
+        "x": 1515,
+        "y": 1871
+      },
+      "layer": {
+        "file": "bus-stop-sign.png",
+        "x": 1475,
+        "y": 1825,
+        "width": 90,
+        "height": 184
+      }
+    },
+    {
+      "id": "bus-stop",
+      "label": "候车亭和三位等车人",
+      "marker": {
+        "x": 1669,
+        "y": 1945
+      },
+      "layer": {
+        "file": "bus-stop.png",
+        "x": 1561,
+        "y": 1849,
+        "width": 238,
+        "height": 260
+      }
+    },
+    {
+      "id": "stroller-family",
+      "label": "推婴儿车的一家",
+      "marker": {
+        "x": 1507,
+        "y": 2059
+      },
+      "layer": {
+        "file": "stroller-family.png",
+        "x": 1439,
+        "y": 1981,
+        "width": 130,
+        "height": 194
+      }
+    },
+    {
+      "id": "photographers",
+      "label": "拍照和拿冰淇淋的朋友",
+      "marker": {
+        "x": 1573,
+        "y": 2291
+      },
+      "layer": {
+        "file": "photographers.png",
+        "x": 1489,
+        "y": 2171,
+        "width": 184,
+        "height": 252
+      }
+    },
+    {
+      "id": "bench-cat",
+      "label": "路边舔爪的小猫",
+      "marker": {
+        "x": 1757,
+        "y": 2239
+      },
+      "layer": {
+        "file": "bench-cat.png",
+        "x": 1703,
+        "y": 2193,
+        "width": 96,
+        "height": 90
+      }
+    },
+    {
+      "id": "flowers-right",
+      "label": "右侧大盆花",
+      "marker": {
+        "x": 1825,
+        "y": 2411
+      },
+      "layer": {
+        "file": "flowers-right.png",
+        "x": 1697,
+        "y": 2245,
+        "width": 185,
+        "height": 454
+      }
+    },
+    {
+      "id": "school-friends",
+      "label": "背书包的两位学生",
+      "marker": {
+        "x": 1663,
+        "y": 2655
+      },
+      "layer": {
+        "file": "school-friends.png",
+        "x": 1515,
+        "y": 2477,
+        "width": 294,
+        "height": 420
+      }
+    }
+  ]
+}

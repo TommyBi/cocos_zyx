@@ -67,6 +67,26 @@ test('好友邀请直接唤起分享，不依赖奖励通道或成功回调', ()
     assert.equal(messages[0].success, undefined);
 });
 
+test('城市分享直接使用已生成的临时图片和城市标识，不进入奖励流程', () => {
+    const reward = freshShareModule('footprints-city');
+    const messages = [];
+    const title = '我点亮了重庆，想邀请你来看看';
+    const imageUrl = 'wxfile://tmp/footprints-chongqing.jpg';
+    assert.equal(reward.shareFootprintsCity(title, imageUrl, 'chongqing'), false);
+    global.wx = {
+        shareAppMessage: message => messages.push(message),
+        onShow: () => assert.fail('城市分享不应注册奖励回前台监听'),
+        downloadFile: () => assert.fail('本地城市卡片不应下载'),
+    };
+    assert.equal(reward.shareFootprintsCity(title, imageUrl, 'chongqing'), true);
+    assert.equal(reward.shareFootprintsCity(title, imageUrl, 'chongqing&city=chengdu'), false);
+    assert.equal(reward.shareFootprintsCity(title, imageUrl, undefined), false);
+    assert.equal(reward.shareFootprintsCity(title, '', 'chongqing'), false);
+    assert.deepEqual(messages, [{ title, imageUrl, query: 'from=footprints_share&city=chongqing' }]);
+    global.wx.shareAppMessage = () => { throw new Error('原生接口不可用'); };
+    assert.equal(reward.shareFootprintsCity(title, imageUrl, 'chongqing'), false);
+});
+
 test('默认关闭激励视频，每次奖励分享随机选择匹配的 CDN 图片和原图文案', () => {
     assert.equal(shareReward.REWARDED_VIDEO_ENABLED, false);
     assert.equal(shareReward.REWARDED_VIDEO_AD_UNIT_ID, '');
@@ -246,15 +266,18 @@ test('激励视频先立刻唤起，完整播放后才等待服务端确认发�
     assert.equal(await attempt, true);
     assert.deepEqual(calls, ['show', 'prepare', 'complete']);
 
+    let watched = 0;
     const abandoned = reward.playVerifiedRewardVideo('机会', 'rescue',
-        () => Promise.reject(new Error('timeout')), async () => assert.fail('中途关闭不确认奖励'));
+        () => Promise.reject(new Error('timeout')), async () => assert.fail('中途关闭不确认奖励'), 0, () => watched++);
     close({ isEnded: false });
     assert.equal(await abandoned, false);
+    assert.equal(watched, 0);
 
     const unverified = reward.playVerifiedRewardVideo('机会', 'rescue',
-        () => Promise.reject(new Error('proof rejected')), async () => assert.fail('未获核验不发奖'));
+        () => Promise.reject(new Error('proof rejected')), async () => assert.fail('未获核验不发奖'), 0, () => watched++);
     close({ isEnded: true });
     await assert.rejects(unverified, /proof rejected/);
+    assert.equal(watched, 1);
 });
 
 test('开启后使用集中配置的广告位，完整观看只发放一次奖励', () => {
@@ -331,11 +354,11 @@ test('首次展示失败会先加载再重试，重试成功后等待完整观�
     assert.deepEqual(results, [true]);
 });
 
-test('五个奖励点位全部接入统一双通道，不再直接调用分享或保留旧开关', () => {
+test('六个奖励点位全部接入统一双通道，不再直接调用分享或保留旧开关', () => {
     const game = fs.readFileSync(path.join(repoRoot, 'assets/script/zyxGame/ZyxGame.ts'), 'utf8');
     const main = fs.readFileSync(path.join(repoRoot, 'assets/script/GameMainScene.ts'), 'utf8');
     assert.match(game, /const placement = hammer \? 'hammer' : 'tool';/);
-    assert.equal((game.match(/this\.showRewardOffer\(/g) || []).length, 3);
+    assert.equal((game.match(/this\.showRewardOffer\(/g) || []).length, 4);
     assert.match(game, /private showRewardOffer[\s\S]*?playVerifiedRewardVideo\('一次机会', placement/);
     assert.match(main, /requestRewardOffer\(\(rewarded\)/);
     for (const source of [game, main]) {
@@ -354,8 +377,9 @@ test('两种救场共用随机入口，气球投弹等待200ms，普通消行沿
     assert.match(eliminate, /this\.animateRowShatter\(result\.removedPieceIds, result\.detonatedBombs\)/);
 });
 
-test('局内道具显式分流广告位；魔法棒/复活/救场不回退分享，缺失完成状态不发奖', () => {
-    const expected = { hammer: 'adunit-3251cf42a96b9395', tool: 'adunit-3251cf42a96b9395', revive: 'adunit-cb541c6faf1e1889', rescue: 'adunit-285b01479c4638f5' };
+test('道具、足迹、复活与救场使用对应广告位，缺失完成状态不发奖', () => {
+    const expected = { hammer: 'adunit-3251cf42a96b9395', tool: 'adunit-3251cf42a96b9395', footprints: 'adunit-3251cf42a96b9395',
+        revive: 'adunit-cb541c6faf1e1889', rescue: 'adunit-285b01479c4638f5' };
     for (const [placement, id] of Object.entries(expected)) {
         const reward = freshShareModule('slot-' + placement), results = []; let close;
         global.wx = { shareAppMessage: () => assert.fail('视频点位不应调用分享'),

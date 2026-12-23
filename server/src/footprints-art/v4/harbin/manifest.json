@@ -1,0 +1,1016 @@
+{
+  "version": 1,
+  "title": "下着雪，吃根冰棍",
+  "canvas": {
+    "width": 942,
+    "height": 1670
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.6341bdefd3c73ab3.jpg",
+    "sourceCrop": {
+      "x": 0,
+      "y": 283,
+      "width": 942,
+      "height": 604
+    }
+  },
+  "blur": "glass.21aaab0ed3cf5609.jpg",
+  "bases": [
+    {
+      "file": "base-1.b265e2e903b6e9d4.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 942,
+      "height": 711
+    },
+    {
+      "file": "rim-top.87a3f5e17ee34030.png",
+      "x": 0,
+      "y": 0,
+      "width": 942,
+      "height": 124
+    },
+    {
+      "file": "base-2.8e342292eb4148f6.jpg",
+      "x": 0,
+      "y": 835,
+      "width": 942,
+      "height": 711
+    },
+    {
+      "file": "rim-bottom.38ff969712440ddb.png",
+      "x": 0,
+      "y": 1546,
+      "width": 942,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "globe-lamp",
+      "label": "三盏街灯",
+      "order": 1,
+      "paintOrder": 85,
+      "marker": {
+        "x": 252,
+        "y": 634
+      },
+      "layer": {
+        "file": "globe-lamp.86fe4f7064c8a096.png",
+        "x": 180,
+        "y": 538,
+        "width": 146,
+        "height": 515
+      },
+      "glimpse": {
+        "file": "window-globe-lamp.ee9652993ed4554b.png",
+        "x": 81,
+        "y": 116,
+        "width": 75,
+        "height": 166
+      }
+    },
+    {
+      "id": "sky-pigeons",
+      "label": "掠过穹顶的鸽群",
+      "order": 2,
+      "paintOrder": 14,
+      "marker": {
+        "x": 693,
+        "y": 164
+      },
+      "layer": {
+        "file": "sky-pigeons.12eb1d20c237dbe8.png",
+        "x": 584,
+        "y": 89,
+        "width": 188,
+        "height": 167
+      }
+    },
+    {
+      "id": "green-postbox",
+      "label": "寄往下一站",
+      "order": 3,
+      "paintOrder": 94,
+      "marker": {
+        "x": 865,
+        "y": 971
+      },
+      "layer": {
+        "file": "green-postbox.132caa1872fec860.png",
+        "x": 812,
+        "y": 852,
+        "width": 119,
+        "height": 256
+      },
+      "glimpse": {
+        "file": "window-green-postbox.92191360cafcb1c5.png",
+        "x": 376,
+        "y": 262,
+        "width": 62,
+        "height": 20
+      }
+    },
+    {
+      "id": "harbin-sausages",
+      "label": "橱窗里的红肠",
+      "order": 4,
+      "paintOrder": 40,
+      "marker": {
+        "x": 79,
+        "y": 688
+      },
+      "layer": {
+        "file": "harbin-sausages.a722868a41f6a4d4.png",
+        "x": 0,
+        "y": 645,
+        "width": 117,
+        "height": 94
+      },
+      "glimpse": {
+        "file": "window-harbin-sausages.ba134e7240ff9b53.png",
+        "x": 0,
+        "y": 166,
+        "width": 58,
+        "height": 50
+      }
+    },
+    {
+      "id": "snow-branch",
+      "label": "枝头一捧雪",
+      "order": 5,
+      "paintOrder": 47,
+      "marker": {
+        "x": 190,
+        "y": 84
+      },
+      "layer": {
+        "file": "snow-branch.0ecbbba7bf1f1ddf.png",
+        "x": 0,
+        "y": 0,
+        "width": 565,
+        "height": 408
+      },
+      "glimpse": {
+        "file": "window-snow-branch.0f9c52e3aed70d83.png",
+        "x": 0,
+        "y": 0,
+        "width": 267,
+        "height": 62
+      }
+    },
+    {
+      "id": "winter-walk",
+      "label": "边走边聊的朋友",
+      "order": 6,
+      "paintOrder": 70,
+      "marker": {
+        "x": 457,
+        "y": 822
+      },
+      "layer": {
+        "file": "winter-walk.e93845f78652662b.png",
+        "x": 392,
+        "y": 734,
+        "width": 140,
+        "height": 209
+      },
+      "glimpse": {
+        "file": "window-winter-walk.d36a5060b69abb26.png",
+        "x": 180,
+        "y": 207,
+        "width": 72,
+        "height": 75
+      }
+    },
+    {
+      "id": "songhua-skating",
+      "label": "松花江冰场",
+      "order": 7,
+      "paintOrder": 18,
+      "marker": {
+        "x": 697,
+        "y": 533
+      },
+      "layer": {
+        "file": "songhua-skating.c6fb13e56bc5b2d2.png",
+        "x": 637,
+        "y": 504,
+        "width": 254,
+        "height": 71
+      },
+      "glimpse": {
+        "file": "window-songhua-skating.a25766ddb26d95c2.png",
+        "x": 294,
+        "y": 100,
+        "width": 126,
+        "height": 40
+      }
+    },
+    {
+      "id": "bakery-loaves",
+      "label": "一炉大列巴",
+      "order": 8,
+      "paintOrder": 39,
+      "marker": {
+        "x": 74,
+        "y": 758
+      },
+      "layer": {
+        "file": "bakery-loaves.c26f3ae58e68ccab.png",
+        "x": 0,
+        "y": 735,
+        "width": 118,
+        "height": 41
+      },
+      "glimpse": {
+        "file": "window-bakery-loaves.59dc68972ec17212.png",
+        "x": 0,
+        "y": 208,
+        "width": 59,
+        "height": 26
+      }
+    },
+    {
+      "id": "snow-firs",
+      "label": "教堂旁的雪松",
+      "order": 9,
+      "paintOrder": 31,
+      "marker": {
+        "x": 483,
+        "y": 603
+      },
+      "layer": {
+        "file": "snow-firs.d5da2cdb0293d5f3.png",
+        "x": 332,
+        "y": 537,
+        "width": 317,
+        "height": 155
+      },
+      "glimpse": {
+        "file": "window-snow-firs.5404fecf211e76fd.png",
+        "x": 152,
+        "y": 115,
+        "width": 155,
+        "height": 79
+      }
+    },
+    {
+      "id": "ice-swan",
+      "label": "展翅的冰天鹅",
+      "order": 10,
+      "paintOrder": 62,
+      "marker": {
+        "x": 769,
+        "y": 827
+      },
+      "layer": {
+        "file": "ice-swan.7badfae98745626f.png",
+        "x": 628,
+        "y": 651,
+        "width": 225,
+        "height": 238
+      },
+      "glimpse": {
+        "file": "window-ice-swan.98807de92a37665a.png",
+        "x": 290,
+        "y": 168,
+        "width": 112,
+        "height": 114
+      }
+    },
+    {
+      "id": "riverside-taxi",
+      "label": "黄白出租车",
+      "order": 11,
+      "paintOrder": 26,
+      "marker": {
+        "x": 868,
+        "y": 667
+      },
+      "layer": {
+        "file": "riverside-taxi.42ee051990b8464a.png",
+        "x": 811,
+        "y": 641,
+        "width": 100,
+        "height": 50
+      },
+      "glimpse": {
+        "file": "window-riverside-taxi.51bb5a86c8ab2069.png",
+        "x": 375,
+        "y": 164,
+        "width": 54,
+        "height": 30
+      }
+    },
+    {
+      "id": "hawthorn-cart",
+      "label": "来一串糖葫芦",
+      "order": 12,
+      "paintOrder": 74,
+      "marker": {
+        "x": 211,
+        "y": 807
+      },
+      "layer": {
+        "file": "hawthorn-cart.8c1989a1d1f10287.png",
+        "x": 141,
+        "y": 716,
+        "width": 189,
+        "height": 247
+      },
+      "glimpse": {
+        "file": "window-hawthorn-cart.daa06b60139a4f94.png",
+        "x": 62,
+        "y": 199,
+        "width": 96,
+        "height": 83
+      }
+    },
+    {
+      "id": "north-skyline",
+      "label": "对岸的高楼",
+      "order": 13,
+      "paintOrder": 3,
+      "marker": {
+        "x": 613,
+        "y": 416
+      },
+      "layer": {
+        "file": "north-skyline.286dd5235cfccfb5.png",
+        "x": 554,
+        "y": 355,
+        "width": 388,
+        "height": 119
+      },
+      "glimpse": {
+        "file": "window-north-skyline.d77f5c07cc6ad9bd.png",
+        "x": 255,
+        "y": 30,
+        "width": 185,
+        "height": 63
+      }
+    },
+    {
+      "id": "square-selfie",
+      "label": "靠近点，拍一张",
+      "order": 14,
+      "paintOrder": 53,
+      "marker": {
+        "x": 591,
+        "y": 679
+      },
+      "layer": {
+        "file": "square-selfie.e2e2f93bd911b2a0.png",
+        "x": 547,
+        "y": 638,
+        "width": 74,
+        "height": 101
+      },
+      "glimpse": {
+        "file": "window-square-selfie.48ef75e727c6d27f.png",
+        "x": 252,
+        "y": 162,
+        "width": 42,
+        "height": 54
+      }
+    },
+    {
+      "id": "balcony-cafe",
+      "label": "二楼的暖灯",
+      "order": 15,
+      "paintOrder": 44,
+      "marker": {
+        "x": 111,
+        "y": 433
+      },
+      "layer": {
+        "file": "balcony-cafe.882cf96776cc41bd.png",
+        "x": 28,
+        "y": 389,
+        "width": 184,
+        "height": 131
+      },
+      "glimpse": {
+        "file": "window-balcony-cafe.127afffe0295081b.png",
+        "x": 10,
+        "y": 46,
+        "width": 93,
+        "height": 68
+      }
+    },
+    {
+      "id": "river-bus",
+      "label": "沿江公交车",
+      "order": 16,
+      "paintOrder": 25,
+      "marker": {
+        "x": 772,
+        "y": 614
+      },
+      "layer": {
+        "file": "river-bus.34bc1da817a385c8.png",
+        "x": 726,
+        "y": 578,
+        "width": 121,
+        "height": 78
+      },
+      "glimpse": {
+        "file": "window-river-bus.312831eb518a18cf.png",
+        "x": 336,
+        "y": 134,
+        "width": 63,
+        "height": 44
+      }
+    },
+    {
+      "id": "long-coats",
+      "label": "并肩走过街角",
+      "order": 17,
+      "paintOrder": 59,
+      "marker": {
+        "x": 345,
+        "y": 779
+      },
+      "layer": {
+        "file": "long-coats.858db58b6291b098.png",
+        "x": 270,
+        "y": 672,
+        "width": 131,
+        "height": 224
+      },
+      "glimpse": {
+        "file": "window-long-coats.e33faf01b99dd565.png",
+        "x": 123,
+        "y": 178,
+        "width": 68,
+        "height": 104
+      }
+    },
+    {
+      "id": "pigeon-feeding",
+      "label": "撒一把谷粒",
+      "order": 18,
+      "paintOrder": 83,
+      "marker": {
+        "x": 392,
+        "y": 964
+      },
+      "layer": {
+        "file": "pigeon-feeding.f54c91a289512131.png",
+        "x": 310,
+        "y": 882,
+        "width": 274,
+        "height": 166
+      },
+      "glimpse": {
+        "file": "window-pigeon-feeding.060380e1f60908db.png",
+        "x": 141,
+        "y": 276,
+        "width": 135,
+        "height": 6
+      }
+    },
+    {
+      "id": "snowflake-wheel",
+      "label": "雪花摩天轮",
+      "order": 19,
+      "paintOrder": 7,
+      "marker": {
+        "x": 852,
+        "y": 382
+      },
+      "layer": {
+        "file": "snowflake-wheel.ae85272a04e3141f.png",
+        "x": 787,
+        "y": 316,
+        "width": 125,
+        "height": 118
+      },
+      "glimpse": {
+        "file": "window-snowflake-wheel.8fd3895ee6f827c9.png",
+        "x": 364,
+        "y": 12,
+        "width": 65,
+        "height": 62
+      }
+    },
+    {
+      "id": "balloon-vendor",
+      "label": "握住一把气球",
+      "order": 20,
+      "paintOrder": 60,
+      "marker": {
+        "x": 881,
+        "y": 749
+      },
+      "layer": {
+        "file": "balloon-vendor.11113b57d65caf59.png",
+        "x": 840,
+        "y": 680,
+        "width": 102,
+        "height": 206
+      },
+      "glimpse": {
+        "file": "window-balloon-vendor.bb7f16459eca2aef.png",
+        "x": 389,
+        "y": 182,
+        "width": 51,
+        "height": 100
+      }
+    },
+    {
+      "id": "winter-portrait",
+      "label": "红斗篷旅拍",
+      "order": 21,
+      "paintOrder": 73,
+      "marker": {
+        "x": 584,
+        "y": 837
+      },
+      "layer": {
+        "file": "winter-portrait.0af30ddcfd777253.png",
+        "x": 479,
+        "y": 706,
+        "width": 238,
+        "height": 240
+      },
+      "glimpse": {
+        "file": "window-winter-portrait.0e9e34e8a1535398.png",
+        "x": 220,
+        "y": 194,
+        "width": 118,
+        "height": 88
+      }
+    },
+    {
+      "id": "binzhou-bridge",
+      "label": "松花江老江桥",
+      "order": 22,
+      "paintOrder": 12,
+      "marker": {
+        "x": 744,
+        "y": 478
+      },
+      "layer": {
+        "file": "binzhou-bridge.b7441679cc91d6e1.png",
+        "x": 594,
+        "y": 435,
+        "width": 348,
+        "height": 81
+      },
+      "glimpse": {
+        "file": "window-binzhou-bridge.5a8c6e56258ac5d0.png",
+        "x": 274,
+        "y": 67,
+        "width": 166,
+        "height": 45
+      }
+    },
+    {
+      "id": "church-photos",
+      "label": "合影留念",
+      "order": 23,
+      "paintOrder": 52,
+      "marker": {
+        "x": 447,
+        "y": 685
+      },
+      "layer": {
+        "file": "church-photos.876b613f4755b892.png",
+        "x": 385,
+        "y": 639,
+        "width": 153,
+        "height": 107
+      },
+      "glimpse": {
+        "file": "window-church-photos.272d20150c160b3d.png",
+        "x": 176,
+        "y": 163,
+        "width": 79,
+        "height": 57
+      }
+    },
+    {
+      "id": "reader-puppy",
+      "label": "一页书和一声汪",
+      "order": 24,
+      "paintOrder": 92,
+      "marker": {
+        "x": 738,
+        "y": 941
+      },
+      "layer": {
+        "file": "reader-puppy.0d723cbb58688c53.png",
+        "x": 551,
+        "y": 821,
+        "width": 283,
+        "height": 267
+      },
+      "glimpse": {
+        "file": "window-reader-puppy.7192653dfb42c966.png",
+        "x": 254,
+        "y": 248,
+        "width": 139,
+        "height": 34
+      }
+    },
+    {
+      "id": "fir-lights",
+      "label": "松树上落了星星",
+      "order": 25,
+      "paintOrder": 32,
+      "marker": {
+        "x": 289,
+        "y": 541
+      },
+      "layer": {
+        "file": "fir-lights.0d2eb89e858b0b15.png",
+        "x": 176,
+        "y": 455,
+        "width": 209,
+        "height": 282
+      },
+      "glimpse": {
+        "file": "window-fir-lights.d074a52143b47bc6.png",
+        "x": 79,
+        "y": 77,
+        "width": 104,
+        "height": 138
+      }
+    },
+    {
+      "id": "songhua-sled",
+      "label": "红爬犁过江面",
+      "order": 26,
+      "paintOrder": 19,
+      "marker": {
+        "x": 856,
+        "y": 557
+      },
+      "layer": {
+        "file": "songhua-sled.0b9ae941e860c267.png",
+        "x": 832,
+        "y": 526,
+        "width": 98,
+        "height": 59
+      },
+      "glimpse": {
+        "file": "window-songhua-sled.4526c4247c764948.png",
+        "x": 385,
+        "y": 110,
+        "width": 53,
+        "height": 34
+      }
+    },
+    {
+      "id": "madier-ice-cream",
+      "label": "马迭尔冰激凌",
+      "order": 27,
+      "paintOrder": 103,
+      "marker": {
+        "x": 123,
+        "y": 1058
+      },
+      "layer": {
+        "file": "madier-ice-cream.f12aa88fceca65b8.png",
+        "x": 0,
+        "y": 767,
+        "width": 387,
+        "height": 743
+      },
+      "glimpse": {
+        "file": "window-madier-ice-cream.9e960c9003fb9fc4.png",
+        "x": 0,
+        "y": 222,
+        "width": 184,
+        "height": 60
+      }
+    },
+    {
+      "id": "sophia-windows",
+      "label": "索菲亚亮灯了",
+      "order": 28,
+      "paintOrder": 28,
+      "marker": {
+        "x": 405,
+        "y": 362
+      },
+      "layer": {
+        "file": "sophia-windows.00db0267507405b9.png",
+        "x": 234,
+        "y": 316,
+        "width": 347,
+        "height": 290
+      },
+      "glimpse": {
+        "file": "window-sophia-windows.e5940dad493a26d4.png",
+        "x": 106,
+        "y": 12,
+        "width": 169,
+        "height": 142
+      }
+    },
+    {
+      "id": "ice-festival-tower",
+      "label": "冰雪大世界",
+      "order": 29,
+      "paintOrder": 9,
+      "marker": {
+        "x": 751,
+        "y": 400
+      },
+      "layer": {
+        "file": "ice-festival-tower.aa990ea76a5c39af.png",
+        "x": 591,
+        "y": 333,
+        "width": 351,
+        "height": 148
+      },
+      "glimpse": {
+        "file": "window-ice-festival-tower.372318bcf4530ba0.png",
+        "x": 273,
+        "y": 20,
+        "width": 167,
+        "height": 76
+      }
+    },
+    {
+      "id": "sophia-ice-pops",
+      "label": "下着雪，吃根冰棍",
+      "order": 30,
+      "paintOrder": 115,
+      "marker": {
+        "x": 501,
+        "y": 1277
+      },
+      "layer": {
+        "file": "sophia-ice-pops.651bbf9ceb73fff8.png",
+        "x": 0,
+        "y": 1070,
+        "width": 942,
+        "height": 600
+      }
+    }
+  ],
+  "files": {
+    "window.6341bdefd3c73ab3.jpg": {
+      "sha256": "6341bdefd3c73ab3760969cda68f910b66b29a38aef24db4ae756fb0a918e6d8",
+      "bytes": 55872
+    },
+    "glass.21aaab0ed3cf5609.jpg": {
+      "sha256": "21aaab0ed3cf5609ac0f9d9d62e7aba3d6bc1ee53c84df59bf2b2dc64a2c6249",
+      "bytes": 3907
+    },
+    "globe-lamp.86fe4f7064c8a096.png": {
+      "sha256": "86fe4f7064c8a0968033e3afccfc3006bdd238e73ced5f801cff53a5f674151e",
+      "bytes": 60709
+    },
+    "window-globe-lamp.ee9652993ed4554b.png": {
+      "sha256": "ee9652993ed4554bef5e088b87affcb14004d2ad3e55c37f5d4eef0a3dcbd131",
+      "bytes": 17417
+    },
+    "sky-pigeons.12eb1d20c237dbe8.png": {
+      "sha256": "12eb1d20c237dbe8156436502663b28e53f10c8d9ed2178b7f1066895e402c8b",
+      "bytes": 34533
+    },
+    "green-postbox.132caa1872fec860.png": {
+      "sha256": "132caa1872fec8600445bf4ec042e83ff9125e087262c32bf6c2e0b86ed63770",
+      "bytes": 51768
+    },
+    "window-green-postbox.92191360cafcb1c5.png": {
+      "sha256": "92191360cafcb1c5a71ed880137bc01854f8ac6241be8a72c99f8c656361aac3",
+      "bytes": 2731
+    },
+    "harbin-sausages.a722868a41f6a4d4.png": {
+      "sha256": "a722868a41f6a4d409f3f31cd09ebbd4fdb9e60434ec064b849c017638bfebc1",
+      "bytes": 21916
+    },
+    "window-harbin-sausages.ba134e7240ff9b53.png": {
+      "sha256": "ba134e7240ff9b53f5a3658a202cb7cf6a621ab9262f284b9ac83a6adf057d5c",
+      "bytes": 7478
+    },
+    "snow-branch.0ecbbba7bf1f1ddf.png": {
+      "sha256": "0ecbbba7bf1f1ddf9b90311be2ef60834a343d22ed8e0c07c81f834954bd3232",
+      "bytes": 279906
+    },
+    "window-snow-branch.0f9c52e3aed70d83.png": {
+      "sha256": "0f9c52e3aed70d83b89052435b8c1d814a159e139c6d7728adf8e39cd2d7e96c",
+      "bytes": 12045
+    },
+    "winter-walk.e93845f78652662b.png": {
+      "sha256": "e93845f78652662b659f2960fb2120cac02336c3237c330dd34e885e018276bb",
+      "bytes": 47550
+    },
+    "window-winter-walk.d36a5060b69abb26.png": {
+      "sha256": "d36a5060b69abb269226c4824d47f20ba2d031075c55d327827feb5d213e65e3",
+      "bytes": 12633
+    },
+    "songhua-skating.c6fb13e56bc5b2d2.png": {
+      "sha256": "c6fb13e56bc5b2d28268d9dfad9d910bad8c2a1aa246436646fe7eaaaef57dd9",
+      "bytes": 18966
+    },
+    "window-songhua-skating.a25766ddb26d95c2.png": {
+      "sha256": "a25766ddb26d95c236e862f459433be4a278ee384602475cb36cd2799f9e90d5",
+      "bytes": 8124
+    },
+    "bakery-loaves.c26f3ae58e68ccab.png": {
+      "sha256": "c26f3ae58e68ccab0c3b5df747ea86b16e71b52163128fcae2a3604ee492b41d",
+      "bytes": 9980
+    },
+    "window-bakery-loaves.59dc68972ec17212.png": {
+      "sha256": "59dc68972ec1721246a0fd75fb7782745a54181640311e78f5db7f2c35365c10",
+      "bytes": 3990
+    },
+    "snow-firs.d5da2cdb0293d5f3.png": {
+      "sha256": "d5da2cdb0293d5f3d2fc976b6f92baed2076b0c9597f206c227ac31b06a1d080",
+      "bytes": 45848
+    },
+    "window-snow-firs.5404fecf211e76fd.png": {
+      "sha256": "5404fecf211e76fdf21e2346bb2936e16b13bb24b25c738751b92dec36b468e4",
+      "bytes": 18409
+    },
+    "ice-swan.7badfae98745626f.png": {
+      "sha256": "7badfae98745626ff65b6a76fef20ba3b5e864e40e4dff8e1de991cb4b121d3d",
+      "bytes": 72546
+    },
+    "window-ice-swan.98807de92a37665a.png": {
+      "sha256": "98807de92a37665a11ee9c036c6b682f1a6a9ac03af480b31aa6d421b58e5acf",
+      "bytes": 23948
+    },
+    "riverside-taxi.42ee051990b8464a.png": {
+      "sha256": "42ee051990b8464a5033a9638a46dfbb2a00672452086550f70a0af829e9e568",
+      "bytes": 8927
+    },
+    "window-riverside-taxi.51bb5a86c8ab2069.png": {
+      "sha256": "51bb5a86c8ab2069229126655b6137839a86524b2b879b459782dbc1efe6020e",
+      "bytes": 4065
+    },
+    "hawthorn-cart.8c1989a1d1f10287.png": {
+      "sha256": "8c1989a1d1f10287bad36f9a79829b1d5f00f6b99c0a4d3bfc6ec2f87905250c",
+      "bytes": 80857
+    },
+    "window-hawthorn-cart.daa06b60139a4f94.png": {
+      "sha256": "daa06b60139a4f94e84d4d09aaec8340ff4daea177f4db4a4ab47bfa60f581a8",
+      "bytes": 17885
+    },
+    "north-skyline.286dd5235cfccfb5.png": {
+      "sha256": "286dd5235cfccfb5ea62e80e4c10a066ab4b8131fae1b8db9f676a2196cc6821",
+      "bytes": 64998
+    },
+    "window-north-skyline.d77f5c07cc6ad9bd.png": {
+      "sha256": "d77f5c07cc6ad9bdac21fa9d255e7b3d4d801f5757008159e86ef8ae965a49f4",
+      "bytes": 21364
+    },
+    "square-selfie.e2e2f93bd911b2a0.png": {
+      "sha256": "e2e2f93bd911b2a02ba3dcf9f2cc0f4c4ab921624965883a1e78fb1bb0e612b3",
+      "bytes": 12833
+    },
+    "window-square-selfie.48ef75e727c6d27f.png": {
+      "sha256": "48ef75e727c6d27f63d741d3eaa9e5ae12d0196490ea953c41d59ae7bc7ed9b0",
+      "bytes": 5426
+    },
+    "balcony-cafe.882cf96776cc41bd.png": {
+      "sha256": "882cf96776cc41bd0007e9590265661303b92c0510915cee3a7c766153e485b8",
+      "bytes": 40754
+    },
+    "window-balcony-cafe.127afffe0295081b.png": {
+      "sha256": "127afffe0295081b54761ec283929d6a6b0653243c2a493ab1fbd6291610a645",
+      "bytes": 14644
+    },
+    "river-bus.34bc1da817a385c8.png": {
+      "sha256": "34bc1da817a385c8bf814f8f3d3fa8204baa02627b8c16482054cf88e98e35fe",
+      "bytes": 16618
+    },
+    "window-river-bus.312831eb518a18cf.png": {
+      "sha256": "312831eb518a18cf3c12ba40f10f20a40d92e82ef9506f61a1d92e402a362e92",
+      "bytes": 6641
+    },
+    "long-coats.858db58b6291b098.png": {
+      "sha256": "858db58b6291b09806faadcdd0cfce27aff6e30c01528c770ef90eaa7c351d34",
+      "bytes": 46961
+    },
+    "window-long-coats.e33faf01b99dd565.png": {
+      "sha256": "e33faf01b99dd5653b8308a550ad253ff764361a1e4a601b5613b100c65c87d1",
+      "bytes": 15493
+    },
+    "pigeon-feeding.f54c91a289512131.png": {
+      "sha256": "f54c91a289512131fab257afabbfe94689f378021eba8ab41552892e2e631a83",
+      "bytes": 57979
+    },
+    "window-pigeon-feeding.060380e1f60908db.png": {
+      "sha256": "060380e1f60908dbf5c36a2629e5b3d5d2a374b2bb1114b50eb3367fb72e3605",
+      "bytes": 382
+    },
+    "snowflake-wheel.ae85272a04e3141f.png": {
+      "sha256": "ae85272a04e3141fd2c00c506d45c612f7cf249151985e071d291579ec2ef7b5",
+      "bytes": 23965
+    },
+    "window-snowflake-wheel.8fd3895ee6f827c9.png": {
+      "sha256": "8fd3895ee6f827c94a33923f91ee03caec0c49eb14646d47205930377577e6fc",
+      "bytes": 9044
+    },
+    "balloon-vendor.11113b57d65caf59.png": {
+      "sha256": "11113b57d65caf59e4c155fb49b2b76c12121e2c02af3a58a34d1b443c5e62eb",
+      "bytes": 31166
+    },
+    "window-balloon-vendor.bb7f16459eca2aef.png": {
+      "sha256": "bb7f16459eca2aefc31e889e154249ffa746327b9eee7ad46f25b2178f1f8486",
+      "bytes": 11395
+    },
+    "winter-portrait.0af30ddcfd777253.png": {
+      "sha256": "0af30ddcfd777253c5b5ade2e6a99ac7b5488e2df00341c90bb7548623b992bc",
+      "bytes": 72976
+    },
+    "window-winter-portrait.0e9e34e8a1535398.png": {
+      "sha256": "0e9e34e8a15353982ca967bad794313ddd6b3ae9dd00037a4b221897b36cd2bb",
+      "bytes": 19564
+    },
+    "binzhou-bridge.b7441679cc91d6e1.png": {
+      "sha256": "b7441679cc91d6e1899bd572d94ba5feecd02349d21f257ed5d20c30b6c6693c",
+      "bytes": 35601
+    },
+    "window-binzhou-bridge.5a8c6e56258ac5d0.png": {
+      "sha256": "5a8c6e56258ac5d0ea5a0716682fe5a573d9ff3d7e82f8bfd50d0bf7fe8ee80c",
+      "bytes": 13207
+    },
+    "church-photos.876b613f4755b892.png": {
+      "sha256": "876b613f4755b89241c14cfde71467313cc2d6d699be79fba8f47ea347a5b5de",
+      "bytes": 25814
+    },
+    "window-church-photos.272d20150c160b3d.png": {
+      "sha256": "272d20150c160b3d86d58c9049ab20cad01d8e1c65ceb3ed72e04fc8d6d1c6db",
+      "bytes": 9482
+    },
+    "reader-puppy.0d723cbb58688c53.png": {
+      "sha256": "0d723cbb58688c53554f8d5109467a95c77d7937f8f93c7e4ff59a92a817858d",
+      "bytes": 106296
+    },
+    "window-reader-puppy.7192653dfb42c966.png": {
+      "sha256": "7192653dfb42c9663d74c5d3cc4fd4cb319a834148fc5ad42da83842e57b541e",
+      "bytes": 4932
+    },
+    "fir-lights.0d2eb89e858b0b15.png": {
+      "sha256": "0d2eb89e858b0b1572022fee102fc131a711bf22d880a01b0892f14f2ef3dcf7",
+      "bytes": 92977
+    },
+    "window-fir-lights.d074a52143b47bc6.png": {
+      "sha256": "d074a52143b47bc6e9a85c50db7e315310b0262a44965faf7cdc8a3aab011fd8",
+      "bytes": 30224
+    },
+    "songhua-sled.0b9ae941e860c267.png": {
+      "sha256": "0b9ae941e860c267f28e85115147ef2bf56e49bb792b7f80eef869c8a766d821",
+      "bytes": 7559
+    },
+    "window-songhua-sled.4526c4247c764948.png": {
+      "sha256": "4526c4247c76494834f1948b8c3d5acebe00ed43e0f885d38592c1800a01ff20",
+      "bytes": 3656
+    },
+    "madier-ice-cream.f12aa88fceca65b8.png": {
+      "sha256": "f12aa88fceca65b888a59c8b41ab8cc202d44ade8a210cc7a994ac558d2872e0",
+      "bytes": 444347
+    },
+    "window-madier-ice-cream.9e960c9003fb9fc4.png": {
+      "sha256": "9e960c9003fb9fc41050590defd757913106fb3bb5e7a42a546621e189ae86c0",
+      "bytes": 12127
+    },
+    "sophia-windows.00db0267507405b9.png": {
+      "sha256": "00db0267507405b9dba74e62ee21b7f6c7f3d36c497486290460f03770368a4d",
+      "bytes": 72448
+    },
+    "window-sophia-windows.e5940dad493a26d4.png": {
+      "sha256": "e5940dad493a26d40f7500c51d7be7124abdec04d05f1a9b15551b70576dcdeb",
+      "bytes": 29197
+    },
+    "ice-festival-tower.aa990ea76a5c39af.png": {
+      "sha256": "aa990ea76a5c39afd3425e34bcd7e1001343b606d503246a9bf42e75a75586ab",
+      "bytes": 45459
+    },
+    "window-ice-festival-tower.372318bcf4530ba0.png": {
+      "sha256": "372318bcf4530ba09d5c418418ecdbdbfdf71f2817771568b49a76c811963ffd",
+      "bytes": 17965
+    },
+    "sophia-ice-pops.651bbf9ceb73fff8.png": {
+      "sha256": "651bbf9ceb73fff86629bf1f6ffd20dfc6d4ae97370620bf5007a0c526665a7d",
+      "bytes": 979531
+    },
+    "base-1.b265e2e903b6e9d4.jpg": {
+      "sha256": "b265e2e903b6e9d4be0eb690751fb43d2a4310d12e1f230c8bcf12b0f0a92069",
+      "bytes": 156471
+    },
+    "rim-top.87a3f5e17ee34030.png": {
+      "sha256": "87a3f5e17ee34030d05199d3c98a643f9643f80be07a3c71c2ce1fd3d9ef4969",
+      "bytes": 50224
+    },
+    "base-2.8e342292eb4148f6.jpg": {
+      "sha256": "8e342292eb4148f655cbbd01c74037d9a3643c1570f469760bb8ca280ae79acb",
+      "bytes": 141737
+    },
+    "rim-bottom.38ff969712440ddb.png": {
+      "sha256": "38ff969712440ddb850f3d0fbd8cc0e97e2f4dffdb76e90676f3efd53f40ff68",
+      "bytes": 65527
+    }
+  }
+}

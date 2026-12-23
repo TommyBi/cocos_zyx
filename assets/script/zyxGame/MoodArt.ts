@@ -1,4 +1,5 @@
-import { ASSET_PATHS, getSpriteFrame } from '../manager/AssetLoader';
+import { uimanager } from '../manager/UIManager';
+import { ASSET_PATHS, getSpriteFrame, loadRemoteTexture } from '../manager/AssetLoader';
 
 export type MoodVisual = {
     name: string;
@@ -36,22 +37,95 @@ export const MOOD_COLORS = {
     glow: new cc.Color(255, 224, 134),
 };
 
-/** 首页、资料弹窗与排行榜共用的圆角头像框。 */
-export function createAvatarFrame(parent: cc.Node, name: string, x: number, y: number, size: number = 92): cc.Node {
+/** 照片和足迹数印在同一张相纸上。底部留白属于相框自身。 */
+export function createAvatarFrame(parent: cc.Node, name: string, x: number, y: number,
+    size: number, url: string, stars?: number): cc.Node {
     const frame = new cc.Node(name);
-    frame.width = size;
-    frame.height = size;
+    frame.setContentSize(size, size + 6);
     frame.setPosition(x, y);
     parent.addChild(frame);
-    const graphics = frame.addComponent(cc.Graphics);
-    const rectSize = size - 2;
-    graphics.fillColor = new cc.Color(255, 239, 190);
-    graphics.strokeColor = MOOD_COLORS.cocoaSoft;
-    graphics.lineWidth = 4;
-    graphics.roundRect(-rectSize / 2, -rectSize / 2, rectSize, rectSize, Math.min(28, rectSize * 22 / 90));
-    graphics.fill();
-    graphics.stroke();
+    const photo = new cc.Node('portrait');
+    frame.addChild(photo);
+    applyRoundedAvatarMask(photo, .14);
+    uimanager.createRect(photo, 'portraitPaper', size * .80, frame.height * .674, new cc.Color(255, 245, 218));
+    const art = new cc.Node('travelPortrait');
+    frame.addChild(art);
+    const sprite = art.addComponent(cc.Sprite);
+    sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
+    sprite.spriteFrame = getSpriteFrame('game', ASSET_PATHS.game.travelPortrait);
+    art.setContentSize(frame.width, frame.height);
+    const placeholder = createMoodBeanMascot(photo, 0, 0, size - 8);
+    placeholder.name = 'placeholder';
+    const band = new cc.Node('avatarStarBand');
+    frame.addChild(band);
+    const height = Math.min(31, frame.height * .26);
+    band.setContentSize(size * .79, height);
+    band.y = -frame.height * .345;
+    footprintStar(band, 0, 0, height * .72);
+    const label = uimanager.createLabel(band, '', 0, 0, height, MOOD_COLORS.cocoa, size, height);
+    label.node.name = 'count';
+    label.enableWrapText = false;
+    updateAvatarFrame(frame, url, stars);
     return frame;
+}
+
+const portraitUrls = new WeakMap<cc.Node, string>();
+
+export function updateAvatarFrame(frame: cc.Node, url: string, stars?: number): void {
+    const band = frame.getChildByName('avatarStarBand');
+    const photo = frame.getChildByName('portrait');
+    band.active = stars != null;
+    // 纹理的绶带从高度 70.6% 处开始，照片略伸入内框下方以消除缩放缝隙。
+    photo.setContentSize(frame.width * .80, frame.height * .674);
+    photo.setPosition(-frame.width * .005, frame.height * .123);
+    photo.getChildByName('placeholder').scale = Math.min(1, photo.height / (frame.width - 8));
+    if (band.active) {
+        const count = band.getChildByName('count').getComponent(cc.Label);
+        const icon = band.getChildByName('footprintStar');
+        count.string = String(stars);
+        count.fontSize = Math.round(band.height * .80);
+        count.lineHeight = band.height;
+        const width = Math.min(band.width - icon.width - 2, Math.ceil(count.string.length * count.fontSize * .62 + 2));
+        count.node.setContentSize(width, band.height);
+        count.node.x = (icon.width + 2) / 2;
+        icon.x = -(width + 2) / 2;
+        uimanager.applyTypography(count);
+    }
+    const fitPortrait = (node: cc.Node): void => {
+        const rect = node.getComponent(cc.Sprite).spriteFrame.getRect();
+        const scale = Math.max(photo.width / rect.width, photo.height / rect.height);
+        node.setContentSize(rect.width * scale, rect.height * scale);
+    };
+    const old = photo.getChildByName('avatarImage');
+    if (portraitUrls.get(frame) === url) {
+        if (old) fitPortrait(old);
+        return;
+    }
+    portraitUrls.set(frame, url);
+    if (old) { old.removeFromParent(); old.destroy(); }
+    photo.getChildByName('placeholder').active = true;
+    if (!url) return;
+    loadRemoteTexture(url).then(texture => {
+        if (!cc.isValid(frame, true) || portraitUrls.get(frame) !== url || photo.getChildByName('avatarImage')) return;
+        const image = new cc.Node('avatarImage');
+        photo.addChild(image);
+        const sprite = image.addComponent(cc.Sprite);
+        sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
+        sprite.spriteFrame = new cc.SpriteFrame(texture);
+        fitPortrait(image);
+        photo.getChildByName('placeholder').active = false;
+    }).catch(() => { if (portraitUrls.get(frame) === url) portraitUrls.delete(frame); });
+}
+
+export function footprintStar(parent: cc.Node, x: number, y: number, size: number): cc.Node {
+    const node = new cc.Node('footprintStar');
+    parent.addChild(node);
+    const sprite = node.addComponent(cc.Sprite);
+    sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
+    sprite.spriteFrame = getSpriteFrame('game', ASSET_PATHS.game.footprintStar);
+    node.setContentSize(size, size);
+    node.setPosition(x, y);
+    return node;
 }
 
 const roundedAvatarMaskFrames: { [radius: number]: cc.SpriteFrame } = {};
@@ -194,13 +268,14 @@ export function createMoodStamp(
     const idleDelay = (Math.abs(Math.round(node.x)) % 11) * 0.12 + moodIndex * 0.05;
     cc.tween(face)
         .delay(idleDelay)
-        .repeatForever(
+        // RepeatForever 必须作为最外层动作，嵌在 Sequence 中会逐帧落入基类 update。
+        .call(() => cc.tween(face).repeatForever(
             cc.tween()
                 .delay(1.7 + (moodIndex % 3) * 0.22)
                 .to(0.08, { scaleY: 0.78, y: -0.5 }, { easing: 'sineIn' })
                 .to(0.12, { scaleY: 1.05, y: 0.25 }, { easing: 'sineOut' })
                 .to(0.15, { scaleY: 1, y: 0 }, { easing: 'sineInOut' }),
-        )
+        ).start())
         .start();
     return node;
 }
@@ -226,6 +301,37 @@ export function createMoodBean(
     sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
     node.setContentSize(size, size);
     return node;
+}
+
+// 主玩法和活动共用同一块结算奖励栏，图标和数量作为整体居中。
+export function createSettlementMoodReward(panel: cc.Node, amount: number, y: number): void {
+    const moodChip = uimanager.createRect(
+        panel,
+        'settlementMoodReward',
+        260,
+        84,
+        new cc.Color(255, 239, 203),
+        255,
+        20,
+        0,
+        y,
+    );
+    const rewardCaption = uimanager.createLabel(panel, '本局收获 · 开心豆', 0, y + 68, 28, new cc.Color(132, 96, 80), 360, 40);
+    uimanager.applyTypography(rewardCaption);
+    const rewardContent = new cc.Node('settlementRewardContent');
+    moodChip.addChild(rewardContent);
+    const beanSize = 56;
+    const gap = 10;
+    const bean = createMoodBean(rewardContent, 1, 0, 0, beanSize);
+    const moodValue = uimanager.createLabel(rewardContent, `×${amount}`, 0, 0, 36, new cc.Color(112, 78, 65), 160, 48);
+    moodValue.overflow = cc.Label.Overflow.NONE;
+    moodValue.enableWrapText = false;
+    uimanager.applyTypography(moodValue);
+    (moodValue as any)._forceUpdateRenderData();
+    const contentWidth = beanSize + gap + moodValue.node.width;
+    rewardContent.scale = Math.min(1, (moodChip.width - 32) / contentWidth);
+    bean.x = -(moodValue.node.width + gap) / 2;
+    moodValue.node.x = (beanSize + gap) / 2;
 }
 
 /** 首页、头像、局内收集与结算都通过同一入口创建角色。 */

@@ -13,7 +13,7 @@
  */
 
 export type BundleName = 'game' | 'home' | 'effects' | 'music';
-export type FeatureName = 'game' | 'home' | 'effects' | 'leaderboard';
+export type FeatureName = 'game' | 'home' | 'effects' | 'leaderboard' | 'activities';
 
 type AssetSpec = {
     path: string;
@@ -25,17 +25,19 @@ export const ASSET_PATHS = {
         background: 'images/formal/game_room_bg_v3',
         hammer: 'images/formal/relief_hammer_v2',
         magicWand: 'images/formal/magic_wand_v1',
+        travelPortrait: 'images/formal/travel_portrait',
+        footprintStar: 'images/formal/footprint_star',
         hudMascot: 'images/formal/bean_hud_mascot_v1',
         hudGlyphs: 'images/formal/hud_glyphs_v1',
         hudFont: 'images/formal/hud_round_v1',
         uiBitmapFont: 'fonts/zyx_happy_round_ui_bitmap_v1',
-        rewardSpine: 'spine/get_1',
         breakSound: 'sound/sound_break',
         moveSound: 'sound/sound_move',
         hammerSound: 'sound/sound_tool1',
         magicWandSound: 'sound/sound_tool2',
     },
     effects: {
+        rewardSpine: 'spine/get_1',
         bombSound: 'sound/sound_bomb',
         lightningSound: 'sound/sound_sd',
         gameOverSound: 'sound/sound_gameover',
@@ -53,21 +55,45 @@ export const ASSET_PATHS = {
         scoreDigits: 'images/formal/score_digits_green_v1',
     },
     home: {
+        activityEntry: 'spine/activity_entry',
+        moodPick: 'sound/mood_pick',
+        moodDrop1: 'sound/mood_drop1',
+        moodDrop2: 'sound/mood_drop2',
+        moodDrop3: 'sound/mood_drop3',
+        moodSlot: 'sound/mood_slot',
+        moodSweep5: 'sound/mood_sweep5',
+        moodSweep6: 'sound/mood_sweep6',
+        moodSweep7: 'sound/mood_sweep7',
+        moodMelt: 'sound/mood_melt',
+        moodShopCast: 'spine/mood_shop_cast',
+        moodShopBanner: 'images/mood_shop_banner',
+        moodShopCounter: 'images/mood_shop_counter',
+        moodShopSign: 'images/mood_shop_sign',
+        footprintRosette: 'images/footprint_rosette',
+        footprintsUnlockSound: 'sound/footprints_unlock_v1',
         background: 'images/home_studio_bg_v3',
         title: 'images/home_title_logo_v1',
         rankEntry: 'images/rank_entry_trophy_v2',
+        taskCalendar: 'images/task_calendar',
+        taskList: 'images/task_list',
+        taskBean: 'images/task_bean',
+        taskBasket: 'images/task_basket',
         guideHand: 'images/start_guide_hand_v3',
         startWordmark: 'images/start_wordmark_v2',
+        leaderboardGold: 'images/leaderboard/award_gold',
+        medalGold: 'images/leaderboard/medal_gold',
+        leaderboardSilver: 'images/leaderboard/award_silver',
+        medalSilver: 'images/leaderboard/medal_silver',
+        leaderboardBronze: 'images/leaderboard/award_bronze',
+        medalBronze: 'images/leaderboard/medal_bronze',
         leaderboardTitle: 'images/leaderboard/title_v2',
-        leaderboardGold: 'images/leaderboard/podium_gold_v2',
-        leaderboardSilver: 'images/leaderboard/podium_silver_v2',
-        leaderboardBronze: 'images/leaderboard/podium_bronze_v2',
         leaderboardBodyFont: 'fonts/zyx_happy_round_body_v1',
         leaderboardDisplayFont: 'fonts/zyx_happy_round_display_v1',
     },
     music: {
         main: 'music_main',
         game: 'music_game',
+        moodShop: 'music_mood_shop',
     },
 };
 
@@ -164,21 +190,28 @@ function loadSpecs(bundleName: BundleName, specs: AssetSpec[]): Promise<void> {
 }
 
 function featureSpecs(feature: FeatureName): AssetSpec[] {
+    if (feature === 'activities') return [
+        { path: ASSET_PATHS.home.moodShopCast, type: sp.SkeletonData },
+        ...[ASSET_PATHS.home.moodShopBanner, ASSET_PATHS.home.moodShopCounter, ASSET_PATHS.home.moodShopSign]
+            .map(path => ({ path, type: cc.SpriteFrame })),
+    ];
     // 排行榜贴图按打开行为准备，不加入首页首屏解码队列。
     if (feature === 'leaderboard') return [
         ASSET_PATHS.home.leaderboardTitle, ASSET_PATHS.home.leaderboardGold,
         ASSET_PATHS.home.leaderboardSilver, ASSET_PATHS.home.leaderboardBronze,
+        ASSET_PATHS.home.medalGold, ASSET_PATHS.home.medalSilver, ASSET_PATHS.home.medalBronze,
     ].map(path => ({ path, type: cc.SpriteFrame }));
     if (feature === 'game') {
         return [
             { path: ASSET_PATHS.game.background, type: cc.SpriteFrame },
             { path: ASSET_PATHS.game.hammer, type: cc.SpriteFrame },
             { path: ASSET_PATHS.game.magicWand, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.game.travelPortrait, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.game.footprintStar, type: cc.SpriteFrame },
             { path: ASSET_PATHS.game.hudMascot, type: cc.SpriteFrame },
             { path: ASSET_PATHS.game.hudGlyphs, type: cc.SpriteFrame },
             { path: ASSET_PATHS.game.hudFont, type: cc.BitmapFont },
             { path: ASSET_PATHS.game.uiBitmapFont, type: cc.BitmapFont },
-            { path: ASSET_PATHS.game.rewardSpine, type: sp.SkeletonData },
             { path: ASSET_PATHS.game.breakSound, type: cc.AudioClip },
             { path: ASSET_PATHS.game.moveSound, type: cc.AudioClip },
             { path: ASSET_PATHS.game.hammerSound, type: cc.AudioClip },
@@ -197,8 +230,15 @@ function featureSpecs(feature: FeatureName): AssetSpec[] {
             { path: ASSET_PATHS.home.background, type: cc.SpriteFrame },
             { path: ASSET_PATHS.home.title, type: cc.SpriteFrame },
             { path: ASSET_PATHS.home.rankEntry, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.taskCalendar, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.taskList, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.taskBean, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.taskBasket, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.activityEntry, type: sp.SkeletonData },
             { path: ASSET_PATHS.home.guideHand, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.footprintRosette, type: cc.SpriteFrame },
             { path: ASSET_PATHS.home.startWordmark, type: cc.SpriteFrame },
+            { path: ASSET_PATHS.home.footprintsUnlockSound, type: cc.AudioClip },
             { path: ASSET_PATHS.home.leaderboardBodyFont, type: cc.TTFFont },
             { path: ASSET_PATHS.home.leaderboardDisplayFont, type: cc.BitmapFont },
         ];
@@ -208,7 +248,7 @@ function featureSpecs(feature: FeatureName): AssetSpec[] {
 
 /** 启动反馈与各页面共用主包中的角色，先确保原生纹理可用。 */
 export function prepareMoodBeanArt(): Promise<void> {
-    return loadSpecs('game', [{ path: ASSET_PATHS.game.hudMascot, type: cc.SpriteFrame }]);
+    return loadSpecs('game', [ASSET_PATHS.game.hudMascot, ASSET_PATHS.game.footprintStar, ASSET_PATHS.game.travelPortrait].map(path => ({ path, type: cc.SpriteFrame })));
 }
 
 export function prepareReviveCardArt(): Promise<void> {
@@ -221,10 +261,11 @@ export function prepareFeature(feature: FeatureName): Promise<void> {
 
     // 默认头像和钱包图标属于主包，首页也预载同一角色，不复制一套到分包。
     const shared = feature === 'home' ? prepareMoodBeanArt() : Promise.resolve();
-    const bundleName: BundleName = feature === 'leaderboard' ? 'home' : feature;
+    const bundleName: BundleName = feature === 'leaderboard' || feature === 'activities' ? 'home' : feature;
     featurePromises[feature] = Promise.all([shared, loadSpecs(bundleName, featureSpecs(feature)),
         feature === 'game'
             ? loadSpecs('effects', [{ path: ASSET_PATHS.effects.reviveCard, type: cc.SpriteFrame },
+                { path: ASSET_PATHS.effects.rewardSpine, type: sp.SkeletonData },
                 { path: ASSET_PATHS.effects.bombSound, type: cc.AudioClip },
                 { path: ASSET_PATHS.effects.lightningSound, type: cc.AudioClip },
                 { path: ASSET_PATHS.effects.gameOverSound, type: cc.AudioClip },
@@ -277,24 +318,71 @@ export function getAudioClip(bundleName: BundleName, path: string): cc.AudioClip
     return getLoadedAsset<cc.AudioClip>(bundleName, path, cc.AudioClip);
 }
 
-/** 背景音乐在界面就绪后单独拉取。微信平台的 music Bundle 来自 CDN。 */
-export function loadMusicClip(name: 'main' | 'game'): Promise<cc.AudioClip> {
-    return loadAsset<cc.AudioClip>('music', ASSET_PATHS.music[name], cc.AudioClip).then(clip => {
-        // AudioClip 的元数据就绪不代表音频已解码；避免旧播放实例停掉后迟到的 native 加载又启动声音。
-        if (clip.loaded) return clip;
+// 音效预热与活动画面并行，缺失或仍在解码的音效跳过本次触发，避免迟到的反馈。
+const nightSounds = {
+    pick: ['home', ASSET_PATHS.home.moodPick],
+    drop1: ['home', ASSET_PATHS.home.moodDrop1],
+    drop2: ['home', ASSET_PATHS.home.moodDrop2],
+    drop3: ['home', ASSET_PATHS.home.moodDrop3],
+    slot: ['home', ASSET_PATHS.home.moodSlot],
+    sweep5: ['home', ASSET_PATHS.home.moodSweep5],
+    sweep6: ['home', ASSET_PATHS.home.moodSweep6],
+    sweep7: ['home', ASSET_PATHS.home.moodSweep7],
+    melt: ['home', ASSET_PATHS.home.moodMelt],
+    win: ['effects', ASSET_PATHS.effects.overtakeSound],
+    loss: ['effects', ASSET_PATHS.effects.gameOverSound],
+} as const;
+export type NightSound = keyof typeof nightSounds;
+const nightClips: Partial<Record<NightSound, cc.AudioClip>> = {};
+
+export function prepareNightSounds(): void {
+    for (const key of Object.keys(nightSounds) as NightSound[]) {
+        if (nightClips[key]) continue;
+        const [bundle, path] = nightSounds[key];
+        loadAsset<cc.AudioClip>(bundle, path, cc.AudioClip).then(readyAudioClip)
+            .then(clip => { nightClips[key] = clip; })
+            .catch(error => cc.warn('收纳铺音效未就绪', key, error));
+    }
+}
+
+export function getNightClip(name: NightSound): cc.AudioClip {
+    return nightClips[name];
+}
+
+export type RemoteMusic = `https://${string}` | `http://${string}`;
+export type MusicName = keyof typeof ASSET_PATHS.music | RemoteMusic;
+
+/** 独立 CDN 配乐由调用者持有引用，停止播放或废弃加载结果后释放。 */
+export function loadMusicClip(name: MusicName): Promise<cc.AudioClip> {
+    if (name !== 'main' && name !== 'game' && name !== 'moodShop') {
         return new Promise<cc.AudioClip>((resolve, reject) => {
-            cc.assetManager.postLoadNative(clip, (error: Error) => {
-                if (error) reject(error);
-                else resolve(clip);
+            cc.assetManager.loadRemote(name, { ext: '.mp3' }, (error: Error, clip: cc.AudioClip) => {
+                if (error || !clip) reject(error || new Error('远程背景音乐加载失败'));
+                else {
+                    clip.addRef();
+                    resolve(clip);
+                }
             });
+        });
+    }
+    return loadAsset<cc.AudioClip>('music', ASSET_PATHS.music[name], cc.AudioClip).then(readyAudioClip);
+}
+
+// Clip 元数据可能先于音频解码完成。只允许就绪的音频进入播放队列。
+function readyAudioClip(clip: cc.AudioClip): Promise<cc.AudioClip> {
+    if (clip.loaded) return Promise.resolve(clip);
+    return new Promise<cc.AudioClip>((resolve, reject) => {
+        cc.assetManager.postLoadNative(clip, (error: Error) => {
+            if (error) reject(error);
+            else resolve(clip);
         });
     });
 }
 
-/** 微信头像是用户数据，不属于任何游戏 Bundle，但仍统一从这里进入资源系统。 */
 export function loadRemoteTexture(url: string): Promise<cc.Texture2D> {
     return new Promise<cc.Texture2D>((resolve, reject) => {
-        cc.assetManager.loadRemote(url, { ext: '.png' }, (error: Error, texture: cc.Texture2D) => {
+        const ext = /\.jpe?g(?:$|\?)/i.test(url) ? '.jpg' : '.png';
+        cc.assetManager.loadRemote(url, { ext }, (error: Error, texture: cc.Texture2D) => {
             if (error || !texture) {
                 reject(new Error(`[资源] 远程头像加载失败：${error ? error.message : url}`));
                 return;

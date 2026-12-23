@@ -18,7 +18,9 @@ test.before(() => {
 });
 
 class Node {
-  constructor(parent = null, x = 0, y = 0, scale = 1) { Object.assign(this, { parent, x, y, scale, isValid: true }); }
+  constructor(parent = null, x = 0, y = 0, scale = 1) {
+    Object.assign(this, { parent, x, y, scale, isValid: true, children: [] });
+  }
   convertToWorldSpaceAR(p) {
     const local = { x: this.x + p.x * this.scale, y: this.y + p.y * this.scale };
     return this.parent ? this.parent.convertToWorldSpaceAR(local) : local;
@@ -30,16 +32,21 @@ class Node {
   setPosition(x, y) { Object.assign(this, { x, y }); }
   setContentSize(width, height) { Object.assign(this, { width, height }); }
   getComponent(type) { return this.isCanvas && type === cc.Canvas ? {} : null; }
+  getChildByName(name) { return this.children.find(child => child.name === name); }
+  addChild(child) { this.children.push(child); child.parent = this; }
 }
 
-test('安全区、缩放、偏移与窗口变化后，弹窗遮罩始终覆盖完整画布', () => {
+test('弹窗独立于当前页面，面板跟随舞台位置与缩放，遮罩始终覆盖完整画布', () => {
   const canvas = new Node(null, 320, 480);
   canvas.isCanvas = true;
   const stage = new Node(canvas);
-  const modal = new Node(stage);
+  stage.active = false;
+  const layer = new Node(canvas);
+  const modal = new Node(layer);
   const mask = new Node(modal);
   modal.getChildByName = () => mask;
   const ui = new UIManager();
+  ui.canvas = canvas;
   ui.scene = stage;
   ui.modal = modal;
   ui.drawRect = () => {};
@@ -53,17 +60,39 @@ test('安全区、缩放、偏移与窗口变化后，弹窗遮罩始终覆盖�
       assert.ok(Math.abs(actual.x - expected.x) < 0.000001);
       assert.ok(Math.abs(actual.y - expected.y) < 0.000001);
     }
-    assert.equal(modal.x, 0);
-    assert.equal(modal.y, 0);
+    assert.equal(modal.x, x);
+    assert.equal(modal.y, y);
+    assert.ok(Math.abs(modal.scale - scale) < 0.000001);
+    assert.equal(modal.parent, layer);
   }
   // 启动页初始化时 UI 宿主就是 Canvas，而不是其内部的安全区舞台。
   ui.scene = canvas;
-  modal.parent = canvas;
   ui.refreshModalLayout();
   assert.equal(mask.x, 0);
   assert.equal(mask.y, 0);
   assert.equal(mask.width, cc.winSize.width);
   assert.equal(mask.height, cc.winSize.height);
+});
+
+test('全屏页面、浮动入口、弹窗、提示和输入屏蔽共用画布层级', () => {
+  const previous = cc.Node;
+  cc.Node = class extends Node {
+    constructor(name) { super(); this.name = name; }
+  };
+  try {
+    const ui = new UIManager();
+    const canvas = ui.canvas = new Node();
+    const order = ['pages', 'floating', 'modals', 'notices', 'inputShield'];
+    const layers = order.slice().reverse().map(key => ui.getLayer(key)).reverse();
+    for (const [i, layer] of layers.entries()) {
+      assert.equal(layer.parent, canvas);
+      assert.equal(ui.getLayer(order[i]), layer);
+      if (i > 0) assert.ok(layer.zIndex > layers[i - 1].zIndex);
+    }
+    assert.equal(canvas.children.length, order.length);
+  } finally {
+    cc.Node = previous;
+  }
 });
 
 test('共用按钮统一棕色与打包字体字重，结算奖励不展示云端到账小字', () => {
@@ -96,8 +125,12 @@ test('首页头像节点完整创建，排行榜和关闭按钮保持统一实�
   const boardSource = fs.readFileSync(path.join(__dirname, '../../assets/script/zyxGame/LeaderboardPanel.ts'), 'utf8');
   const artSource = fs.readFileSync(path.join(__dirname, '../../assets/script/zyxGame/MoodArt.ts'), 'utf8');
   const mainSource = fs.readFileSync(path.join(__dirname, '../../assets/script/GameMainScene.ts'), 'utf8');
-  assert.match(mainSource, /this\.profileAvatarContent = new cc\.Node\('avatarContent'\)/);
-  assert.match(boardSource, /applyRoundedAvatarMask\(mask(?:,|\))/);
+  assert.match(mainSource, /createAvatarFrame\(panel, 'profileAvatar'/);
+  assert.match(mainSource, /updateAvatarFrame\(this\.profileAvatarFrame/);
+  for (const parent of ['podium', 'row', 'card']) {
+    assert.ok(boardSource.includes("createAvatarFrame(" + parent + ", 'leaderAvatarFrame'"));
+  }
+  assert.match(artSource, /applyRoundedAvatarMask\(photo,/);
   assert.match(boardSource, /uimanager\.showModal\('排行榜'/);
   assert.match(boardSource, /true,\s*640,\s*\{/);
   assert.match(artSource, /mask\.type = cc\.Mask\.Type\.IMAGE_STENCIL/);
@@ -115,7 +148,7 @@ test('弹窗关闭使用快速缩小淡出，并在动画后销毁旧层级', ()
   const mask = {};
   const root = {
     isValid: true,
-    zIndex: 2000,
+    zIndex: 0,
     destroyed: false,
     getChildByName: (name) => name === 'panel' ? panel : mask,
     destroy() { this.destroyed = true; this.isValid = false; },
@@ -135,7 +168,7 @@ test('弹窗关闭使用快速缩小淡出，并在动画后销毁旧层级', ()
     ui.modal = root;
     ui.closeModal();
     assert.equal(ui.modal, null);
-    assert.equal(root.zIndex, 1999);
+    assert.equal(root.zIndex, -1);
     assert.ok(calls.some((call) => call[0] === 'to' && call[1] === panel && call[2] === 0.14 && call[3].scale === 0.86 && call[3].opacity === 0));
     assert.ok(calls.some((call) => call[0] === 'to' && call[1] === mask && call[3].opacity === 0));
     assert.equal(root.destroyed, true);

@@ -1,11 +1,13 @@
 /** V2 及后续版本重放同一纯棋盘引擎，按对局版本保留难度曲线与 settle/finish 边界。 */
 const { default: BoardEngine, BOARD_RULES_VERSION } = require('./boardEngine');
-function replayBoardEngine(seed, tutorial, actions, rulesVersion, heartEligible = false, checkpoint = false, includeBoard = false, strict = false) {
+function replayBoardEngine(seed, tutorial, actions, rulesVersion, heartEligible = false, checkpoint = false,
+    includeBoard = false, strict = false, difficultyProfile) {
     const invalid = { score: -1, collectedMoodBeans: -1, valid: false };
     if (!Array.isArray(actions) || actions[0]?.type !== 'rules'
-        || ![2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, BOARD_RULES_VERSION].includes(rulesVersion) || actions[0].version !== rulesVersion) return invalid;
+        || !Number.isSafeInteger(rulesVersion) || rulesVersion < 2 || rulesVersion > BOARD_RULES_VERSION
+        || actions[0].version !== rulesVersion) return invalid;
     const board = new BoardEngine();
-    board.resetBoard(seed, tutorial, actions[0].version, heartEligible);
+    board.resetBoard(seed, tutorial, rulesVersion, heartEligible, difficultyProfile);
     let openingRemaining = 0;
     let openingUsed = false;
     let riseRequired = false;
@@ -18,7 +20,7 @@ function replayBoardEngine(seed, tutorial, actions, rulesVersion, heartEligible 
     for (const action of actions.slice(1)) {
         if (!action || typeof action.type !== 'string') return invalid;
         // 客户端只能报告真实结算边界，不能跳过掉落/满行后直接继续操作。
-        if (['move', 'bomb', 'lightning', 'hammer', 'purify', 'clear', 'revive', 'reviveCard', 'finish', 'rise', 'balloon', 'balloonOffer', 'rescueOffer', 'rescueClear', 'heartOffer', 'heart'].includes(action.type)
+        if (['move', 'bomb', 'lightning', 'lightningTool', 'hammer', 'purify', 'clear', 'revive', 'reviveCard', 'finish', 'rise', 'balloon', 'balloonOffer', 'rescueOffer', 'rescueClear', 'heartOffer', 'heart'].includes(action.type)
             && !stable()) return invalid;
         const startsAction = ['move', 'bomb', 'lightning', 'hammer', 'purify', 'clear', 'revive', 'reviveCard'].includes(action.type);
         if (strict && startsAction && board.isGameOver() && !['revive', 'reviveCard'].includes(action.type)) return invalid;
@@ -63,6 +65,10 @@ function replayBoardEngine(seed, tutorial, actions, rulesVersion, heartEligible 
             case 'lightning':
                 openingRemaining = 0;
                 if (!Number.isSafeInteger(action.id) || !board.activateLightning(action.id)) return invalid;
+                break;
+            case 'lightningTool':
+                if (riseRequired || rescueRefill || openingRemaining || !Number.isSafeInteger(action.id)
+                    || board.grantLightningTool(action.id) === null) return invalid;
                 break;
             case 'rise':
                 if (strict && !riseRequired) return invalid;
@@ -129,7 +135,8 @@ function replayBoardEngine(seed, tutorial, actions, rulesVersion, heartEligible 
     }
     if (rescueRefill) return invalid;
     const result = { score: board.score, collectedMoodBeans: board.roundCollectedMoodBeans, valid: true };
-    return checkpoint ? { ...result, operationCount: board.difficultyActionCount,
+    return checkpoint ? { ...result, operationCount: board.difficultyActionCount, clearedRows: board.roundClearedRows,
+        detonatedBombs: board.roundDetonatedBombs,
         ...(includeBoard ? { board } : {}), ready: stable() && (board.isGameOver() || (!board.actionOpen && !riseRequired && openingRemaining === 0)) } : result;
 }
 module.exports = { replayBoardEngine };

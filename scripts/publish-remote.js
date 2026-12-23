@@ -1,5 +1,8 @@
 /**
  * 把微信构建出的 remote 目录上传到游戏自己的 OSS 桶。
+ * --footprints 按城市校验并追加带内容哈希的插画，--footprints-check 只校验本地。
+ * 两种模式均可加 --city <id> 只选择该城，--manifest-sha256 <摘要> 锁定该城的资源版本。
+ * --footprints-music 只追加足迹的三首配乐，--footprints-music-check 只校验本地。
  * --share 只上传 share-assets/20261112/manifest.json 列出的三张压缩分享图。
  * 音乐写入 cocos-zyx/remote/...；分享图写入 cocos-zyx/share/20261112/ 下带内容哈希的文件名。
  * 只追加文件，不删除桶内已有对象，也不访问其他桶。
@@ -13,13 +16,35 @@ const path = require('path');
 
 const repoRoot = path.resolve(__dirname, '..');
 const envPath = path.join(repoRoot, '.oss.local.env');
-const publishShare = process.argv[2] === '--share';
-if (process.argv[2] && !publishShare) throw new Error('仅支持无参数或 --share');
+const mode = process.argv[2];
+const publishShare = mode === '--share';
+const checkFootprints = mode === '--footprints-check';
+const publishFootprints = mode === '--footprints' || checkFootprints;
+const checkFootprintsMusic = mode === '--footprints-music-check';
+const publishFootprintsMusic = mode === '--footprints-music' || checkFootprintsMusic;
+if (mode && !publishShare && !publishFootprints && !publishFootprintsMusic) throw new Error('未知 CDN 发布模式：' + mode);
+const { values: options } = require('node:util').parseArgs({
+    args: process.argv.slice(3),
+    options: { city: { type: 'string' }, 'manifest-sha256': { type: 'string' } },
+});
+const cityId = options.city;
+const expectedManifest = options['manifest-sha256'];
+if (cityId !== undefined && (!publishFootprints || !/^[a-z0-9-]+$/.test(cityId))) {
+    throw new Error('--city 仅接受足迹模式下的单个城市 ID');
+}
+if (expectedManifest !== undefined && (!cityId || !/^[a-f0-9]{64}$/.test(expectedManifest))) {
+    throw new Error('--manifest-sha256 需要指定城市和完整 SHA-256');
+}
+const immutable = publishShare || publishFootprints || publishFootprintsMusic;
 const remoteRoot = publishShare ? path.join(repoRoot, 'share-assets', '20261112')
+    : publishFootprints ? path.join(repoRoot, 'server', 'src', 'footprints-art', 'v4')
+    : publishFootprintsMusic ? path.join(repoRoot, 'music-assets', 'footprints')
     : path.join(repoRoot, 'build', 'wechatgame-cdn', 'remote');
 const BUCKET = 'tcjstory-cocos-zyx';
 const REGION = 'oss-cn-beijing';
-const KEY_PREFIX = publishShare ? 'cocos-zyx/share/20261112/' : 'cocos-zyx/remote/';
+const KEY_PREFIX = publishShare ? 'cocos-zyx/share/20261112/'
+    : publishFootprints ? 'cocos-zyx/footprints/v4/'
+    : publishFootprintsMusic ? 'cocos-zyx/remote/music/footprints/' : 'cocos-zyx/remote/';
 
 function loadEnv(filePath) {
     if (!fs.existsSync(filePath)) {
@@ -58,7 +83,7 @@ function contentType(filePath) {
 function putObject(accessKeyId, accessKeySecret, objectKey, body, mime) {
     const date = new Date().toUTCString();
     const cacheControl = 'public, max-age=31536000, immutable';
-    const canonicalHeaders = `${publishShare ? 'x-oss-forbid-overwrite:true\n' : ''}x-oss-object-acl:private\n`;
+    const canonicalHeaders = `${immutable ? 'x-oss-forbid-overwrite:true\n' : ''}x-oss-object-acl:private\n`;
     const stringToSign = `PUT\n\n${mime}\n${date}\n${canonicalHeaders}/${BUCKET}/${objectKey}`;
     const signature = crypto.createHmac('sha1', accessKeySecret).update(stringToSign).digest('base64');
     const encodedKey = objectKey.split('/').map(encodeURIComponent).join('/');
@@ -74,15 +99,15 @@ function putObject(accessKeyId, accessKeySecret, objectKey, body, mime) {
                 'Content-Length': body.length,
                 'Cache-Control': cacheControl,
                 'x-oss-object-acl': 'private',
-                ...(publishShare ? { 'x-oss-forbid-overwrite': 'true' } : {}),
+                ...(immutable ? { 'x-oss-forbid-overwrite': 'true' } : {}),
                 Authorization: `OSS ${accessKeyId}:${signature}`,
             },
         }, (response) => {
             const chunks = [];
             response.on('data', (chunk) => chunks.push(chunk));
             response.on('end', () => {
-                if (response.statusCode >= 200 && response.statusCode < 300) resolve();
-                else if (publishShare && response.statusCode === 409) resolve(); // 不覆盖同名对象，随后校验 CDN 内容。
+                if (response.statusCode >= 200 && response.statusCode < 300) resolve('uploaded');
+                else if (immutable && response.statusCode === 409) resolve('existing'); // 随后从 CDN 校验原对象。
                 else reject(new Error(`上传 ${objectKey} 失败：HTTP ${response.statusCode} ${Buffer.concat(chunks).toString('utf8').slice(0, 300)}`));
             });
         });
@@ -92,7 +117,61 @@ function putObject(accessKeyId, accessKeySecret, objectKey, body, mime) {
     });
 }
 
+function footprintsFiles() {
+    const { published } = require('../server/src/footprints-cities').prepareCities(undefined, { includeTrial: Boolean(cityId) });
+    if (cityId && !published.has(cityId)) throw new Error('没有登记足迹资源的城市：' + cityId);
+    const cities = cityId ? [published.get(cityId)] : Array.from(published.values());
+    return cities.flatMap(city => {
+        if (!/^[a-z0-9-]+$/.test(city.id)) throw new Error('足迹城市 ID 无效：' + city.id);
+        const directory = path.join(remoteRoot, city.id);
+        if (fs.realpathSync(directory) !== path.join(fs.realpathSync(remoteRoot), city.id)) throw new Error('足迹城市目录不可链接到其他位置');
+        const bytes = fs.readFileSync(path.join(directory, 'manifest.json'));
+        if (expectedManifest && crypto.createHash('sha256').update(bytes).digest('hex') !== expectedManifest) {
+            throw new Error('足迹城市清单版本不符：' + city.id);
+        }
+        const manifest = JSON.parse(bytes);
+        const referenced = new Set([manifest.window.file, manifest.blur, ...manifest.bases.map(slice => slice.file),
+            ...manifest.elements.flatMap(element => [element.layer.file, ...(element.glimpse ? [element.glimpse.file] : [])])]);
+        if (Object.keys(manifest.files).length !== referenced.size) throw new Error('足迹清单存在未引用资源：' + city.id);
+        return Array.from(referenced, file => {
+            const metadata = manifest.files[file];
+            if (!metadata || !/^[a-f0-9]{64}$/.test(metadata.sha256) || !/^[\w-]+\.[a-f0-9]{16}\.(jpg|png)$/.test(file)
+                || !file.includes('.' + metadata.sha256.slice(0, 16) + '.')) throw new Error('足迹资源名与校验信息不一致：' + file);
+            const filePath = path.join(directory, file);
+            if (!fs.lstatSync(filePath).isFile()) throw new Error('足迹资源必须是该城市目录内的文件：' + file);
+            const body = fs.readFileSync(filePath);
+            if (body.length !== metadata.bytes || crypto.createHash('sha256').update(body).digest('hex') !== metadata.sha256)
+                throw new Error('足迹资源版本不符：' + file);
+            return { filePath, file: city.id + '/' + file, bytes: metadata.bytes, sha256: metadata.sha256 };
+        });
+    });
+}
+
+function footprintsMusicFiles() {
+    const { prefix, tracks } = require('../assets/bundles/home/FootprintsMusic');
+    if (prefix !== KEY_PREFIX || tracks.length !== 3 || new Set(tracks.map(track => track.file)).size !== 3) {
+        throw new Error('足迹配乐清单的路径或曲目数量无效');
+    }
+    return tracks.map(({ file, bytes, sha256 }, index) => {
+        if (!/^[a-f0-9]{64}$/.test(sha256) || file !== `footprints-${index + 1}.${sha256.slice(0, 16)}.mp3`) {
+            throw new Error('足迹配乐文件名与校验信息不一致：' + file);
+        }
+        const filePath = path.join(remoteRoot, file);
+        const body = fs.readFileSync(filePath);
+        if (body.length !== bytes || crypto.createHash('sha256').update(body).digest('hex') !== sha256) {
+            throw new Error('足迹配乐版本不符：' + file);
+        }
+        return { filePath, file, bytes, sha256 };
+    });
+}
+
 async function main() {
+    const footprints = publishFootprints ? footprintsFiles() : publishFootprintsMusic ? footprintsMusicFiles() : [];
+    if (checkFootprints || checkFootprintsMusic) {
+        const label = checkFootprintsMusic ? '足迹配乐' : '足迹资源' + (cityId ? ' ' + cityId : '');
+        console.log(`${label}校验通过：${footprints.length} 个文件，${footprints.reduce((sum, file) => sum + file.bytes, 0)} 字节`);
+        return;
+    }
     const env = loadEnv(envPath);
     const accessKeyId = env.OSS_ACCESS_KEY_ID || '';
     const accessKeySecret = env.OSS_ACCESS_KEY_SECRET || '';
@@ -115,30 +194,37 @@ async function main() {
             throw new Error(`分享图片与清单不一致：${card.file}`);
         }
         return file;
-    }) : walk(remoteRoot);
+    }) : immutable ? footprints.map(asset => asset.filePath) : walk(remoteRoot);
     if (files.length === 0) throw new Error('remote 目录是空的');
+    const expectedFiles = new Map(footprints.map(asset => [asset.filePath, asset]));
     for (const filePath of files) {
         const relative = path.relative(remoteRoot, filePath).split(path.sep).join('/');
         if (relative.startsWith('..') || path.isAbsolute(relative)) throw new Error(`非法路径：${relative}`);
         const objectKey = `${KEY_PREFIX}${relative}`;
         if (!objectKey.startsWith(KEY_PREFIX)) throw new Error(`拒绝写入前缀之外：${objectKey}`);
-        await putObject(accessKeyId, accessKeySecret, objectKey, fs.readFileSync(filePath), contentType(filePath));
-        console.log(`uploaded ${objectKey}`);
+        const body = fs.readFileSync(filePath);
+        const expected = expectedFiles.get(filePath);
+        if (expected && (body.length !== expected.bytes || crypto.createHash('sha256').update(body).digest('hex') !== expected.sha256)) {
+            throw new Error('足迹文件在校验后发生变化：' + relative);
+        }
+        const status = await putObject(accessKeyId, accessKeySecret, objectKey, body, contentType(filePath));
+        console.log(`${status} ${objectKey}`);
     }
-    if (publishShare) {
-        for (const card of cards) {
-            const response = await fetch(card.imageUrl, {
+    if (immutable) {
+        for (const asset of publishShare ? cards : footprints) {
+            const url = asset.imageUrl || 'https://cdn.tcjstory.cn/' + KEY_PREFIX + asset.file;
+            const response = await fetch(url, {
                 headers: { Referer: 'https://servicewechat.com/wxdc39c78bfd045896/0/page-frame.html' },
                 signal: AbortSignal.timeout(20000),
             });
             const body = Buffer.from(await response.arrayBuffer());
-            if (!response.ok || crypto.createHash('sha256').update(body).digest('hex') !== card.sha256) {
-                throw new Error(`CDN 分享图片校验失败：${card.file} (HTTP ${response.status})`);
+            if (!response.ok || crypto.createHash('sha256').update(body).digest('hex') !== asset.sha256) {
+                throw new Error(`CDN 资源校验失败：${asset.file} (HTTP ${response.status})`);
             }
-            console.log(`verified ${card.imageUrl} (${card.bytes} bytes, WeChat Referer)`);
+            console.log(`verified ${url} (${asset.bytes} bytes, WeChat Referer)`);
         }
     }
-    console.log(`完成：${files.length} 个文件已上传到 oss://${BUCKET}/${KEY_PREFIX}`);
+    console.log(`完成：${files.length} 个文件已发布到 oss://${BUCKET}/${KEY_PREFIX}${cityId ? cityId + '/' : ''}`);
     console.log('旧文件未删除。');
 }
 

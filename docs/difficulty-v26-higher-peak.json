@@ -1,0 +1,14 @@
+{
+  "openingActions": 15,
+  "advancedAction": 20,
+  "hardAction": 28,
+  "peakPressure": 1,
+  "openingDoubleEvery": 4,
+  "doubleEvery": 2,
+  "openingClearRows": 5,
+  "adRelief": {
+    "rows": 6,
+    "rampRows": 3,
+    "assistanceBoostPoints": 20
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "version": 1,
+  "title": "下班，去江边吹风",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "window": {
+    "width": 440,
+    "height": 282,
+    "file": "window.9d7d85e63935dcae.jpg",
+    "sourceCrop": {
+      "x": 72,
+      "y": 54,
+      "width": 924,
+      "height": 592
+    }
+  },
+  "blur": "glass.adaaf350d4b271a8.jpg",
+  "bases": [
+    {
+      "file": "base-1.6dc4629bad1d051f.jpg",
+      "x": 0,
+      "y": 124,
+      "width": 1024,
+      "height": 644
+    },
+    {
+      "file": "rim-top.09d9a1dbde8898e0.png",
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 124
+    },
+    {
+      "file": "base-2.80b185a3f22b8d08.jpg",
+      "x": 0,
+      "y": 768,
+      "width": 1024,
+      "height": 644
+    },
+    {
+      "file": "rim-bottom.b952dfbae2e95740.png",
+      "x": 0,
+      "y": 1412,
+      "width": 1024,
+      "height": 124
+    }
+  ],
+  "elements": [
+    {
+      "id": "bund-ferry",
+      "label": "驶过的白绿渡轮",
+      "paintOrder": 22,
+      "marker": {
+        "x": 930,
+        "y": 512
+      },
+      "layer": {
+        "file": "bund-ferry.f0e5b96ada0daa3b.png",
+        "x": 783,
+        "y": 454,
+        "width": 225,
+        "height": 103
+      },
+      "glimpse": {
+        "file": "window-bund-ferry.6fe2b860651476ad.png",
+        "x": 335,
+        "y": 187,
+        "width": 105,
+        "height": 56
+      }
+    },
+    {
+      "id": "promenade-grooming-cats",
+      "label": "舔着前爪的橘猫",
+      "paintOrder": 64,
+      "marker": {
+        "x": 851,
+        "y": 978
+      },
+      "layer": {
+        "file": "promenade-grooming-cats.5580681b0063f95b.png",
+        "x": 801,
+        "y": 950,
+        "width": 83,
+        "height": 91
+      }
+    },
+    {
+      "id": "terrace-snacks",
+      "label": "分享生煎的朋友",
+      "paintOrder": 73,
+      "marker": {
+        "x": 169,
+        "y": 649
+      },
+      "layer": {
+        "file": "terrace-snacks.4a472c63e9257e54.png",
+        "x": 0,
+        "y": 570,
+        "width": 373,
+        "height": 415
+      },
+      "glimpse": {
+        "file": "window-terrace-snacks.1cb65f0f4648ff7c.png",
+        "x": 0,
+        "y": 242,
+        "width": 147,
+        "height": 40
+      }
+    },
+    {
+      "id": "oriental-pearl",
+      "label": "东方明珠",
+      "paintOrder": 14,
+      "marker": {
+        "x": 724,
+        "y": 258
+      },
+      "layer": {
+        "file": "oriental-pearl.8a6b2b4cccec006a.png",
+        "x": 651,
+        "y": 68,
+        "width": 159,
+        "height": 385
+      },
+      "glimpse": {
+        "file": "window-oriental-pearl.aeef7f16fd5fff80.png",
+        "x": 272,
+        "y": 3,
+        "width": 83,
+        "height": 191
+      }
+    },
+    {
+      "id": "bund-pedestrians",
+      "label": "提袋走来的西装客",
+      "paintOrder": 34,
+      "marker": {
+        "x": 263,
+        "y": 553
+      },
+      "layer": {
+        "file": "bund-pedestrians.934bc483ca0ea52b.png",
+        "x": 230,
+        "y": 464,
+        "width": 61,
+        "height": 152
+      },
+      "glimpse": {
+        "file": "window-bund-pedestrians.e6bc53ea37389095.png",
+        "x": 72,
+        "y": 192,
+        "width": 36,
+        "height": 79
+      }
+    },
+    {
+      "id": "bund-joggers",
+      "label": "沿栏远去的蓝衣跑者",
+      "paintOrder": 54,
+      "marker": {
+        "x": 538,
+        "y": 565
+      },
+      "layer": {
+        "file": "bund-joggers.da5e0e396bd77fd6.png",
+        "x": 524,
+        "y": 524,
+        "width": 31,
+        "height": 114
+      },
+      "glimpse": {
+        "file": "window-bund-joggers.86c3231938260af6.png",
+        "x": 212,
+        "y": 220,
+        "width": 21,
+        "height": 62
+      }
+    },
+    {
+      "id": "bund-clock",
+      "label": "外滩钟楼",
+      "paintOrder": 12,
+      "marker": {
+        "x": 309,
+        "y": 302
+      },
+      "layer": {
+        "file": "bund-clock.977b20c38d2d5874.png",
+        "x": 277,
+        "y": 227,
+        "width": 71,
+        "height": 139
+      },
+      "glimpse": {
+        "file": "window-bund-clock.7ea0780164696e1e.png",
+        "x": 94,
+        "y": 79,
+        "width": 41,
+        "height": 73
+      }
+    },
+    {
+      "id": "green-runner",
+      "label": "迎风扬起的马尾",
+      "paintOrder": 53,
+      "marker": {
+        "x": 694,
+        "y": 628
+      },
+      "layer": {
+        "file": "green-runner.e9b745257061c6af.png",
+        "x": 649,
+        "y": 535,
+        "width": 89,
+        "height": 225
+      },
+      "glimpse": {
+        "file": "window-green-runner.5662a9dfe0a4bcf8.png",
+        "x": 271,
+        "y": 226,
+        "width": 50,
+        "height": 56
+      }
+    },
+    {
+      "id": "cafe-guests",
+      "label": "玻璃窗边的食客",
+      "paintOrder": 38,
+      "marker": {
+        "x": 83,
+        "y": 509
+      },
+      "layer": {
+        "file": "cafe-guests.13143851498145d6.png",
+        "x": 0,
+        "y": 456,
+        "width": 162,
+        "height": 122
+      },
+      "glimpse": {
+        "file": "window-cafe-guests.67128d78701a90b4.png",
+        "x": 0,
+        "y": 188,
+        "width": 46,
+        "height": 65
+      }
+    },
+    {
+      "id": "tuxedo-cat",
+      "label": "低头洗脸的黑白猫",
+      "paintOrder": 63,
+      "marker": {
+        "x": 940,
+        "y": 1004
+      },
+      "layer": {
+        "file": "tuxedo-cat.115c240952654a19.png",
+        "x": 884,
+        "y": 974,
+        "width": 85,
+        "height": 66
+      }
+    },
+    {
+      "id": "lujiazui-trio",
+      "label": "金茂大厦",
+      "paintOrder": 16,
+      "marker": {
+        "x": 832,
+        "y": 315
+      },
+      "layer": {
+        "file": "lujiazui-trio.65e8b3af76ae6993.png",
+        "x": 794,
+        "y": 200,
+        "width": 71,
+        "height": 220
+      },
+      "glimpse": {
+        "file": "window-lujiazui-trio.0b4663b5fc3fcb16.png",
+        "x": 340,
+        "y": 66,
+        "width": 41,
+        "height": 112
+      }
+    },
+    {
+      "id": "cream-dress",
+      "label": "沿街散步的白裙姑娘",
+      "paintOrder": 37,
+      "marker": {
+        "x": 184,
+        "y": 535
+      },
+      "layer": {
+        "file": "cream-dress.705eea21771d8454.png",
+        "x": 136,
+        "y": 457,
+        "width": 119,
+        "height": 151
+      },
+      "glimpse": {
+        "file": "window-cream-dress.92fbbd38181ea692.png",
+        "x": 27,
+        "y": 188,
+        "width": 64,
+        "height": 79
+      }
+    },
+    {
+      "id": "river-glow",
+      "label": "江上的落日余晖",
+      "paintOrder": 19,
+      "marker": {
+        "x": 752,
+        "y": 521
+      },
+      "layer": {
+        "file": "river-glow.cf4d969619ae2ea7.png",
+        "x": 696,
+        "y": 459,
+        "width": 139,
+        "height": 151
+      },
+      "glimpse": {
+        "file": "window-river-glow.55f3ae72bfe5e0f1.png",
+        "x": 294,
+        "y": 189,
+        "width": 73,
+        "height": 79
+      }
+    },
+    {
+      "id": "bund-running-partners",
+      "label": "擦肩而过的灰衣跑友",
+      "paintOrder": 56,
+      "marker": {
+        "x": 578,
+        "y": 588
+      },
+      "layer": {
+        "file": "bund-running-partners.8720217aae8300b2.png",
+        "x": 516,
+        "y": 535,
+        "width": 83,
+        "height": 126
+      },
+      "glimpse": {
+        "file": "window-bund-running-partners.4c2390693976712f.png",
+        "x": 208,
+        "y": 226,
+        "width": 46,
+        "height": 56
+      }
+    },
+    {
+      "id": "bund-dome",
+      "label": "外滩的铜色穹顶",
+      "paintOrder": 13,
+      "marker": {
+        "x": 247,
+        "y": 292
+      },
+      "layer": {
+        "file": "bund-dome.7388dc25fd95781c.png",
+        "x": 202,
+        "y": 203,
+        "width": 97,
+        "height": 150
+      },
+      "glimpse": {
+        "file": "window-bund-dome.85a665c0631698fa.png",
+        "x": 58,
+        "y": 67,
+        "width": 54,
+        "height": 79
+      }
+    },
+    {
+      "id": "terrace-hydrangeas",
+      "label": "露台边的紫绣球",
+      "paintOrder": 75,
+      "marker": {
+        "x": 125,
+        "y": 1102
+      },
+      "layer": {
+        "file": "terrace-hydrangeas.b77fb264ca1962a4.png",
+        "x": 0,
+        "y": 876,
+        "width": 300,
+        "height": 444
+      }
+    },
+    {
+      "id": "shanghai-tower",
+      "label": "上海中心大厦",
+      "paintOrder": 18,
+      "marker": {
+        "x": 969,
+        "y": 166
+      },
+      "layer": {
+        "file": "shanghai-tower.e8df2c592af447be.png",
+        "x": 913,
+        "y": 55,
+        "width": 111,
+        "height": 303
+      },
+      "glimpse": {
+        "file": "window-shanghai-tower.896d36a932ca6332.png",
+        "x": 397,
+        "y": 0,
+        "width": 43,
+        "height": 148
+      }
+    },
+    {
+      "id": "red-runner",
+      "label": "迎面而来的红衣跑友",
+      "paintOrder": 57,
+      "marker": {
+        "x": 625,
+        "y": 628
+      },
+      "layer": {
+        "file": "red-runner.1da88ee8eb09f5e2.png",
+        "x": 541,
+        "y": 544,
+        "width": 110,
+        "height": 168
+      },
+      "glimpse": {
+        "file": "window-red-runner.8d1cdf263f462878.png",
+        "x": 220,
+        "y": 230,
+        "width": 59,
+        "height": 52
+      }
+    },
+    {
+      "id": "skirt-walker",
+      "label": "背着肩包的女孩",
+      "paintOrder": 35,
+      "marker": {
+        "x": 313,
+        "y": 590
+      },
+      "layer": {
+        "file": "skirt-walker.fae419634e893427.png",
+        "x": 274,
+        "y": 458,
+        "width": 81,
+        "height": 220
+      },
+      "glimpse": {
+        "file": "window-skirt-walker.c7ee620b78662880.png",
+        "x": 93,
+        "y": 189,
+        "width": 45,
+        "height": 93
+      }
+    },
+    {
+      "id": "distant-boat",
+      "label": "江心的白色小船",
+      "paintOrder": 21,
+      "marker": {
+        "x": 598,
+        "y": 472
+      },
+      "layer": {
+        "file": "distant-boat.ece2e2b699b66695.png",
+        "x": 561,
+        "y": 454,
+        "width": 82,
+        "height": 38
+      },
+      "glimpse": {
+        "file": "window-distant-boat.180b5a0b3d755161.png",
+        "x": 229,
+        "y": 187,
+        "width": 46,
+        "height": 25
+      }
+    },
+    {
+      "id": "evening-cloud",
+      "label": "江上的粉霞",
+      "paintOrder": 6,
+      "marker": {
+        "x": 523,
+        "y": 185
+      },
+      "layer": {
+        "file": "evening-cloud.db503e6672cd197b.png",
+        "x": 172,
+        "y": 0,
+        "width": 852,
+        "height": 472
+      },
+      "glimpse": {
+        "file": "window-evening-cloud.362a2cb0fcab532a.png",
+        "x": 44,
+        "y": 0,
+        "width": 396,
+        "height": 203
+      }
+    },
+    {
+      "id": "quayside-workers",
+      "label": "下班路上的同伴",
+      "paintOrder": 52,
+      "marker": {
+        "x": 436,
+        "y": 638
+      },
+      "layer": {
+        "file": "quayside-workers.d6a84fd9be64ee91.png",
+        "x": 325,
+        "y": 463,
+        "width": 429,
+        "height": 323
+      },
+      "glimpse": {
+        "file": "window-quayside-workers.c809c092e4b6e789.png",
+        "x": 117,
+        "y": 191,
+        "width": 211,
+        "height": 91
+      }
+    },
+    {
+      "id": "swfc",
+      "label": "环球金融中心",
+      "paintOrder": 17,
+      "marker": {
+        "x": 891,
+        "y": 217
+      },
+      "layer": {
+        "file": "swfc.a9046b2286750b91.png",
+        "x": 855,
+        "y": 169,
+        "width": 78,
+        "height": 250
+      },
+      "glimpse": {
+        "file": "window-swfc.f83715b162f0cb75.png",
+        "x": 369,
+        "y": 51,
+        "width": 44,
+        "height": 126
+      }
+    },
+    {
+      "id": "hydrangea-bed",
+      "label": "扶手下的绣球",
+      "paintOrder": 76,
+      "marker": {
+        "x": 408,
+        "y": 1400
+      },
+      "layer": {
+        "file": "hydrangea-bed.424dc5a87b1592cd.png",
+        "x": 0,
+        "y": 1157,
+        "width": 594,
+        "height": 379
+      }
+    },
+    {
+      "id": "pudong-glass",
+      "label": "浦东写字楼群",
+      "paintOrder": 31,
+      "marker": {
+        "x": 586,
+        "y": 372
+      },
+      "layer": {
+        "file": "pudong-glass.c6fbdb0a1de06612.png",
+        "x": 462,
+        "y": 260,
+        "width": 212,
+        "height": 190
+      },
+      "glimpse": {
+        "file": "window-pudong-glass.0ebe0e1d9361f534.png",
+        "x": 182,
+        "y": 95,
+        "width": 108,
+        "height": 97
+      }
+    },
+    {
+      "id": "pavilion-lights",
+      "label": "玻璃露台的暖灯",
+      "paintOrder": 24,
+      "marker": {
+        "x": 66,
+        "y": 427
+      },
+      "layer": {
+        "file": "pavilion-lights.e09502d2b5eb0b31.png",
+        "x": 0,
+        "y": 354,
+        "width": 153,
+        "height": 134
+      },
+      "glimpse": {
+        "file": "window-pavilion-lights.cdb79428170dfd16.png",
+        "x": 0,
+        "y": 139,
+        "width": 42,
+        "height": 71
+      }
+    },
+    {
+      "id": "bund-selfie-couple",
+      "label": "倚栏自拍的情侣",
+      "paintOrder": 65,
+      "marker": {
+        "x": 926,
+        "y": 639
+      },
+      "layer": {
+        "file": "bund-selfie-couple.44e3e2a78bc08938.png",
+        "x": 801,
+        "y": 543,
+        "width": 201,
+        "height": 336
+      },
+      "glimpse": {
+        "file": "window-bund-selfie-couple.96afbc887403d511.png",
+        "x": 344,
+        "y": 229,
+        "width": 96,
+        "height": 53
+      }
+    },
+    {
+      "id": "evening-canopy",
+      "label": "落日下的树冠",
+      "paintOrder": 28,
+      "marker": {
+        "x": 224,
+        "y": 85
+      },
+      "layer": {
+        "file": "evening-canopy.e868d319926b7e39.png",
+        "x": 0,
+        "y": 0,
+        "width": 699,
+        "height": 322
+      },
+      "glimpse": {
+        "file": "window-evening-canopy.eb48469f282ccabe.png",
+        "x": 0,
+        "y": 0,
+        "width": 302,
+        "height": 131
+      }
+    },
+    {
+      "id": "river-lamps",
+      "label": "沿江亮起的栏灯",
+      "paintOrder": 25,
+      "marker": {
+        "x": 837,
+        "y": 623
+      },
+      "layer": {
+        "file": "river-lamps.78bc33323d6e967d.png",
+        "x": 345,
+        "y": 496,
+        "width": 510,
+        "height": 156
+      },
+      "glimpse": {
+        "file": "window-river-lamps.f007f48d2c6cf52a.png",
+        "x": 127,
+        "y": 207,
+        "width": 249,
+        "height": 75
+      }
+    },
+    {
+      "id": "after-work-couple",
+      "label": "一起吹江风的两个人",
+      "paintOrder": 95,
+      "marker": {
+        "x": 553,
+        "y": 855
+      },
+      "layer": {
+        "file": "after-work-couple.99c736ecd1618a71.png",
+        "x": 0,
+        "y": 687,
+        "width": 879,
+        "height": 849
+      }
+    }
+  ],
+  "files": {
+    "window.9d7d85e63935dcae.jpg": {
+      "sha256": "9d7d85e63935dcae418d94bf35b255b0838ad9330519343d97e4b4ffcf0858fd",
+      "bytes": 44779
+    },
+    "glass.adaaf350d4b271a8.jpg": {
+      "sha256": "adaaf350d4b271a8533a925d62436d4d84f85f80258084b14aafc88192a368d2",
+      "bytes": 4584
+    },
+    "bund-ferry.f0e5b96ada0daa3b.png": {
+      "sha256": "f0e5b96ada0daa3b3327224a381bcdf31803baa6e669b538aa2fcaa8742b6b73",
+      "bytes": 51292
+    },
+    "window-bund-ferry.6fe2b860651476ad.png": {
+      "sha256": "6fe2b860651476adde5838721e54bb1358884d35b948ee146cca568d9d7324b3",
+      "bytes": 14548
+    },
+    "promenade-grooming-cats.5580681b0063f95b.png": {
+      "sha256": "5580681b0063f95bd8cdc2bd5a81be8a904f0133f8a968ea9203d63af6aee5e9",
+      "bytes": 11632
+    },
+    "terrace-snacks.4a472c63e9257e54.png": {
+      "sha256": "4a472c63e9257e5495dddd2932f3925ae626c0fea9d6cbc782f5d11c5a7c1b8d",
+      "bytes": 383987
+    },
+    "window-terrace-snacks.1cb65f0f4648ff7c.png": {
+      "sha256": "1cb65f0f4648ff7c1c130c04ae1ee3089871b5371a34ec9f18b0b8da7d03714a",
+      "bytes": 11854
+    },
+    "oriental-pearl.8a6b2b4cccec006a.png": {
+      "sha256": "8a6b2b4cccec006adfaceac4133a0d15334d466bd35ec525f53d89b391c5f97d",
+      "bytes": 95071
+    },
+    "window-oriental-pearl.aeef7f16fd5fff80.png": {
+      "sha256": "aeef7f16fd5fff80737dac7e8662f3145033ea177cf731fc1dc310356cc5f379",
+      "bytes": 27374
+    },
+    "bund-pedestrians.934bc483ca0ea52b.png": {
+      "sha256": "934bc483ca0ea52b553dc8567e97ec8a0577c66c7c7112558946493d6b00cff3",
+      "bytes": 24431
+    },
+    "window-bund-pedestrians.e6bc53ea37389095.png": {
+      "sha256": "e6bc53ea37389095ffbd891c40866a297a11c221f64c884be52c2a376dd71e18",
+      "bytes": 8082
+    },
+    "bund-joggers.da5e0e396bd77fd6.png": {
+      "sha256": "da5e0e396bd77fd6c2c28d0dc41963b0481cdb7da57191759888a461c2e89982",
+      "bytes": 10494
+    },
+    "window-bund-joggers.86c3231938260af6.png": {
+      "sha256": "86c3231938260af678587d368ab5a13343b76ab10993e28a7f9ee513df570305",
+      "bytes": 3967
+    },
+    "bund-clock.977b20c38d2d5874.png": {
+      "sha256": "977b20c38d2d5874755fd4519b29ca951bc1250a9d3628b3df5312fa28a07f42",
+      "bytes": 20899
+    },
+    "window-bund-clock.7ea0780164696e1e.png": {
+      "sha256": "7ea0780164696e1e355e088ab749d6dc2bb2eda185f334dc94ccb78d0f87fff8",
+      "bytes": 7108
+    },
+    "green-runner.e9b745257061c6af.png": {
+      "sha256": "e9b745257061c6afdd865e4f564c225ed991cb9d4bea87fac3f5bd490369825b",
+      "bytes": 44282
+    },
+    "window-green-runner.5662a9dfe0a4bcf8.png": {
+      "sha256": "5662a9dfe0a4bcf8a9228d295bd2a038cdc0f22963d62a4d3c9b43a4a77829b4",
+      "bytes": 7314
+    },
+    "cafe-guests.13143851498145d6.png": {
+      "sha256": "13143851498145d6020e16f814e19c3f2622d8dcb6e773457b6c351fb9d0b0bb",
+      "bytes": 62296
+    },
+    "window-cafe-guests.67128d78701a90b4.png": {
+      "sha256": "67128d78701a90b46e284f7401fb867c8af98b05d91c130c8ed357cf75e82b85",
+      "bytes": 9952
+    },
+    "tuxedo-cat.115c240952654a19.png": {
+      "sha256": "115c240952654a19227940fd3d7e4dd59e6d37a9f7de103525bbcee3d9b5685e",
+      "bytes": 11612
+    },
+    "lujiazui-trio.65e8b3af76ae6993.png": {
+      "sha256": "65e8b3af76ae6993cf3592fe526af4ebe66bcf8318c76cb7b35fd780699ed9bd",
+      "bytes": 37907
+    },
+    "window-lujiazui-trio.0b4663b5fc3fcb16.png": {
+      "sha256": "0b4663b5fc3fcb16a9bcf04933b5b08b28628cd5e70de4388e9042a55b81eca5",
+      "bytes": 11452
+    },
+    "cream-dress.705eea21771d8454.png": {
+      "sha256": "705eea21771d84549145d270ece3a2dea76cb90724398c7e3b2fdeb9c0e171dc",
+      "bytes": 48832
+    },
+    "window-cream-dress.92fbbd38181ea692.png": {
+      "sha256": "92fbbd38181ea6921a0b63b2e504401292fccf0695bc93855902823bc0bed1c0",
+      "bytes": 14446
+    },
+    "river-glow.cf4d969619ae2ea7.png": {
+      "sha256": "cf4d969619ae2ea76cd7373cd39123f3368a916fbacbf9bcfff340d590e10625",
+      "bytes": 41013
+    },
+    "window-river-glow.55f3ae72bfe5e0f1.png": {
+      "sha256": "55f3ae72bfe5e0f133404fc0bdc7ecc95ca63137b9d673d242de5a6927413afc",
+      "bytes": 13386
+    },
+    "bund-running-partners.8720217aae8300b2.png": {
+      "sha256": "8720217aae8300b287b2c118cff1b4b17c9bcc3ad8ee84773fa69598e97c0423",
+      "bytes": 13702
+    },
+    "window-bund-running-partners.4c2390693976712f.png": {
+      "sha256": "4c2390693976712f1a79b3a94680da88cfd933321db136de90ad1f3f7fc479de",
+      "bytes": 4077
+    },
+    "bund-dome.7388dc25fd95781c.png": {
+      "sha256": "7388dc25fd95781c5863f4764b4ffe6246fe805a473ea620321212496acfbb93",
+      "bytes": 34597
+    },
+    "window-bund-dome.85a665c0631698fa.png": {
+      "sha256": "85a665c0631698faf6478e4bb2b07201c122ebab602fdc087cd335a4e4d36e53",
+      "bytes": 10612
+    },
+    "terrace-hydrangeas.b77fb264ca1962a4.png": {
+      "sha256": "b77fb264ca1962a496de031dec5040603ca0daea22e787cd4023c38181728ec1",
+      "bytes": 245061
+    },
+    "shanghai-tower.e8df2c592af447be.png": {
+      "sha256": "e8df2c592af447bed7ad4afea6af06f3905d22bd135f912c5b27490d43895f9e",
+      "bytes": 66994
+    },
+    "window-shanghai-tower.896d36a932ca6332.png": {
+      "sha256": "896d36a932ca6332e962dc6bf0bdfe7fe4686ab03e2f4d8e2153118c8a5ba140",
+      "bytes": 15938
+    },
+    "red-runner.1da88ee8eb09f5e2.png": {
+      "sha256": "1da88ee8eb09f5e21223376c9629f521d5c3d208c3d6a9d959cc863a758e0be1",
+      "bytes": 21369
+    },
+    "window-red-runner.8d1cdf263f462878.png": {
+      "sha256": "8d1cdf263f4628787104c5bcb45a9d49d7097936636a5e4958e6663916cc66f4",
+      "bytes": 4269
+    },
+    "skirt-walker.fae419634e893427.png": {
+      "sha256": "fae419634e89342775d1d6688f0715c5764861179fc5ea0f9c91274f0079fd97",
+      "bytes": 45747
+    },
+    "window-skirt-walker.c7ee620b78662880.png": {
+      "sha256": "c7ee620b78662880d6219846729860efae8c327f84c4334a9cfdb8ab0bf64d79",
+      "bytes": 12708
+    },
+    "distant-boat.ece2e2b699b66695.png": {
+      "sha256": "ece2e2b699b66695c03a16e888b017fe4c273dffb80ddf9edfe0533248ea6775",
+      "bytes": 9156
+    },
+    "window-distant-boat.180b5a0b3d755161.png": {
+      "sha256": "180b5a0b3d755161dbbb417e06ecd6b8b8f9937da06d2fcaf1bfea7e82a13acc",
+      "bytes": 3231
+    },
+    "evening-cloud.db503e6672cd197b.png": {
+      "sha256": "db503e6672cd197b336407a825b8ae46aefaef0b4f57130b282059794a3cf4a4",
+      "bytes": 722607
+    },
+    "window-evening-cloud.362a2cb0fcab532a.png": {
+      "sha256": "362a2cb0fcab532a9aca07e381bda31c779a24f51a0809825fd04f3f425c1d94",
+      "bytes": 170794
+    },
+    "quayside-workers.d6a84fd9be64ee91.png": {
+      "sha256": "d6a84fd9be64ee912f9bbd5dbc6acb73f184a924a111b267c177696465fa46fa",
+      "bytes": 324866
+    },
+    "window-quayside-workers.c809c092e4b6e789.png": {
+      "sha256": "c809c092e4b6e789e65e862a2e6f2ea177299238f9eace81f9837e2ff32d4182",
+      "bytes": 51945
+    },
+    "swfc.a9046b2286750b91.png": {
+      "sha256": "a9046b2286750b910a24b7a5a663038450f09d4aa0569c03b1fbfd0526ccce9b",
+      "bytes": 50103
+    },
+    "window-swfc.f83715b162f0cb75.png": {
+      "sha256": "f83715b162f0cb750dba4430cb662a7036fc1896df3c4923b76d196d3364de12",
+      "bytes": 14663
+    },
+    "hydrangea-bed.424dc5a87b1592cd.png": {
+      "sha256": "424dc5a87b1592cdae9aa4b9c7cbf1ad44cee6197e36c7711e6df6177ddcb36e",
+      "bytes": 555237
+    },
+    "pudong-glass.c6fbdb0a1de06612.png": {
+      "sha256": "c6fbdb0a1de066120ed8a89f267983cf6bd8b9905ec0f0416418cbaf23ae6e12",
+      "bytes": 93510
+    },
+    "window-pudong-glass.0ebe0e1d9361f534.png": {
+      "sha256": "0ebe0e1d9361f534ad3ef1b049774dce73a37dc1f9e8b37091d74d4db0731463",
+      "bytes": 26195
+    },
+    "pavilion-lights.e09502d2b5eb0b31.png": {
+      "sha256": "e09502d2b5eb0b31db1bdb04cb5f79d60a3df42a45b85a5bc85aa545fadb8f19",
+      "bytes": 47336
+    },
+    "window-pavilion-lights.cdb79428170dfd16.png": {
+      "sha256": "cdb79428170dfd163067d8036f654a54fe227d568052dcdccb73a85512e326f0",
+      "bytes": 7700
+    },
+    "bund-selfie-couple.44e3e2a78bc08938.png": {
+      "sha256": "44e3e2a78bc08938cc93ff35c6f7e910947528d553ee2d52b2a71eda47a14759",
+      "bytes": 132865
+    },
+    "window-bund-selfie-couple.96afbc887403d511.png": {
+      "sha256": "96afbc887403d511f3ef81c0478d7e1a4f4c43e749f250802982f44349ab3beb",
+      "bytes": 9833
+    },
+    "evening-canopy.e868d319926b7e39.png": {
+      "sha256": "e868d319926b7e390b650c95d0e26add9eb185d2f03885bdc615abf8db32a65a",
+      "bytes": 432599
+    },
+    "window-evening-canopy.eb48469f282ccabe.png": {
+      "sha256": "eb48469f282ccabe944ca95d0bb026307ea3262b10d7ae03a3a23729fd848e6d",
+      "bytes": 74330
+    },
+    "river-lamps.78bc33323d6e967d.png": {
+      "sha256": "78bc33323d6e967d310c02c6ea40d50f6cdfcb2a82a5b5c6c01b20bf20c1fef3",
+      "bytes": 4382
+    },
+    "window-river-lamps.f007f48d2c6cf52a.png": {
+      "sha256": "f007f48d2c6cf52ae6f7daa073bef15d2e5d5560945c204bbd8d0e6b875ce9b7",
+      "bytes": 2818
+    },
+    "after-work-couple.99c736ecd1618a71.png": {
+      "sha256": "99c736ecd1618a71f5d3e10e0a95d35e8d54469b8ff3dddd43cb7e701f66d76e",
+      "bytes": 1566853
+    },
+    "base-1.6dc4629bad1d051f.jpg": {
+      "sha256": "6dc4629bad1d051f2d7cd8431c062f006e3c072f6f2c468233d583db2a71bf37",
+      "bytes": 189530
+    },
+    "rim-top.09d9a1dbde8898e0.png": {
+      "sha256": "09d9a1dbde8898e0d703790a56fdaaed9fc4bf814d20d7196d47cfe22169e22c",
+      "bytes": 52414
+    },
+    "base-2.80b185a3f22b8d08.jpg": {
+      "sha256": "80b185a3f22b8d083fda5d1d05f8043bb5d57313e0b400768343d90f3f9a3d8c",
+      "bytes": 197877
+    },
+    "rim-bottom.b952dfbae2e95740.png": {
+      "sha256": "b952dfbae2e95740bc7b85339a217fd36b3d6e0f6ad1f33a9f67dbe00bea4ea5",
+      "bytes": 78111
+    }
+  }
+}

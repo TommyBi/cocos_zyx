@@ -45,11 +45,11 @@ export default class BeanCollectionHud {
         this.root.addChild(this.ringNode);
         this.ringNode.setPosition(ringX, 5);
         this.ring = this.ringNode.addComponent(cc.Graphics);
-        this.icon = createMoodBeanMascot(this.root, ringX, 7, 86);
+        this.icon = createMoodBeanMascot(this.root, ringX, this.ringNode.y, 86);
         this.badge = uimanager.createRect(this.root, 'roundBeanBadge', 132, 36,
             new cc.Color(119, 78, 44), 216, 18, ringX, -46);
         this.badge.zIndex = 90;
-        this.count = uimanager.createLabel(this.badge, '本局 +0', 0, 0, 24,
+        this.count = uimanager.createLabel(this.badge, '本局 ×0', 0, 0, 24,
             new cc.Color(255, 252, 238), 120, 30);
         const textWidth = width - 198;
         const textX = 75;
@@ -59,7 +59,9 @@ export default class BeanCollectionHud {
             new cc.Color(117, 82, 51), textWidth, 20);
         this.goal.fontSize = 18;
         this.goal.node.height = 24;
-        for (const label of [this.count, this.percent, this.goal]) applyHudFont(label);
+        // 数量和满格提示沿用含「×」的通用位图字库。
+        this.count.enableWrapText = false;
+        for (const label of [this.percent, this.goal]) applyHudFont(label);
         this.render(false);
     }
 
@@ -140,7 +142,7 @@ export default class BeanCollectionHud {
     private render(full: boolean): void {
         const collection = getMoodCollection(this.state.blocks);
         this.percent.string = full ? '100%' : collection.percent;
-        this.count.string = `本局 +${collection.beans}`;
+        this.count.string = `本局 ×${collection.beans}`;
         // 字号按位数收敛，SHRINK 仍作为超大值的最终边界；不改变卡片尺寸。
         this.count.fontSize = this.count.string.length > 7 ? 19 : 24;
         const progress = full ? 1 : collection.progress / MOOD_BLOCKS_PER_BEAN;
@@ -175,9 +177,9 @@ export default class BeanCollectionHud {
         }
         this.clearReward();
         this.goal.node.opacity = 0;
-        const label = uimanager.createLabel(this.root, '开心豆 +1', 75, -47, 22,
+        const label = uimanager.createLabel(this.root, '开心豆 ×1', 75, -47, 22,
             new cc.Color(121, 89, 35), this.root.width - 198, 30);
-        applyHudFont(label);
+        label.enableWrapText = false;
         this.reward = label.node;
         this.reward.zIndex = 20;
         cc.tween(this.reward).to(0.12, { scale: 1.06 }, { easing: 'quadOut' }).delay(0.2)

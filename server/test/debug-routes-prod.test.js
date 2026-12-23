@@ -66,7 +66,7 @@ test('生产环境 /debug/profile 与 /debug/reset 均为 404', async () => {
   assert.strictEqual(boot.status, 200);
   const token = bootPayload.data.token;
 
-  for (const route of ['/debug/profile', '/debug/reset']) {
+  for (const route of ['/debug/night/start', '/debug/profile', '/debug/reset', '/debug/footprints/cities/chengdu/reset']) {
     const response = await fetch(`${baseUrl}/v1/cocos-zyx${route}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },

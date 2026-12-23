@@ -130,7 +130,7 @@ async function readDisk(sql, params = []) {
 
 test('新账号获得稳定默认昵称和 10 点体力，客户端伪造资料与余额被忽略', async () => {
   const boot = await newPlayer();
-  assert.match(boot.profile.nickname, /^(美丽的|快乐的|勇敢的|温柔的|机灵的|幸运的|恬静的|活泼的|善良的|可爱的)小(狐狸|天鹅|熊|猫咪|兔子|企鹅|鹿|松鼠|熊猫|海豚|柴犬|考拉)$/);
+  assert.match(boot.profile.nickname, /^[\p{Script=Han}]{2,3}$/u);
   assert.equal(boot.profile.avatarUrl, '');
   assert.equal(boot.profile.moodBeanBalance, 0);
   assert.equal(boot.profile.stamina.current, 10);

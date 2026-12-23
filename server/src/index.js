@@ -10,16 +10,18 @@ const initSqlJs = require('sql.js');
 
 const economy = require('./economyConfig');
 const { migrateSchema } = require('./schema');
+const { registerFootprints } = require('./footprints');
+const { chinaDay, registerTasks } = require('./tasks');
 const { verifyReplay } = require('./replayService');
-const { BOARD_RULES_VERSION, getRoundToolLimit } = require('./boardEngine');
+const { BOARD_RULES_VERSION, REMOTE_DIFFICULTY_RULES_VERSION, getRoundToolLimit, resolveDifficultyProfile } = require('./boardEngine');
+const { readDifficultyProfileForRules, getRoundDifficultyProfile } = require('./difficultyConfig');
 const { createRoundProgress, hasRescueTimestamp } = require('./roundProgress');
 const { exchangeWeChatLoginCode } = require('./wechatAuth');
-const { createDefaultNickname } = require('./defaultNickname');
+const { createDefaultNickname, createRegistrationNickname } = require('./defaultNickname');
 
 const app = express();
 const port = Number(process.env.PORT || 8080);
 let dbPath = path.resolve(process.env.DB_PATH || path.join(__dirname, '..', 'data', 'game.sqlite'));
-const chinaOffsetMs = 8 * 60 * 60 * 1000;
 let db;
 let risk = null;
 let rewards = null;
@@ -39,8 +41,20 @@ app.use((req, res, next) => {
   });
   next();
 });
-// 长局可获得多颗豆子，需要保留完整重放操作，不能因旧 32KB 上限丢弃结算。
-app.use(express.json({ limit: '2mb' }));
+const nightGuard = require('./nightGuard').createNightGuard({ now, get, fail,
+  audit: (...args) => risk.record(...args) });
+app.use(nightGuard.beforeBody);
+// 收纳铺每次只需一个动作。主玩法完整回放继续沿用原来的 2 MB 上限。
+const compactJson = express.json({ limit: '4kb', inflate: false });
+const replayJson = express.json({ limit: '2mb' });
+app.use((req, res, next) => {
+  if (!res.locals.nightOp) return replayJson(req, res, next);
+  compactJson(req, res, error => {
+    if (!error) return next();
+    const large = error.type === 'entity.too.large';
+    fail(res, '请求内容无效', large ? 413 : 400, large ? 'BODY_TOO_LARGE' : 'REQUEST_INVALID');
+  });
+});
 app.use((req, res, next) => {
   if (req.method === 'POST' && (!req.body || typeof req.body !== 'object' || Array.isArray(req.body))) {
     return fail(res, '请求内容必须是 JSON 对象', 400, 'REQUEST_INVALID');
@@ -56,7 +70,10 @@ function fail(res, message, status = 400, errorCode) {
   const body = { code: status, message };
   // 稳定业务错误码：客户端按错误码区分“记录本身不可重试”与可恢复错误，不只依赖 HTTP 状态段。
   if (errorCode) body.errorCode = errorCode;
-  if (risk && status < 500) risk.record(res.locals.auditRequest, res.locals.auditUser, errorCode);
+  if (risk && status < 500) {
+    nightGuard.note(res, errorCode);
+    risk.record(res.locals.auditRequest, res.locals.auditUser, errorCode);
+  }
   res.status(status).json(body);
 }
 
@@ -217,7 +234,7 @@ function getStaminaState(user, at = now()) {
     current = Math.min(economy.STAMINA_MAX, current + recovered);
     updatedAt = current >= economy.STAMINA_MAX ? at : updatedAt + recovered * economy.STAMINA_REGEN_MS;
   }
-  const dayKey = new Date(at + chinaOffsetMs).toISOString().slice(0, 10);
+  const dayKey = chinaDay(at);
   const sharedToday = user.player_id
     ? !!get('SELECT 1 FROM stamina_share_claims WHERE player_id = ? AND day_key = ?', [user.player_id, dayKey])
     : false;
@@ -246,6 +263,7 @@ function safeProfile(user) {
     playerId: user.player_id,
     nickname: user.nickname,
     avatarUrl: user.avatar_url,
+    footprintStars: get('SELECT COUNT(*) AS n FROM footprint_stars WHERE player_id=?', [user.player_id]).n,
     registeredAt: new Date(user.created_at).toISOString(),
     level: user.level,
     experience: user.experience,
@@ -276,6 +294,7 @@ function authenticate(req, res) {
     fail(res, '请通过微信重新登录', 401, 'WECHAT_LOGIN_REQUIRED'); return null;
   }
   if (risk && !risk.guard(req, res, user)) return null;
+  if (!nightGuard.guard(req, res, user)) return null;
   return user;
 }
 
@@ -298,39 +317,30 @@ function addExperience(user, amount) {
  * 动态 SQL 列名只来自内部白名单，不接受请求中的任意字段。
  */
 function leaderboard(user, type = 'power') {
-  const column = type === 'beans' ? 'mood_bean_balance' : 'highest_single_game_score';
-  const rows = all(
-    `SELECT player_id, nickname, avatar_url, ${column} AS value
-     FROM players WHERE ${column} > 0
-     ORDER BY ${column} DESC, updated_at ASC, player_id ASC
-     LIMIT 200`,
-  );
-  const entries = rows.map((row, index) => ({
-    rank: rows.findIndex(other => other.value === row.value) + 1,
-    playerId: row.player_id,
-    nickname: row.nickname,
-    avatarUrl: row.avatar_url,
-    value: row.value,
-    rewardTier: index === 0 ? 'gold' : index === 1 ? 'silver' : index === 2 ? 'bronze' : 'normal',
+  const column = { beans: 'mood_bean_balance', power: 'highest_single_game_score', stars: 'stars' }[type];
+  const sql = `WITH totals AS (
+    SELECT player_id, COUNT(*) AS stars, MAX(earned_at) AS reached FROM footprint_stars GROUP BY player_id
+  ), scores AS (
+    SELECT p.player_id, nickname, avatar_url, mood_bean_balance, highest_single_game_score, updated_at, COALESCE(t.stars, 0) AS stars, reached FROM players p LEFT JOIN totals t USING (player_id)
+  ), ranked AS (
+    SELECT *, RANK() OVER (ORDER BY ${column} DESC) AS position FROM scores WHERE ${column} > 0
+  )`;
+  const entries = all(sql + ` SELECT * FROM ranked ORDER BY ${column} DESC,
+    ${type === 'stars' ? 'reached' : 'updated_at'}, player_id LIMIT 200`).map((row, index) => ({
+    rank: row.position, playerId: row.player_id, nickname: row.nickname, avatarUrl: row.avatar_url,
+    footprintStars: row.stars, value: row[column],
+    rewardTier: ['gold', 'silver', 'bronze'][type === 'stars' ? row.position - 1 : index] || 'normal',
   }));
-  const bestScore = Math.max(0, user.highest_single_game_score || 0);
-  const moodBeanBalance = Math.max(0, user.mood_bean_balance || 0);
-  const value = type === 'beans' ? moodBeanBalance : bestScore;
-  const onBoard = entries.some((entry) => entry.playerId === user.player_id);
-  // 数值严格高于自己的人数 + 1；同值并列，余额为 0 不上榜。
-  let rank = null;
-  if (value > 0) {
-    const higher = get(`SELECT COUNT(*) AS count FROM players WHERE ${column} > ?`, [value]);
-    rank = (Number(higher && higher.count) || 0) + 1;
-  }
+  const own = get(sql + ' SELECT scores.*, ranked.position FROM scores LEFT JOIN ranked USING (player_id) WHERE scores.player_id=?', [user.player_id]);
   return { type, entries, self: { playerId: user.player_id, avatarUrl: user.avatar_url,
-    rank, bestScore, moodBeanBalance, value, onBoard } };
+    rank: own.position, bestScore: own.highest_single_game_score, moodBeanBalance: own.mood_bean_balance,
+    footprintStars: own.stars, value: own[column], onBoard: entries.some(entry => entry.playerId === user.player_id) } };
 }
 
 risk = require('./riskControl').createRiskControl({ app, get, all, run, ensurePersisted, now, fail });
 
 app.get(['/health', '/v1/cocos-zyx/health'], (_req, res) => {
-  ok(res, { ok: true, service: 'cocos-zyx-cloud', apiVersion: 26, schemaVersion: 12, capabilities: ['wechat-login', 'stamina', 'round-start', 'settlement', 'power-leaderboard', 'bean-balance-leaderboard', 'daily-share', 'bean-collection-progress', 'adaptive-combo-v2', 'bean-collection-1pct', 'bean-tool-shop', 'difficulty-ramp-2x', 'difficulty-pressure-v4', 'rising-rows-v5', 'balloon-rescue-v6', 'balloon-blast-v7', 'random-rescue-v8', 'rescue-scoring-v9', 'heart-rescue-v10', 'round-checkpoints-v1', 'revive-card-v11', 'round-tools-lightning-v12', 'rising-specials-lightning-v13', 'reward-intents-v1', 'security-audit-v1', 'round-tool-three-video-v14', 'lightning-ten-rows-v15', 'auto-rescue-v16', 'difficulty-waves-v17', 'scoring-waves-v18', 'tap-lightning-v19', 'round-tool-share-v20', 'short-opening-v21'], checkedAt: new Date().toISOString() });
+  ok(res, { ok: true, service: 'cocos-zyx-cloud', apiVersion: 44, schemaVersion: 20, capabilities: ['wechat-login', 'stamina', 'round-start', 'settlement', 'power-leaderboard', 'bean-balance-leaderboard', 'daily-share', 'bean-collection-progress', 'adaptive-combo-v2', 'bean-collection-1pct', 'bean-tool-shop', 'difficulty-ramp-2x', 'difficulty-pressure-v4', 'rising-rows-v5', 'balloon-rescue-v6', 'balloon-blast-v7', 'random-rescue-v8', 'rescue-scoring-v9', 'heart-rescue-v10', 'round-checkpoints-v1', 'revive-card-v11', 'round-tools-lightning-v12', 'rising-specials-lightning-v13', 'reward-intents-v1', 'security-audit-v1', 'round-tool-three-video-v14', 'lightning-ten-rows-v15', 'auto-rescue-v16', 'difficulty-waves-v17', 'scoring-waves-v18', 'tap-lightning-v19', 'round-tool-share-v20', 'short-opening-v21', 'remote-difficulty-v22', 'lightning-fifteen-rows-v23', 'progressive-ad-relief-v24', 'lightning-tool-v25', 'eight-row-rescue-v26', 'peak-wide-block-v27', 'delayed-wide-block-v28', 'action-opening-v29', 'score-wide-block-v30', 'score-assistance-v31', 'peak-row-width-v32', 'score-tier-rise-v33', 'top-space-rise-v34', 'footprints-v1', 'footprints-v4', 'footprints-stars-v1', 'footprints-free-chongqing', 'night-layers-v1', 'tasks-v1'], checkedAt: new Date().toISOString() });
 });
 
 app.post('/v1/cocos-zyx/players/bootstrap', async (req, res) => {
@@ -378,7 +388,7 @@ app.post('/v1/cocos-zyx/players/bootstrap', async (req, res) => {
         `INSERT INTO players (player_id, device_id, wechat_openid, token, nickname, avatar_url, level, experience,
           mood_bean_balance, total_mood_beans, highest_single_game_score, stamina_current, stamina_updated_at, created_at, updated_at)
          VALUES (?, ?, ?, ?, ?, ?, 1, 0, 0, 0, 0, ?, ?, ?, ?)`,
-        [newGuestId(), storedDeviceId, wechatOpenId || null, newToken(), createDefaultNickname(), '', economy.STAMINA_MAX, createdAt, createdAt, createdAt],
+        [newGuestId(), storedDeviceId, wechatOpenId || null, newToken(), createRegistrationNickname(), '', economy.STAMINA_MAX, createdAt, createdAt, createdAt],
       );
       // R5：新玩家建档是关键经济事务，落盘成功后才能返回。
       ensurePersisted();
@@ -470,6 +480,7 @@ app.post('/v1/cocos-zyx/games/start', (req, res) => {
         isTutorial: !!existing.is_tutorial,
         collectionRule: existing.collection_rule,
         rulesVersion: existing.rules_version,
+        difficultyProfile: getRoundDifficultyProfile(existing),
         heartRescueEligible: existing.rules_version >= 10 && heartRescueEligible(user.player_id, roundId),
         profile: safeProfile(fresh),
       });
@@ -512,6 +523,20 @@ app.post('/v1/cocos-zyx/games/start', (req, res) => {
     const gameCount = Number(gameCountRow && gameCountRow.count) || 0;
     const isTutorial = gameCount < 2;
 
+    let difficultyProfile;
+    if (rulesVersion >= REMOTE_DIFFICULTY_RULES_VERSION) {
+      try { difficultyProfile = resolveDifficultyProfile(rulesVersion, readDifficultyProfileForRules(dbPath, rulesVersion)); }
+      catch (error) {
+        console.error('读取出排配置失败', error.message);
+        return fail(res, '出排配置暂不可用，请稍后重试', 503, 'DIFFICULTY_PROFILE_UNAVAILABLE');
+      }
+      // 已有五次成功开局，本次用较短的辅助期；重试与续玩都读取原局快照。
+      if (rulesVersion >= 34 && difficultyProfile.openingActions > 10
+        && get('SELECT 1 FROM game_rounds WHERE player_id = ? LIMIT 1 OFFSET 4', [user.player_id])) {
+        difficultyProfile = { ...difficultyProfile, openingActions: 10 };
+      }
+    }
+
     let stamina;
     withTransaction(() => {
       // 旧客户端在升级后补领的库存，进入V12前同样折算；清零与凭据同事务，不重复返还。
@@ -524,14 +549,15 @@ app.post('/v1/cocos-zyx/games/start', (req, res) => {
       const spent = state.current - economy.STAMINA_COST_PER_ROUND;
       run('UPDATE players SET stamina_current = ?, stamina_updated_at = ?, updated_at = ?, asset_revision = asset_revision + 1 WHERE player_id = ?',
         [spent, state.updatedAt, startedAt, user.player_id]);
-      run('INSERT INTO game_rounds (player_id, round_id, started_at, status, seed, is_tutorial, collection_rule, rules_version, tool_rules_version, security_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?)',
-        [user.player_id, roundId, startedAt, 'active', seed, isTutorial ? 1 : 0, collectionRule, rulesVersion, secureRound ? 1 : 0]);
+      run('INSERT INTO game_rounds (player_id, round_id, started_at, status, seed, is_tutorial, collection_rule, rules_version, tool_rules_version, security_version, difficulty_profile_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)',
+        [user.player_id, roundId, startedAt, 'active', seed, isTutorial ? 1 : 0, collectionRule, rulesVersion, secureRound ? 1 : 0,
+          difficultyProfile ? JSON.stringify(difficultyProfile) : null]);
       if (resumable) progress.initialize(user.player_id, roundId, rulesVersion);
       if (previous) run("UPDATE game_rounds SET status = 'abandoned' WHERE player_id = ? AND round_id = ?", [user.player_id, previous.round_id]);
       stamina = getStaminaState({ player_id: user.player_id, stamina_current: spent, stamina_updated_at: state.updatedAt }, startedAt);
     });
     ensurePersisted();
-    ok(res, { roundId, stamina, seed, isTutorial, collectionRule, rulesVersion, ...(resumable ? { sessionToken: progress.checkpoint(user.player_id, roundId).session_token, generation: 0, startedAt } : {}), heartRescueEligible: rulesVersion >= 10 && heartRescueEligible(user.player_id, roundId), profile: safeProfile(get('SELECT * FROM players WHERE player_id = ?', [user.player_id])) });
+    ok(res, { roundId, stamina, seed, isTutorial, collectionRule, rulesVersion, difficultyProfile, ...(resumable ? { sessionToken: progress.checkpoint(user.player_id, roundId).session_token, generation: 0, startedAt } : {}), heartRescueEligible: rulesVersion >= 10 && heartRescueEligible(user.player_id, roundId), profile: safeProfile(get('SELECT * FROM players WHERE player_id = ?', [user.player_id])) });
   } catch (error) {
     fail(res, error.message || '开始对局失败', 500);
   }
@@ -545,7 +571,7 @@ app.post('/v1/cocos-zyx/stamina/share-claim', (req, res) => {
     const claimId = stringValue(req.body.claimId, 96);
     if (!/^share_[a-z0-9_]{8,80}$/.test(claimId)) return fail(res, '缺少领取标识', 400, 'SHARE_CLAIM_ID_INVALID');
     const claimedAt = now();
-    const dayKey = new Date(claimedAt + chinaOffsetMs).toISOString().slice(0, 10);
+    const dayKey = chinaDay(claimedAt);
     const sameClaim = get('SELECT day_key FROM stamina_share_claims WHERE player_id = ? AND claim_id = ?', [user.player_id, claimId]);
     if (sameClaim) {
       ensurePersisted();
@@ -583,7 +609,7 @@ app.post('/v1/cocos-zyx/stamina/share-claim', (req, res) => {
 
 /** 固定商品表；客户端不能指定价格、数量或库存基线。 */
 const TOOL_COLUMNS = { hammer: 'hammer_count', magicWand: 'wand_count' };
-const SHOP_PRICES = { stamina: 3, reviveCard: 25 };
+const SHOP_PRICES = { stamina: 3, reviveCard: 5 };
 const INVENTORY_COLUMNS = { ...TOOL_COLUMNS, reviveCard: 'revive_card_count' };
 async function transactTool(req, res, kind) {
   try {
@@ -675,6 +701,14 @@ async function transactTool(req, res, kind) {
       ...(kind !== 'exchange' ? { roundTools: roundToolState(user.player_id, roundId) } : {}) });
   } catch (error) { fail(res, error.message || '道具操作未确认，请重试', error.status || 500, error.businessCode); }
 }
+const beginnerCompletion = registerTasks({ app, all, get, run, withTransaction, ensurePersisted, authenticate, ok, fail, safeProfile, now,
+  taskCities: player => taskCities(player) });
+const taskCities = registerFootprints({ app, all, get, run, withTransaction, ensurePersisted, authenticate, ok, fail, safeProfile, now, beginnerCompletion });
+const gmRoutesEnabled = process.env.NODE_ENV !== 'production' && process.env.ENABLE_GM_ROUTES === '1';
+require('./nightLeaderboard').registerNightLeaderboard({ app, all, authenticate, ok, fail });
+require('./nightActivity').registerNight({ app, get, run, withTransaction, ensurePersisted, authenticate, ok, fail,
+  safeProfile, now, gmRoutesEnabled, audit: risk.record, beginnerCompletion });
+
 app.post('/v1/cocos-zyx/shop/exchanges', (req, res) => transactTool(req, res, 'exchange'));
 app.post('/v1/cocos-zyx/games/tools/use', (req, res) => transactTool(req, res, 'use'));
 app.post('/v1/cocos-zyx/games/tools/reward', (req, res) => transactTool(req, res, 'reward'));
@@ -725,13 +759,16 @@ app.post('/v1/cocos-zyx/games/settlements', async (req, res) => {
     // ---- 种子重放校验：服务端用相同种子重放操作序列，验证分数和心情豆 ----
     const actions = Array.isArray(req.body.actions) ? req.body.actions : [];
     if (actions.length > 100000) return fail(res, '操作序列过长', 400, 'REPLAY_INVALID');
+    if (!checked.replay && actions.some(action => action?.type === 'lightningTool')) {
+      return fail(res, '这次奖励尚未获得服务端确认', 400, 'REWARD_PROOF_REQUIRED');
+    }
     if (startedRound.rules_version >= 5) {
       // V8由棋盘重放逐次检查两种提示的共享60秒CD，不设整局次数上限。
       // 旧协议按对局时长检查总量；广告复活每局一次，V11额外一张卡，均固定清理顶部8排。
       const clearCount = actions.filter(action => action && ['clear', 'balloonOffer', 'rescueOffer'].includes(action.type)).length;
       const revives = actions.filter(action => action && action.type === 'revive');
       const cards = actions.filter(action => action && action.type === 'reviveCard');
-      const elapsed = Math.max(0, Math.min(duration, now() - startedRound.started_at));
+      const elapsed = Math.max(0, Math.min(duration, now() - startedRound.started_at + economy.MAX_FUTURE_SKEW_MS));
       if ((startedRound.rules_version < 8 && clearCount > 1 + Math.floor(elapsed / 60000)) || revives.length > 1 || cards.length > (startedRound.rules_version >= 11 ? 1 : 0)
         || (startedRound.rules_version >= 8 && actions.some(action => action && hasRescueTimestamp(action.type, startedRound.rules_version)
           && (!Number.isSafeInteger(action.elapsedMs) || action.elapsedMs < 0 || action.elapsedMs > elapsed)))
@@ -760,7 +797,8 @@ app.post('/v1/cocos-zyx/games/settlements', async (req, res) => {
     if (!progressRule && collectedMoodBeanCount > economy.MAX_COLLECTED_MOOD_BEANS_PER_ROUND) return fail(res, '收集数量异常', 400, 'COLLECTION_COUNT_INVALID');
     if (actions.length > 0 && startedRound.seed) {
       const replayResult = checked.replay || await verifyReplay({ seed: startedRound.seed, tutorial: !!startedRound.is_tutorial, actions,
-        version: startedRound.rules_version, heartEligible: startedRound.rules_version >= 10 && heartRescueEligible(user.player_id, roundId) });
+        version: startedRound.rules_version, difficultyProfile: getRoundDifficultyProfile(startedRound),
+        heartEligible: startedRound.rules_version >= 10 && heartRescueEligible(user.player_id, roundId) });
       if (!replayResult.valid) {
         return fail(res, '操作序列校验失败', 400, 'REPLAY_INVALID');
       }
@@ -789,6 +827,9 @@ app.post('/v1/cocos-zyx/games/settlements', async (req, res) => {
     const experience = addExperience(user, gainedExperience);
     const highestScore = Math.max(user.highest_single_game_score, score);
 
+    const verified = currentRound.security_version === 1 ? checked.replay : null;
+    const clearedRows = verified?.clearedRows || 0;
+    const detonatedBombs = verified?.detonatedBombs || 0;
     let resultData;
     // 结算记录与玩家进度同事务写入；单局最高分直接落在 players，排行榜实时读取，无需额外表。
     withTransaction(() => {
@@ -796,6 +837,17 @@ app.post('/v1/cocos-zyx/games/settlements', async (req, res) => {
         [user.player_id, roundId, score, collectedMoodBeanCount, awardedMoodBeans, payloadJson, '', settledAt]);
       run('UPDATE game_rounds SET status = ?, settled_at = ? WHERE player_id = ? AND round_id = ?',
         ['settled', settledAt, user.player_id, roundId]);
+      // 仅采用完整安全重放的结果。结算重试在前面返回，不会重复累计。
+      if (clearedRows > 0) {
+        run(`INSERT INTO task_clears (player_id, day_key, cleared_rows) VALUES (?,?,?)
+          ON CONFLICT(player_id, day_key) DO UPDATE SET cleared_rows=cleared_rows+excluded.cleared_rows`,
+        [user.player_id, chinaDay(settledAt), clearedRows]);
+      }
+      if (detonatedBombs > 0) {
+        run(`INSERT INTO task_bombs (player_id, day_key, detonated_bombs) VALUES (?,?,?)
+          ON CONFLICT(player_id, day_key) DO UPDATE SET detonated_bombs=detonated_bombs+excluded.detonated_bombs`,
+        [user.player_id, chinaDay(settledAt), detonatedBombs]);
+      }
       run(`UPDATE players SET mood_bean_balance = mood_bean_balance + ?, total_mood_beans = total_mood_beans + ?,
            highest_single_game_score = ?, level = ?, experience = ?, updated_at = ?, asset_revision = asset_revision + 1 WHERE player_id = ?`,
         [awardedMoodBeans, awardedMoodBeans, highestScore, experience.level, experience.experience, settledAt, user.player_id]);
@@ -818,6 +870,8 @@ app.post('/v1/cocos-zyx/games/settlements', async (req, res) => {
     });
     // R5：关键经济事务落盘成功后才能返回 2xx；写盘失败返回 5xx，客户端用同一 roundId 重试。
     ensurePersisted();
+    // 一次性提示不能进入 result_json，否则离线补传会重复弹出。
+    if (clearedRows > 0) Object.assign(resultData, beginnerCompletion(user.player_id, 'clear', clearedRows));
     ok(res, resultData);
   } catch (error) {
     fail(res, error.message || '对局结算失败', error.status || 500, error.businessCode);
@@ -829,7 +883,7 @@ app.get('/v1/cocos-zyx/leaderboards', (req, res) => {
     const user = authenticate(req, res);
     if (!user) return;
     const type = req.query.type || 'power';
-    if (!['power', 'beans'].includes(type)) return fail(res, '不支持该排行榜类型', 400, 'LEADERBOARD_TYPE_UNSUPPORTED');
+    if (!['power', 'beans', 'stars'].includes(type)) return fail(res, '不支持该排行榜类型', 400, 'LEADERBOARD_TYPE_UNSUPPORTED');
     ok(res, leaderboard(user, type));
   } catch (error) {
     fail(res, error.message || '读取排行榜失败', 500);
@@ -842,8 +896,6 @@ app.get('/v1/cocos-zyx/leaderboards', (req, res) => {
  * 隐藏客户端按钮不属于安全措施，服务端路由隔离才是最终安全边界。
  * 普通玩家 Bearer Token 不是管理员权限；未来线上 GM 需另立管理员身份与审计。
  */
-const gmRoutesEnabled = process.env.NODE_ENV !== 'production' && process.env.ENABLE_GM_ROUTES === '1';
-
 if (gmRoutesEnabled) {
 /** GM：把客户端调试后的档案绝对值写回服务端，避免下次 bootstrap/结算覆盖本地发放。 */
 app.post('/v1/cocos-zyx/debug/profile', (req, res) => {
@@ -884,10 +936,23 @@ app.post('/v1/cocos-zyx/debug/reset', (req, res) => {
         [economy.STAMINA_MAX, updatedAt, updatedAt, user.player_id],
       );
       run('DELETE FROM round_settlements WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM task_clears WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM task_bombs WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM task_claims WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM night_rounds WHERE player_id IN (?,?)', [user.player_id, 'practice:' + user.player_id]);
+      run('DELETE FROM night_wins WHERE player_id = ?', [user.player_id]);
       run('DELETE FROM game_rounds WHERE player_id = ?', [user.player_id]);
       run('DELETE FROM round_checkpoints WHERE player_id = ?', [user.player_id]);
       run('DELETE FROM stamina_share_claims WHERE player_id = ?', [user.player_id]);
       run('DELETE FROM tool_transactions WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM footprint_legacy_benefits WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM footprint_stars WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM footprint_chongqing_refunds WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM footprint_ticket_refunds WHERE player_id = ?', [user.player_id]);
+      run('DELETE FROM footprint_unlocks WHERE player_id = ?', [user.player_id]);
+      run("DELETE FROM footprint_city_passes WHERE player_id=? AND city_id<>'chongqing'", [user.player_id]);
+      run("UPDATE footprint_city_passes SET paid_beans=0 WHERE player_id=? AND city_id='chongqing'", [user.player_id]);
+      run('DELETE FROM footprint_journeys WHERE player_id = ?', [user.player_id]);
     });
     ensurePersisted();
     ok(res, { profile: safeProfile(get('SELECT * FROM players WHERE player_id = ?', [user.player_id])) });
@@ -912,7 +977,7 @@ async function start(overrideDbPath) {
 
 if (require.main === module) {
   start().then(() => {
-    app.listen(port, () => console.log(`cocos-zyx cloud listening on ${port}`));
+    app.listen(port, gmRoutesEnabled ? '127.0.0.1' : undefined, () => console.log(`cocos-zyx cloud listening on ${port}`));
   }).catch((error) => {
     console.error(error);
     process.exit(1);

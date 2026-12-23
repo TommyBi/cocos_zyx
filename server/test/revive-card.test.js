@@ -12,6 +12,16 @@ let server, base, dbPath, clock, realNow, sequence = 0;
 test.before(async () => {
     realNow = Date.now; clock = realNow(); Date.now = () => clock;
     dbPath = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'zyx-card-')), 'test.sqlite');
+    // 旧版已花 25 颗，客户端未拿到回执。旧交易凭据只有商品和操作 ID。
+    const SQL = await initSqlJs();
+    const db = new SQL.Database();
+    require('../src/schema').migrateSchema(db);
+    db.run(`INSERT INTO players(player_id, device_id, token, mood_bean_balance, total_mood_beans,
+        revive_card_count, asset_revision, created_at, updated_at, nickname) VALUES ('old', 'old_card_device', 'old_card_token', 5, 30, 1, 8, 1, 1, '商城旧账号');
+        INSERT INTO tool_transactions(player_id, action_id, kind, item, created_at)
+        VALUES ('old', 'old_card_purchase', 'exchange', 'reviveCard', 1);`);
+    fs.writeFileSync(dbPath, db.export());
+    db.close();
     server = (await start(dbPath)).listen(0, '127.0.0.1');
     await new Promise(r => server.once('listening', r)); base = `http://127.0.0.1:${server.address().port}/v1/cocos-zyx`;
 });
@@ -44,17 +54,33 @@ async function disk(sql, params = []) {
     const stmt = db.prepare(sql); stmt.bind(params); const rows = []; while (stmt.step()) rows.push(stmt.getAsObject()); stmt.free(); db.close(); return rows;
 }
 
-test('24豆不足、25豆恰好购买1张，伪造价格数量无效，重复及并发不透支', async () => {
-    const poor = await player(24); assert.equal((await purchase(poor)).errorCode, 'BEANS_INSUFFICIENT');
-    const user = await player(25); const pair = await Promise.all([purchase(user, 'card_same_purchase'), purchase(user, 'card_same_purchase')]);
+test('4豆不足、5豆恰好购买1张，伪造价格数量无效，重复及并发不透支', async () => {
+    const poor = await player(4); assert.equal((await purchase(poor)).errorCode, 'BEANS_INSUFFICIENT');
+    const user = await player(5); const pair = await Promise.all([purchase(user, 'card_same_purchase'), purchase(user, 'card_same_purchase')]);
     assert.ok(pair.every(r => r.status === 200)); assert.equal(pair.filter(r => r.data.duplicate).length, 1);
-    assert.equal(pair[0].data.price, 25); assert.equal(pair[0].data.profile.moodBeanBalance, 0); assert.equal(pair[0].data.profile.inventory.reviveCard, 1);
+    assert.equal(pair[0].data.price, 5); assert.equal(pair[0].data.profile.moodBeanBalance, 0); assert.equal(pair[0].data.profile.inventory.reviveCard, 1);
     assert.equal((await purchase(user)).errorCode, 'BEANS_INSUFFICIENT');
     const fresh = (await api('/players/bootstrap', null, { deviceId: user.deviceId })).data.profile;
-    assert.equal(fresh.inventory.reviveCard, 1); assert.equal(fresh.totalMoodBeans, 25);
-    const race = await player(25); const results = await Promise.all([purchase(race), purchase(race)]);
+    assert.equal(fresh.inventory.reviveCard, 1); assert.equal(fresh.totalMoodBeans, 5);
+    const race = await player(5); const results = await Promise.all([purchase(race), purchase(race)]);
     assert.deepEqual(results.map(r => r.status).sort(), [200, 409]);
     assert.equal((await api('/games/tools/reward', user.token, { roundId: 'no_round', item: 'reviveCard', actionId: 'card_free_reward' })).errorCode, 'TOOL_REQUEST_INVALID');
+});
+
+test('旧价交易重试不重扣、不补发、不重算历史余额，下一笔按5豆新增一张', async () => {
+    const post = actionId => api('/shop/exchanges', 'old_card_token', { actionId, item: 'reviveCard', price: 25 });
+    const retry = await post('old_card_purchase');
+    assert.equal(retry.data.duplicate, true);
+    assert.equal(retry.data.profile.inventory.reviveCard, 1);
+    assert.equal(retry.data.profile.moodBeanBalance, 5);
+    assert.equal(retry.data.profile.assetRevision, 8);
+    const next = await post('new_card_purchase');
+    assert.equal(next.data.price, 5);
+    assert.equal(next.data.profile.moodBeanBalance, 0);
+    assert.equal(next.data.profile.inventory.reviveCard, 2);
+    assert.equal(next.data.profile.totalMoodBeans, 30);
+    assert.equal(next.data.profile.assetRevision, 9);
+    assert.deepEqual((await post('old_card_purchase')).data.profile.inventory, next.data.profile.inventory);
 });
 
 test('第一次失败不能用卡，未失败不能用卡，无卡第二次失败也不产生消费', async () => {

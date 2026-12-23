@@ -6,7 +6,7 @@ const { replayBoardEngine } = require('../server/src/replayBoardEngine');
 const apiBase = process.env.CARD_API_URL || 'http://127.0.0.1:8082/v1/cocos-zyx';
 const preview = process.env.CARD_PREVIEW_URL || 'http://127.0.0.1:7460/?localApi=1&home=1';
 if (![apiBase, preview].every(url => /^http:\/\/(127\.0\.0\.1|localhost):/.test(url))) throw Error('仅允许本地验收');
-const out = path.resolve('output/revive-card-20261116'); fs.mkdirSync(out, { recursive: true });
+const out = path.resolve(process.env.QA_OUTPUT || 'output/revive-card-check'); fs.mkdirSync(out, { recursive: true });
 async function api(route, token, body) {
     const response = await fetch(apiBase + route, { method: body ? 'POST' : 'GET', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) }, body: body ? JSON.stringify(body) : undefined });
     const result = await response.json(); assert.equal(response.status, 200, JSON.stringify(result)); return result.data;
@@ -46,7 +46,7 @@ async function restoreFailure(page, started, board) {
             page.on('pageerror', error => errors.push(error.message));
             await page.goto(preview);
             await page.waitForFunction(() => {
-                function find(n) { const c = (n._components || []).find(c => c.homeFriendRanking); if (c) { window.__cardScene = c; return true; } return (n.children || []).some(find); }
+                function find(n) { const c = (n._components || []).find(c => c.screen?.name === 'home'); if (c) { window.__cardScene = c; return true; } return (n.children || []).some(find); }
                 return window.cc && cc.director.getScene() && find(cc.director.getScene());
             });
             await page.evaluate(() => {
@@ -72,7 +72,8 @@ async function restoreFailure(page, started, board) {
                     scrollOffset: scroll.getScrollOffset().y, labels: card.getComponentsInChildren(cc.Label).map(l => l.string),
                     panel: (() => { const n = ui.modal.getChildByName('panel'); const lo = n.convertToWorldSpaceAR(cc.v2(-n.width / 2, -n.height / 2)); const hi = n.convertToWorldSpaceAR(cc.v2(n.width / 2, n.height / 2)); return { y: lo.y, height: hi.y - lo.y }; })(), height: cc.winSize.height };
             });
-            assert.equal(shop.price, '25'); assert.equal(shop.hasIcon, true); assert.ok(shop.scrollOffset > 0); assert.ok(shop.labels.includes('已拥有 0 张'));
+            assert.equal(shop.price, '5'); assert.equal(shop.hasIcon, true); assert.ok(shop.labels.includes('已拥有 0 张'));
+            assert.ok(shop.y >= shop.panel.y && shop.y <= shop.panel.y + shop.panel.height);
             assert.ok(shop.panel.y >= 0 && shop.panel.y + shop.panel.height <= shop.height + 1);
             await page.screenshot({ path: path.join(out, `shop-card-${width}.png`) });
             // 实际兑换按钮点击，随后检查服务器到账；“兑换”同文按钮在列表外，因此定位具体节点。
@@ -83,7 +84,7 @@ async function restoreFailure(page, started, board) {
             await page.mouse.click(buy.x, buy.y);
             await page.waitForFunction(() => __require('UIManager').uimanager.modal.name === 'shopExchangeSuccess');
             await page.waitForTimeout(300); await page.screenshot({ path: path.join(out, `purchase-success-${width}.png`) });
-            const bought = await api('/players/bootstrap', null, { deviceId }); assert.equal(bought.profile.inventory.reviveCard, 1); assert.equal(bought.profile.moodBeanBalance, 75);
+            const bought = await api('/players/bootstrap', null, { deviceId }); assert.equal(bought.profile.inventory.reviveCard, 1); assert.equal(bought.profile.moodBeanBalance, 95);
             await api('/shop/exchanges', user.token, { actionId: `browser_extra_card_${width}`, item: 'reviveCard' });
             await page.evaluate(async () => { __require('UIManager').uimanager.closeModal(); await __cardScene.startGame(); });
             await page.waitForFunction(() => {
@@ -171,6 +172,6 @@ async function restoreFailure(page, started, board) {
             await context.close();
         }
         fs.writeFileSync(path.join(out, 'browser-results.json'), JSON.stringify(results, null, 2));
-        console.log('PASS: real API and UI at 3 sizes; shop scroll, 25 bean purchase, first reward offer, card retry/cold restore, exactly one extra revival, authoritative final settlement');
+        console.log('PASS: real API and UI at 3 sizes; 5 bean purchase, first reward offer, card retry/cold restore, exactly one extra revival, authoritative final settlement');
     } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

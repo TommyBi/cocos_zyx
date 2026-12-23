@@ -5,15 +5,18 @@
  * 整体剥离，微信产物不包含任何 GM UI、调试接口调用与相关文案；
  * 运行时另有 GmAccess.isGmEnvironmentAvailable 双条件守卫（CC_DEBUG && isBrowser）。
  *
- * 全流程都可访问的悬浮气泡：附着在场景根节点，不随页面切换销毁。可拖动，轻点打开补给面板。
+ * 全流程都可访问的悬浮气泡：附着在场景根节点，不随页面切换销毁。可拖动，轻点打开工具箱。
  */
 import { BUTTON_TEXT_COLOR, uimanager } from '../manager/UIManager';
 import { showGmSupplyPanel } from './GmPanel';
-import { pushDebugProfileToCloud, resetCloudAccount, GmCloudHooks } from './GmCloudApi';
+import { pushDebugProfileToCloud, resetCloudAccount, resetCloudCity, GmCloudHooks, GmCityReplayResult } from './GmCloudApi';
 
 export type GmBubbleHooks = GmCloudHooks & {
     /** 发放或重置后刷新首页/局内 HUD。 */
     refreshInventoryDisplays: () => void;
+    previewUpdatePrompt: () => void;
+    getReplayCity: () => { id: string; name: string } | null;
+    replayCity: (id: string, reset: () => Promise<GmCityReplayResult>) => Promise<GmCityReplayResult>;
 };
 
 let gmBubble: cc.Node = null;
@@ -41,20 +44,14 @@ function saveBubblePosition(x: number, y: number): void {
 }
 
 /** 只在 GM 环境下由场景调用；重复调用幂等。 */
-export function attachGmBubble(parent: cc.Node, hooks: GmBubbleHooks): void {
+export function attachGmBubble(hooks: GmBubbleHooks): void {
     if (gmBubble && cc.isValid(gmBubble)) return;
-    const safeArea = uimanager.getSafeAreaMetrics();
     const bubbleWidth = 88;
     const bubbleHeight = 48;
     const halfW = bubbleWidth / 2;
     const halfH = bubbleHeight / 2;
-    const defaultX = -cc.winSize.width / 2 + safeArea.left + halfW + 16;
-    // 顶部调试空隙，避免默认气泡遮住扩高后的局内得分卡。
-    const defaultY = cc.winSize.height / 2 - safeArea.top - halfH - 8;
-    const saved = loadBubblePosition(defaultX, defaultY);
-    const bubble = uimanager.createRect(parent, 'gmFloatingBubble', bubbleWidth, bubbleHeight, new cc.Color(225, 127, 102), 255, 24, saved.x, saved.y);
-    // 位于游戏 UI 之上，但让模态弹窗完整遮住它，避免打断暂停/设置上下文。
-    bubble.zIndex = 1000;
+    const bubble = uimanager.createRect(uimanager.getLayer('floating'), 'gmFloatingBubble',
+        bubbleWidth, bubbleHeight, new cc.Color(225, 127, 102), 255, 24);
     uimanager.drawButtonSurface(bubble, bubbleWidth, bubbleHeight, new cc.Color(225, 127, 102), 24);
     const tail = new cc.Node('gmBubbleTail');
     tail.setPosition(-25, -26);
@@ -84,21 +81,39 @@ export function attachGmBubble(parent: cc.Node, hooks: GmBubbleHooks): void {
         const minX = -cc.winSize.width / 2 + area.left + halfW + 8;
         const maxX = cc.winSize.width / 2 - area.right - halfW - 8;
         const minY = -cc.winSize.height / 2 + area.bottom + halfH + 8;
-        const maxY = cc.winSize.height / 2 - area.top - halfH - 8;
+        const maxY = cc.winSize.height / 2 - area.top - halfH - 90;
         return cc.v2(
             Math.max(minX, Math.min(maxX, x)),
             Math.max(minY, Math.min(maxY, y)),
         );
     };
-    bubble.setPosition(clampBubble(bubble.x, bubble.y));
+    const pages = uimanager.getLayer('pages');
+    const restorePosition = (): void => {
+        const area = uimanager.getSafeAreaMetrics();
+        // 抽屉和活动共用左侧留白，避开收集盒，退出后恢复之前的位置。
+        if (pages.getChildByName('activities')) {
+            bubble.setPosition(clampBubble(-312, Math.min(790, (cc.winSize.height - area.top - area.bottom) / 2) - 431));
+            return;
+        }
+        // 给首页资料和足迹的返回栏留出顶部空间。
+        const saved = loadBubblePosition(-cc.winSize.width / 2 + area.left + halfW + 16,
+            cc.winSize.height / 2 - area.top - 190);
+        bubble.setPosition(clampBubble(saved.x, saved.y));
+    };
+    restorePosition();
+    const updatePage = (page: cc.Node) => {
+        if (page.name === 'activities') restorePosition();
+    };
+    pages.on(cc.Node.EventType.CHILD_ADDED, updatePage, bubble);
+    pages.on(cc.Node.EventType.CHILD_REMOVED, updatePage, bubble);
+    cc.view.on('design-resolution-changed', restorePosition, bubble);
 
     bubble.on(cc.Node.EventType.TOUCH_START, (event: cc.Event.EventTouch) => {
         dragging = true;
         moved = false;
         startLocal = event.getLocation();
         origin = bubble.getPosition();
-        cc.tween(bubble).stop();
-        cc.tween(bubble).to(0.07, { scale: 0.92 }).start();
+        uimanager.animateButtonPress(bubble, true);
         event.stopPropagation();
     });
     bubble.on(cc.Node.EventType.TOUCH_MOVE, (event: cc.Event.EventTouch) => {
@@ -114,11 +129,12 @@ export function attachGmBubble(parent: cc.Node, hooks: GmBubbleHooks): void {
     });
     bubble.on(cc.Node.EventType.TOUCH_END, (event: cc.Event.EventTouch) => {
         dragging = false;
-        cc.tween(bubble).stop();
-        cc.tween(bubble).to(0.1, { scale: 1 }).start();
+        uimanager.animateButtonPress(bubble, false);
         if (moved) {
-            saveBubblePosition(bubble.x, bubble.y);
+            if (!pages.getChildByName('activities')) saveBubblePosition(bubble.x, bubble.y);
         } else {
+            if (uimanager.currentModal) return;
+            const city = hooks.getReplayCity();
             showGmSupplyPanel(
                 () => hooks.refreshInventoryDisplays(),
                 () => pushDebugProfileToCloud(hooks),
@@ -129,15 +145,24 @@ export function attachGmBubble(parent: cc.Node, hooks: GmBubbleHooks): void {
                         window.location.assign(`${window.location.origin}${window.location.pathname}?localApi=1&autostart=1`);
                     }
                 },
+                () => hooks.previewUpdatePrompt(),
+                city ? {
+                    name: city.name,
+                    reset: async () => {
+                        const result = await hooks.replayCity(city.id, () => resetCloudCity(city.id, hooks.ensureCloudProfileReady));
+                        hooks.applyServerProfile(result.profile);
+                        hooks.refreshInventoryDisplays();
+                        return result.refundedBeans;
+                    },
+                } : null,
             );
         }
         event.stopPropagation();
     });
     bubble.on(cc.Node.EventType.TOUCH_CANCEL, () => {
         dragging = false;
-        cc.tween(bubble).stop();
-        cc.tween(bubble).to(0.1, { scale: 1 }).start();
-        if (moved) saveBubblePosition(bubble.x, bubble.y);
+        uimanager.animateButtonPress(bubble, false);
+        if (moved && !pages.getChildByName('activities')) saveBubblePosition(bubble.x, bubble.y);
     });
     gmBubble = bubble;
 }

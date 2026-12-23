@@ -1,20 +1,25 @@
-import BoardEngine, { RoundToolState } from './BoardEngine';
+import BoardEngine, { DifficultyProfile, RoundToolState } from './BoardEngine';
 
 export type SavedRoundReplay = {
     roundId: string; seed: number; isTutorial: boolean; actions: any[];
     rulesVersion?: number; heartRescueEligible?: boolean; elapsedMs: number;
+    difficultyProfile?: DifficultyProfile;
     roundTools?: RoundToolState;
 };
 
 /** 只从后端核验返回的操作重建随机状态和棋盘；不导入客户端序列化对象。 */
-export function rebuildRound(seed: number, tutorial: boolean, actions: any[], version: number, heartEligible: boolean): BoardEngine {
+export function rebuildRound(seed: number, tutorial: boolean, actions: any[], version: number, heartEligible: boolean,
+    difficultyProfile?: DifficultyProfile): BoardEngine {
     const board = new BoardEngine();
-    board.resetBoard(seed, tutorial, version, heartEligible);
+    board.resetBoard(seed, tutorial, version, heartEligible, difficultyProfile);
     for (const action of actions.slice(1)) {
         switch (action.type) {
             case 'move': board.movePiece(action.id, action.offset); break;
             case 'bomb': board.detonateBomb(action.id); break;
             case 'lightning': board.activateLightning(action.id); break;
+            case 'lightningTool':
+                if (board.grantLightningTool(action.id) === null) throw new Error('闪电补给记录不一致');
+                break;
             case 'hammer': board.hammerCount = 1; board.useHammer(action.id); break;
             case 'purify': board.colorPurifierCount = 1; board.useColorPurifier(action.color); break;
             case 'settle': board.applyGravity(); board.eliminateFullRows(); break;

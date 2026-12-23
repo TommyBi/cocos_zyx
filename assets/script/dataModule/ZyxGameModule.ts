@@ -8,7 +8,7 @@ import {
     getMoodCollection,
 } from './MoodBeanConfig';
 
-import BoardEngine, { RoundToolState } from './BoardEngine';
+import BoardEngine, { DifficultyProfile, RoundToolState } from './BoardEngine';
 import { rebuildRound, SavedRoundReplay } from './RoundReplay';
 export * from './BoardEngine';
 export { default as BoardEngine } from './BoardEngine';
@@ -152,9 +152,10 @@ export default class ZyxGameModule extends BoardEngine {
     }
 
     private pendingHeartEligible = false;
+    private pendingDifficultyProfile: DifficultyProfile;
 
     public restoreRound(saved: SavedRoundReplay): void {
-        const board = rebuildRound(saved.seed, saved.isTutorial, saved.actions, saved.rulesVersion, saved.heartRescueEligible);
+        const board = rebuildRound(saved.seed, saved.isTutorial, saved.actions, saved.rulesVersion, saved.heartRescueEligible, saved.difficultyProfile);
         for (const key of Object.keys(board)) {
             if (['hammerCount', 'colorPurifierCount', 'bestScore'].includes(key)) continue;
             (this as any)[key] = (board as any)[key];
@@ -167,6 +168,7 @@ export default class ZyxGameModule extends BoardEngine {
         this.pendingServerSeed = 0;
         this.pendingServerTutorial = null;
         this.pendingHeartEligible = false;
+        this.pendingDifficultyProfile = undefined;
         this.takeLightningEffects();
         this.applyRoundTools(saved.roundTools);
         // 临时提示按已过期处理；保留冷却/已用状态，不补发广告或分享奖励。
@@ -201,8 +203,9 @@ export default class ZyxGameModule extends BoardEngine {
         this.syncPersistentProgress();
         cc.log(`[棋盘调试] 本局随机种子 ${this.roundSeed}`);
 
-        this.resetBoard(this.roundSeed, this.currentRoundIsTutorial, undefined, this.pendingHeartEligible);
+        this.resetBoard(this.roundSeed, this.currentRoundIsTutorial, undefined, this.pendingHeartEligible, this.pendingDifficultyProfile);
         this.pendingHeartEligible = false;
+        this.pendingDifficultyProfile = undefined;
     }
 
     /** 首次启动分流：云端没有完成局数的新用户直接进入消除；无法联网时也优先保证可玩。 */
@@ -217,8 +220,9 @@ export default class ZyxGameModule extends BoardEngine {
     }
 
     /** 服务端下发开局配置；在随后的 resetRound 中生效，且仅消费一次。 */
-    public setRoundSeed(seed: number, isTutorial?: boolean, heartEligible: boolean = false): void {
+    public setRoundSeed(seed: number, isTutorial?: boolean, heartEligible: boolean = false, difficultyProfile?: DifficultyProfile): void {
         this.pendingHeartEligible = heartEligible;
+        this.pendingDifficultyProfile = difficultyProfile;
         this.pendingServerSeed = seed >>> 0 || 1;
         if (typeof isTutorial === 'boolean') this.pendingServerTutorial = isTutorial;
         this.roundSeed = this.pendingServerSeed;
