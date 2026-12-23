@@ -1,0 +1,19 @@
+{
+  "total": 43,
+  "purchased": [
+    {
+      "id": "dufu-cottage",
+      "price": 4
+    },
+    {
+      "id": "jinli-plaque",
+      "price": 3
+    },
+    {
+      "id": "left-tree",
+      "price": 4
+    }
+  ],
+  "leftAfterPassAndFirstThree": 119,
+  "recoveredInCocos": 3
+}

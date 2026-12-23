@@ -1,0 +1,67 @@
+{
+  "runs": {
+    "320": {
+      "isolations": 43,
+      "combinations": 9,
+      "share": [
+        500,
+        400
+      ],
+      "errors": []
+    },
+    "390": {
+      "isolations": 43,
+      "combinations": 9,
+      "share": [
+        500,
+        400
+      ],
+      "errors": []
+    }
+  },
+  "affected": {
+    "01-糖画摊与店门游客": [
+      "sugar-art-stall",
+      "shop-browsers",
+      "jinli-houses-right"
+    ],
+    "02-麻将桌单独点亮": [
+      "mahjong-table"
+    ],
+    "03-春熙路牌与人流": [
+      "chunxi-sign",
+      "central-plaza-right"
+    ],
+    "04-相邻茶席和麻将桌": [
+      "opera-tea-right",
+      "mahjong-table"
+    ],
+    "05-岔路牌和茶席": [
+      "park-wayfinding",
+      "opera-tea-left"
+    ],
+    "06-牌楼和远处人流": [
+      "jinli-plaque",
+      "jinli-distant-walkers"
+    ],
+    "07-锦里几组人流": [
+      "jinli-middle-walkers",
+      "jinli-west-walkers",
+      "jinli-near-pair"
+    ],
+    "08-新解锁的大景": [
+      "left-tree",
+      "wuhou-red-wall",
+      "jinli-houses-left",
+      "jinli-houses-right",
+      "jinli-plaque",
+      "opera-stage",
+      "heming-teahouse",
+      "dufu-cottage",
+      "dufu-bamboo"
+    ],
+    "09-近景添茶": [
+      "foreground-tea"
+    ]
+  }
+}

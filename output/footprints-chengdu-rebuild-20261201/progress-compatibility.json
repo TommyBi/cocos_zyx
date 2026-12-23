@@ -1,0 +1,504 @@
+{
+  "cityId": "chengdu",
+  "oldCanvas": {
+    "width": 941,
+    "height": 1671
+  },
+  "newCanvas": {
+    "width": 918,
+    "height": 1632
+  },
+  "stableIdCount": 43,
+  "entryPrice": 100,
+  "decorationPriceTotal": 130,
+  "orderAndPrices": [
+    {
+      "id": "jinli-plaque",
+      "price": 3
+    },
+    {
+      "id": "left-tree",
+      "price": 4
+    },
+    {
+      "id": "dufu-cottage",
+      "price": 4
+    },
+    {
+      "id": "opera-stage",
+      "price": 4
+    },
+    {
+      "id": "ifs-panda",
+      "price": 4
+    },
+    {
+      "id": "wuhou-red-wall",
+      "price": 3
+    },
+    {
+      "id": "jinli-houses-left",
+      "price": 4
+    },
+    {
+      "id": "jinli-houses-right",
+      "price": 4
+    },
+    {
+      "id": "wuhou-plaque",
+      "price": 4
+    },
+    {
+      "id": "dufu-bamboo",
+      "price": 3
+    },
+    {
+      "id": "heming-teahouse",
+      "price": 4
+    },
+    {
+      "id": "anshun-bridge",
+      "price": 4
+    },
+    {
+      "id": "opera-performer",
+      "price": 3
+    },
+    {
+      "id": "opera-tea-back",
+      "price": 2
+    },
+    {
+      "id": "chunxi-sign",
+      "price": 2
+    },
+    {
+      "id": "shrine-near-couple",
+      "price": 3
+    },
+    {
+      "id": "park-wayfinding",
+      "price": 2
+    },
+    {
+      "id": "gateway-lanterns",
+      "price": 3
+    },
+    {
+      "id": "cottage-walkers",
+      "price": 2
+    },
+    {
+      "id": "opera-lanterns",
+      "price": 2
+    },
+    {
+      "id": "mahjong-table",
+      "price": 4
+    },
+    {
+      "id": "street-link-walkers",
+      "price": 3
+    },
+    {
+      "id": "shrine-lions",
+      "price": 3
+    },
+    {
+      "id": "sugar-art-stall",
+      "price": 4
+    },
+    {
+      "id": "opera-tea-left",
+      "price": 3
+    },
+    {
+      "id": "west-plaza-walkers",
+      "price": 2
+    },
+    {
+      "id": "shop-lanterns",
+      "price": 3
+    },
+    {
+      "id": "shrine-gate-visitors",
+      "price": 2
+    },
+    {
+      "id": "steamer-stall",
+      "price": 4
+    },
+    {
+      "id": "opera-tea-right",
+      "price": 3
+    },
+    {
+      "id": "central-plaza-left",
+      "price": 3
+    },
+    {
+      "id": "jinli-distant-walkers",
+      "price": 2
+    },
+    {
+      "id": "shrine-wall-visitors",
+      "price": 2
+    },
+    {
+      "id": "east-plaza-walkers",
+      "price": 3
+    },
+    {
+      "id": "shop-browsers",
+      "price": 2
+    },
+    {
+      "id": "jinli-near-pair",
+      "price": 3
+    },
+    {
+      "id": "east-plaza-far",
+      "price": 2
+    },
+    {
+      "id": "shrine-backpacker",
+      "price": 2
+    },
+    {
+      "id": "central-plaza-right",
+      "price": 3
+    },
+    {
+      "id": "jinli-middle-walkers",
+      "price": 3
+    },
+    {
+      "id": "jinli-west-walkers",
+      "price": 2
+    },
+    {
+      "id": "pink-city-tree",
+      "price": 2
+    },
+    {
+      "id": "foreground-tea",
+      "price": 6
+    }
+  ],
+  "assertions": {
+    "oldVsNewIdSet": true,
+    "oldVsNewPurchaseOrder": true,
+    "all43PricesMatch": true,
+    "archivedEconomyTableMatches": true,
+    "isolatedDatabaseCopies": true,
+    "originalDatabaseByteIdentical": true
+  },
+  "progress": [
+    {
+      "historicalOwned": 26,
+      "historicalEntryPaid": 100,
+      "historicalDecorationPaid": 83,
+      "historicalPayments": [
+        {
+          "id": "anshun-bridge",
+          "paid": 4
+        },
+        {
+          "id": "chunxi-sign",
+          "paid": 2
+        },
+        {
+          "id": "cottage-walkers",
+          "paid": 2
+        },
+        {
+          "id": "dufu-bamboo",
+          "paid": 3
+        },
+        {
+          "id": "dufu-cottage",
+          "paid": 4
+        },
+        {
+          "id": "gateway-lanterns",
+          "paid": 3
+        },
+        {
+          "id": "heming-teahouse",
+          "paid": 4
+        },
+        {
+          "id": "ifs-panda",
+          "paid": 4
+        },
+        {
+          "id": "jinli-houses-left",
+          "paid": 4
+        },
+        {
+          "id": "jinli-houses-right",
+          "paid": 4
+        },
+        {
+          "id": "jinli-plaque",
+          "paid": 3
+        },
+        {
+          "id": "left-tree",
+          "paid": 4
+        },
+        {
+          "id": "mahjong-table",
+          "paid": 4
+        },
+        {
+          "id": "opera-lanterns",
+          "paid": 2
+        },
+        {
+          "id": "opera-performer",
+          "paid": 3
+        },
+        {
+          "id": "opera-stage",
+          "paid": 4
+        },
+        {
+          "id": "opera-tea-back",
+          "paid": 2
+        },
+        {
+          "id": "opera-tea-left",
+          "paid": 3
+        },
+        {
+          "id": "park-wayfinding",
+          "paid": 2
+        },
+        {
+          "id": "shrine-lions",
+          "paid": 3
+        },
+        {
+          "id": "shrine-near-couple",
+          "paid": 3
+        },
+        {
+          "id": "street-link-walkers",
+          "paid": 3
+        },
+        {
+          "id": "sugar-art-stall",
+          "paid": 4
+        },
+        {
+          "id": "west-plaza-walkers",
+          "paid": 2
+        },
+        {
+          "id": "wuhou-plaque",
+          "paid": 4
+        },
+        {
+          "id": "wuhou-red-wall",
+          "paid": 3
+        }
+      ],
+      "currentQuotedTotalForHistoricalItems": 83,
+      "balanceBefore": 4937,
+      "balanceAfterArtReopen": 4937,
+      "oldOpenThree": [
+        "shop-lanterns",
+        "shrine-gate-visitors",
+        "steamer-stall"
+      ],
+      "newOpenThree": [
+        "shop-lanterns",
+        "shrine-gate-visitors",
+        "steamer-stall"
+      ],
+      "chosen": "shrine-gate-visitors",
+      "chosenPrice": 2,
+      "balanceAfterExactlyOnePurchase": 4935,
+      "nextOpenThree": [
+        "shop-lanterns",
+        "steamer-stall",
+        "opera-tea-right"
+      ],
+      "assertions": {
+        "sameOwnedIds": true,
+        "entryEntitlementPreserved": true,
+        "allHistoricalLedgerRowsAndAmountsPreserved": true,
+        "duplicateOfOwnedFree": true,
+        "oneNewPayment": true,
+        "duplicateRetryFree": true,
+        "reopenReflectsPurchaseAndNextWindow": true
+      }
+    },
+    {
+      "historicalOwned": 32,
+      "historicalEntryPaid": 100,
+      "historicalDecorationPaid": 130,
+      "historicalPayments": [
+        {
+          "id": "central-plaza-left",
+          "paid": 4
+        },
+        {
+          "id": "central-plaza-right",
+          "paid": 4
+        },
+        {
+          "id": "chunxi-sign",
+          "paid": 3
+        },
+        {
+          "id": "cottage-walkers",
+          "paid": 3
+        },
+        {
+          "id": "east-plaza-far",
+          "paid": 3
+        },
+        {
+          "id": "east-plaza-walkers",
+          "paid": 4
+        },
+        {
+          "id": "foreground-tea",
+          "paid": 8
+        },
+        {
+          "id": "gateway-lanterns",
+          "paid": 4
+        },
+        {
+          "id": "ifs-panda",
+          "paid": 6
+        },
+        {
+          "id": "jinli-distant-walkers",
+          "paid": 3
+        },
+        {
+          "id": "jinli-middle-walkers",
+          "paid": 4
+        },
+        {
+          "id": "jinli-near-pair",
+          "paid": 4
+        },
+        {
+          "id": "jinli-plaque",
+          "paid": 2
+        },
+        {
+          "id": "jinli-west-walkers",
+          "paid": 4
+        },
+        {
+          "id": "mahjong-table",
+          "paid": 7
+        },
+        {
+          "id": "opera-lanterns",
+          "paid": 3
+        },
+        {
+          "id": "opera-performer",
+          "paid": 6
+        },
+        {
+          "id": "opera-tea-back",
+          "paid": 4
+        },
+        {
+          "id": "opera-tea-left",
+          "paid": 4
+        },
+        {
+          "id": "opera-tea-right",
+          "paid": 4
+        },
+        {
+          "id": "shop-browsers",
+          "paid": 3
+        },
+        {
+          "id": "shop-lanterns",
+          "paid": 4
+        },
+        {
+          "id": "shrine-backpacker",
+          "paid": 3
+        },
+        {
+          "id": "shrine-gate-visitors",
+          "paid": 3
+        },
+        {
+          "id": "shrine-lions",
+          "paid": 5
+        },
+        {
+          "id": "shrine-near-couple",
+          "paid": 4
+        },
+        {
+          "id": "shrine-wall-visitors",
+          "paid": 3
+        },
+        {
+          "id": "steamer-stall",
+          "paid": 6
+        },
+        {
+          "id": "street-link-walkers",
+          "paid": 4
+        },
+        {
+          "id": "sugar-art-stall",
+          "paid": 6
+        },
+        {
+          "id": "west-plaza-walkers",
+          "paid": 3
+        },
+        {
+          "id": "wuhou-plaque",
+          "paid": 2
+        }
+      ],
+      "currentQuotedTotalForHistoricalItems": 92,
+      "balanceBefore": 100,
+      "balanceAfterArtReopen": 100,
+      "oldOpenThree": [
+        "left-tree",
+        "dufu-cottage",
+        "opera-stage"
+      ],
+      "newOpenThree": [
+        "left-tree",
+        "dufu-cottage",
+        "opera-stage"
+      ],
+      "chosen": "dufu-cottage",
+      "chosenPrice": 4,
+      "balanceAfterExactlyOnePurchase": 96,
+      "nextOpenThree": [
+        "left-tree",
+        "opera-stage",
+        "wuhou-red-wall"
+      ],
+      "assertions": {
+        "sameOwnedIds": true,
+        "entryEntitlementPreserved": true,
+        "allHistoricalLedgerRowsAndAmountsPreserved": true,
+        "duplicateOfOwnedFree": true,
+        "oneNewPayment": true,
+        "duplicateRetryFree": true,
+        "reopenReflectsPurchaseAndNextWindow": true
+      }
+    }
+  ]
+}
