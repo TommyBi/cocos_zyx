@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-10T10:28:06.340173+00:00",
+  "includes": [
+    "output/releases/20261210-shanghai-live-r05/cities.json",
+    "scripts/prepare-footprints-art.js",
+    "scripts/publish-remote.js",
+    "server/package-lock.json",
+    "server/package.json",
+    "server/src/footprints-art/v4/shanghai",
+    "server/src/footprints-cities.js",
+    "server/src/footprints-content/catalog.json",
+    "server/src/footprints-content/shanghai.json",
+    "server/src/footprints-pricing.json",
+    "server/src/footprints-release.js"
+  ],
+  "files": {
+    "output/releases/20261210-shanghai-live-r05/cities.json": {
+      "sha256": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+      "bytes": 102854
+    },
+    "scripts/prepare-footprints-art.js": {
+      "sha256": "615ef7cc11cdfd7d324b9f744532f553017bfb956068da8ab7ad5b84e84c6a03",
+      "bytes": 6039
+    },
+    "scripts/publish-remote.js": {
+      "sha256": "f10cdecdff53127ec6e1823b2ba8af443743e861b746336f01d929f2db5574ab",
+      "bytes": 13438
+    },
+    "server/package-lock.json": {
+      "sha256": "97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868",
+      "bytes": 31452
+    },
+    "server/package.json": {
+      "sha256": "1fab771b371199d858cf1c5025cbbdaddb31a2dc89a409a71e3d263665ac3cb9",
+      "bytes": 336
+    },
+    "server/src/footprints-art/v4/shanghai/after-work-couple.99c736ecd1618a71.png": {
+      "sha256": "99c736ecd1618a71f5d3e10e0a95d35e8d54469b8ff3dddd43cb7e701f66d76e",
+      "bytes": 1566853
+    },
+    "server/src/footprints-art/v4/shanghai/after-work-couple.b2524e85e973811a.png": {
+      "sha256": "b2524e85e973811a0ccf422c828bed302fd6f377721c352f65d5677875821aa2",
+      "bytes": 1112794
+    },
+    "server/src/footprints-art/v4/shanghai/base-1.4d7afe01936f6d43.jpg": {
+      "sha256": "4d7afe01936f6d436c71f64e4133cdf8ba1cc676bfcd9bbdc7f95bbaffdee987",
+      "bytes": 206292
+    },
+    "server/src/footprints-art/v4/shanghai/base-1.52f0921b0f8e3e91.jpg": {
+      "sha256": "52f0921b0f8e3e9114fae68c71ea2e015e40dafa607ee58b57364dee0fa6ead9",
+      "bytes": 206301
+    },
+    "server/src/footprints-art/v4/shanghai/base-1.6dc4629bad1d051f.jpg": {
+      "sha256": "6dc4629bad1d051f2d7cd8431c062f006e3c072f6f2c468233d583db2a71bf37",
+      "bytes": 189530
+    },
+    "server/src/footprints-art/v4/shanghai/base-1.d1decd6c863fe710.jpg": {
+      "sha256": "d1decd6c863fe710c20cae75bad7fdfbfe3be93a1a4078692f72947362bbacd6",
+      "bytes": 188310
+    },
+    "server/src/footprints-art/v4/shanghai/base-2.4472e19ca83b283a.jpg": {
+      "sha256": "4472e19ca83b283aca4ea1e065f8d3a480b6682244814270cc42492ca2c116b2",
+      "bytes": 197892
+    },
+    "server/src/footprints-art/v4/shanghai/base-2.80b185a3f22b8d08.jpg": {
+      "sha256": "80b185a3f22b8d083fda5d1d05f8043bb5d57313e0b400768343d90f3f9a3d8c",
+      "bytes": 197877
+    },
+    "server/src/footprints-art/v4/shanghai/base-2.b8feb620476350bd.jpg": {
+      "sha256": "b8feb620476350bddeed751d99ad4836016f7fa28aede6dd9461ee67e4a65531",
+      "bytes": 197849
+    },
+    "server/src/footprints-art/v4/shanghai/base-2.dfd4a12e5fafad1d.jpg": {
+      "sha256": "dfd4a12e5fafad1d742000c13ad8276a4d26ded1b5abbd389763ff050c9afd78",
+      "bytes": 200302
+    },
+    "server/src/footprints-art/v4/shanghai/bund-clock.977b20c38d2d5874.png": {
+      "sha256": "977b20c38d2d5874755fd4519b29ca951bc1250a9d3628b3df5312fa28a07f42",
+      "bytes": 20899
+    },
+    "server/src/footprints-art/v4/shanghai/bund-clock.fe812369d9cd0560.png": {
+      "sha256": "fe812369d9cd05608bbd7119ee5a0b628d4f6e36f445376ee9b5cdf7f32fc215",
+      "bytes": 20332
+    },
+    "server/src/footprints-art/v4/shanghai/bund-dome.7388dc25fd95781c.png": {
+      "sha256": "7388dc25fd95781c5863f4764b4ffe6246fe805a473ea620321212496acfbb93",
+      "bytes": 34597
+    },
+    "server/src/footprints-art/v4/shanghai/bund-ferry.f0e5b96ada0daa3b.png": {
+      "sha256": "f0e5b96ada0daa3b3327224a381bcdf31803baa6e669b538aa2fcaa8742b6b73",
+      "bytes": 51292
+    },
+    "server/src/footprints-art/v4/shanghai/bund-joggers.09f4f17654f0a09a.png": {
+      "sha256": "09f4f17654f0a09acee2264f26c95c2acda020a68fb374a14d25288ab10986ac",
+      "bytes": 79949
+    },
+    "server/src/footprints-art/v4/shanghai/bund-joggers.4904ea25848693be.png": {
+      "sha256": "4904ea25848693be1ccd24756a1146bc7d4bac3a98f667aaf1cacd43356db91a",
+      "bytes": 11229
+    },
+    "server/src/footprints-art/v4/shanghai/bund-joggers.da5e0e396bd77fd6.png": {
+      "sha256": "da5e0e396bd77fd6c2c28d0dc41963b0481cdb7da57191759888a461c2e89982",
+      "bytes": 10494
+    },
+    "server/src/footprints-art/v4/shanghai/bund-pedestrians.934bc483ca0ea52b.png": {
+      "sha256": "934bc483ca0ea52b553dc8567e97ec8a0577c66c7c7112558946493d6b00cff3",
+      "bytes": 24431
+    },
+    "server/src/footprints-art/v4/shanghai/bund-pedestrians.e4b76d39074afdf3.png": {
+      "sha256": "e4b76d39074afdf356b437ec9ec01087eaef398d6e8c78a3a3d5824c7846e38d",
+      "bytes": 47388
+    },
+    "server/src/footprints-art/v4/shanghai/bund-running-partners.4339289f858b7477.png": {
+      "sha256": "4339289f858b74770decc41bb17420670d42cb1bc8f8296befec4ae56622d466",
+      "bytes": 13181
+    },
+    "server/src/footprints-art/v4/shanghai/bund-running-partners.7259cc70754f5de7.png": {
+      "sha256": "7259cc70754f5de74b7ee865366011136ae2576d07854cd1e621dc04303b9625",
+      "bytes": 37565
+    },
+    "server/src/footprints-art/v4/shanghai/bund-running-partners.8720217aae8300b2.png": {
+      "sha256": "8720217aae8300b287b2c118cff1b4b17c9bcc3ad8ee84773fa69598e97c0423",
+      "bytes": 13702
+    },
+    "server/src/footprints-art/v4/shanghai/bund-selfie-couple.44e3e2a78bc08938.png": {
+      "sha256": "44e3e2a78bc08938cc93ff35c6f7e910947528d553ee2d52b2a71eda47a14759",
+      "bytes": 132865
+    },
+    "server/src/footprints-art/v4/shanghai/cafe-guests.13143851498145d6.png": {
+      "sha256": "13143851498145d6020e16f814e19c3f2622d8dcb6e773457b6c351fb9d0b0bb",
+      "bytes": 62296
+    },
+    "server/src/footprints-art/v4/shanghai/cream-dress.705eea21771d8454.png": {
+      "sha256": "705eea21771d84549145d270ece3a2dea76cb90724398c7e3b2fdeb9c0e171dc",
+      "bytes": 48832
+    },
+    "server/src/footprints-art/v4/shanghai/distant-boat.ece2e2b699b66695.png": {
+      "sha256": "ece2e2b699b66695c03a16e888b017fe4c273dffb80ddf9edfe0533248ea6775",
+      "bytes": 9156
+    },
+    "server/src/footprints-art/v4/shanghai/evening-canopy.e868d319926b7e39.png": {
+      "sha256": "e868d319926b7e390b650c95d0e26add9eb185d2f03885bdc615abf8db32a65a",
+      "bytes": 432599
+    },
+    "server/src/footprints-art/v4/shanghai/evening-cloud.db503e6672cd197b.png": {
+      "sha256": "db503e6672cd197b336407a825b8ae46aefaef0b4f57130b282059794a3cf4a4",
+      "bytes": 722607
+    },
+    "server/src/footprints-art/v4/shanghai/glass.77b4fffd240de805.jpg": {
+      "sha256": "77b4fffd240de805fcc22165b7109be61ce1481c51c4359c950fc412ce805cc9",
+      "bytes": 4764
+    },
+    "server/src/footprints-art/v4/shanghai/glass.a4a6eabf99c86ec1.jpg": {
+      "sha256": "a4a6eabf99c86ec1f4aa14d7f08ebb9604f57b293f09c9695c5d8135899748c8",
+      "bytes": 4752
+    },
+    "server/src/footprints-art/v4/shanghai/glass.adaaf350d4b271a8.jpg": {
+      "sha256": "adaaf350d4b271a8533a925d62436d4d84f85f80258084b14aafc88192a368d2",
+      "bytes": 4584
+    },
+    "server/src/footprints-art/v4/shanghai/glass.f14d00b341439fd3.jpg": {
+      "sha256": "f14d00b341439fd39e13cebd01fffd8b488acea1a4fbe7f794c0d21f53f9ebcd",
+      "bytes": 4572
+    },
+    "server/src/footprints-art/v4/shanghai/green-runner.266ad3c1c0c02d9b.png": {
+      "sha256": "266ad3c1c0c02d9b7efe77ce67f6e602369569cf1a5babac0ce024b5dcd7d087",
+      "bytes": 58532
+    },
+    "server/src/footprints-art/v4/shanghai/green-runner.e9b745257061c6af.png": {
+      "sha256": "e9b745257061c6afdd865e4f564c225ed991cb9d4bea87fac3f5bd490369825b",
+      "bytes": 44282
+    },
+    "server/src/footprints-art/v4/shanghai/hydrangea-bed.424dc5a87b1592cd.png": {
+      "sha256": "424dc5a87b1592cdae9aa4b9c7cbf1ad44cee6197e36c7711e6df6177ddcb36e",
+      "bytes": 555237
+    },
+    "server/src/footprints-art/v4/shanghai/hydrangea-bed.b08574f6a043204d.png": {
+      "sha256": "b08574f6a043204d2ac5133bd7a60d93567ce2831f6a1ab58eb807a07c6567d0",
+      "bytes": 804275
+    },
+    "server/src/footprints-art/v4/shanghai/hydrangea-bed.b91a6d0b9800ed71.png": {
+      "sha256": "b91a6d0b9800ed717b757fb7bfb23d3a6c938f422c27d566aa2bca02b642530b",
+      "bytes": 753253
+    },
+    "server/src/footprints-art/v4/shanghai/lujiazui-trio.62e0efb1a98f87e4.png": {
+      "sha256": "62e0efb1a98f87e4672f2a76264bdd1a1d5e5118f7426783825fa8569fa9939e",
+      "bytes": 306030
+    },
+    "server/src/footprints-art/v4/shanghai/lujiazui-trio.65e8b3af76ae6993.png": {
+      "sha256": "65e8b3af76ae6993cf3592fe526af4ebe66bcf8318c76cb7b35fd780699ed9bd",
+      "bytes": 37907
+    },
+    "server/src/footprints-art/v4/shanghai/manifest.json": {
+      "sha256": "f0f20848bb588b062c110343eb66a5e26bbd7321f469a8ff8a91ed65a56a70d3",
+      "bytes": 24492
+    },
+    "server/src/footprints-art/v4/shanghai/oriental-pearl.8a6b2b4cccec006a.png": {
+      "sha256": "8a6b2b4cccec006adfaceac4133a0d15334d466bd35ec525f53d89b391c5f97d",
+      "bytes": 95071
+    },
+    "server/src/footprints-art/v4/shanghai/oriental-pearl.f3555afaca35a225.png": {
+      "sha256": "f3555afaca35a2250a07ae826065ebd6b94ec754c47f4f0a616a806135bfef32",
+      "bytes": 127030
+    },
+    "server/src/footprints-art/v4/shanghai/pavilion-lights.e09502d2b5eb0b31.png": {
+      "sha256": "e09502d2b5eb0b31db1bdb04cb5f79d60a3df42a45b85a5bc85aa545fadb8f19",
+      "bytes": 47336
+    },
+    "server/src/footprints-art/v4/shanghai/promenade-grooming-cats.5580681b0063f95b.png": {
+      "sha256": "5580681b0063f95bd8cdc2bd5a81be8a904f0133f8a968ea9203d63af6aee5e9",
+      "bytes": 11632
+    },
+    "server/src/footprints-art/v4/shanghai/promenade-grooming-cats.ecbdae59c1bedb9a.png": {
+      "sha256": "ecbdae59c1bedb9a26e960ca37bf1873fe63d1f6e3dafaff239fbc968dd8cb25",
+      "bytes": 23310
+    },
+    "server/src/footprints-art/v4/shanghai/pudong-glass.c6fbdb0a1de06612.png": {
+      "sha256": "c6fbdb0a1de066120ed8a89f267983cf6bd8b9905ec0f0416418cbaf23ae6e12",
+      "bytes": 93510
+    },
+    "server/src/footprints-art/v4/shanghai/quayside-workers.16b410f099c9f8f7.png": {
+      "sha256": "16b410f099c9f8f79dd5476ad9a8d118eaa9e98cead1ef925c4049c523969c77",
+      "bytes": 171647
+    },
+    "server/src/footprints-art/v4/shanghai/quayside-workers.2e81808605837ce8.png": {
+      "sha256": "2e81808605837ce83fab8ae9222cfcb2b9c3b26a36a721488e1b685f93e01a40",
+      "bytes": 197649
+    },
+    "server/src/footprints-art/v4/shanghai/quayside-workers.a551826722f5b6b8.png": {
+      "sha256": "a551826722f5b6b83e336997eeca6ae4c10f0588cbbb572171dc00b8dcf87ce4",
+      "bytes": 171738
+    },
+    "server/src/footprints-art/v4/shanghai/quayside-workers.d6a84fd9be64ee91.png": {
+      "sha256": "d6a84fd9be64ee912f9bbd5dbc6acb73f184a924a111b267c177696465fa46fa",
+      "bytes": 324866
+    },
+    "server/src/footprints-art/v4/shanghai/red-runner.1da88ee8eb09f5e2.png": {
+      "sha256": "1da88ee8eb09f5e21223376c9629f521d5c3d208c3d6a9d959cc863a758e0be1",
+      "bytes": 21369
+    },
+    "server/src/footprints-art/v4/shanghai/red-runner.dc338a784b2cff15.png": {
+      "sha256": "dc338a784b2cff15623674a42f3d0a5882e0ebdd521c4c0623dad8c67157dba7",
+      "bytes": 19997
+    },
+    "server/src/footprints-art/v4/shanghai/rim-bottom.0f8997c23a1b7454.png": {
+      "sha256": "0f8997c23a1b7454afbca1452ced9105658080c4635c0203c2936d3783589e58",
+      "bytes": 78086
+    },
+    "server/src/footprints-art/v4/shanghai/rim-bottom.b952dfbae2e95740.png": {
+      "sha256": "b952dfbae2e95740bc7b85339a217fd36b3d6e0f6ad1f33a9f67dbe00bea4ea5",
+      "bytes": 78111
+    },
+    "server/src/footprints-art/v4/shanghai/rim-top.09d9a1dbde8898e0.png": {
+      "sha256": "09d9a1dbde8898e0d703790a56fdaaed9fc4bf814d20d7196d47cfe22169e22c",
+      "bytes": 52414
+    },
+    "server/src/footprints-art/v4/shanghai/rim-top.1fc0016164aaac5d.png": {
+      "sha256": "1fc0016164aaac5d816ec47cd935eeff36f99b9c7e64d739ba6f931d6c2ee3cb",
+      "bytes": 51316
+    },
+    "server/src/footprints-art/v4/shanghai/river-glow.cf4d969619ae2ea7.png": {
+      "sha256": "cf4d969619ae2ea76cd7373cd39123f3368a916fbacbf9bcfff340d590e10625",
+      "bytes": 41013
+    },
+    "server/src/footprints-art/v4/shanghai/river-glow.f1db4622525ed48a.png": {
+      "sha256": "f1db4622525ed48a9602d09ab6e472847e9a15ef4d8e43fb75af8659b204aa56",
+      "bytes": 41025
+    },
+    "server/src/footprints-art/v4/shanghai/river-lamps.78bc33323d6e967d.png": {
+      "sha256": "78bc33323d6e967d310c02c6ea40d50f6cdfcb2a82a5b5c6c01b20bf20c1fef3",
+      "bytes": 4382
+    },
+    "server/src/footprints-art/v4/shanghai/shanghai-tower.e8df2c592af447be.png": {
+      "sha256": "e8df2c592af447bed7ad4afea6af06f3905d22bd135f912c5b27490d43895f9e",
+      "bytes": 66994
+    },
+    "server/src/footprints-art/v4/shanghai/skirt-walker.fae419634e893427.png": {
+      "sha256": "fae419634e89342775d1d6688f0715c5764861179fc5ea0f9c91274f0079fd97",
+      "bytes": 45747
+    },
+    "server/src/footprints-art/v4/shanghai/swfc.a9046b2286750b91.png": {
+      "sha256": "a9046b2286750b910a24b7a5a663038450f09d4aa0569c03b1fbfd0526ccce9b",
+      "bytes": 50103
+    },
+    "server/src/footprints-art/v4/shanghai/terrace-hydrangeas.b77fb264ca1962a4.png": {
+      "sha256": "b77fb264ca1962a496de031dec5040603ca0daea22e787cd4023c38181728ec1",
+      "bytes": 245061
+    },
+    "server/src/footprints-art/v4/shanghai/terrace-snacks.0083fe0c4ec53b20.png": {
+      "sha256": "0083fe0c4ec53b20cf620c0cc64f599515b872c00c5c43611a6ab823d9d427fb",
+      "bytes": 399107
+    },
+    "server/src/footprints-art/v4/shanghai/terrace-snacks.4a472c63e9257e54.png": {
+      "sha256": "4a472c63e9257e5495dddd2932f3925ae626c0fea9d6cbc782f5d11c5a7c1b8d",
+      "bytes": 383987
+    },
+    "server/src/footprints-art/v4/shanghai/terrace-snacks.b05bda4fb8410772.png": {
+      "sha256": "b05bda4fb84107724664679e4af18cc3f3b277212ab15545e8697fbb16481e7f",
+      "bytes": 413379
+    },
+    "server/src/footprints-art/v4/shanghai/tuxedo-cat.115c240952654a19.png": {
+      "sha256": "115c240952654a19227940fd3d7e4dd59e6d37a9f7de103525bbcee3d9b5685e",
+      "bytes": 11612
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-clock.6d4f1d1340c694c0.png": {
+      "sha256": "6d4f1d1340c694c0944f6bfa5088d98325793bcf171ab534adac0f04d4f64620",
+      "bytes": 6838
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-clock.7ea0780164696e1e.png": {
+      "sha256": "7ea0780164696e1e355e088ab749d6dc2bb2eda185f334dc94ccb78d0f87fff8",
+      "bytes": 7108
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-dome.85a665c0631698fa.png": {
+      "sha256": "85a665c0631698faf6478e4bb2b07201c122ebab602fdc087cd335a4e4d36e53",
+      "bytes": 10612
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-ferry.6fe2b860651476ad.png": {
+      "sha256": "6fe2b860651476adde5838721e54bb1358884d35b948ee146cca568d9d7324b3",
+      "bytes": 14548
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-joggers.7a6a60f617d41041.png": {
+      "sha256": "7a6a60f617d41041246d420238d88275efbf374b4b55f71c7efd6e296961c0d5",
+      "bytes": 4065
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-joggers.86c3231938260af6.png": {
+      "sha256": "86c3231938260af678587d368ab5a13343b76ab10993e28a7f9ee513df570305",
+      "bytes": 3967
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-joggers.c2eed51a7445fac8.png": {
+      "sha256": "c2eed51a7445fac8266114ee907a955180c428015d81c3b261f91ec0d6019793",
+      "bytes": 16587
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-pedestrians.e6bc53ea37389095.png": {
+      "sha256": "e6bc53ea37389095ffbd891c40866a297a11c221f64c884be52c2a376dd71e18",
+      "bytes": 8082
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-pedestrians.ef091339bc6fb6fe.png": {
+      "sha256": "ef091339bc6fb6fe1e1fd39c35cd2dd9b62b8bf9bf4ca3f6779d47690bd4ccd1",
+      "bytes": 13893
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-running-partners.4c2390693976712f.png": {
+      "sha256": "4c2390693976712f1a79b3a94680da88cfd933321db136de90ad1f3f7fc479de",
+      "bytes": 4077
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-running-partners.62c4bdf8b6eb6209.png": {
+      "sha256": "62c4bdf8b6eb620926569e840687c773f7b8cd78776b54695f0ffdc186b75dfe",
+      "bytes": 4157
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-running-partners.874c59ca9e0b517d.png": {
+      "sha256": "874c59ca9e0b517da0de9ad747e281efed89256f2080726594fb72d905ef79da",
+      "bytes": 8381
+    },
+    "server/src/footprints-art/v4/shanghai/window-bund-selfie-couple.96afbc887403d511.png": {
+      "sha256": "96afbc887403d511f3ef81c0478d7e1a4f4c43e749f250802982f44349ab3beb",
+      "bytes": 9833
+    },
+    "server/src/footprints-art/v4/shanghai/window-cafe-guests.67128d78701a90b4.png": {
+      "sha256": "67128d78701a90b46e284f7401fb867c8af98b05d91c130c8ed357cf75e82b85",
+      "bytes": 9952
+    },
+    "server/src/footprints-art/v4/shanghai/window-cream-dress.92fbbd38181ea692.png": {
+      "sha256": "92fbbd38181ea6921a0b63b2e504401292fccf0695bc93855902823bc0bed1c0",
+      "bytes": 14446
+    },
+    "server/src/footprints-art/v4/shanghai/window-distant-boat.180b5a0b3d755161.png": {
+      "sha256": "180b5a0b3d755161dbbb417e06ecd6b8b8f9937da06d2fcaf1bfea7e82a13acc",
+      "bytes": 3231
+    },
+    "server/src/footprints-art/v4/shanghai/window-evening-canopy.eb48469f282ccabe.png": {
+      "sha256": "eb48469f282ccabe944ca95d0bb026307ea3262b10d7ae03a3a23729fd848e6d",
+      "bytes": 74330
+    },
+    "server/src/footprints-art/v4/shanghai/window-evening-cloud.362a2cb0fcab532a.png": {
+      "sha256": "362a2cb0fcab532a9aca07e381bda31c779a24f51a0809825fd04f3f425c1d94",
+      "bytes": 170794
+    },
+    "server/src/footprints-art/v4/shanghai/window-green-runner.3ccfa3d2c0f72230.png": {
+      "sha256": "3ccfa3d2c0f722308497d41bc68611522b6222f4872bc938e123f4948a0e64aa",
+      "bytes": 9883
+    },
+    "server/src/footprints-art/v4/shanghai/window-green-runner.5662a9dfe0a4bcf8.png": {
+      "sha256": "5662a9dfe0a4bcf8a9228d295bd2a038cdc0f22963d62a4d3c9b43a4a77829b4",
+      "bytes": 7314
+    },
+    "server/src/footprints-art/v4/shanghai/window-lujiazui-trio.0b4663b5fc3fcb16.png": {
+      "sha256": "0b4663b5fc3fcb16a9bcf04933b5b08b28628cd5e70de4388e9042a55b81eca5",
+      "bytes": 11452
+    },
+    "server/src/footprints-art/v4/shanghai/window-lujiazui-trio.3993bbf4843a054e.png": {
+      "sha256": "3993bbf4843a054e3cc342bce3390aef4683a6bbdd7fd4745595e0461bc2d54c",
+      "bytes": 61300
+    },
+    "server/src/footprints-art/v4/shanghai/window-oriental-pearl.aeef7f16fd5fff80.png": {
+      "sha256": "aeef7f16fd5fff80737dac7e8662f3145033ea177cf731fc1dc310356cc5f379",
+      "bytes": 27374
+    },
+    "server/src/footprints-art/v4/shanghai/window-oriental-pearl.e6495c288cda2772.png": {
+      "sha256": "e6495c288cda27722baad0b62a1562e86d2cf929d0fb5f7a01bbf1e833669d45",
+      "bytes": 33382
+    },
+    "server/src/footprints-art/v4/shanghai/window-pavilion-lights.cdb79428170dfd16.png": {
+      "sha256": "cdb79428170dfd163067d8036f654a54fe227d568052dcdccb73a85512e326f0",
+      "bytes": 7700
+    },
+    "server/src/footprints-art/v4/shanghai/window-pudong-glass.0ebe0e1d9361f534.png": {
+      "sha256": "0ebe0e1d9361f534ad3ef1b049774dce73a37dc1f9e8b37091d74d4db0731463",
+      "bytes": 26195
+    },
+    "server/src/footprints-art/v4/shanghai/window-quayside-workers.4be72eee313a979b.png": {
+      "sha256": "4be72eee313a979bc97ca20bf156b8715294bc5f8fa58c9eb07adfb2b282a066",
+      "bytes": 27293
+    },
+    "server/src/footprints-art/v4/shanghai/window-quayside-workers.9dc9a9035a8700ae.png": {
+      "sha256": "9dc9a9035a8700ae9248f894fa4f4c5f48af8c6d2c4796f80dcf57399640442c",
+      "bytes": 32690
+    },
+    "server/src/footprints-art/v4/shanghai/window-quayside-workers.c809c092e4b6e789.png": {
+      "sha256": "c809c092e4b6e789e65e862a2e6f2ea177299238f9eace81f9837e2ff32d4182",
+      "bytes": 51945
+    },
+    "server/src/footprints-art/v4/shanghai/window-red-runner.8d1cdf263f462878.png": {
+      "sha256": "8d1cdf263f4628787104c5bcb45a9d49d7097936636a5e4958e6663916cc66f4",
+      "bytes": 4269
+    },
+    "server/src/footprints-art/v4/shanghai/window-red-runner.9ba3a2680841ff4f.png": {
+      "sha256": "9ba3a2680841ff4f1b35beb3253e2632d475a9ad754fe1e2b69e1d326d5023cf",
+      "bytes": 4435
+    },
+    "server/src/footprints-art/v4/shanghai/window-river-glow.183bccf201e7469e.png": {
+      "sha256": "183bccf201e7469e0ad852ec4e7d6b20d33a163324aa793d1eab56c3a551ebce",
+      "bytes": 13383
+    },
+    "server/src/footprints-art/v4/shanghai/window-river-glow.55f3ae72bfe5e0f1.png": {
+      "sha256": "55f3ae72bfe5e0f133404fc0bdc7ecc95ca63137b9d673d242de5a6927413afc",
+      "bytes": 13386
+    },
+    "server/src/footprints-art/v4/shanghai/window-river-lamps.f007f48d2c6cf52a.png": {
+      "sha256": "f007f48d2c6cf52ae6f7daa073bef15d2e5d5560945c204bbd8d0e6b875ce9b7",
+      "bytes": 2818
+    },
+    "server/src/footprints-art/v4/shanghai/window-shanghai-tower.896d36a932ca6332.png": {
+      "sha256": "896d36a932ca6332e962dc6bf0bdfe7fe4686ab03e2f4d8e2153118c8a5ba140",
+      "bytes": 15938
+    },
+    "server/src/footprints-art/v4/shanghai/window-skirt-walker.c7ee620b78662880.png": {
+      "sha256": "c7ee620b78662880d6219846729860efae8c327f84c4334a9cfdb8ab0bf64d79",
+      "bytes": 12708
+    },
+    "server/src/footprints-art/v4/shanghai/window-swfc.f83715b162f0cb75.png": {
+      "sha256": "f83715b162f0cb750dba4430cb662a7036fc1896df3c4923b76d196d3364de12",
+      "bytes": 14663
+    },
+    "server/src/footprints-art/v4/shanghai/window-terrace-snacks.1cb65f0f4648ff7c.png": {
+      "sha256": "1cb65f0f4648ff7c1c130c04ae1ee3089871b5371a34ec9f18b0b8da7d03714a",
+      "bytes": 11854
+    },
+    "server/src/footprints-art/v4/shanghai/window-terrace-snacks.3b556e32928ebeae.png": {
+      "sha256": "3b556e32928ebeae2bef6b645d4ccdbb2739948eb288216f6c704b02413e2111",
+      "bytes": 14695
+    },
+    "server/src/footprints-art/v4/shanghai/window.53de1688a74bea17.jpg": {
+      "sha256": "53de1688a74bea171835c53f2143bd0d97f1ec7ff6cb40b0492988edb0d05f5e",
+      "bytes": 51066
+    },
+    "server/src/footprints-art/v4/shanghai/window.8f1cc7f3e3be401d.jpg": {
+      "sha256": "8f1cc7f3e3be401d7987b66dcc05b36836411b2fd74dcf87e12155ef2c6b59bc",
+      "bytes": 44692
+    },
+    "server/src/footprints-art/v4/shanghai/window.9d7d85e63935dcae.jpg": {
+      "sha256": "9d7d85e63935dcae418d94bf35b255b0838ad9330519343d97e4b4ffcf0858fd",
+      "bytes": 44779
+    },
+    "server/src/footprints-cities.js": {
+      "sha256": "f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc",
+      "bytes": 10611
+    },
+    "server/src/footprints-content/catalog.json": {
+      "sha256": "d91528363ce2d63cdb26e98a2a5e103ebfc1b59edca0e46c48125c0c60b34abf",
+      "bytes": 1068
+    },
+    "server/src/footprints-content/shanghai.json": {
+      "sha256": "4b72a54734e7c4ae354ff3cf74b95f280db015f7a87235f96a955e58a43716b4",
+      "bytes": 2603
+    },
+    "server/src/footprints-pricing.json": {
+      "sha256": "ae1cb479250132e0d5167de3653b72089279c938c59c68fea4844359c6d65203",
+      "bytes": 227
+    },
+    "server/src/footprints-release.js": {
+      "sha256": "e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94",
+      "bytes": 6479
+    }
+  },
+  "treeSha256": "b3c24ab26d1b37276451ec611db265bb0cb51c54aeccfaef3d60643dc430401b",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

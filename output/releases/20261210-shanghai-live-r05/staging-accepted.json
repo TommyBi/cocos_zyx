@@ -1,0 +1,70 @@
+{
+  "revision": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+  "image": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "acceptedAt": "2026-12-10T10:35:16.376583+00:00",
+  "publicEndpoint": {
+    "checkedAt": "2026-12-10T10:34:31.231Z",
+    "revision": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+    "environment": "staging",
+    "caption": "侬好呀！欢迎侬来上海！",
+    "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+    "entry": 50,
+    "groups": 30,
+    "video": [
+      "promenade-grooming-cats",
+      "bund-pedestrians",
+      "bund-clock",
+      "tuxedo-cat",
+      "cream-dress",
+      "bund-dome",
+      "red-runner",
+      "distant-boat",
+      "hydrangea-bed",
+      "bund-selfie-couple"
+    ],
+    "cdnVerified": 61
+  },
+  "fundedIsolatedWallet": {
+    "checkedAt": "2026-12-10T10:31:48.009Z",
+    "revision": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+    "environment": "staging-image-isolated-wallet",
+    "caption": "侬好呀！欢迎侬来上海！",
+    "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+    "entry": 50,
+    "groups": 30,
+    "video": [
+      "promenade-grooming-cats",
+      "bund-pedestrians",
+      "bund-clock",
+      "tuxedo-cat",
+      "cream-dress",
+      "bund-dome",
+      "red-runner",
+      "distant-boat",
+      "hydrangea-bed",
+      "bund-selfie-couple"
+    ],
+    "paid": 140,
+    "stars": 30,
+    "duplicateReceipts": true,
+    "reentry": true
+  },
+  "publicClient": {
+    "endpoint": "staging",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 1,
+    "paidPassAndFirstUnlock": false,
+    "reentry": false
+  },
+  "fundedClient": {
+    "endpoint": "staging-image-isolated-wallet",
+    "client": "2026.12.04.01 frozen WeChat home in Cocos Web",
+    "bundleSha256": "5f5f7bc2b8f88e2895a459f6d707af510b259a3cd44133a7727c41b63be79643",
+    "frozenLoads": 2,
+    "paidPassAndFirstUnlock": true,
+    "reentry": true
+  },
+  "compositingPassed": true,
+  "priorCitiesIdentical": true
+}

@@ -1,0 +1,5 @@
+
+> footprints:content
+> node server/src/footprints-release.js pack /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261210-shanghai-live-r05/from-source.json
+
+26fe576dee9e4a23db29dfeaf57ae48b48abecf21c22e1dbee7cb405ae3eef5f /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261210-shanghai-live-r05/from-source.json

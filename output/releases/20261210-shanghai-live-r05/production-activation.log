@@ -1,0 +1,21 @@
+staging-accepted.json: OK
+production-readback.cjs: OK
+ops/audit.py: OK
+ops/switch.sh: OK
+image/Dockerfile: OK
+image/footprints-cities.js: OK
+cities.json: OK
+previous-cities.json: OK
+previous-runtime.sha256: OK
+runtime.sha256: OK
+build.sh: OK
+/opt/tcjstory/backups/cocos-zyx-20261210-shanghai-live-r05/previous-image.tar.gz: OK
+Preflight passed for production
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopping 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Stopped 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreate 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Recreated 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Starting 
+ Container tcjstory-cocos-zyx-cocos_zyx_api-1 Started 
+已启用 7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6 /app/data/footprints-content
+Verified production 7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6, switch seconds 9.70662

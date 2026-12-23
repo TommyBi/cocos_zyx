@@ -1,0 +1,89 @@
+{
+  "releaseId": "20261210-shanghai-live-r05",
+  "environment": "production",
+  "deploymentType": "footprints-city-and-pricing-compatibility",
+  "previousReleaseId": "20261204-production-footprints",
+  "service": "tcjstory-cocos-zyx-cocos_zyx_api-1",
+  "container": "f1a2fb318480958c75f58ab124c47d5985420069dd79131c53a92d45d70ad6e7",
+  "image": "sha256:b3038b9027190696dbf9e742439b39f359e2fa2d322e3b5e307fb41c2cbe13fb",
+  "imageRef": "cocos-zyx-production:20261210-shanghai-live-r05",
+  "apiVersion": 43,
+  "rulesVersion": 34,
+  "schemaVersion": 17,
+  "runtimeNode": "v20.20.2",
+  "verifiedAt": "2026-12-10T10:38:28.651490+00:00",
+  "cityContentRevision": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+  "previousCityContentRevision": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "cityContentSnapshot": "/opt/tcjstory/apps/cocos-zyx/releases/20261210-shanghai-live-r05/candidate/cities.json",
+  "cityContentPersistent": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai"
+  ],
+  "cityArtFilesVerified": 61,
+  "footprintsCdnEnabled": true,
+  "gmRoutesDisabled": true,
+  "requiresClientUpdate": false,
+  "wechatArtifactChanged": false,
+  "wechatPublicationPerformed": false,
+  "previousImage": "sha256:7b4b6549e1237addc6628db9067c662b7ff5fbe7389bda96fbfc3b244ab23492",
+  "rollbackImage": "cocos-zyx-production:20261204-production-footprints",
+  "composeOverride": "/opt/tcjstory/apps/cocos-zyx/releases/20261210-shanghai-live-r05/production-image.override.yml",
+  "releaseDirectory": "/opt/tcjstory/apps/cocos-zyx/releases/20261210-shanghai-live-r05",
+  "backup": "/opt/tcjstory/backups/cocos-zyx-20261210-shanghai-live-r05/production",
+  "backupImageSha256": "c52b56123a0dfd567470669916df341f72ba860dc8f7140013fd93593bcd4388",
+  "backupDatabaseSha256": "4d95ded1267f92e67fe4f0dc28c4c7118035fca2969d90dd4146361b697765e5",
+  "databaseIntegrity": "ok",
+  "dataPreserved": true,
+  "dataAuditPassed": true,
+  "dataAudit": {
+    "integrity": "ok",
+    "tables": 21,
+    "players": [
+      359,
+      359
+    ],
+    "game_rounds": [
+      1464,
+      1464
+    ],
+    "round_settlements": [
+      1291,
+      1291
+    ],
+    "footprint_city_passes": [
+      359,
+      359
+    ],
+    "footprint_unlocks": [
+      43,
+      43
+    ],
+    "footprint_legacy_benefits": [
+      5,
+      5
+    ],
+    "checkpointsPreservedOrSettled": 913
+  },
+  "switchSeconds": 9.70662,
+  "runtimeManifestSha256": "9b5f02ef32c6289f04f50f7f49346ea4c3474494c38dcad2aaef3b9af7060786",
+  "candidateSourceTreeSha256": "3633876f0d233e3bd8dd323d04d75d95f8be73e7f0ef584da1462ac848e6be1b",
+  "runtimeChanges": [
+    "src/footprints-cities.js"
+  ],
+  "gatewayContainerUnchanged": true,
+  "promotedFrom": "/opt/tcjstory/apps/cocos-zyx/releases/20261210-shanghai-live-r05/staging-accepted.json",
+  "approvedClientVersion": "2026.12.04.01",
+  "approvedReviewReleaseId": "20261204-staging-footprints-review-01",
+  "approvedClientVersionSource": "unchanged from 20261204-production-footprints",
+  "productionBackendMatchesApprovedReview": false,
+  "productionBackendReleasedAt": "2026-12-10T10:35:42.696Z",
+  "productionEnvironmentVerified": true,
+  "productionHealthVerified": true,
+  "requiresWeChatPublication": false,
+  "url": "https://api.tcjstory.cn/v1/cocos-zyx"
+}

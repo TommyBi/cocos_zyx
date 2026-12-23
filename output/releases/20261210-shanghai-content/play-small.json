@@ -1,0 +1,35 @@
+{
+  "viewport": {
+    "width": 320,
+    "height": 568
+  },
+  "order": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks",
+    "oriental-pearl",
+    "bund-pedestrians",
+    "bund-joggers",
+    "bund-clock",
+    "quayside-workers",
+    "hydrangea-bed",
+    "bund-running-partners",
+    "lujiazui-trio",
+    "bund-selfie-couple",
+    "evening-canopy",
+    "after-work-couple"
+  ],
+  "firstWindow": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks"
+  ],
+  "shareCard": true,
+  "city": "shanghai",
+  "paid": 140,
+  "stars": 14,
+  "simulatedVideos": 3,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

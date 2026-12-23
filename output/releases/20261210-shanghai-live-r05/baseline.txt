@@ -1,0 +1,57 @@
+backups
+production-current-release.json
+releases
+server
+staging-current-release.json
+total 92
+drwxr-xr-x 5  502 staff  4096 Nov 12 22:17 .
+drwxr-xr-x 5 root root   4096 Dec  4 17:52 ..
+-rw-r--r-- 1  502 staff    37 Aug  3 17:40 .dockerignore
+-rw------- 1 root root     84 Nov  2 17:06 .env
+-rw------- 1 root root    101 Nov  2 16:05 .env.staging
+-rw-r--r-- 1 root root    128 Nov  2 15:28 .env.staging.save
+-rw-r--r-- 1  502 staff   209 Aug 21 14:26 Dockerfile
+-rw-r--r-- 1  502 staff  4633 Nov 12 22:15 README.md
+drwxr-xr-x 2  502 staff  4096 Aug  3 17:45 data
+-rw-r--r-- 1  502 staff   520 Oct 31 11:22 docker-compose.staging.yml
+-rw-r--r-- 1  502 staff   404 Oct 30 09:50 docker-compose.yml
+-rw-r--r-- 1  502 staff 31452 Oct 31 09:59 package-lock.json
+-rw-r--r-- 1  502 staff   336 Aug 20 17:01 package.json
+drwxr-xr-x 2  502 staff  4096 Nov 12 00:56 src
+drwxr-xr-x 2  502 staff  4096 Nov 12 01:40 test
+drwx------  3 root root  4096 Dec  3 12:32 releases/20261203-staging-kunming-review-02
+drwx------  3 root root  4096 Dec  4 17:52 releases/20261204-production-footprints
+drwx------  3  502 staff 4096 Dec  4 15:15 releases/20261204-staging-footprints-review-01
+drwx------  5 root root  4096 Dec  5 21:56 releases/20261205-guiyang-content
+drwxr-xr-x  4 root root  4096 Dec  9 21:33 releases/20261209-guangzhou-content
+drwxr-xr-x  2 root root  4096 Aug 13 23:26 releases/architecture-20260813
+tcjstory-cocos-zyx-cocos_zyx_api-1 cocos-zyx-production:20261204-production-footprints
+tcjstory-cocos-zyx-staging-cocos_zyx_api_staging-1 cocos-zyx-staging:20261204-staging-footprints-review-01
+tcjstory-dawn-gateway-1 caddy:2.8-alpine
+9f97cae31817d808c422bf4b3e396666c7f5f82ddbb040fb1c45d11e6cdae542 sha256:7b4b6549e1237addc6628db9067c662b7ff5fbe7389bda96fbfc3b244ab23492 2026-12-04T07:12:15.225421932Z /opt/tcjstory/apps/cocos-zyx/server /opt/tcjstory/apps/cocos-zyx/server/docker-compose.staging.yml,/opt/tcjstory/apps/cocos-zyx/releases/20261204-staging-footprints-review-01/staging-image.override.yml
+819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f /app/data/footprints-content
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  src/footprints-release.js
+de1c2ca4605d0c09b006a8408217123b2ca3e0502ff7ac1a462e80d1aa58d912  src/footprints-cities.js
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  package-lock.json
+819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f  data/footprints-content/active
+79:    const videoCount = Math.ceil(city.order.length / 5);
+1
+/app/data/game-staging.sqlite
+staging
+0
+-rw-r--r--    1 root     root        1.9M Dec  9 13:31 /app/data/game-staging.sqlite
+v20.20.2
+4967d6084c12e003d281764f483561663d185ed9427025b84361835a06506e43 sha256:7b4b6549e1237addc6628db9067c662b7ff5fbe7389bda96fbfc3b244ab23492 2026-12-04T09:51:58.673403368Z /opt/tcjstory/apps/cocos-zyx/server /opt/tcjstory/apps/cocos-zyx/server/docker-compose.yml,/opt/tcjstory/apps/cocos-zyx/releases/20261204-production-footprints/production-image.override.yml
+819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f /app/data/footprints-content
+e810f9b4aabc79a28dbd2aace514332b73426e9497326f4eb85c926ab3b87e94  src/footprints-release.js
+de1c2ca4605d0c09b006a8408217123b2ca3e0502ff7ac1a462e80d1aa58d912  src/footprints-cities.js
+97ac8dac2247972c8be80714eeed54a63e2822b3e07290fbe324d161c7544868  package-lock.json
+819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f  data/footprints-content/active
+79:    const videoCount = Math.ceil(city.order.length / 5);
+1
+/app/data/game.sqlite
+production
+0
+-rw-r--r--    1 root     root       13.5M Dec 10 10:21 /app/data/game.sqlite
+v20.20.2
+/dev/vda3        40G   36G  2.0G  95% /

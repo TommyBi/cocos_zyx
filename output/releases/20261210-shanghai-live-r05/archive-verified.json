@@ -1,0 +1,23 @@
+{
+  "city": {
+    "cityId": "shanghai",
+    "name": "上海",
+    "title": "下班，去江边吹风",
+    "stage": "production",
+    "revision": "20261210-r06",
+    "elements": 30,
+    "points": 43,
+    "originals": 7,
+    "stories": 2,
+    "local": "shanghai/packages/20261210-r06/shanghai-20261210-r06.zip",
+    "objectKey": "cocos-zyx/city/shanghai/20261210-r06/shanghai-20261210-r06.zip",
+    "archiveSha256": "c57806125217cd4415680eb0d74d395fb0e8104d8a20ecd7bb0c3e7c0c8bd7f8",
+    "bytes": 142301080,
+    "manifestKey": "cocos-zyx/city/shanghai/20261210-r06/archive.json",
+    "manifestSha256": "dc5c6638edb46318a106fbbe17e636588eeb29a8e9eb0c8497fd8e8e1352eb80"
+  },
+  "ossChecks": 11,
+  "otherEntriesUnchanged": 7,
+  "gameMatchesProduction": true,
+  "zipTestPassed": true
+}

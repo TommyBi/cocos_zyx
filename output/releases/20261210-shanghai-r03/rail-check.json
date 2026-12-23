@@ -1,0 +1,156 @@
+{
+  "steps": [
+    {
+      "unlocked": 0,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 1,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 2,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 3,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 4,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 5,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 6,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 7,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 8,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 9,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 10,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 11,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 12,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 13,
+      "fixedRailBounds": [
+        660,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    },
+    {
+      "unlocked": 14,
+      "fixedRailBounds": [
+        784,
+        1100,
+        1024,
+        1536
+      ],
+      "differentPixels": 0
+    }
+  ],
+  "fullyLitDifference": 0,
+  "masterSha256": "ca6e0fd0f539e3223a87aaff5c80603a30795a9a7f3b0c1a3ec84429e036e8b8"
+}

@@ -1,0 +1,128 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints --city shanghai --manifest-sha256 f0f20848bb588b062c110343eb66a5e26bbd7321f469a8ff8a91ed65a56a70d3
+
+uploaded cocos-zyx/footprints/v4/shanghai/window.9d7d85e63935dcae.jpg
+uploaded cocos-zyx/footprints/v4/shanghai/glass.adaaf350d4b271a8.jpg
+uploaded cocos-zyx/footprints/v4/shanghai/base-1.6dc4629bad1d051f.jpg
+uploaded cocos-zyx/footprints/v4/shanghai/rim-top.09d9a1dbde8898e0.png
+uploaded cocos-zyx/footprints/v4/shanghai/base-2.80b185a3f22b8d08.jpg
+uploaded cocos-zyx/footprints/v4/shanghai/rim-bottom.b952dfbae2e95740.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-ferry.f0e5b96ada0daa3b.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-ferry.6fe2b860651476ad.png
+uploaded cocos-zyx/footprints/v4/shanghai/promenade-grooming-cats.5580681b0063f95b.png
+uploaded cocos-zyx/footprints/v4/shanghai/terrace-snacks.4a472c63e9257e54.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-terrace-snacks.1cb65f0f4648ff7c.png
+uploaded cocos-zyx/footprints/v4/shanghai/oriental-pearl.8a6b2b4cccec006a.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-oriental-pearl.aeef7f16fd5fff80.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-pedestrians.934bc483ca0ea52b.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-pedestrians.e6bc53ea37389095.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-joggers.da5e0e396bd77fd6.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-joggers.86c3231938260af6.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-clock.977b20c38d2d5874.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-clock.7ea0780164696e1e.png
+uploaded cocos-zyx/footprints/v4/shanghai/green-runner.e9b745257061c6af.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-green-runner.5662a9dfe0a4bcf8.png
+uploaded cocos-zyx/footprints/v4/shanghai/cafe-guests.13143851498145d6.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-cafe-guests.67128d78701a90b4.png
+uploaded cocos-zyx/footprints/v4/shanghai/tuxedo-cat.115c240952654a19.png
+uploaded cocos-zyx/footprints/v4/shanghai/lujiazui-trio.65e8b3af76ae6993.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-lujiazui-trio.0b4663b5fc3fcb16.png
+uploaded cocos-zyx/footprints/v4/shanghai/cream-dress.705eea21771d8454.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-cream-dress.92fbbd38181ea692.png
+uploaded cocos-zyx/footprints/v4/shanghai/river-glow.cf4d969619ae2ea7.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-river-glow.55f3ae72bfe5e0f1.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-running-partners.8720217aae8300b2.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-running-partners.4c2390693976712f.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-dome.7388dc25fd95781c.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-dome.85a665c0631698fa.png
+uploaded cocos-zyx/footprints/v4/shanghai/terrace-hydrangeas.b77fb264ca1962a4.png
+uploaded cocos-zyx/footprints/v4/shanghai/shanghai-tower.e8df2c592af447be.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-shanghai-tower.896d36a932ca6332.png
+uploaded cocos-zyx/footprints/v4/shanghai/red-runner.1da88ee8eb09f5e2.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-red-runner.8d1cdf263f462878.png
+uploaded cocos-zyx/footprints/v4/shanghai/skirt-walker.fae419634e893427.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-skirt-walker.c7ee620b78662880.png
+uploaded cocos-zyx/footprints/v4/shanghai/distant-boat.ece2e2b699b66695.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-distant-boat.180b5a0b3d755161.png
+uploaded cocos-zyx/footprints/v4/shanghai/evening-cloud.db503e6672cd197b.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-evening-cloud.362a2cb0fcab532a.png
+uploaded cocos-zyx/footprints/v4/shanghai/quayside-workers.d6a84fd9be64ee91.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-quayside-workers.c809c092e4b6e789.png
+uploaded cocos-zyx/footprints/v4/shanghai/swfc.a9046b2286750b91.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-swfc.f83715b162f0cb75.png
+uploaded cocos-zyx/footprints/v4/shanghai/hydrangea-bed.424dc5a87b1592cd.png
+uploaded cocos-zyx/footprints/v4/shanghai/pudong-glass.c6fbdb0a1de06612.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-pudong-glass.0ebe0e1d9361f534.png
+uploaded cocos-zyx/footprints/v4/shanghai/pavilion-lights.e09502d2b5eb0b31.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-pavilion-lights.cdb79428170dfd16.png
+uploaded cocos-zyx/footprints/v4/shanghai/bund-selfie-couple.44e3e2a78bc08938.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-bund-selfie-couple.96afbc887403d511.png
+uploaded cocos-zyx/footprints/v4/shanghai/evening-canopy.e868d319926b7e39.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-evening-canopy.eb48469f282ccabe.png
+uploaded cocos-zyx/footprints/v4/shanghai/river-lamps.78bc33323d6e967d.png
+uploaded cocos-zyx/footprints/v4/shanghai/window-river-lamps.f007f48d2c6cf52a.png
+uploaded cocos-zyx/footprints/v4/shanghai/after-work-couple.99c736ecd1618a71.png
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window.9d7d85e63935dcae.jpg (44779 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/glass.adaaf350d4b271a8.jpg (4584 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/base-1.6dc4629bad1d051f.jpg (189530 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/rim-top.09d9a1dbde8898e0.png (52414 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/base-2.80b185a3f22b8d08.jpg (197877 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/rim-bottom.b952dfbae2e95740.png (78111 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-ferry.f0e5b96ada0daa3b.png (51292 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-ferry.6fe2b860651476ad.png (14548 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/promenade-grooming-cats.5580681b0063f95b.png (11632 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/terrace-snacks.4a472c63e9257e54.png (383987 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-terrace-snacks.1cb65f0f4648ff7c.png (11854 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/oriental-pearl.8a6b2b4cccec006a.png (95071 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-oriental-pearl.aeef7f16fd5fff80.png (27374 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-pedestrians.934bc483ca0ea52b.png (24431 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-pedestrians.e6bc53ea37389095.png (8082 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-joggers.da5e0e396bd77fd6.png (10494 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-joggers.86c3231938260af6.png (3967 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-clock.977b20c38d2d5874.png (20899 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-clock.7ea0780164696e1e.png (7108 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/green-runner.e9b745257061c6af.png (44282 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-green-runner.5662a9dfe0a4bcf8.png (7314 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/cafe-guests.13143851498145d6.png (62296 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-cafe-guests.67128d78701a90b4.png (9952 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/tuxedo-cat.115c240952654a19.png (11612 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/lujiazui-trio.65e8b3af76ae6993.png (37907 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-lujiazui-trio.0b4663b5fc3fcb16.png (11452 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/cream-dress.705eea21771d8454.png (48832 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-cream-dress.92fbbd38181ea692.png (14446 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/river-glow.cf4d969619ae2ea7.png (41013 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-river-glow.55f3ae72bfe5e0f1.png (13386 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-running-partners.8720217aae8300b2.png (13702 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-running-partners.4c2390693976712f.png (4077 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-dome.7388dc25fd95781c.png (34597 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-dome.85a665c0631698fa.png (10612 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/terrace-hydrangeas.b77fb264ca1962a4.png (245061 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/shanghai-tower.e8df2c592af447be.png (66994 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-shanghai-tower.896d36a932ca6332.png (15938 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/red-runner.1da88ee8eb09f5e2.png (21369 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-red-runner.8d1cdf263f462878.png (4269 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/skirt-walker.fae419634e893427.png (45747 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-skirt-walker.c7ee620b78662880.png (12708 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/distant-boat.ece2e2b699b66695.png (9156 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-distant-boat.180b5a0b3d755161.png (3231 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/evening-cloud.db503e6672cd197b.png (722607 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-evening-cloud.362a2cb0fcab532a.png (170794 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/quayside-workers.d6a84fd9be64ee91.png (324866 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-quayside-workers.c809c092e4b6e789.png (51945 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/swfc.a9046b2286750b91.png (50103 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-swfc.f83715b162f0cb75.png (14663 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/hydrangea-bed.424dc5a87b1592cd.png (555237 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/pudong-glass.c6fbdb0a1de06612.png (93510 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-pudong-glass.0ebe0e1d9361f534.png (26195 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/pavilion-lights.e09502d2b5eb0b31.png (47336 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-pavilion-lights.cdb79428170dfd16.png (7700 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/bund-selfie-couple.44e3e2a78bc08938.png (132865 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-bund-selfie-couple.96afbc887403d511.png (9833 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/evening-canopy.e868d319926b7e39.png (432599 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-evening-canopy.eb48469f282ccabe.png (74330 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/river-lamps.78bc33323d6e967d.png (4382 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/window-river-lamps.f007f48d2c6cf52a.png (2818 bytes, WeChat Referer)
+verified https://cdn.tcjstory.cn/cocos-zyx/footprints/v4/shanghai/after-work-couple.99c736ecd1618a71.png (1566853 bytes, WeChat Referer)
+完成：61 个文件已发布到 oss://tcjstory-cocos-zyx/cocos-zyx/footprints/v4/shanghai/
+旧文件未删除。

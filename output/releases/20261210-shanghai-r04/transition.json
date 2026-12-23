@@ -1,0 +1,11 @@
+{
+  "environment": "local",
+  "previous": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "revision": "7779bd9b9f3ed9c12b8066d3b13af364854f886584264ff4c78680e6f0726659",
+  "priorCityProgress": true,
+  "concurrentPassAndUnlockDebitedOnce": true,
+  "legacyPaidVideoPointRestored": true,
+  "rollbackAndReactivation": true,
+  "finalBalance": 147,
+  "stars": 2
+}

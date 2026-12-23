@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-10T10:31:48.009Z",
+  "revision": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+  "environment": "staging-image-isolated-wallet",
+  "caption": "侬好呀！欢迎侬来上海！",
+  "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+  "entry": 50,
+  "groups": 30,
+  "video": [
+    "promenade-grooming-cats",
+    "bund-pedestrians",
+    "bund-clock",
+    "tuxedo-cat",
+    "cream-dress",
+    "bund-dome",
+    "red-runner",
+    "distant-boat",
+    "hydrangea-bed",
+    "bund-selfie-couple"
+  ],
+  "paid": 140,
+  "stars": 30,
+  "duplicateReceipts": true,
+  "reentry": true
+}

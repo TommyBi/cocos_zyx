@@ -1,0 +1,5 @@
+
+> publish:remote
+> node scripts/publish-remote.js --footprints-check --city shanghai --manifest-sha256 639836394bb4a2f95e64e472f7fd6501b75930dba03a78330d510ea6f8af18c4
+
+足迹资源 shanghai校验通过：31 个文件，4582439 字节

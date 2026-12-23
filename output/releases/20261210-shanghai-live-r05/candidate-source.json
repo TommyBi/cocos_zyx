@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "kind": "source",
+  "createdAt": "2026-12-10T10:29:54.587430+00:00",
+  "includes": [
+    "build.sh",
+    "cities.json",
+    "image",
+    "previous-cities.json",
+    "previous-runtime.sha256",
+    "runtime.sha256"
+  ],
+  "files": {
+    "build.sh": {
+      "sha256": "053c00ea07b17f004c2d34af04623ab7abcd6ca3fa2bb7ff316258b267af7164",
+      "bytes": 2402
+    },
+    "cities.json": {
+      "sha256": "7f0b00f6d241c92fe900dc162fc05a59f5e1f3f1a5149227e7de78efc86616a6",
+      "bytes": 102854
+    },
+    "image/Dockerfile": {
+      "sha256": "cdaab033a889ac96f20441f2f32c582b6fa8d42f83cf14d50e1420e479a68e56",
+      "bytes": 103
+    },
+    "image/footprints-cities.js": {
+      "sha256": "f08ca779c0bdb3260bb915c13a8d05f4364b21753610f94c1e8d5ed6e7cf31fc",
+      "bytes": 10611
+    },
+    "previous-cities.json": {
+      "sha256": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+      "bytes": 84070
+    },
+    "previous-runtime.sha256": {
+      "sha256": "566a6c23c7b0a8d44da269f8336798b063f49745635d3bc2f70702b5cb522b54",
+      "bytes": 35506
+    },
+    "runtime.sha256": {
+      "sha256": "9b5f02ef32c6289f04f50f7f49346ea4c3474494c38dcad2aaef3b9af7060786",
+      "bytes": 35506
+    }
+  },
+  "treeSha256": "3633876f0d233e3bd8dd323d04d75d95f8be73e7f0ef584da1462ac848e6be1b",
+  "excludedPaths": [
+    ".deploy",
+    "build",
+    "coverage",
+    "data",
+    "dist",
+    "logs",
+    "server/build",
+    "server/data",
+    "server/dist",
+    "server/uploads",
+    "tmp",
+    "uploads",
+    "web/build",
+    "web/dist",
+    "web/uploads"
+  ],
+  "skippedCount": 0
+}

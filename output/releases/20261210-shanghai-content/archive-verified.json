@@ -1,0 +1,15 @@
+{
+  "revision": "20261210-r02",
+  "zipSha256": "acddf8d0579600663c1b4097cf6af644be592caf137cdb4a0bff14f71da2881e",
+  "files": 150,
+  "gameMatchesSnapshot": true,
+  "completeStoryLinks": true,
+  "offlinePreviewWidths": [
+    320,
+    390,
+    1280
+  ],
+  "points": 38,
+  "originals": 7,
+  "steps": 14
+}

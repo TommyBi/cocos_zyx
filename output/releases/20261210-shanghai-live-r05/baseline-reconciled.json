@@ -1,0 +1,31 @@
+{
+  "approvedSourceMatchesProduction": true,
+  "stagingMatchesProduction": true,
+  "unselectedOldServerRootDiff": [
+    "src/boardEngine.js",
+    "src/databaseAudit.js",
+    "src/defaultNickname.js",
+    "src/difficultyConfig.js",
+    "src/difficultyReport.js",
+    "src/economyConfig.js",
+    "src/exportRisk.js",
+    "src/footprints-cities.js",
+    "src/footprints-release.js",
+    "src/footprints.js",
+    "src/gameEngine.js",
+    "src/index.js",
+    "src/replayBoardEngine.js",
+    "src/replayService.js",
+    "src/replayWorker.js",
+    "src/rewardSecurity.js",
+    "src/riskControl.js",
+    "src/roundProgress.js",
+    "src/schema.js"
+  ],
+  "localDiff": [
+    "src/footprints-cities.js"
+  ],
+  "selected": [
+    "src/footprints-cities.js"
+  ]
+}

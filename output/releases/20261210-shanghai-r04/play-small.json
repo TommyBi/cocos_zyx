@@ -1,0 +1,51 @@
+{
+  "viewport": {
+    "width": 320,
+    "height": 568
+  },
+  "order": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks",
+    "oriental-pearl",
+    "bund-pedestrians",
+    "bund-joggers",
+    "bund-clock",
+    "green-runner",
+    "cafe-guests",
+    "tuxedo-cat",
+    "lujiazui-trio",
+    "cream-dress",
+    "river-glow",
+    "bund-running-partners",
+    "bund-dome",
+    "terrace-hydrangeas",
+    "shanghai-tower",
+    "red-runner",
+    "skirt-walker",
+    "distant-boat",
+    "evening-cloud",
+    "quayside-workers",
+    "swfc",
+    "hydrangea-bed",
+    "pudong-glass",
+    "pavilion-lights",
+    "bund-selfie-couple",
+    "evening-canopy",
+    "river-lamps",
+    "after-work-couple"
+  ],
+  "firstWindow": [
+    "bund-ferry",
+    "promenade-grooming-cats",
+    "terrace-snacks"
+  ],
+  "shareCard": true,
+  "city": "shanghai",
+  "paid": 140,
+  "stars": 30,
+  "simulatedVideos": 10,
+  "completionVisible": true,
+  "continued": true,
+  "freshSave": true
+}

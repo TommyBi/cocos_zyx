@@ -1,0 +1,34 @@
+{
+  "stage": "review-candidate",
+  "revision": "7779bd9b9f3ed9c12b8066d3b13af364854f886584264ff4c78680e6f0726659",
+  "previous": "819c1ca55a6269f21ea2fd6076b9cfa9927eade2ba9a25737dd28acbe295a52f",
+  "priorCitiesIdentical": true,
+  "cityIds": [
+    "chongqing",
+    "chengdu",
+    "kunming",
+    "guiyang",
+    "guangzhou",
+    "shanghai"
+  ],
+  "city": "shanghai",
+  "caption": "侬好呀！欢迎侬来上海！",
+  "completionQuote": "8岁和80岁的你都在关注着你\n一个希望你勇敢开始，一个希望你不留遗憾",
+  "entryCost": 50,
+  "decorationCost": 90,
+  "video": [
+    "promenade-grooming-cats",
+    "bund-pedestrians",
+    "bund-clock",
+    "tuxedo-cat",
+    "cream-dress",
+    "bund-dome",
+    "red-runner",
+    "distant-boat",
+    "hydrangea-bed",
+    "bund-selfie-couple"
+  ],
+  "artSha256": "7abc2f616d2b9e20d54fff9f8134e92f119d76d01a1dd1c0db1cc1e37c60a701",
+  "artFiles": 61,
+  "decorationCount": 30
+}

@@ -1,0 +1,18 @@
+
+> verify:footprints-compositing
+> node scripts/verify-footprints-compositing.cjs
+
+Home 0/30 at 390x844@2: start 0 dark/0 bright, start-opaque 0 dark/0 bright, middle 0 dark/0 bright, end 0 dark/1 bright; 0 opacity outliers
+0/30 at 390x844@2: mean tone error 1.72, 0 dark and 0 bright edge pixels
+Home 0/30 at 320x568@2: start 0 dark/0 bright, start-opaque 0 dark/0 bright, middle 0 dark/0 bright, end 0 dark/0 bright; 179 opacity outliers
+0/30 at 320x568@2: mean tone error 1.72, 0 dark and 0 bright edge pixels
+0/30 at 1024x1536@1: mean tone error 1.74, 0 dark and 0 bright edge pixels
+26/30 at 390x844@2: mean tone error 1.42, 101 dark and 118 bright edge pixels
+26/30 at 320x568@2: mean tone error 1.44, 66 dark and 88 bright edge pixels
+26/30 at 1024x1536@1: mean tone error 1.43, 145 dark and 241 bright edge pixels
+Home 30/30 at 390x844@2: start 1 dark/97 bright, start-opaque 2 dark/116 bright, middle 0 dark/72 bright, end 0 dark/104 bright; 0 opacity outliers
+30/30 at 390x844@2: mean tone error 0.99, 65 dark and 116 bright edge pixels
+Home 30/30 at 320x568@2: start 1 dark/59 bright, start-opaque 0 dark/79 bright, middle 0 dark/46 bright, end 0 dark/85 bright; 72 opacity outliers
+30/30 at 320x568@2: mean tone error 1.02, 36 dark and 95 bright edge pixels
+30/30 at 1024x1536@1: mean tone error 0.98, 111 dark and 233 bright edge pixels
+Compositing verified. Evidence: /Users/liuyang/Documents/private/cocos_zyx/output/releases/20261210-shanghai-r04/cocos/results.json

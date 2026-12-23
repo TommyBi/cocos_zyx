@@ -1,0 +1,29 @@
+{
+  "integrity": "ok",
+  "tables": 21,
+  "players": [
+    127,
+    127
+  ],
+  "game_rounds": [
+    494,
+    494
+  ],
+  "round_settlements": [
+    218,
+    218
+  ],
+  "footprint_city_passes": [
+    127,
+    127
+  ],
+  "footprint_unlocks": [
+    52,
+    52
+  ],
+  "footprint_legacy_benefits": [
+    3,
+    3
+  ],
+  "checkpointsPreservedOrSettled": 169
+}

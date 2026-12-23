@@ -1,0 +1,22 @@
+[
+  {
+    "target": "footprintsExploreHud",
+    "opacity": 103.67343750000029,
+    "scale": 0.7400265534331935
+  },
+  {
+    "target": "footprintElement-promenade-grooming-cats",
+    "opacity": 90.76026717923608,
+    "scale": 0.7427420774647888
+  },
+  {
+    "target": "footprintElement-bund-joggers",
+    "opacity": 73.27693256167579,
+    "scale": 0.7427420774647888
+  },
+  {
+    "target": "footprintElement-after-work-couple",
+    "opacity": 73.17035371893073,
+    "scale": 0.7427420774647888
+  }
+]
