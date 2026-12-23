@@ -1,0 +1,22 @@
+[
+  {
+    "target": "footprintsExploreHud",
+    "opacity": 76.97812499999955,
+    "scale": 0.40155886799325247
+  },
+  {
+    "target": "footprintElement-east-glass",
+    "opacity": 90.76026717923514,
+    "scale": 0.4032943676939426
+  },
+  {
+    "target": "footprintElement-west-office",
+    "opacity": 90.65627992649249,
+    "scale": 0.4032943676939426
+  },
+  {
+    "target": "footprintElement-east-tower",
+    "opacity": 90.65627992649627,
+    "scale": 0.4032943676939426
+  }
+]
