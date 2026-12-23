@@ -1,0 +1,18 @@
+B3-1 {'seconds': 0.26, 'peak_dbfs': np.float64(-7.15)}
+B3-2 {'seconds': 0.26, 'peak_dbfs': np.float64(-7.87)}
+B3-3 {'seconds': 0.26, 'peak_dbfs': np.float64(-7.0)}
+B3 {'seconds': 0.4, 'peak_dbfs': np.float64(-6.87)}
+D3 {'seconds': 0.89, 'peak_dbfs': np.float64(-6.01)}
+H3 {'seconds': 0.68, 'peak_dbfs': np.float64(-4.81)}
+M10 {'seconds': 68.571429, 'peak_dbfs': np.float64(-6.44), 'lufs': -20.0, 'frames': 3024000, 'join_peak': np.float64(0.000236)}
+M8 {'seconds': 62.608685, 'peak_dbfs': np.float64(-6.08), 'lufs': -20.0, 'frames': 2761043, 'join_peak': np.float64(0.001084)}
+M9 {'seconds': 58.181814, 'peak_dbfs': np.float64(-6.57), 'lufs': -20.0, 'frames': 2565818, 'join_peak': np.float64(0.0004)}
+P {'seconds': 0.090998, 'peak_dbfs': np.float64(-16.9)}
+S1-5 {'seconds': 0.804989, 'peak_dbfs': np.float64(-5.78)}
+S1-6 {'seconds': 0.891995, 'peak_dbfs': np.float64(-5.81)}
+S1-7 {'seconds': 0.979002, 'peak_dbfs': np.float64(-5.68)}
+loss {'seconds': 2.272653, 'peak_dbfs': np.float64(-2.87)}
+soloM10 {'seconds': 11.428571, 'peak_dbfs': np.float64(-8.08)}
+soloM8 {'seconds': 10.434785, 'peak_dbfs': np.float64(-8.41)}
+soloM9 {'seconds': 9.696961, 'peak_dbfs': np.float64(-9.18)}
+win {'seconds': 2.821043, 'peak_dbfs': np.float64(-6.99)}
